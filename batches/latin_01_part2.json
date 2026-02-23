@@ -1,0 +1,782 @@
+[
+  {
+    "id": "persiana-americana-soda-stereo",
+    "title": "Persiana Americana",
+    "artist": "Soda Stereo",
+    "year": 1986,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "beginner",
+    "tags": ["latin rock", "Argentine", "classic", "rock"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 134,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E", "D", "A", "E"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["A", "E", "D", "A", "E"]
+      }
+    ],
+    "fullProgression": ["E", "D", "A", "E", "E", "D", "A", "E", "A", "E", "D", "A", "E", "E", "D", "A", "E", "A", "E", "D", "A", "E"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "no-me-queda-mas-selena",
+    "title": "No Me Queda Mas",
+    "artist": "Selena",
+    "year": 1994,
+    "genre": "latin",
+    "subgenre": "cumbia",
+    "difficulty": "beginner",
+    "tags": ["cumbia", "tejano", "ballad", "classic"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Bb", "F", "Gm", "Eb"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Eb", "Bb", "F", "Gm", "Eb", "F", "Bb"]
+      }
+    ],
+    "fullProgression": ["Bb", "F", "Gm", "Eb", "Bb", "F", "Gm", "Eb", "Eb", "Bb", "F", "Gm", "Eb", "F", "Bb", "Bb", "F", "Gm", "Eb", "Eb", "Bb", "F", "Gm", "Eb", "F", "Bb"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "bidi-bidi-bom-bom-selena",
+    "title": "Bidi Bidi Bom Bom",
+    "artist": "Selena",
+    "year": 1994,
+    "genre": "latin",
+    "subgenre": "cumbia",
+    "difficulty": "beginner",
+    "tags": ["cumbia", "tejano", "dance", "upbeat"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G", "C", "D", "G"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["G", "C", "D7", "G"]
+      }
+    ],
+    "fullProgression": ["G", "C", "D", "G", "G", "C", "D", "G", "G", "C", "D7", "G", "G", "C", "D", "G", "G", "C", "D7", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "eres-cafe-tacvba",
+    "title": "Eres",
+    "artist": "Cafe Tacvba",
+    "year": 1994,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "beginner",
+    "tags": ["latin rock", "Mexican", "alternative", "ballad"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G", "D", "Em", "C"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C", "G", "D", "Em", "C", "D", "G"]
+      }
+    ],
+    "fullProgression": ["G", "D", "Em", "C", "G", "D", "Em", "C", "C", "G", "D", "Em", "C", "D", "G", "G", "D", "Em", "C", "C", "G", "D", "Em", "C", "D", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "ingrata-cafe-tacvba",
+    "title": "Ingrata",
+    "artist": "Cafe Tacvba",
+    "year": 1994,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "beginner",
+    "tags": ["latin rock", "Mexican", "norteño-fusion", "alternative"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["D", "G", "A", "D"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["G", "A", "D", "G", "A", "D"]
+      }
+    ],
+    "fullProgression": ["D", "G", "A", "D", "D", "G", "A", "D", "G", "A", "D", "G", "A", "D", "D", "G", "A", "D", "G", "A", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "la-negra-tiene-tumbao-celia-cruz",
+    "title": "La Negra Tiene Tumbao",
+    "artist": "Celia Cruz",
+    "year": 2001,
+    "genre": "latin",
+    "subgenre": "son cubano",
+    "difficulty": "intermediate",
+    "tags": ["salsa", "Cuban", "classic", "upbeat"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 172,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am", "E7", "Am", "E7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Am", "Dm", "E7", "Am"]
+      }
+    ],
+    "fullProgression": ["Am", "E7", "Am", "E7", "Am", "E7", "Am", "E7", "Am", "Dm", "E7", "Am", "Am", "E7", "Am", "E7", "Am", "Dm", "E7", "Am"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "corazon-espinado-santana",
+    "title": "Corazon Espinado",
+    "artist": "Santana",
+    "year": 1999,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "intermediate",
+    "tags": ["latin rock", "Santana", "rock", "collaboration"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am7", "G", "Am7", "G"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Dm7", "Am7", "E7", "Am7"]
+      }
+    ],
+    "fullProgression": ["Am7", "G", "Am7", "G", "Am7", "G", "Am7", "G", "Dm7", "Am7", "E7", "Am7", "Am7", "G", "Am7", "G", "Dm7", "Am7", "E7", "Am7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "hasta-que-te-conoci-juan-gabriel",
+    "title": "Hasta Que Te Conoci",
+    "artist": "Juan Gabriel",
+    "year": 1992,
+    "genre": "latin",
+    "subgenre": "mariachi",
+    "difficulty": "beginner",
+    "tags": ["mariachi", "Mexican", "ballad", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C", "Am", "F", "G7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["F", "C", "G7", "C", "F", "G7", "C"]
+      }
+    ],
+    "fullProgression": ["C", "Am", "F", "G7", "C", "Am", "F", "G7", "F", "C", "G7", "C", "F", "G7", "C", "C", "Am", "F", "G7", "F", "C", "G7", "C"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "amor-eterno-juan-gabriel",
+    "title": "Amor Eterno",
+    "artist": "Juan Gabriel",
+    "year": 1984,
+    "genre": "latin",
+    "subgenre": "bolero",
+    "difficulty": "beginner",
+    "tags": ["bolero", "Mexican", "ballad", "romantic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["D", "A7", "D", "G"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["G", "D", "A7", "D", "G", "A7", "D"]
+      }
+    ],
+    "fullProgression": ["D", "A7", "D", "G", "D", "A7", "D", "G", "G", "D", "A7", "D", "G", "A7", "D", "D", "A7", "D", "G", "G", "D", "A7", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "sabor-a-mi-alvaro-carrillo",
+    "title": "Sabor a Mi",
+    "artist": "Alvaro Carrillo",
+    "year": 1959,
+    "genre": "latin",
+    "subgenre": "bolero",
+    "difficulty": "intermediate",
+    "tags": ["bolero", "Mexican", "romantic", "classic"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Ebmaj7", "Cm7", "Fm7", "Bb7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Gm7", "C7", "Fm7", "Bb7", "Ebmaj7"]
+      }
+    ],
+    "fullProgression": ["Ebmaj7", "Cm7", "Fm7", "Bb7", "Ebmaj7", "Cm7", "Fm7", "Bb7", "Gm7", "C7", "Fm7", "Bb7", "Ebmaj7", "Ebmaj7", "Cm7", "Fm7", "Bb7", "Gm7", "C7", "Fm7", "Bb7", "Ebmaj7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "bésame-mucho-trio-los-panchos",
+    "title": "Historia de un Amor",
+    "artist": "Trio Los Panchos",
+    "year": 1955,
+    "genre": "latin",
+    "subgenre": "bolero",
+    "difficulty": "beginner",
+    "tags": ["bolero", "Cuban", "romantic", "classic"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am", "E7", "Am", "Dm", "Am", "E7", "Am"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["C", "G7", "C", "G7", "C", "Dm", "E7", "Am"]
+      }
+    ],
+    "fullProgression": ["Am", "E7", "Am", "Dm", "Am", "E7", "Am", "Am", "E7", "Am", "Dm", "Am", "E7", "Am", "C", "G7", "C", "G7", "C", "Dm", "E7", "Am", "Am", "E7", "Am", "Dm", "Am", "E7", "Am"],
+    "songStructure": ["Verse", "Bridge", "Verse"]
+  },
+  {
+    "id": "yo-te-esperare-mana",
+    "title": "Rayando el Sol",
+    "artist": "Mana",
+    "year": 1990,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "beginner",
+    "tags": ["latin rock", "Mexican", "pop rock", "ballad"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am", "F", "C", "G"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["F", "C", "G", "Am", "F", "G", "Am"]
+      }
+    ],
+    "fullProgression": ["Am", "F", "C", "G", "Am", "F", "C", "G", "F", "C", "G", "Am", "F", "G", "Am", "Am", "F", "C", "G", "F", "C", "G", "Am", "F", "G", "Am"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "mana-oye-mi-amor-mana",
+    "title": "Oye Mi Amor",
+    "artist": "Mana",
+    "year": 1992,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "beginner",
+    "tags": ["latin rock", "Mexican", "pop rock", "dance"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["D", "A", "Bm", "G"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["G", "D", "A", "Bm", "G", "A", "D"]
+      }
+    ],
+    "fullProgression": ["D", "A", "Bm", "G", "D", "A", "Bm", "G", "G", "D", "A", "Bm", "G", "A", "D", "D", "A", "Bm", "G", "G", "D", "A", "Bm", "G", "A", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "en-el-muelle-de-san-blas-mana",
+    "title": "En el Muelle de San Blas",
+    "artist": "Mana",
+    "year": 1994,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "beginner",
+    "tags": ["latin rock", "Mexican", "ballad", "acoustic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 86,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G", "D", "Em", "C"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C", "G", "D", "Em", "C", "D", "G"]
+      }
+    ],
+    "fullProgression": ["G", "D", "Em", "C", "G", "D", "Em", "C", "C", "G", "D", "Em", "C", "D", "G", "G", "D", "Em", "C", "C", "G", "D", "Em", "C", "D", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "jezebel-caifanes",
+    "title": "Afuera",
+    "artist": "Caifanes",
+    "year": 1992,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "intermediate",
+    "tags": ["latin rock", "Mexican", "alternative", "dark"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Dm", "C", "Bb", "A7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Bb", "F", "C", "Dm", "Bb", "C", "A7"]
+      }
+    ],
+    "fullProgression": ["Dm", "C", "Bb", "A7", "Dm", "C", "Bb", "A7", "Bb", "F", "C", "Dm", "Bb", "C", "A7", "Dm", "C", "Bb", "A7", "Bb", "F", "C", "Dm", "Bb", "C", "A7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "no-controles-caifanes",
+    "title": "No Controles",
+    "artist": "Caifanes",
+    "year": 1988,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "intermediate",
+    "tags": ["latin rock", "Mexican", "alternative", "post-punk"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 140,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Em", "D", "C", "B7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C", "G", "D", "Em", "C", "D", "B7"]
+      }
+    ],
+    "fullProgression": ["Em", "D", "C", "B7", "Em", "D", "C", "B7", "C", "G", "D", "Em", "C", "D", "B7", "Em", "D", "C", "B7", "C", "G", "D", "Em", "C", "D", "B7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "ya-lo-se-que-te-vas-jose-jose",
+    "title": "El Triste",
+    "artist": "Jose Jose",
+    "year": 1970,
+    "genre": "latin",
+    "subgenre": "bolero",
+    "difficulty": "beginner",
+    "tags": ["bolero", "Mexican", "ballad", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C", "G7", "C", "Am", "Dm", "G7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["F", "C", "G7", "C", "Dm", "G7", "C"]
+      }
+    ],
+    "fullProgression": ["C", "G7", "C", "Am", "Dm", "G7", "C", "G7", "C", "Am", "Dm", "G7", "F", "C", "G7", "C", "Dm", "G7", "C", "C", "G7", "C", "Am", "Dm", "G7", "F", "C", "G7", "C"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "todo-cambia-mercedes-sosa",
+    "title": "Todo Cambia",
+    "artist": "Mercedes Sosa",
+    "year": 1982,
+    "genre": "latin",
+    "subgenre": "nueva cancion",
+    "difficulty": "beginner",
+    "tags": ["nueva cancion", "Argentine", "folk", "political"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["D", "A7", "D", "G", "D", "A7", "D"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["G", "D", "A7", "D", "G", "A7", "D"]
+      }
+    ],
+    "fullProgression": ["D", "A7", "D", "G", "D", "A7", "D", "G", "D", "A7", "D", "G", "A7", "D", "D", "A7", "D", "G", "D", "A7", "D", "G", "D", "A7", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "como-la-cigarra-mercedes-sosa",
+    "title": "Como la Cigarra",
+    "artist": "Mercedes Sosa",
+    "year": 1975,
+    "genre": "latin",
+    "subgenre": "nueva cancion",
+    "difficulty": "beginner",
+    "tags": ["nueva cancion", "Argentine", "folk", "protest"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G", "Em", "Am", "D7", "G"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C", "G", "D7", "G", "C", "D7", "G"]
+      }
+    ],
+    "fullProgression": ["G", "Em", "Am", "D7", "G", "Em", "Am", "D7", "G", "C", "G", "D7", "G", "C", "D7", "G", "G", "Em", "Am", "D7", "G", "C", "G", "D7", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "que-sera-de-ti-pablo-milanes",
+    "title": "Yolanda",
+    "artist": "Pablo Milanes",
+    "year": 1975,
+    "genre": "latin",
+    "subgenre": "nueva cancion",
+    "difficulty": "intermediate",
+    "tags": ["nueva cancion", "trova", "Cuban", "romantic"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Fmaj7", "Gm7", "C7", "Fmaj7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Bb", "F", "Gm7", "C7", "Fmaj7", "Gm7", "C7", "F"]
+      }
+    ],
+    "fullProgression": ["Fmaj7", "Gm7", "C7", "Fmaj7", "Fmaj7", "Gm7", "C7", "Fmaj7", "Bb", "F", "Gm7", "C7", "Fmaj7", "Gm7", "C7", "F", "Fmaj7", "Gm7", "C7", "Fmaj7", "Bb", "F", "Gm7", "C7", "F"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "quiero-jesse-y-joy",
+    "title": "Quiero",
+    "artist": "Jesse & Joy",
+    "year": 2007,
+    "genre": "latin",
+    "subgenre": "latin pop",
+    "difficulty": "beginner",
+    "tags": ["latin pop", "Mexican", "acoustic", "duet"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G", "D", "Em", "C"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C", "G", "D", "Em", "C", "D", "G"]
+      }
+    ],
+    "fullProgression": ["G", "D", "Em", "C", "G", "D", "Em", "C", "C", "G", "D", "Em", "C", "D", "G", "G", "D", "Em", "C", "C", "G", "D", "Em", "C", "D", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "corre-jesse-y-joy",
+    "title": "Corre",
+    "artist": "Jesse & Joy",
+    "year": 2011,
+    "genre": "latin",
+    "subgenre": "latin pop",
+    "difficulty": "beginner",
+    "tags": ["latin pop", "Mexican", "acoustic", "duet"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 98,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am", "F", "C", "G"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["F", "C", "G", "Am", "F", "C", "G"]
+      }
+    ],
+    "fullProgression": ["Am", "F", "C", "G", "Am", "F", "C", "G", "F", "C", "G", "Am", "F", "C", "G", "Am", "F", "C", "G", "F", "C", "G", "Am", "F", "C", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "hasta-la-raiz-natalia-lafourcade",
+    "title": "Hasta la Raiz",
+    "artist": "Natalia Lafourcade",
+    "year": 2015,
+    "genre": "latin",
+    "subgenre": "latin pop",
+    "difficulty": "beginner",
+    "tags": ["latin pop", "Mexican", "acoustic", "folk"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G", "Em", "C", "D"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C", "G", "Em", "D", "C", "D", "G"]
+      }
+    ],
+    "fullProgression": ["G", "Em", "C", "D", "G", "Em", "C", "D", "C", "G", "Em", "D", "C", "D", "G", "G", "Em", "C", "D", "C", "G", "Em", "D", "C", "D", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "nunca-es-suficiente-natalia-lafourcade",
+    "title": "Nunca es Suficiente",
+    "artist": "Natalia Lafourcade",
+    "year": 2015,
+    "genre": "latin",
+    "subgenre": "latin pop",
+    "difficulty": "beginner",
+    "tags": ["latin pop", "Mexican", "bolero-influenced", "romantic"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Bbmaj7", "Gm7", "Cm7", "F7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Eb", "Bb", "Cm7", "F7", "Bb"]
+      }
+    ],
+    "fullProgression": ["Bbmaj7", "Gm7", "Cm7", "F7", "Bbmaj7", "Gm7", "Cm7", "F7", "Eb", "Bb", "Cm7", "F7", "Bb", "Bbmaj7", "Gm7", "Cm7", "F7", "Eb", "Bb", "Cm7", "F7", "Bb"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "con-el-sol-en-la-cara-natalia-lafourcade",
+    "title": "Ella es Bonita",
+    "artist": "Natalia Lafourcade",
+    "year": 2003,
+    "genre": "latin",
+    "subgenre": "latin pop",
+    "difficulty": "beginner",
+    "tags": ["latin pop", "Mexican", "acoustic", "cheerful"],
+    "capo": 2,
+    "key": "C",
+    "bpm": 102,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C", "Am", "F", "G"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["F", "G", "Am", "C", "F", "G", "C"]
+      }
+    ],
+    "fullProgression": ["C", "Am", "F", "G", "C", "Am", "F", "G", "F", "G", "Am", "C", "F", "G", "C", "C", "Am", "F", "G", "F", "G", "Am", "C", "F", "G", "C"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "el-viaje-jorge-drexler",
+    "title": "Todo Se Transforma",
+    "artist": "Jorge Drexler",
+    "year": 2004,
+    "genre": "latin",
+    "subgenre": "nueva cancion",
+    "difficulty": "intermediate",
+    "tags": ["nueva cancion", "Uruguayan", "acoustic", "Oscar winner"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["D", "Dmaj7", "D7", "G"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["G", "D", "Bm7", "A7", "G", "A7", "D"]
+      }
+    ],
+    "fullProgression": ["D", "Dmaj7", "D7", "G", "D", "Dmaj7", "D7", "G", "G", "D", "Bm7", "A7", "G", "A7", "D", "D", "Dmaj7", "D7", "G", "G", "D", "Bm7", "A7", "G", "A7", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "universos-paralelos-jorge-drexler",
+    "title": "Eco",
+    "artist": "Jorge Drexler",
+    "year": 2014,
+    "genre": "latin",
+    "subgenre": "nueva cancion",
+    "difficulty": "intermediate",
+    "tags": ["nueva cancion", "Uruguayan", "acoustic", "poetic"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am", "G", "F", "E7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["F", "C", "G", "Am", "F", "G", "Am"]
+      }
+    ],
+    "fullProgression": ["Am", "G", "F", "E7", "Am", "G", "F", "E7", "F", "C", "G", "Am", "F", "G", "Am", "Am", "G", "F", "E7", "F", "C", "G", "Am", "F", "G", "Am"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "amame-mon-laferte",
+    "title": "Tu Falta de Querer",
+    "artist": "Mon Laferte",
+    "year": 2015,
+    "genre": "latin",
+    "subgenre": "latin pop",
+    "difficulty": "intermediate",
+    "tags": ["latin pop", "Chilean", "bolero-influenced", "emotional"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Dm", "A7", "Dm", "Gm"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Bb", "F", "Gm", "A7", "Dm", "Gm", "A7", "Dm"]
+      }
+    ],
+    "fullProgression": ["Dm", "A7", "Dm", "Gm", "Dm", "A7", "Dm", "Gm", "Bb", "F", "Gm", "A7", "Dm", "Gm", "A7", "Dm", "Dm", "A7", "Dm", "Gm", "Bb", "F", "Gm", "A7", "Dm"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "pa-divertirse-mon-laferte",
+    "title": "Amor Completo",
+    "artist": "Mon Laferte",
+    "year": 2017,
+    "genre": "latin",
+    "subgenre": "latin pop",
+    "difficulty": "intermediate",
+    "tags": ["latin pop", "Chilean", "romantic", "guitar-driven"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C", "Am", "F", "G"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["F", "Am", "G", "C", "F", "G", "C"]
+      }
+    ],
+    "fullProgression": ["C", "Am", "F", "G", "C", "Am", "F", "G", "F", "Am", "G", "C", "F", "G", "C", "C", "Am", "F", "G", "F", "Am", "G", "C", "F", "G", "C"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "cucurrucucu-paloma-traditional",
+    "title": "Cucurrucucu Paloma",
+    "artist": "Traditional",
+    "year": 1954,
+    "genre": "latin",
+    "subgenre": "bolero",
+    "difficulty": "beginner",
+    "tags": ["bolero", "Mexican", "folk", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 76,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C", "G7", "C", "C7", "F", "C", "G7", "C"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["F", "C", "G7", "C", "Dm", "G7", "C"]
+      }
+    ],
+    "fullProgression": ["C", "G7", "C", "C7", "F", "C", "G7", "C", "C", "G7", "C", "C7", "F", "C", "G7", "C", "F", "C", "G7", "C", "Dm", "G7", "C"],
+    "songStructure": ["Verse", "Chorus", "Verse"]
+  }
+]

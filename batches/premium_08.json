@@ -1,0 +1,1994 @@
+[
+  {
+    "id": "premium_08_001",
+    "title": "I'll Be There for You (Friends Theme)",
+    "artist": "The Rembrandts",
+    "year": 1995,
+    "genre": "Pop",
+    "subgenre": "TV Theme",
+    "difficulty": "beginner",
+    "tags": ["premium", "tv-theme", "90s", "pop", "friends", "sitcom"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "E", "A"],
+      "chorus": ["A", "B", "E", "C#m", "A", "B", "E"]
+    },
+    "fullProgression": ["E", "A", "E", "A", "E", "A", "E", "A", "A", "B", "E", "C#m", "A", "B", "E"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_002",
+    "title": "The Office Theme (The Scrantonicity)",
+    "artist": "The Faces (TV Theme)",
+    "year": 2005,
+    "genre": "Folk",
+    "subgenre": "TV Theme",
+    "difficulty": "beginner",
+    "tags": ["premium", "tv-theme", "2000s", "folk", "office", "sitcom"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["G", "C", "G", "D", "G", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "G", "C", "D", "G"],
+    "songStructure": ["main", "main"]
+  },
+  {
+    "id": "premium_08_003",
+    "title": "Game of Thrones Theme",
+    "artist": "Ramin Djawadi",
+    "year": 2011,
+    "genre": "Soundtrack",
+    "subgenre": "TV Theme",
+    "difficulty": "intermediate",
+    "tags": ["premium", "tv-theme", "2010s", "soundtrack", "epic", "instrumental"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 85,
+    "timeSignature": "3/4",
+    "sections": {
+      "main": ["Cm", "Eb", "F", "Cm"],
+      "bridge": ["Ab", "Bb", "Cm", "G"]
+    },
+    "fullProgression": ["Cm", "Eb", "F", "Cm", "Ab", "Bb", "Cm", "G", "Cm", "Eb", "F", "Cm"],
+    "songStructure": ["main", "bridge", "main"]
+  },
+  {
+    "id": "premium_08_004",
+    "title": "Seinfeld Theme",
+    "artist": "Jonathan Wolff",
+    "year": 1989,
+    "genre": "Jazz",
+    "subgenre": "TV Theme",
+    "difficulty": "intermediate",
+    "tags": ["premium", "tv-theme", "90s", "jazz", "seinfeld", "funk"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["E7", "A7", "E7", "B7"],
+      "groove": ["E", "E7", "A7", "E"]
+    },
+    "fullProgression": ["E7", "A7", "E7", "B7", "E", "E7", "A7", "E"],
+    "songStructure": ["main", "groove", "main"]
+  },
+  {
+    "id": "premium_08_005",
+    "title": "Breaking Bad Theme (Baby Blue)",
+    "artist": "Badfinger",
+    "year": 1970,
+    "genre": "Rock",
+    "subgenre": "TV Theme",
+    "difficulty": "intermediate",
+    "tags": ["premium", "tv-theme", "classic-rock", "breaking-bad", "70s"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 135,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "E"],
+      "chorus": ["D", "A", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "A", "E", "D", "A", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_006",
+    "title": "Way Down in the Hole (The Wire Theme)",
+    "artist": "Tom Waits",
+    "year": 1987,
+    "genre": "Blues",
+    "subgenre": "TV Theme",
+    "difficulty": "intermediate",
+    "tags": ["premium", "tv-theme", "blues", "gospel", "the-wire", "tom-waits"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 75,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "Dm", "Am", "E7"],
+      "chorus": ["F", "C", "Am", "E7", "Am"]
+    },
+    "fullProgression": ["Am", "Dm", "Am", "E7", "F", "C", "Am", "E7", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_007",
+    "title": "Succession Theme (Main Title)",
+    "artist": "Nicholas Britell",
+    "year": 2018,
+    "genre": "Soundtrack",
+    "subgenre": "TV Theme",
+    "difficulty": "intermediate",
+    "tags": ["premium", "tv-theme", "2010s", "soundtrack", "succession", "drama"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["Dm", "Bb", "F", "C"],
+      "bridge": ["Gm", "Dm", "A7", "Dm"]
+    },
+    "fullProgression": ["Dm", "Bb", "F", "C", "Gm", "Dm", "A7", "Dm"],
+    "songStructure": ["main", "bridge", "main"]
+  },
+  {
+    "id": "premium_08_008",
+    "title": "Stranger Things Theme",
+    "artist": "Kyle Dixon & Michael Stein",
+    "year": 2016,
+    "genre": "Electronic",
+    "subgenre": "TV Theme",
+    "difficulty": "beginner",
+    "tags": ["premium", "tv-theme", "2010s", "synth", "stranger-things", "ambient"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["Em", "C", "G", "D"],
+      "dark": ["Am", "Em", "Bm", "Em"]
+    },
+    "fullProgression": ["Em", "C", "G", "D", "Am", "Em", "Bm", "Em"],
+    "songStructure": ["main", "dark", "main"]
+  },
+  {
+    "id": "premium_08_009",
+    "title": "The Mandalorian Theme",
+    "artist": "Ludwig Goransson",
+    "year": 2019,
+    "genre": "Soundtrack",
+    "subgenre": "TV Theme",
+    "difficulty": "beginner",
+    "tags": ["premium", "tv-theme", "2010s", "soundtrack", "star-wars", "mandalorian"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["Dm", "F", "C", "Dm"],
+      "heroic": ["Bb", "F", "C", "Dm"]
+    },
+    "fullProgression": ["Dm", "F", "C", "Dm", "Bb", "F", "C", "Dm"],
+    "songStructure": ["main", "heroic", "main"]
+  },
+  {
+    "id": "premium_08_010",
+    "title": "Red Right Hand (Peaky Blinders Theme)",
+    "artist": "Nick Cave and the Bad Seeds",
+    "year": 1994,
+    "genre": "Alternative",
+    "subgenre": "TV Theme",
+    "difficulty": "intermediate",
+    "tags": ["premium", "tv-theme", "90s", "alternative", "peaky-blinders", "dark"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "Am", "F"],
+      "chorus": ["Am", "E7", "Am", "E7"]
+    },
+    "fullProgression": ["Am", "G", "Am", "F", "Am", "E7", "Am", "E7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_011",
+    "title": "Yellowstone Theme (Go)",
+    "artist": "Brian Tyler",
+    "year": 2018,
+    "genre": "Country",
+    "subgenre": "TV Theme",
+    "difficulty": "beginner",
+    "tags": ["premium", "tv-theme", "2010s", "country", "yellowstone", "western"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["G", "D", "Em", "C"],
+      "bridge": ["Am", "C", "G", "D"]
+    },
+    "fullProgression": ["G", "D", "Em", "C", "Am", "C", "G", "D"],
+    "songStructure": ["main", "bridge", "main"]
+  },
+  {
+    "id": "premium_08_012",
+    "title": "Outlander Theme (Skye Boat Song)",
+    "artist": "Bear McCreary",
+    "year": 2014,
+    "genre": "Folk",
+    "subgenre": "TV Theme",
+    "difficulty": "beginner",
+    "tags": ["premium", "tv-theme", "2010s", "folk", "outlander", "celtic", "scottish"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 70,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["G", "Em", "C", "G"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "Em", "C", "G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_013",
+    "title": "Bridgerton Theme (Wildest Dreams)",
+    "artist": "Kris Bowers",
+    "year": 2020,
+    "genre": "Soundtrack",
+    "subgenre": "TV Theme",
+    "difficulty": "intermediate",
+    "tags": ["premium", "tv-theme", "2020s", "soundtrack", "bridgerton", "classical", "romance"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 80,
+    "timeSignature": "3/4",
+    "sections": {
+      "main": ["D", "A", "Bm", "G"],
+      "bridge": ["Em", "A", "D", "A"]
+    },
+    "fullProgression": ["D", "A", "Bm", "G", "Em", "A", "D", "A", "D"],
+    "songStructure": ["main", "bridge", "main"]
+  },
+  {
+    "id": "premium_08_014",
+    "title": "Wait for It",
+    "artist": "Lin-Manuel Miranda (Hamilton)",
+    "year": 2015,
+    "genre": "Musical Theater",
+    "subgenre": "Broadway",
+    "difficulty": "intermediate",
+    "tags": ["premium", "musical-theater", "hamilton", "broadway", "2010s", "hip-hop"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 85,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Gm", "Eb", "F"],
+      "chorus": ["Gm", "Eb", "Bb", "F", "Gm", "Eb", "Bb", "F"]
+    },
+    "fullProgression": ["Bb", "Gm", "Eb", "F", "Gm", "Eb", "Bb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_015",
+    "title": "The Room Where It Happens",
+    "artist": "Lin-Manuel Miranda (Hamilton)",
+    "year": 2015,
+    "genre": "Musical Theater",
+    "subgenre": "Broadway",
+    "difficulty": "intermediate",
+    "tags": ["premium", "musical-theater", "hamilton", "broadway", "2010s", "jazz-influenced"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["C", "G", "Am", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "Em", "C", "C", "G", "Am", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_016",
+    "title": "Burn",
+    "artist": "Lin-Manuel Miranda (Hamilton)",
+    "year": 2015,
+    "genre": "Musical Theater",
+    "subgenre": "Broadway",
+    "difficulty": "intermediate",
+    "tags": ["premium", "musical-theater", "hamilton", "broadway", "2010s", "ballad"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "A", "Bm", "G"],
+      "chorus": ["G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "A", "Bm", "G", "G", "D", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_017",
+    "title": "My Shot",
+    "artist": "Lin-Manuel Miranda (Hamilton)",
+    "year": 2015,
+    "genre": "Musical Theater",
+    "subgenre": "Broadway",
+    "difficulty": "intermediate",
+    "tags": ["premium", "musical-theater", "hamilton", "broadway", "2010s", "hip-hop", "anthem"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "D", "C", "B7"],
+      "chorus": ["Em", "Am", "D", "G", "Em", "B7", "Em"]
+    },
+    "fullProgression": ["Em", "D", "C", "B7", "Em", "Am", "D", "G", "Em", "B7", "Em"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_018",
+    "title": "Satisfied",
+    "artist": "Lin-Manuel Miranda (Hamilton)",
+    "year": 2015,
+    "genre": "Musical Theater",
+    "subgenre": "Broadway",
+    "difficulty": "advanced",
+    "tags": ["premium", "musical-theater", "hamilton", "broadway", "2010s", "complex"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Em", "C", "D"],
+      "bridge": ["Am", "D", "G", "Bm", "C", "D"]
+    },
+    "fullProgression": ["G", "Em", "C", "D", "Am", "D", "G", "Bm", "C", "D", "G"],
+    "songStructure": ["verse", "bridge", "verse", "bridge"]
+  },
+  {
+    "id": "premium_08_019",
+    "title": "Dear Theodosia",
+    "artist": "Lin-Manuel Miranda (Hamilton)",
+    "year": 2015,
+    "genre": "Musical Theater",
+    "subgenre": "Broadway",
+    "difficulty": "beginner",
+    "tags": ["premium", "musical-theater", "hamilton", "broadway", "2010s", "lullaby", "tender"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "F", "Gm", "Eb"],
+      "chorus": ["Eb", "Bb", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "F", "Gm", "Eb", "Eb", "Bb", "F", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_020",
+    "title": "I Dreamed a Dream",
+    "artist": "Les Miserables",
+    "year": 1987,
+    "genre": "Musical Theater",
+    "subgenre": "Broadway",
+    "difficulty": "intermediate",
+    "tags": ["premium", "musical-theater", "les-mis", "broadway", "ballad", "classic"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Eb", "F", "Bb"],
+      "chorus": ["Eb", "Bb", "Gm", "Cm", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Eb", "F", "Bb", "Eb", "Bb", "Gm", "Cm", "F", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_021",
+    "title": "On My Own",
+    "artist": "Les Miserables",
+    "year": 1987,
+    "genre": "Musical Theater",
+    "subgenre": "Broadway",
+    "difficulty": "intermediate",
+    "tags": ["premium", "musical-theater", "les-mis", "broadway", "ballad", "classic"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "Gm", "Am", "Bb", "C"],
+      "chorus": ["Dm", "Bb", "C", "F", "Dm", "Gm", "C", "F"]
+    },
+    "fullProgression": ["F", "Gm", "Am", "Bb", "C", "Dm", "Bb", "C", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_022",
+    "title": "One Day More",
+    "artist": "Les Miserables",
+    "year": 1987,
+    "genre": "Musical Theater",
+    "subgenre": "Broadway",
+    "difficulty": "advanced",
+    "tags": ["premium", "musical-theater", "les-mis", "broadway", "ensemble", "epic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "F", "G", "C"],
+      "bridge": ["Am", "F", "G", "C", "Em", "Am", "G", "C"]
+    },
+    "fullProgression": ["C", "F", "G", "C", "Am", "F", "G", "C", "Em", "Am", "G", "C"],
+    "songStructure": ["verse", "bridge", "verse", "bridge"]
+  },
+  {
+    "id": "premium_08_023",
+    "title": "Defying Gravity",
+    "artist": "Wicked",
+    "year": 2003,
+    "genre": "Musical Theater",
+    "subgenre": "Broadway",
+    "difficulty": "advanced",
+    "tags": ["premium", "musical-theater", "wicked", "broadway", "power-ballad", "anthem"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Eb", "Ab", "Bb", "Eb"],
+      "chorus": ["Cm", "Ab", "Eb", "Bb", "Cm", "Ab", "Bb", "Eb"]
+    },
+    "fullProgression": ["Eb", "Ab", "Bb", "Eb", "Cm", "Ab", "Eb", "Bb", "Cm", "Ab", "Bb", "Eb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_024",
+    "title": "For Good",
+    "artist": "Wicked",
+    "year": 2003,
+    "genre": "Musical Theater",
+    "subgenre": "Broadway",
+    "difficulty": "intermediate",
+    "tags": ["premium", "musical-theater", "wicked", "broadway", "ballad", "duet"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "C", "G"],
+      "chorus": ["C", "G", "Em", "D", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "C", "G", "C", "G", "Em", "D", "C", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_025",
+    "title": "Popular",
+    "artist": "Wicked",
+    "year": 2003,
+    "genre": "Musical Theater",
+    "subgenre": "Broadway",
+    "difficulty": "intermediate",
+    "tags": ["premium", "musical-theater", "wicked", "broadway", "comedy", "upbeat"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "Am", "D"],
+      "chorus": ["C", "G", "D", "G", "Em", "C", "D"]
+    },
+    "fullProgression": ["G", "C", "Am", "D", "C", "G", "D", "G", "Em", "C", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_026",
+    "title": "Waving Through a Window",
+    "artist": "Dear Evan Hansen",
+    "year": 2015,
+    "genre": "Musical Theater",
+    "subgenre": "Broadway",
+    "difficulty": "intermediate",
+    "tags": ["premium", "musical-theater", "dear-evan-hansen", "broadway", "2010s", "emotional"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "Bm", "A"],
+      "chorus": ["G", "D", "A", "Bm", "G", "D", "A"]
+    },
+    "fullProgression": ["D", "G", "Bm", "A", "G", "D", "A", "Bm", "G", "D", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_027",
+    "title": "You Will Be Found",
+    "artist": "Dear Evan Hansen",
+    "year": 2015,
+    "genre": "Musical Theater",
+    "subgenre": "Broadway",
+    "difficulty": "intermediate",
+    "tags": ["premium", "musical-theater", "dear-evan-hansen", "broadway", "2010s", "anthem", "hopeful"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "C#m", "B"],
+      "chorus": ["A", "E", "B", "C#m", "A", "E", "B"]
+    },
+    "fullProgression": ["E", "A", "C#m", "B", "A", "E", "B", "C#m", "A", "E", "B"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_028",
+    "title": "Wait for Me",
+    "artist": "Hadestown",
+    "year": 2019,
+    "genre": "Musical Theater",
+    "subgenre": "Broadway",
+    "difficulty": "intermediate",
+    "tags": ["premium", "musical-theater", "hadestown", "broadway", "folk", "blues-influenced"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "G", "Am"],
+      "chorus": ["F", "C", "G", "Am", "F", "G", "Am"]
+    },
+    "fullProgression": ["Am", "F", "G", "Am", "F", "C", "G", "Am", "F", "G", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_029",
+    "title": "Road to Hell",
+    "artist": "Hadestown",
+    "year": 2019,
+    "genre": "Musical Theater",
+    "subgenre": "Broadway",
+    "difficulty": "intermediate",
+    "tags": ["premium", "musical-theater", "hadestown", "broadway", "blues", "dark"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 105,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Bb", "C", "Dm"],
+      "bridge": ["Gm", "Dm", "A7", "Dm"]
+    },
+    "fullProgression": ["Dm", "Bb", "C", "Dm", "Gm", "Dm", "A7", "Dm"],
+    "songStructure": ["verse", "bridge", "verse", "bridge"]
+  },
+  {
+    "id": "premium_08_030",
+    "title": "Baby Shark",
+    "artist": "Pinkfong",
+    "year": 2016,
+    "genre": "Children's",
+    "subgenre": "Kids Song",
+    "difficulty": "beginner",
+    "tags": ["premium", "childrens", "kids", "family", "simple", "fun"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 115,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["C", "G", "C"]
+    },
+    "fullProgression": ["C", "G", "Am", "F", "C", "G", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_031",
+    "title": "Old MacDonald Had a Farm",
+    "artist": "Traditional",
+    "year": 1917,
+    "genre": "Children's",
+    "subgenre": "Folk/Traditional",
+    "difficulty": "beginner",
+    "tags": ["premium", "childrens", "traditional", "folk", "family", "simple"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["G", "G", "D", "G", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "G", "D", "G", "C", "G", "D", "G"],
+    "songStructure": ["main", "main", "main"]
+  },
+  {
+    "id": "premium_08_032",
+    "title": "Itsy Bitsy Spider",
+    "artist": "Traditional",
+    "year": 1910,
+    "genre": "Children's",
+    "subgenre": "Nursery Rhyme",
+    "difficulty": "beginner",
+    "tags": ["premium", "childrens", "traditional", "nursery-rhyme", "family", "simple"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["C", "G", "C", "F", "C", "G", "C"]
+    },
+    "fullProgression": ["C", "G", "C", "F", "C", "G", "C"],
+    "songStructure": ["main", "main"]
+  },
+  {
+    "id": "premium_08_033",
+    "title": "Row Row Row Your Boat",
+    "artist": "Traditional",
+    "year": 1852,
+    "genre": "Children's",
+    "subgenre": "Nursery Rhyme",
+    "difficulty": "beginner",
+    "tags": ["premium", "childrens", "traditional", "nursery-rhyme", "family", "round"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 95,
+    "timeSignature": "3/4",
+    "sections": {
+      "main": ["G", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "G", "D", "G"],
+    "songStructure": ["main", "main", "main"]
+  },
+  {
+    "id": "premium_08_034",
+    "title": "Mary Had a Little Lamb",
+    "artist": "Traditional",
+    "year": 1830,
+    "genre": "Children's",
+    "subgenre": "Nursery Rhyme",
+    "difficulty": "beginner",
+    "tags": ["premium", "childrens", "traditional", "nursery-rhyme", "family", "simple"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["G", "D", "G", "G", "D", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "G", "G", "D", "D", "G"],
+    "songStructure": ["main", "main"]
+  },
+  {
+    "id": "premium_08_035",
+    "title": "Wheels on the Bus",
+    "artist": "Traditional",
+    "year": 1939,
+    "genre": "Children's",
+    "subgenre": "Kids Song",
+    "difficulty": "beginner",
+    "tags": ["premium", "childrens", "traditional", "family", "simple", "action-song"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["C", "G", "C", "G", "C", "F", "G", "C"]
+    },
+    "fullProgression": ["C", "G", "C", "G", "C", "F", "G", "C"],
+    "songStructure": ["main", "main", "main"]
+  },
+  {
+    "id": "premium_08_036",
+    "title": "ABC Song (Alphabet Song)",
+    "artist": "Traditional",
+    "year": 1835,
+    "genre": "Children's",
+    "subgenre": "Educational",
+    "difficulty": "beginner",
+    "tags": ["premium", "childrens", "traditional", "educational", "family", "simple"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["G", "C", "G", "D", "G", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "G", "C", "G", "D", "G"],
+    "songStructure": ["main", "main"]
+  },
+  {
+    "id": "premium_08_037",
+    "title": "Happy Birthday to You",
+    "artist": "Traditional",
+    "year": 1893,
+    "genre": "Children's",
+    "subgenre": "Celebration",
+    "difficulty": "beginner",
+    "tags": ["premium", "childrens", "traditional", "family", "celebration", "birthday"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 90,
+    "timeSignature": "3/4",
+    "sections": {
+      "main": ["G", "D", "G", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "G", "C", "G", "D", "G"],
+    "songStructure": ["main", "main"]
+  },
+  {
+    "id": "premium_08_038",
+    "title": "If You're Happy and You Know It",
+    "artist": "Traditional",
+    "year": 1950,
+    "genre": "Children's",
+    "subgenre": "Action Song",
+    "difficulty": "beginner",
+    "tags": ["premium", "childrens", "traditional", "family", "action-song", "fun"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 105,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["G", "G", "D", "D", "G", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "G", "D", "D", "G", "C", "D", "G"],
+    "songStructure": ["main", "main", "main"]
+  },
+  {
+    "id": "premium_08_039",
+    "title": "Do-Re-Mi",
+    "artist": "Rodgers & Hammerstein (Sound of Music)",
+    "year": 1959,
+    "genre": "Musical Theater",
+    "subgenre": "Family/Classic",
+    "difficulty": "beginner",
+    "tags": ["premium", "childrens", "musical-theater", "sound-of-music", "classic", "educational"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "C", "G"],
+      "chorus": ["C", "F", "G", "C"]
+    },
+    "fullProgression": ["C", "G", "C", "G", "C", "F", "G", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_040",
+    "title": "Edelweiss",
+    "artist": "Rodgers & Hammerstein (Sound of Music)",
+    "year": 1959,
+    "genre": "Musical Theater",
+    "subgenre": "Family/Classic",
+    "difficulty": "beginner",
+    "tags": ["premium", "childrens", "musical-theater", "sound-of-music", "classic", "waltz", "tender"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 68,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["G", "D", "G", "C"],
+      "bridge": ["G", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "G", "C", "G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "bridge", "verse"]
+  },
+  {
+    "id": "premium_08_041",
+    "title": "My Favorite Things",
+    "artist": "Rodgers & Hammerstein (Sound of Music)",
+    "year": 1959,
+    "genre": "Musical Theater",
+    "subgenre": "Family/Classic",
+    "difficulty": "beginner",
+    "tags": ["premium", "childrens", "musical-theater", "sound-of-music", "classic", "waltz"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 120,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["Em", "Am", "Em", "Am"],
+      "chorus": ["C", "G", "Am", "D", "G"]
+    },
+    "fullProgression": ["Em", "Am", "Em", "Am", "C", "G", "Am", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_042",
+    "title": "Unchained Melody",
+    "artist": "The Righteous Brothers",
+    "year": 1965,
+    "genre": "Pop",
+    "subgenre": "Classic Love Song",
+    "difficulty": "intermediate",
+    "tags": ["premium", "love-song", "classic", "60s", "ballad", "romantic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Em", "C", "D"],
+      "chorus": ["F", "G", "F", "Eb", "D"]
+    },
+    "fullProgression": ["G", "Em", "C", "D", "G", "Em", "F", "G", "F", "Eb", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_043",
+    "title": "Can't Help Falling in Love",
+    "artist": "Elvis Presley",
+    "year": 1961,
+    "genre": "Pop",
+    "subgenre": "Classic Love Song",
+    "difficulty": "beginner",
+    "tags": ["premium", "love-song", "classic", "60s", "elvis", "romantic", "wedding"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 60,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["C", "Em", "Am", "F", "C", "G"],
+      "bridge": ["Am", "E7", "Am", "E7", "Am", "D7", "G7"]
+    },
+    "fullProgression": ["C", "Em", "Am", "F", "C", "G", "Am", "E7", "Am", "D7", "G7", "C"],
+    "songStructure": ["verse", "bridge", "verse", "bridge", "verse"]
+  },
+  {
+    "id": "premium_08_044",
+    "title": "Moon River",
+    "artist": "Audrey Hepburn",
+    "year": 1961,
+    "genre": "Jazz",
+    "subgenre": "Classic Standard",
+    "difficulty": "intermediate",
+    "tags": ["premium", "love-song", "classic", "60s", "jazz", "standard", "romantic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 56,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["C", "Am", "F", "C"],
+      "bridge": ["F", "C", "Bm7", "E7", "Am", "C7", "F", "Bb7", "Am", "D7", "G", "G7"]
+    },
+    "fullProgression": ["C", "Am", "F", "C", "F", "C", "Bm7", "E7", "Am", "C7", "F", "Bb7", "Am", "D7", "G", "G7", "C"],
+    "songStructure": ["verse", "bridge", "verse"]
+  },
+  {
+    "id": "premium_08_045",
+    "title": "The Way You Look Tonight",
+    "artist": "Frank Sinatra",
+    "year": 1964,
+    "genre": "Jazz",
+    "subgenre": "Classic Standard",
+    "difficulty": "intermediate",
+    "tags": ["premium", "love-song", "classic", "jazz", "standard", "sinatra", "romantic"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Eb", "Cm", "Ab", "Fm", "Bb7"],
+      "bridge": ["Gb", "Ebm", "Ab7", "Db", "Bbm", "Eb7", "Ab", "Bb7"]
+    },
+    "fullProgression": ["Eb", "Cm", "Ab", "Fm", "Bb7", "Eb", "Gb", "Ebm", "Ab7", "Db", "Bbm", "Eb7", "Ab", "Bb7", "Eb"],
+    "songStructure": ["verse", "bridge", "verse"]
+  },
+  {
+    "id": "premium_08_046",
+    "title": "At Last",
+    "artist": "Etta James",
+    "year": 1960,
+    "genre": "R&B",
+    "subgenre": "Classic Love Song",
+    "difficulty": "intermediate",
+    "tags": ["premium", "love-song", "classic", "60s", "rnb", "soul", "romantic", "wedding"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "Dm", "Gm", "C7"],
+      "chorus": ["F", "Dm7", "Gm7", "C7", "F", "Bbm", "F"]
+    },
+    "fullProgression": ["F", "Dm", "Gm", "C7", "F", "Dm7", "Gm7", "C7", "F", "Bbm", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_047",
+    "title": "What a Wonderful World",
+    "artist": "Louis Armstrong",
+    "year": 1967,
+    "genre": "Jazz",
+    "subgenre": "Classic Standard",
+    "difficulty": "beginner",
+    "tags": ["premium", "love-song", "classic", "60s", "jazz", "standard", "uplifting"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "Am", "Bb", "Am", "Gm", "F", "Am7", "Bb6"],
+      "bridge": ["Db7", "C7", "Db7", "C7", "Bb", "Am", "Gm7", "C7"]
+    },
+    "fullProgression": ["F", "Am", "Bb", "Am", "Gm", "F", "Am7", "Bb6", "Db7", "C7", "F"],
+    "songStructure": ["verse", "bridge", "verse"]
+  },
+  {
+    "id": "premium_08_048",
+    "title": "Fly Me to the Moon",
+    "artist": "Frank Sinatra",
+    "year": 1964,
+    "genre": "Jazz",
+    "subgenre": "Classic Standard",
+    "difficulty": "intermediate",
+    "tags": ["premium", "love-song", "classic", "jazz", "standard", "sinatra", "swing"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 140,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "Dm", "G7", "Cmaj7"],
+      "bridge": ["Fmaj7", "Bm7", "E7", "Am", "A7", "Dm", "G7", "C"]
+    },
+    "fullProgression": ["Am", "Dm", "G7", "Cmaj7", "Fmaj7", "Bm7", "E7", "Am", "A7", "Dm", "G7", "C"],
+    "songStructure": ["verse", "bridge", "verse"]
+  },
+  {
+    "id": "premium_08_049",
+    "title": "L-O-V-E",
+    "artist": "Nat King Cole",
+    "year": 1965,
+    "genre": "Jazz",
+    "subgenre": "Classic Standard",
+    "difficulty": "intermediate",
+    "tags": ["premium", "love-song", "classic", "jazz", "standard", "nat-king-cole", "swing"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Gmaj7", "G6", "G"],
+      "bridge": ["Am7", "D7", "G", "G7", "C", "Cm", "G", "E7", "Am7", "D7", "G"]
+    },
+    "fullProgression": ["G", "Gmaj7", "G6", "G", "Am7", "D7", "G", "G7", "C", "Cm", "G", "E7", "Am7", "D7", "G"],
+    "songStructure": ["verse", "bridge", "verse"]
+  },
+  {
+    "id": "premium_08_050",
+    "title": "The Joker",
+    "artist": "Steve Miller Band",
+    "year": 1973,
+    "genre": "Rock",
+    "subgenre": "Classic Rock",
+    "difficulty": "beginner",
+    "tags": ["premium", "novelty", "70s", "classic-rock", "fun", "easy"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "D", "G"],
+      "chorus": ["G", "C", "D", "G", "G", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_051",
+    "title": "Margaritaville",
+    "artist": "Jimmy Buffett",
+    "year": 1977,
+    "genre": "Country",
+    "subgenre": "Tropical/Island",
+    "difficulty": "beginner",
+    "tags": ["premium", "novelty", "70s", "country", "island", "fun", "laid-back"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D"],
+      "chorus": ["G", "A", "D", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "A", "D", "G", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_052",
+    "title": "Escape (The Pina Colada Song)",
+    "artist": "Rupert Holmes",
+    "year": 1979,
+    "genre": "Pop",
+    "subgenre": "Soft Rock",
+    "difficulty": "beginner",
+    "tags": ["premium", "novelty", "70s", "pop", "fun", "island", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "D", "E"],
+      "chorus": ["D", "A", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "A", "D", "E", "D", "A", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_053",
+    "title": "Walking on Sunshine",
+    "artist": "Katrina and the Waves",
+    "year": 1985,
+    "genre": "Pop",
+    "subgenre": "New Wave",
+    "difficulty": "beginner",
+    "tags": ["premium", "novelty", "80s", "pop", "upbeat", "happy", "fun"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 105,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "E", "A"],
+      "chorus": ["A", "D", "E", "A", "A", "D", "E"]
+    },
+    "fullProgression": ["A", "D", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_054",
+    "title": "Don't Worry, Be Happy",
+    "artist": "Bobby McFerrin",
+    "year": 1988,
+    "genre": "Pop",
+    "subgenre": "A Cappella/Reggae-influenced",
+    "difficulty": "beginner",
+    "tags": ["premium", "novelty", "80s", "pop", "reggae", "happy", "fun", "uplifting"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["C", "Dm", "F", "C"]
+    },
+    "fullProgression": ["C", "Dm", "F", "C"],
+    "songStructure": ["main", "main", "main"]
+  },
+  {
+    "id": "premium_08_055",
+    "title": "I Got You Babe",
+    "artist": "Sonny & Cher",
+    "year": 1965,
+    "genre": "Pop",
+    "subgenre": "60s Pop",
+    "difficulty": "beginner",
+    "tags": ["premium", "novelty", "60s", "pop", "duet", "classic", "fun"],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Ab", "Db", "Eb", "Ab"],
+      "chorus": ["Db", "Ab", "Eb", "Ab"]
+    },
+    "fullProgression": ["Ab", "Db", "Eb", "Ab", "Db", "Ab", "Eb", "Ab"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_056",
+    "title": "Build Me Up Buttercup",
+    "artist": "The Foundations",
+    "year": 1968,
+    "genre": "Pop",
+    "subgenre": "60s Pop",
+    "difficulty": "beginner",
+    "tags": ["premium", "novelty", "60s", "pop", "fun", "classic", "upbeat"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "E7", "F", "G"],
+      "chorus": ["C", "Am", "F", "G", "C"]
+    },
+    "fullProgression": ["C", "E7", "F", "G", "C", "Am", "F", "G", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_057",
+    "title": "Sugar Sugar",
+    "artist": "The Archies",
+    "year": 1969,
+    "genre": "Pop",
+    "subgenre": "Bubblegum Pop",
+    "difficulty": "beginner",
+    "tags": ["premium", "novelty", "60s", "bubblegum-pop", "fun", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 115,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "F", "C", "G"],
+      "chorus": ["F", "C", "G", "C"]
+    },
+    "fullProgression": ["C", "F", "C", "G", "F", "C", "G", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_058",
+    "title": "Da Doo Ron Ron",
+    "artist": "The Crystals",
+    "year": 1963,
+    "genre": "Pop",
+    "subgenre": "Girl Group",
+    "difficulty": "beginner",
+    "tags": ["premium", "novelty", "60s", "pop", "fun", "classic", "girl-group"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 135,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "G"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_059",
+    "title": "Surfin' USA",
+    "artist": "The Beach Boys",
+    "year": 1963,
+    "genre": "Rock",
+    "subgenre": "Surf Rock",
+    "difficulty": "beginner",
+    "tags": ["premium", "novelty", "60s", "surf-rock", "beach-boys", "fun", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "A", "D", "D", "A", "A", "E", "E"],
+      "chorus": ["D", "A", "E", "A"]
+    },
+    "fullProgression": ["A", "A", "D", "D", "A", "A", "E", "E", "D", "A", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_060",
+    "title": "Barbara Ann",
+    "artist": "The Beach Boys",
+    "year": 1965,
+    "genre": "Rock",
+    "subgenre": "Surf Rock",
+    "difficulty": "beginner",
+    "tags": ["premium", "novelty", "60s", "surf-rock", "beach-boys", "fun", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 156,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["G", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "G"],
+    "songStructure": ["main", "main", "main"]
+  },
+  {
+    "id": "premium_08_061",
+    "title": "Good Vibrations",
+    "artist": "The Beach Boys",
+    "year": 1966,
+    "genre": "Rock",
+    "subgenre": "Psychedelic Pop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "novelty", "60s", "psychedelic", "beach-boys", "classic", "complex"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "D", "A", "E"],
+      "chorus": ["C", "G", "A", "E"]
+    },
+    "fullProgression": ["E", "D", "A", "E", "C", "G", "A", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_062",
+    "title": "Kokomo",
+    "artist": "The Beach Boys",
+    "year": 1988,
+    "genre": "Pop",
+    "subgenre": "Tropical Pop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "novelty", "80s", "pop", "beach-boys", "fun", "tropical"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Cmaj7", "Am7", "Dm"],
+      "chorus": ["F", "Fm", "C", "G7", "C"]
+    },
+    "fullProgression": ["C", "Cmaj7", "Am7", "Dm", "F", "Fm", "C", "G7", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_063",
+    "title": "Graduation (Friends Forever)",
+    "artist": "Vitamin C",
+    "year": 2000,
+    "genre": "Pop",
+    "subgenre": "Teen Pop",
+    "difficulty": "beginner",
+    "tags": ["premium", "graduation", "2000s", "pop", "milestone", "nostalgic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Am", "F", "G"],
+      "chorus": ["F", "G", "C", "Am", "F", "G", "C"]
+    },
+    "fullProgression": ["C", "Am", "F", "G", "F", "G", "C", "Am", "F", "G", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_064",
+    "title": "Forever Young",
+    "artist": "Rod Stewart",
+    "year": 1988,
+    "genre": "Rock",
+    "subgenre": "Soft Rock",
+    "difficulty": "beginner",
+    "tags": ["premium", "graduation", "80s", "rock", "milestone", "nostalgic", "anthem"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A"],
+      "chorus": ["G", "A", "D", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "D", "A", "G", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_065",
+    "title": "We Are the Champions",
+    "artist": "Queen",
+    "year": 1977,
+    "genre": "Rock",
+    "subgenre": "Arena Rock",
+    "difficulty": "intermediate",
+    "tags": ["premium", "graduation", "70s", "queen", "anthem", "milestone", "stadium"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 60,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "Dm", "Am", "E7", "Am"],
+      "chorus": ["F", "G", "C", "Am", "F", "G", "C"]
+    },
+    "fullProgression": ["Am", "Dm", "Am", "E7", "Am", "F", "G", "C", "Am", "F", "G", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_066",
+    "title": "Don't You (Forget About Me)",
+    "artist": "Simple Minds",
+    "year": 1985,
+    "genre": "New Wave",
+    "subgenre": "Synth-Pop",
+    "difficulty": "beginner",
+    "tags": ["premium", "graduation", "80s", "new-wave", "milestone", "nostalgic", "brat-pack"],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F#m", "D", "A", "E"],
+      "chorus": ["D", "E", "F#m", "D", "E", "A"]
+    },
+    "fullProgression": ["F#m", "D", "A", "E", "D", "E", "F#m", "D", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_067",
+    "title": "Celebration",
+    "artist": "Kool & the Gang",
+    "year": 1980,
+    "genre": "Funk",
+    "subgenre": "R&B/Funk",
+    "difficulty": "intermediate",
+    "tags": ["premium", "graduation", "80s", "funk", "party", "milestone", "upbeat"],
+    "capo": 0,
+    "key": "F#",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F#", "B", "C#", "F#"],
+      "chorus": ["B", "C#", "F#", "B", "C#", "F#"]
+    },
+    "fullProgression": ["F#", "B", "C#", "F#", "B", "C#", "F#"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_068",
+    "title": "September",
+    "artist": "Earth, Wind & Fire",
+    "year": 1978,
+    "genre": "Funk",
+    "subgenre": "Soul/Funk",
+    "difficulty": "intermediate",
+    "tags": ["premium", "graduation", "70s", "funk", "soul", "party", "milestone"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "Dmaj7", "G", "D"],
+      "chorus": ["D", "G", "A", "D", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "Dmaj7", "G", "D", "G", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_069",
+    "title": "Imagine",
+    "artist": "John Lennon",
+    "year": 1971,
+    "genre": "Rock",
+    "subgenre": "Soft Rock/Protest",
+    "difficulty": "beginner",
+    "tags": ["premium", "protest", "70s", "lennon", "peace", "anthem", "iconic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 75,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Cmaj7", "F", "C", "Cmaj7", "F"],
+      "pre-chorus": ["F", "Am/E", "Dm", "F", "G"],
+      "chorus": ["F", "G", "C", "E7", "F", "G", "C"]
+    },
+    "fullProgression": ["C", "Cmaj7", "F", "F", "Am/E", "Dm", "F", "G", "F", "G", "C"],
+    "songStructure": ["verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus"]
+  },
+  {
+    "id": "premium_08_070",
+    "title": "Give Peace a Chance",
+    "artist": "John Lennon",
+    "year": 1969,
+    "genre": "Rock",
+    "subgenre": "Protest/Folk",
+    "difficulty": "beginner",
+    "tags": ["premium", "protest", "60s", "lennon", "peace", "anthem", "simple"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "C", "C", "G"],
+      "chorus": ["G", "G", "C", "C"]
+    },
+    "fullProgression": ["C", "C", "G", "G", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_071",
+    "title": "War",
+    "artist": "Edwin Starr",
+    "year": 1970,
+    "genre": "Soul",
+    "subgenre": "Protest/Funk",
+    "difficulty": "intermediate",
+    "tags": ["premium", "protest", "70s", "soul", "funk", "anti-war", "anthem"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Am", "G", "Am"],
+      "chorus": ["C", "D", "G", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "Am", "G", "Am", "C", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_072",
+    "title": "What's Going On",
+    "artist": "Marvin Gaye",
+    "year": 1971,
+    "genre": "Soul",
+    "subgenre": "Protest/R&B",
+    "difficulty": "intermediate",
+    "tags": ["premium", "protest", "70s", "soul", "marvin-gaye", "classic", "social-commentary"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Ebmaj7", "Cm7", "Ebmaj7", "Cm7"],
+      "chorus": ["Abmaj7", "Bb", "Gm7", "Cm7", "F7"]
+    },
+    "fullProgression": ["Ebmaj7", "Cm7", "Ebmaj7", "Cm7", "Abmaj7", "Bb", "Gm7", "Cm7", "F7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_073",
+    "title": "People Get Ready",
+    "artist": "The Impressions",
+    "year": 1965,
+    "genre": "Soul",
+    "subgenre": "Gospel/Protest",
+    "difficulty": "beginner",
+    "tags": ["premium", "protest", "60s", "soul", "gospel", "civil-rights", "classic"],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Ab", "Eb", "Fm", "Db"],
+      "chorus": ["Db", "Ab", "Eb", "Ab"]
+    },
+    "fullProgression": ["Ab", "Eb", "Fm", "Db", "Db", "Ab", "Eb", "Ab"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_074",
+    "title": "A Change Is Gonna Come",
+    "artist": "Sam Cooke",
+    "year": 1964,
+    "genre": "Soul",
+    "subgenre": "Protest/Gospel",
+    "difficulty": "intermediate",
+    "tags": ["premium", "protest", "60s", "soul", "sam-cooke", "civil-rights", "classic"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Gm", "Eb", "F"],
+      "bridge": ["Eb", "Bb", "Gm", "Cm", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Gm", "Eb", "F", "Eb", "Bb", "Gm", "Cm", "F", "Bb"],
+    "songStructure": ["verse", "bridge", "verse", "bridge"]
+  },
+  {
+    "id": "premium_08_075",
+    "title": "Fight the Power",
+    "artist": "Public Enemy",
+    "year": 1989,
+    "genre": "Hip-Hop",
+    "subgenre": "Protest/Rap",
+    "difficulty": "intermediate",
+    "tags": ["premium", "protest", "80s", "hip-hop", "rap", "anthem", "social-commentary"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "Am", "Em", "B7"],
+      "chorus": ["Em", "D", "C", "Em"]
+    },
+    "fullProgression": ["Em", "Am", "Em", "B7", "Em", "D", "C", "Em"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_076",
+    "title": "Killing in the Name",
+    "artist": "Rage Against the Machine",
+    "year": 1992,
+    "genre": "Rock",
+    "subgenre": "Protest/Metal",
+    "difficulty": "intermediate",
+    "tags": ["premium", "protest", "90s", "rock", "ratm", "political", "hard-rock"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "riff": ["Dm", "F", "Dm", "F"],
+      "verse": ["Dm", "Bb", "Dm", "Bb"],
+      "chorus": ["Dm", "Gm", "Bb", "Dm"]
+    },
+    "fullProgression": ["Dm", "F", "Dm", "F", "Dm", "Bb", "Dm", "Bb", "Dm", "Gm", "Bb", "Dm"],
+    "songStructure": ["riff", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_077",
+    "title": "Woke Up This Morning (The Sopranos Theme)",
+    "artist": "Alabama 3",
+    "year": 1997,
+    "genre": "Blues",
+    "subgenre": "TV Theme",
+    "difficulty": "intermediate",
+    "tags": ["premium", "tv-theme", "90s", "blues", "sopranos", "cult-classic"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "Am", "Em", "B7"],
+      "bridge": ["Am", "Em", "D", "Em"]
+    },
+    "fullProgression": ["Em", "Am", "Em", "B7", "Am", "Em", "D", "Em"],
+    "songStructure": ["verse", "bridge", "verse", "bridge"]
+  },
+  {
+    "id": "premium_08_078",
+    "title": "Somewhere Only We Know",
+    "artist": "Keane",
+    "year": 2004,
+    "genre": "Pop",
+    "subgenre": "Indie Pop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "graduation", "2000s", "indie", "nostalgic", "emotional", "milestone"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "Asus4", "A", "E", "F#m"],
+      "chorus": ["D", "E", "F#m", "D", "E", "A"]
+    },
+    "fullProgression": ["A", "E", "F#m", "D", "E", "F#m", "D", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_079",
+    "title": "Lean on Me",
+    "artist": "Bill Withers",
+    "year": 1972,
+    "genre": "Soul",
+    "subgenre": "Classic Soul",
+    "difficulty": "beginner",
+    "tags": ["premium", "graduation", "70s", "soul", "classic", "uplifting", "community"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Dm", "Em", "F", "C"],
+      "chorus": ["F", "G", "C", "F", "G", "C"]
+    },
+    "fullProgression": ["C", "Dm", "Em", "F", "C", "F", "G", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_080",
+    "title": "Seasons of Love",
+    "artist": "Rent",
+    "year": 1996,
+    "genre": "Musical Theater",
+    "subgenre": "Broadway",
+    "difficulty": "beginner",
+    "tags": ["premium", "musical-theater", "rent", "broadway", "90s", "graduation", "anthem"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["Bb", "Am7", "Gm7", "C7", "Bb", "Am7", "Gm7", "C7"],
+      "chorus": ["F", "Bb", "Am7", "Dm7", "Gm7", "C7", "Bb"]
+    },
+    "fullProgression": ["Bb", "Am7", "Gm7", "C7", "F", "Bb", "Am7", "Dm7", "Gm7", "C7", "Bb"],
+    "songStructure": ["main", "chorus", "main", "chorus"]
+  },
+  {
+    "id": "premium_08_081",
+    "title": "Circle of Life",
+    "artist": "The Lion King",
+    "year": 1994,
+    "genre": "Soundtrack",
+    "subgenre": "Disney",
+    "difficulty": "intermediate",
+    "tags": ["premium", "childrens", "disney", "90s", "soundtrack", "epic", "family"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "intro": ["Bb", "Eb", "Bb", "F"],
+      "verse": ["Bb", "Gm", "Eb", "F"],
+      "chorus": ["Eb", "F", "Gm", "Eb", "Cm", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Gm", "Eb", "F", "Eb", "F", "Gm", "Eb", "Cm", "F", "Bb"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_082",
+    "title": "A Whole New World",
+    "artist": "Disney (Aladdin)",
+    "year": 1992,
+    "genre": "Soundtrack",
+    "subgenre": "Disney",
+    "difficulty": "intermediate",
+    "tags": ["premium", "childrens", "disney", "90s", "soundtrack", "romantic", "family"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A"],
+      "chorus": ["G", "A", "Bm", "G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "D", "A", "G", "A", "Bm", "G", "D", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_083",
+    "title": "Beauty and the Beast",
+    "artist": "Disney (Beauty and the Beast)",
+    "year": 1991,
+    "genre": "Soundtrack",
+    "subgenre": "Disney",
+    "difficulty": "intermediate",
+    "tags": ["premium", "childrens", "disney", "90s", "soundtrack", "romantic", "family", "waltz"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 68,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["F", "Gm", "Am", "Bb", "C"],
+      "chorus": ["Dm", "Gm", "C7", "F", "Dm7", "Gm7", "C7", "F"]
+    },
+    "fullProgression": ["F", "Gm", "Am", "Bb", "C", "Dm", "Gm", "C7", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_084",
+    "title": "Let It Go",
+    "artist": "Disney (Frozen)",
+    "year": 2013,
+    "genre": "Soundtrack",
+    "subgenre": "Disney",
+    "difficulty": "intermediate",
+    "tags": ["premium", "childrens", "disney", "2010s", "soundtrack", "power-ballad", "family"],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Ab", "Eb/G", "Fm", "Eb", "Db", "Ab", "Eb"],
+      "chorus": ["Ab", "Eb", "Fm", "Db", "Ab", "Eb", "Db", "Ab"]
+    },
+    "fullProgression": ["Ab", "Fm", "Db", "Eb", "Ab", "Eb", "Fm", "Db"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_085",
+    "title": "Under the Sea",
+    "artist": "Disney (The Little Mermaid)",
+    "year": 1989,
+    "genre": "Soundtrack",
+    "subgenre": "Disney",
+    "difficulty": "beginner",
+    "tags": ["premium", "childrens", "disney", "80s", "soundtrack", "fun", "family", "calypso"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 140,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["C", "G7", "C", "G7"],
+      "chorus": ["F", "G7", "C", "F", "G7", "C"]
+    },
+    "fullProgression": ["C", "G7", "C", "G7", "F", "G7", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_086",
+    "title": "Part of Your World",
+    "artist": "Disney (The Little Mermaid)",
+    "year": 1989,
+    "genre": "Soundtrack",
+    "subgenre": "Disney",
+    "difficulty": "intermediate",
+    "tags": ["premium", "childrens", "disney", "80s", "soundtrack", "ballad", "family"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "F", "Gm", "Eb"],
+      "chorus": ["Eb", "Bb", "F", "Cm7", "Eb", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "F", "Gm", "Eb", "Eb", "Bb", "F", "Cm7", "Eb", "F", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_087",
+    "title": "Hakuna Matata",
+    "artist": "Disney (The Lion King)",
+    "year": 1994,
+    "genre": "Soundtrack",
+    "subgenre": "Disney",
+    "difficulty": "beginner",
+    "tags": ["premium", "childrens", "disney", "90s", "soundtrack", "fun", "family", "upbeat"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "F", "G", "C"],
+      "chorus": ["F", "G", "Am", "F", "G", "C"]
+    },
+    "fullProgression": ["C", "F", "G", "C", "F", "G", "Am", "F", "G", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_088",
+    "title": "Somewhere Over the Rainbow",
+    "artist": "Judy Garland (Wizard of Oz)",
+    "year": 1939,
+    "genre": "Soundtrack",
+    "subgenre": "Classic Film/Standard",
+    "difficulty": "intermediate",
+    "tags": ["premium", "childrens", "classic", "standards", "ballad", "hopeful", "family"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Em", "F", "C"],
+      "chorus": ["F", "C", "F", "C", "Am", "F", "G7", "C"]
+    },
+    "fullProgression": ["C", "Em", "F", "C", "F", "C", "Am", "F", "G7", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_089",
+    "title": "Shallow",
+    "artist": "Lady Gaga & Bradley Cooper",
+    "year": 2018,
+    "genre": "Pop",
+    "subgenre": "Country-influenced",
+    "difficulty": "intermediate",
+    "tags": ["premium", "graduation", "2010s", "pop", "love-song", "oscar-winner", "movie"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "D", "G", "C"],
+      "chorus": ["Am", "D", "G", "Em", "Am", "D", "G"]
+    },
+    "fullProgression": ["Em", "D", "G", "C", "Am", "D", "G", "Em", "Am", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_090",
+    "title": "Hallelujah",
+    "artist": "Jeff Buckley / Leonard Cohen",
+    "year": 1984,
+    "genre": "Folk",
+    "subgenre": "Folk/Rock",
+    "difficulty": "intermediate",
+    "tags": ["premium", "love-song", "classic", "folk", "spiritual", "emotional", "iconic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 58,
+    "timeSignature": "6/8",
+    "sections": {
+      "verse": ["C", "Am", "C", "Am"],
+      "chorus": ["F", "G", "Am", "F", "G", "C", "E7", "Am"]
+    },
+    "fullProgression": ["C", "Am", "C", "Am", "F", "G", "Am", "F", "G", "C", "E7", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_091",
+    "title": "The Sound of Silence",
+    "artist": "Simon & Garfunkel",
+    "year": 1964,
+    "genre": "Folk",
+    "subgenre": "Protest/Folk",
+    "difficulty": "intermediate",
+    "tags": ["premium", "protest", "60s", "folk", "simon-and-garfunkel", "classic", "poetic"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "Am", "Am"],
+      "bridge": ["C", "G", "Am", "F", "C", "G", "Am"]
+    },
+    "fullProgression": ["Am", "G", "Am", "C", "G", "Am", "F", "C", "G", "Am"],
+    "songStructure": ["verse", "bridge", "verse", "bridge"]
+  },
+  {
+    "id": "premium_08_092",
+    "title": "Blowin' in the Wind",
+    "artist": "Bob Dylan",
+    "year": 1963,
+    "genre": "Folk",
+    "subgenre": "Protest/Folk",
+    "difficulty": "beginner",
+    "tags": ["premium", "protest", "60s", "folk", "dylan", "classic", "civil-rights"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D", "G", "C", "G", "D"],
+      "chorus": ["C", "D", "G", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C", "D", "G", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_093",
+    "title": "This Land Is Your Land",
+    "artist": "Woody Guthrie",
+    "year": 1940,
+    "genre": "Folk",
+    "subgenre": "Protest/Americana",
+    "difficulty": "beginner",
+    "tags": ["premium", "protest", "40s", "folk", "americana", "classic", "patriotic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 105,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "G", "C", "G"],
+      "chorus": ["G", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "G", "C", "G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_094",
+    "title": "We Shall Overcome",
+    "artist": "Traditional / Pete Seeger",
+    "year": 1945,
+    "genre": "Folk",
+    "subgenre": "Protest/Gospel",
+    "difficulty": "beginner",
+    "tags": ["premium", "protest", "folk", "gospel", "civil-rights", "anthem", "traditional"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_095",
+    "title": "Turn! Turn! Turn!",
+    "artist": "The Byrds",
+    "year": 1965,
+    "genre": "Folk",
+    "subgenre": "Folk Rock/Protest",
+    "difficulty": "beginner",
+    "tags": ["premium", "protest", "60s", "folk-rock", "byrds", "classic", "biblical"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "Bb", "C", "F"],
+      "chorus": ["Bb", "C", "F", "Bb", "C7", "F"]
+    },
+    "fullProgression": ["F", "Bb", "C", "F", "Bb", "C", "F", "C7", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_096",
+    "title": "Sound of Silence (Disturbed version style)",
+    "artist": "Disturbed",
+    "year": 2015,
+    "genre": "Rock",
+    "subgenre": "Hard Rock/Metal",
+    "difficulty": "intermediate",
+    "tags": ["premium", "protest", "2010s", "rock", "metal", "cover", "iconic"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "Am", "C", "G"],
+      "chorus": ["F", "C", "G", "Am"]
+    },
+    "fullProgression": ["Am", "G", "Am", "C", "G", "F", "C", "G", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_097",
+    "title": "Time of Your Life (Good Riddance)",
+    "artist": "Green Day",
+    "year": 1997,
+    "genre": "Rock",
+    "subgenre": "Pop Punk/Folk",
+    "difficulty": "beginner",
+    "tags": ["premium", "graduation", "90s", "green-day", "pop-punk", "acoustic", "milestone"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["G", "Cadd9", "D", "G"],
+      "chorus": ["Em", "G", "Em", "G", "D", "Dsus4", "D", "Dsus4"]
+    },
+    "fullProgression": ["G", "Cadd9", "D", "G", "Em", "G", "Em", "G", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_098",
+    "title": "Twisted (Miss You Love)",
+    "artist": "TV Theme Compilation / Various",
+    "year": 2000,
+    "genre": "Pop",
+    "subgenre": "TV Theme",
+    "difficulty": "beginner",
+    "tags": ["premium", "tv-theme", "2000s", "pop", "sitcom", "fun"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Am", "C"],
+      "chorus": ["C", "D", "G", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "Am", "C", "C", "D", "G", "Em", "C", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_099",
+    "title": "Count on Me",
+    "artist": "Bruno Mars",
+    "year": 2010,
+    "genre": "Pop",
+    "subgenre": "Acoustic Pop",
+    "difficulty": "beginner",
+    "tags": ["premium", "graduation", "2010s", "pop", "acoustic", "friendship", "uplifting"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Em", "Am", "F"],
+      "chorus": ["F", "G", "C", "Am", "F", "G", "C"]
+    },
+    "fullProgression": ["C", "Em", "Am", "F", "F", "G", "C", "Am", "F", "G", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "premium_08_100",
+    "title": "Stand By Me",
+    "artist": "Ben E. King",
+    "year": 1961,
+    "genre": "Soul",
+    "subgenre": "Classic Soul",
+    "difficulty": "beginner",
+    "tags": ["premium", "love-song", "graduation", "60s", "soul", "classic", "iconic", "milestone"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "F#m", "D", "E"],
+      "chorus": ["A", "F#m", "D", "E", "A"]
+    },
+    "fullProgression": ["A", "F#m", "D", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  }
+]

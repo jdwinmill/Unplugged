@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "pop_06_001",
+    "title": "Stitches",
+    "artist": "Shawn Mendes",
+    "year": 2015,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "emotional", "guitar-driven", "breakup"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 150,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "F", "C", "G"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_002",
+    "title": "Treat You Better",
+    "artist": "Shawn Mendes",
+    "year": 2016,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "upbeat", "romantic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 103,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "pre-chorus", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_003",
+    "title": "Mercy",
+    "artist": "Shawn Mendes",
+    "year": 2016,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "intermediate",
+    "tags": ["emotional", "pleading", "guitar"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "F", "E"],
+      "chorus": ["Am", "G", "F", "E"]
+    },
+    "fullProgression": ["Am", "G", "F", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_004",
+    "title": "There's Nothing Holdin' Me Back",
+    "artist": "Shawn Mendes",
+    "year": 2017,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "intermediate",
+    "tags": ["upbeat", "energetic", "love", "guitar"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 124,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Am", "C"],
+      "chorus": ["G", "D", "Am", "C"]
+    },
+    "fullProgression": ["G", "D", "Am", "C"],
+    "songStructure": ["verse", "pre-chorus", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_005",
+    "title": "If I Can't Have You",
+    "artist": "Shawn Mendes",
+    "year": 2019,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["longing", "acoustic", "romantic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["C", "G", "Am", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_006",
+    "title": "Senorita",
+    "artist": "Shawn Mendes & Camila Cabello",
+    "year": 2019,
+    "genre": "pop",
+    "subgenre": "latin pop",
+    "difficulty": "beginner",
+    "tags": ["romantic", "duet", "latin-influenced"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 117,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "C", "G", "F"],
+      "chorus": ["Am", "C", "G", "F"]
+    },
+    "fullProgression": ["Am", "C", "G", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_007",
+    "title": "Wonder",
+    "artist": "Shawn Mendes",
+    "year": 2020,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["introspective", "hopeful", "acoustic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 98,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Em", "C", "D"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["G", "Em", "C", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_008",
+    "title": "In My Blood",
+    "artist": "Shawn Mendes",
+    "year": 2018,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "intermediate",
+    "tags": ["emotional", "vulnerability", "guitar", "powerful"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Am", "F", "G"],
+      "chorus": ["C", "Am", "F", "G"]
+    },
+    "fullProgression": ["C", "Am", "F", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_009",
+    "title": "Lost in Japan",
+    "artist": "Shawn Mendes",
+    "year": 2018,
+    "genre": "pop",
+    "subgenre": "pop R&B",
+    "difficulty": "intermediate",
+    "tags": ["romantic", "R&B-influenced", "longing"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 122,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dmaj7", "Bm7", "Gmaj7", "A"],
+      "chorus": ["D", "Bm", "G", "A"]
+    },
+    "fullProgression": ["Dmaj7", "Bm7", "Gmaj7", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_010",
+    "title": "Never Be Alone",
+    "artist": "Shawn Mendes",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "heartfelt", "debut", "sentimental"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "Em", "D"],
+      "chorus": ["G", "D", "C", "Em"]
+    },
+    "fullProgression": ["G", "C", "Em", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_011",
+    "title": "Havana (Acoustic)",
+    "artist": "Camila Cabello",
+    "year": 2017,
+    "genre": "pop",
+    "subgenre": "latin pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "latin", "tropical", "catchy"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 105,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "E7", "Am"],
+      "chorus": ["Am", "F", "E7", "Am"]
+    },
+    "fullProgression": ["Am", "F", "E7", "Am"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_012",
+    "title": "Never Be the Same",
+    "artist": "Camila Cabello",
+    "year": 2017,
+    "genre": "pop",
+    "subgenre": "pop R&B",
+    "difficulty": "beginner",
+    "tags": ["romantic", "emotional", "R&B-influenced"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Gm", "Eb", "F"],
+      "chorus": ["Bb", "Gm", "Eb", "F"]
+    },
+    "fullProgression": ["Bb", "Gm", "Eb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_013",
+    "title": "Shameless",
+    "artist": "Camila Cabello",
+    "year": 2019,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "intermediate",
+    "tags": ["bold", "confident", "guitar-driven"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 134,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "C#m", "A", "B"],
+      "chorus": ["E", "C#m", "A", "B"]
+    },
+    "fullProgression": ["E", "C#m", "A", "B"],
+    "songStructure": ["verse", "pre-chorus", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_014",
+    "title": "Crying in the Club",
+    "artist": "Camila Cabello",
+    "year": 2017,
+    "genre": "pop",
+    "subgenre": "dance pop",
+    "difficulty": "beginner",
+    "tags": ["breakup", "catchy", "upbeat"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 127,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_015",
+    "title": "Liar",
+    "artist": "Camila Cabello",
+    "year": 2019,
+    "genre": "pop",
+    "subgenre": "dance pop",
+    "difficulty": "beginner",
+    "tags": ["playful", "upbeat", "love"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "pre-chorus", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_016",
+    "title": "Love Yourself",
+    "artist": "Justin Bieber",
+    "year": 2015,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "breakup", "Ed Sheeran", "guitar"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 101,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "C#m", "A", "B"],
+      "chorus": ["E", "C#m", "A", "B"]
+    },
+    "fullProgression": ["E", "C#m", "A", "B"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_017",
+    "title": "Sorry",
+    "artist": "Justin Bieber",
+    "year": 2015,
+    "genre": "pop",
+    "subgenre": "dance pop",
+    "difficulty": "beginner",
+    "tags": ["upbeat", "apology", "catchy"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "F", "Gm", "Eb"],
+      "chorus": ["Bb", "F", "Gm", "Eb"]
+    },
+    "fullProgression": ["Bb", "F", "Gm", "Eb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_018",
+    "title": "Cold Water",
+    "artist": "Justin Bieber ft. MO & Major Lazer",
+    "year": 2016,
+    "genre": "pop",
+    "subgenre": "dance pop",
+    "difficulty": "beginner",
+    "tags": ["uplifting", "emotional", "support"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_019",
+    "title": "Ghost",
+    "artist": "Justin Bieber",
+    "year": 2021,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "emotional", "loss", "grief"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_020",
+    "title": "Peaches",
+    "artist": "Justin Bieber ft. Daniel Caesar & Giveon",
+    "year": 2021,
+    "genre": "pop",
+    "subgenre": "pop R&B",
+    "difficulty": "beginner",
+    "tags": ["mellow", "R&B", "laid-back", "love"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Cmaj7", "Am7", "Fmaj7", "G"],
+      "chorus": ["C", "Am", "F", "G"]
+    },
+    "fullProgression": ["Cmaj7", "Am7", "Fmaj7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_021",
+    "title": "As Long As You Love Me",
+    "artist": "Justin Bieber",
+    "year": 2012,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["romantic", "catchy", "youthful"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["C", "G", "Am", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_022",
+    "title": "What Do You Mean",
+    "artist": "Justin Bieber",
+    "year": 2015,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["catchy", "tropical", "upbeat"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Bb", "F", "C"],
+      "chorus": ["Dm", "Bb", "F", "C"]
+    },
+    "fullProgression": ["Dm", "Bb", "F", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_023",
+    "title": "Baby (Simplified)",
+    "artist": "Justin Bieber ft. Ludacris",
+    "year": 2010,
+    "genre": "pop",
+    "subgenre": "teen pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "youthful", "simplified", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["C", "G", "Am", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_024",
+    "title": "One Last Time",
+    "artist": "Ariana Grande",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "emotional", "breakup", "heartfelt"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "C", "Dm", "Bb"],
+      "chorus": ["F", "C", "Dm", "Bb"]
+    },
+    "fullProgression": ["F", "C", "Dm", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_025",
+    "title": "Almost Is Never Enough",
+    "artist": "Ariana Grande & Nathan Sykes",
+    "year": 2013,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "intermediate",
+    "tags": ["acoustic", "jazz-influenced", "duet", "romantic"],
+    "capo": 0,
+    "key": "Db",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Db", "Bbm", "Gb", "Ab"],
+      "chorus": ["Db", "Bbm", "Gb", "Ab"]
+    },
+    "fullProgression": ["Db", "Bbm", "Gb", "Ab"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_026",
+    "title": "Thinking Bout You",
+    "artist": "Ariana Grande",
+    "year": 2019,
+    "genre": "pop",
+    "subgenre": "pop R&B",
+    "difficulty": "intermediate",
+    "tags": ["R&B", "soulful", "vocal-driven"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bbmaj7", "Gm7", "Ebmaj7", "F"],
+      "chorus": ["Bb", "Gm", "Eb", "F"]
+    },
+    "fullProgression": ["Bbmaj7", "Gm7", "Ebmaj7", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_027",
+    "title": "Imagine",
+    "artist": "Ariana Grande",
+    "year": 2018,
+    "genre": "pop",
+    "subgenre": "pop R&B",
+    "difficulty": "intermediate",
+    "tags": ["R&B", "dreamy", "ethereal", "romantic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Cmaj7", "Am7", "Fmaj7", "G"],
+      "chorus": ["C", "Am", "F", "G"]
+    },
+    "fullProgression": ["Cmaj7", "Am7", "Fmaj7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_028",
+    "title": "Stuck with U",
+    "artist": "Ariana Grande & Justin Bieber",
+    "year": 2020,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "quarantine", "romantic", "duet"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_029",
+    "title": "pov",
+    "artist": "Ariana Grande",
+    "year": 2020,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "intermediate",
+    "tags": ["acoustic", "intimate", "emotional", "piano-driven"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "E", "F#m", "D"],
+      "chorus": ["A", "E", "F#m", "D"]
+    },
+    "fullProgression": ["A", "E", "F#m", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_030",
+    "title": "we can't be friends (wait for your love)",
+    "artist": "Ariana Grande",
+    "year": 2024,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "intermediate",
+    "tags": ["emotional", "breakup", "introspective"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Fmaj7", "Dm7", "Bbmaj7", "C"],
+      "chorus": ["F", "Dm", "Bb", "C"]
+    },
+    "fullProgression": ["Fmaj7", "Dm7", "Bbmaj7", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_031",
+    "title": "Blinding Lights (Acoustic)",
+    "artist": "The Weeknd",
+    "year": 2019,
+    "genre": "pop",
+    "subgenre": "synth-pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "80s-inspired", "driving", "love"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 171,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "F", "C", "G"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_032",
+    "title": "Can't Feel My Face (Acoustic)",
+    "artist": "The Weeknd",
+    "year": 2015,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "catchy", "dark-pop"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 111,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["C", "G", "Am", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_033",
+    "title": "Starboy (Acoustic)",
+    "artist": "The Weeknd ft. Daft Punk",
+    "year": 2016,
+    "genre": "pop",
+    "subgenre": "pop R&B",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "R&B", "dark", "cool"],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 186,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F#m", "D", "A", "E"],
+      "chorus": ["F#m", "D", "A", "E"]
+    },
+    "fullProgression": ["F#m", "D", "A", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_034",
+    "title": "Die For You (Acoustic)",
+    "artist": "The Weeknd",
+    "year": 2016,
+    "genre": "pop",
+    "subgenre": "pop R&B",
+    "difficulty": "intermediate",
+    "tags": ["acoustic", "romantic", "emotional", "R&B"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Gm", "Eb", "F"],
+      "chorus": ["Bb", "Gm", "Eb", "F"]
+    },
+    "fullProgression": ["Bb", "Gm", "Eb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_035",
+    "title": "Save Your Tears (Acoustic)",
+    "artist": "The Weeknd",
+    "year": 2020,
+    "genre": "pop",
+    "subgenre": "synth-pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "emotional", "80s-inspired"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "F", "C", "G"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_036",
+    "title": "Often (Acoustic)",
+    "artist": "The Weeknd",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "pop R&B",
+    "difficulty": "intermediate",
+    "tags": ["acoustic", "R&B", "sensual", "dark"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Bb", "F", "C"],
+      "chorus": ["Dm", "Bb", "F", "C"]
+    },
+    "fullProgression": ["Dm", "Bb", "F", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_037",
+    "title": "Earned It (Acoustic)",
+    "artist": "The Weeknd",
+    "year": 2015,
+    "genre": "pop",
+    "subgenre": "pop R&B",
+    "difficulty": "intermediate",
+    "tags": ["acoustic", "R&B", "soulful", "Fifty Shades"],
+    "capo": 0,
+    "key": "Cm",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Cm", "Ab", "Eb", "Bb"],
+      "chorus": ["Cm", "Ab", "Eb", "Bb"]
+    },
+    "fullProgression": ["Cm", "Ab", "Eb", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_038",
+    "title": "The Hills (Acoustic)",
+    "artist": "The Weeknd",
+    "year": 2015,
+    "genre": "pop",
+    "subgenre": "dark pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "dark", "atmospheric", "R&B"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "F", "E"],
+      "chorus": ["Am", "G", "F", "E"]
+    },
+    "fullProgression": ["Am", "G", "F", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_039",
+    "title": "Lose You to Love Me",
+    "artist": "Selena Gomez",
+    "year": 2019,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "emotional", "breakup", "empowerment"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 87,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["C", "G", "Am", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_040",
+    "title": "Rare",
+    "artist": "Selena Gomez",
+    "year": 2020,
+    "genre": "pop",
+    "subgenre": "dance pop",
+    "difficulty": "beginner",
+    "tags": ["empowerment", "upbeat", "self-love"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 122,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "C", "Dm", "Bb"],
+      "chorus": ["F", "C", "Dm", "Bb"]
+    },
+    "fullProgression": ["F", "C", "Dm", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_041",
+    "title": "Back to You",
+    "artist": "Selena Gomez",
+    "year": 2018,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["emotional", "TV show", "longing", "13RW"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_042",
+    "title": "Who Says",
+    "artist": "Selena Gomez & The Scene",
+    "year": 2011,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["empowerment", "self-esteem", "uplifting"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["C", "G", "Am", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_043",
+    "title": "Love You Like a Love Song",
+    "artist": "Selena Gomez & The Scene",
+    "year": 2011,
+    "genre": "pop",
+    "subgenre": "dance pop",
+    "difficulty": "beginner",
+    "tags": ["catchy", "romantic", "upbeat"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Eb", "Bb", "Cm", "Ab"],
+      "chorus": ["Eb", "Bb", "Cm", "Ab"]
+    },
+    "fullProgression": ["Eb", "Bb", "Cm", "Ab"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_044",
+    "title": "Say So (Acoustic)",
+    "artist": "Doja Cat",
+    "year": 2019,
+    "genre": "pop",
+    "subgenre": "nu-disco pop",
+    "difficulty": "intermediate",
+    "tags": ["acoustic", "retro", "funky", "flirty"],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 111,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Ab", "Fm", "Db", "Eb"],
+      "chorus": ["Ab", "Fm", "Db", "Eb"]
+    },
+    "fullProgression": ["Ab", "Fm", "Db", "Eb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_045",
+    "title": "Kiss Me More (Acoustic)",
+    "artist": "Doja Cat ft. SZA",
+    "year": 2021,
+    "genre": "pop",
+    "subgenre": "pop R&B",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "romantic", "R&B", "dreamy"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 101,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_046",
+    "title": "Streets (Acoustic)",
+    "artist": "Doja Cat",
+    "year": 2019,
+    "genre": "pop",
+    "subgenre": "pop R&B",
+    "difficulty": "intermediate",
+    "tags": ["acoustic", "R&B", "sensual", "moody"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 89,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm7", "Gm7", "Cm7", "F7"],
+      "chorus": ["Dm", "Gm", "Cm", "F"]
+    },
+    "fullProgression": ["Dm7", "Gm7", "Cm7", "F7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_047",
+    "title": "Best Friend (Acoustic)",
+    "artist": "Doja Cat ft. Saweetie",
+    "year": 2021,
+    "genre": "pop",
+    "subgenre": "pop rap",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "fun", "friendship", "empowerment"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["C", "G", "Am", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_048",
+    "title": "Flowers",
+    "artist": "Miley Cyrus",
+    "year": 2023,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["empowerment", "self-love", "catchy", "breakup"],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Ab", "Fm", "Db", "Eb"],
+      "chorus": ["Ab", "Fm", "Db", "Eb"]
+    },
+    "fullProgression": ["Ab", "Fm", "Db", "Eb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_049",
+    "title": "Wrecking Ball",
+    "artist": "Miley Cyrus",
+    "year": 2013,
+    "genre": "pop",
+    "subgenre": "power pop",
+    "difficulty": "beginner",
+    "tags": ["emotional", "powerful", "ballad", "breakup"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["C", "G", "Am", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_050",
+    "title": "Malibu",
+    "artist": "Miley Cyrus",
+    "year": 2017,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "summery", "upbeat", "romantic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "C", "G"],
+      "chorus": ["G", "D", "C", "G"]
+    },
+    "fullProgression": ["G", "D", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_051",
+    "title": "Party in the USA",
+    "artist": "Miley Cyrus",
+    "year": 2009,
+    "genre": "pop",
+    "subgenre": "teen pop",
+    "difficulty": "beginner",
+    "tags": ["fun", "upbeat", "catchy", "americana"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_052",
+    "title": "The Climb",
+    "artist": "Miley Cyrus",
+    "year": 2009,
+    "genre": "pop",
+    "subgenre": "pop country",
+    "difficulty": "beginner",
+    "tags": ["inspirational", "ballad", "uplifting", "acoustic"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "F", "Gm", "Eb"],
+      "chorus": ["Bb", "F", "Gm", "Eb"]
+    },
+    "fullProgression": ["Bb", "F", "Gm", "Eb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_053",
+    "title": "We Can't Stop",
+    "artist": "Miley Cyrus",
+    "year": 2013,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["party", "carefree", "upbeat"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "Bb", "C", "Dm"],
+      "chorus": ["F", "Bb", "C", "Dm"]
+    },
+    "fullProgression": ["F", "Bb", "C", "Dm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_054",
+    "title": "Midnight Sky",
+    "artist": "Miley Cyrus",
+    "year": 2020,
+    "genre": "pop",
+    "subgenre": "synth-pop",
+    "difficulty": "intermediate",
+    "tags": ["80s-inspired", "empowerment", "glam-rock"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "F", "C", "G"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_055",
+    "title": "Jaded",
+    "artist": "Miley Cyrus",
+    "year": 2023,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "intermediate",
+    "tags": ["rock-influenced", "empowerment", "emotional"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "B", "C#m"],
+      "chorus": ["E", "C#m", "A", "B"]
+    },
+    "fullProgression": ["E", "A", "B", "C#m"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_056",
+    "title": "Video Games",
+    "artist": "Lana Del Rey",
+    "year": 2011,
+    "genre": "pop",
+    "subgenre": "dream pop",
+    "difficulty": "intermediate",
+    "tags": ["acoustic", "cinematic", "dreamy", "romantic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 60,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "Bm"],
+      "chorus": ["G", "D", "A", "Bm"]
+    },
+    "fullProgression": ["D", "G", "A", "Bm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_057",
+    "title": "Summertime Sadness",
+    "artist": "Lana Del Rey",
+    "year": 2012,
+    "genre": "pop",
+    "subgenre": "dream pop",
+    "difficulty": "intermediate",
+    "tags": ["dreamy", "melancholic", "cinematic", "summer"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "F", "C", "G"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_058",
+    "title": "Young and Beautiful",
+    "artist": "Lana Del Rey",
+    "year": 2013,
+    "genre": "pop",
+    "subgenre": "dream pop",
+    "difficulty": "intermediate",
+    "tags": ["cinematic", "Gatsby", "longing", "orchestral"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 64,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Bb", "F", "C"],
+      "chorus": ["Dm", "Bb", "F", "C"]
+    },
+    "fullProgression": ["Dm", "Bb", "F", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_059",
+    "title": "Love",
+    "artist": "Lana Del Rey",
+    "year": 2017,
+    "genre": "pop",
+    "subgenre": "dream pop",
+    "difficulty": "beginner",
+    "tags": ["dreamy", "romantic", "nostalgic", "baroque pop"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Em", "C", "D"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["G", "Em", "C", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_060",
+    "title": "Brooklyn Baby",
+    "artist": "Lana Del Rey",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "dream pop",
+    "difficulty": "beginner",
+    "tags": ["indie", "dreamy", "vintage", "bohemian"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Am", "F", "G"],
+      "chorus": ["C", "Am", "F", "G"]
+    },
+    "fullProgression": ["C", "Am", "F", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_061",
+    "title": "West Coast",
+    "artist": "Lana Del Rey",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "dream pop",
+    "difficulty": "intermediate",
+    "tags": ["dreamy", "slow-burn", "cinematic", "seductive"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Am", "C", "G"],
+      "chorus": ["D", "A", "C", "G"]
+    },
+    "fullProgression": ["Dm", "Am", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_062",
+    "title": "Born to Die",
+    "artist": "Lana Del Rey",
+    "year": 2012,
+    "genre": "pop",
+    "subgenre": "baroque pop",
+    "difficulty": "intermediate",
+    "tags": ["cinematic", "melancholic", "orchestral", "dark-pop"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "F", "C", "G"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_063",
+    "title": "Chandelier",
+    "artist": "Sia",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "electropop",
+    "difficulty": "intermediate",
+    "tags": ["powerful", "emotional", "vocal-driven", "ballad"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "F", "C", "G"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_064",
+    "title": "Elastic Heart",
+    "artist": "Sia",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "electropop",
+    "difficulty": "intermediate",
+    "tags": ["powerful", "emotional", "raw", "resilience"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "C", "G", "F"],
+      "chorus": ["Am", "C", "G", "F"]
+    },
+    "fullProgression": ["Am", "C", "G", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_065",
+    "title": "Breathe Me",
+    "artist": "Sia",
+    "year": 2004,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "intermediate",
+    "tags": ["acoustic", "haunting", "vulnerability", "quiet"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Bb", "F", "C"],
+      "chorus": ["Dm", "Bb", "F", "C"]
+    },
+    "fullProgression": ["Dm", "Bb", "F", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_066",
+    "title": "Titanium",
+    "artist": "David Guetta ft. Sia",
+    "year": 2011,
+    "genre": "pop",
+    "subgenre": "electropop",
+    "difficulty": "beginner",
+    "tags": ["powerful", "empowerment", "dance", "uplifting"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "F", "Gm", "Eb"],
+      "chorus": ["Bb", "F", "Gm", "Eb"]
+    },
+    "fullProgression": ["Bb", "F", "Gm", "Eb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_067",
+    "title": "Cheap Thrills",
+    "artist": "Sia",
+    "year": 2016,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["fun", "carefree", "catchy", "upbeat"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 93,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "F", "C", "G"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_068",
+    "title": "Bird Set Free",
+    "artist": "Sia",
+    "year": 2015,
+    "genre": "pop",
+    "subgenre": "power pop",
+    "difficulty": "beginner",
+    "tags": ["empowerment", "inspirational", "powerful", "ballad"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Am", "F", "G"],
+      "chorus": ["C", "Am", "F", "G"]
+    },
+    "fullProgression": ["C", "Am", "F", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_069",
+    "title": "you broke me first",
+    "artist": "Tate McRae",
+    "year": 2020,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["emotional", "breakup", "viral", "relatable"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 102,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_070",
+    "title": "greedy",
+    "artist": "Tate McRae",
+    "year": 2023,
+    "genre": "pop",
+    "subgenre": "dance pop",
+    "difficulty": "beginner",
+    "tags": ["upbeat", "confident", "viral", "catchy"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 131,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Bb", "F", "C"],
+      "chorus": ["Dm", "Bb", "F", "C"]
+    },
+    "fullProgression": ["Dm", "Bb", "F", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_071",
+    "title": "she's all i wanna be",
+    "artist": "Tate McRae",
+    "year": 2022,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["jealousy", "insecurity", "emotional", "relatable"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 122,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["C", "G", "Am", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_072",
+    "title": "Espresso",
+    "artist": "Sabrina Carpenter",
+    "year": 2024,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["flirty", "catchy", "playful", "viral"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 113,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Eb", "Bb", "Cm", "Ab"],
+      "chorus": ["Eb", "Bb", "Cm", "Ab"]
+    },
+    "fullProgression": ["Eb", "Bb", "Cm", "Ab"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_073",
+    "title": "Please Please Please",
+    "artist": "Sabrina Carpenter",
+    "year": 2024,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["pleading", "catchy", "humorous", "upbeat"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "C", "Dm", "Bb"],
+      "chorus": ["F", "C", "Dm", "Bb"]
+    },
+    "fullProgression": ["F", "C", "Dm", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_074",
+    "title": "Nonsense",
+    "artist": "Sabrina Carpenter",
+    "year": 2022,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["romantic", "cute", "upbeat", "viral"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_075",
+    "title": "Feather",
+    "artist": "Sabrina Carpenter",
+    "year": 2023,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["carefree", "breezy", "upbeat", "confident"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["C", "G", "Am", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_076",
+    "title": "Good Graces",
+    "artist": "Sabrina Carpenter",
+    "year": 2023,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["sassy", "upbeat", "empowerment"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "F", "Gm", "Eb"],
+      "chorus": ["Bb", "F", "Gm", "Eb"]
+    },
+    "fullProgression": ["Bb", "F", "Gm", "Eb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_077",
+    "title": "Good Luck, Babe!",
+    "artist": "Chappell Roan",
+    "year": 2024,
+    "genre": "pop",
+    "subgenre": "synth-pop",
+    "difficulty": "intermediate",
+    "tags": ["80s-inspired", "powerful", "queer", "catchy"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "F", "C", "G"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_078",
+    "title": "Pink Pony Club",
+    "artist": "Chappell Roan",
+    "year": 2020,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "intermediate",
+    "tags": ["glam", "empowerment", "LGBTQ+", "theatrical"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 150,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Am", "F", "G"],
+      "chorus": ["C", "Am", "F", "G"]
+    },
+    "fullProgression": ["C", "Am", "F", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_079",
+    "title": "Casual",
+    "artist": "Chappell Roan",
+    "year": 2023,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["relatable", "casual", "heartfelt", "indie-pop"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_080",
+    "title": "Red Wine Supernova",
+    "artist": "Chappell Roan",
+    "year": 2023,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "intermediate",
+    "tags": ["rock", "LGBTQ+", "energetic", "glam"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "B", "C#m"],
+      "chorus": ["E", "A", "B", "C#m"]
+    },
+    "fullProgression": ["E", "A", "B", "C#m"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_081",
+    "title": "Beautiful Things",
+    "artist": "Benson Boone",
+    "year": 2024,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "beginner",
+    "tags": ["emotional", "romantic", "powerful", "viral"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 124,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_082",
+    "title": "Ghost Town",
+    "artist": "Benson Boone",
+    "year": 2022,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "beginner",
+    "tags": ["emotional", "longing", "guitar"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "F", "C", "G"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_083",
+    "title": "In the Stars",
+    "artist": "Benson Boone",
+    "year": 2022,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["emotional", "grief", "loss", "heartfelt"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["C", "G", "Am", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_084",
+    "title": "I'm Good (Blue)",
+    "artist": "David Guetta & Bebe Rexha",
+    "year": 2022,
+    "genre": "pop",
+    "subgenre": "dance pop",
+    "difficulty": "beginner",
+    "tags": ["upbeat", "dance", "festival", "catchy"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm", "Eb", "Bb", "F"],
+      "chorus": ["Gm", "Eb", "Bb", "F"]
+    },
+    "fullProgression": ["Gm", "Eb", "Bb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_085",
+    "title": "Lose Control",
+    "artist": "Teddy Swims",
+    "year": 2023,
+    "genre": "pop",
+    "subgenre": "soul pop",
+    "difficulty": "intermediate",
+    "tags": ["soulful", "emotional", "breakup", "vocal-driven"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Gm", "Eb", "F"],
+      "chorus": ["Bb", "Gm", "Eb", "F"]
+    },
+    "fullProgression": ["Bb", "Gm", "Eb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_086",
+    "title": "The Door",
+    "artist": "Teddy Swims",
+    "year": 2024,
+    "genre": "pop",
+    "subgenre": "soul pop",
+    "difficulty": "intermediate",
+    "tags": ["soulful", "emotional", "gospel-influenced"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Eb", "Cm", "Ab", "Bb"],
+      "chorus": ["Eb", "Cm", "Ab", "Bb"]
+    },
+    "fullProgression": ["Eb", "Cm", "Ab", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_087",
+    "title": "Guilty as Sin?",
+    "artist": "Taylor Swift",
+    "year": 2024,
+    "genre": "pop",
+    "subgenre": "indie folk pop",
+    "difficulty": "intermediate",
+    "tags": ["introspective", "poetic", "acoustic", "TTPD"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bm", "G", "D", "A"],
+      "chorus": ["Bm", "G", "D", "A"]
+    },
+    "fullProgression": ["Bm", "G", "D", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_088",
+    "title": "Fortnight",
+    "artist": "Taylor Swift ft. Post Malone",
+    "year": 2024,
+    "genre": "pop",
+    "subgenre": "indie pop",
+    "difficulty": "intermediate",
+    "tags": ["introspective", "duet", "quiet", "TTPD"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_089",
+    "title": "Hayloft",
+    "artist": "Mother Mother",
+    "year": 2011,
+    "genre": "pop",
+    "subgenre": "indie pop",
+    "difficulty": "intermediate",
+    "tags": ["quirky", "indie", "TikTok-viral", "retro"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 145,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "F", "C", "G"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_090",
+    "title": "Lavender Haze",
+    "artist": "Taylor Swift",
+    "year": 2022,
+    "genre": "pop",
+    "subgenre": "synth-pop",
+    "difficulty": "beginner",
+    "tags": ["Midnights", "romantic", "dreamy", "disco-pop"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 97,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Gm", "Eb", "F"],
+      "chorus": ["Bb", "Gm", "Eb", "F"]
+    },
+    "fullProgression": ["Bb", "Gm", "Eb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_091",
+    "title": "Belong Together",
+    "artist": "Mark Ambor",
+    "year": 2023,
+    "genre": "pop",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "romantic", "viral", "upbeat"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 150,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_092",
+    "title": "Lie to Me",
+    "artist": "5 Seconds of Summer",
+    "year": 2018,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "intermediate",
+    "tags": ["emotional", "guitar", "mature", "band"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Am", "F", "G"],
+      "chorus": ["C", "Am", "F", "G"]
+    },
+    "fullProgression": ["C", "Am", "F", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_093",
+    "title": "Die Alone",
+    "artist": "Finneas",
+    "year": 2019,
+    "genre": "pop",
+    "subgenre": "indie pop",
+    "difficulty": "intermediate",
+    "tags": ["indie", "emotional", "introspective", "acoustic"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "Fmaj7", "C", "G"],
+      "chorus": ["Am", "F", "C", "G"]
+    },
+    "fullProgression": ["Am", "Fmaj7", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_094",
+    "title": "Growing Pains",
+    "artist": "Olivia Rodrigo",
+    "year": 2022,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "intermediate",
+    "tags": ["emotional", "growing-up", "SOUR", "relatable"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 115,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "Dm", "Bb", "C"],
+      "chorus": ["F", "Dm", "Bb", "C"]
+    },
+    "fullProgression": ["F", "Dm", "Bb", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_095",
+    "title": "drivers license",
+    "artist": "Olivia Rodrigo",
+    "year": 2021,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "breakup", "debut", "emotional", "viral"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 73,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "Bb", "C", "Dm"],
+      "chorus": ["F", "Bb", "C", "Dm"]
+    },
+    "fullProgression": ["F", "Bb", "C", "Dm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_096",
+    "title": "vampire",
+    "artist": "Olivia Rodrigo",
+    "year": 2023,
+    "genre": "pop",
+    "subgenre": "piano pop",
+    "difficulty": "intermediate",
+    "tags": ["emotional", "cathartic", "GUTS", "powerful"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 140,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "C", "Dm", "Bb"],
+      "chorus": ["F", "C", "Dm", "Bb"]
+    },
+    "fullProgression": ["F", "C", "Dm", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_097",
+    "title": "bad guy (Acoustic)",
+    "artist": "Billie Eilish",
+    "year": 2019,
+    "genre": "pop",
+    "subgenre": "dark pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "dark", "quirky", "minimalist"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 135,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm", "Cm", "F", "Bb"],
+      "chorus": ["Gm", "Cm", "F", "Bb"]
+    },
+    "fullProgression": ["Gm", "Cm", "F", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_098",
+    "title": "Lovely (Acoustic)",
+    "artist": "Billie Eilish & Khalid",
+    "year": 2018,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "duet", "melancholic", "ethereal"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "C", "G", "F"],
+      "chorus": ["Am", "C", "G", "F"]
+    },
+    "fullProgression": ["Am", "C", "G", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_099",
+    "title": "Heat Waves (Acoustic)",
+    "artist": "Glass Animals",
+    "year": 2020,
+    "genre": "pop",
+    "subgenre": "indie pop",
+    "difficulty": "intermediate",
+    "tags": ["acoustic", "dreamy", "indie", "viral"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Bb", "F", "C"],
+      "chorus": ["Dm", "Bb", "F", "C"]
+    },
+    "fullProgression": ["Dm", "Bb", "F", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_06_100",
+    "title": "As It Was (Acoustic)",
+    "artist": "Harry Styles",
+    "year": 2022,
+    "genre": "pop",
+    "subgenre": "indie pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "introspective", "melancholic", "viral"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 174,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "F", "C", "G"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  }
+]

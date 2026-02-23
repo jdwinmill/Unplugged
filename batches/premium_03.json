@@ -1,0 +1,2003 @@
+[
+  {
+    "id": "prem03_001",
+    "title": "Garota de Ipanema (The Girl from Ipanema)",
+    "artist": "Tom Jobim",
+    "year": 1962,
+    "genre": "Brazilian",
+    "subgenre": "Bossa Nova",
+    "difficulty": "intermediate",
+    "tags": ["premium", "bossa nova", "jazz", "brazilian", "classic"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Fmaj7", "G7", "Gm7", "Gb7"],
+      "bridge": ["Gbmaj7", "B7", "Emaj7", "C#m7", "F#7", "Fmaj7", "G7", "Gm7", "Gb7"]
+    },
+    "fullProgression": ["Fmaj7", "G7", "Gm7", "Gb7", "Fmaj7", "G7", "Gm7", "Gb7", "Gbmaj7", "B7", "Emaj7", "C#m7", "F#7", "Fmaj7", "G7", "Gm7", "Gb7"],
+    "songStructure": ["verse", "verse", "bridge", "verse"]
+  },
+  {
+    "id": "prem03_002",
+    "title": "Aguas de Marco (Waters of March)",
+    "artist": "Tom Jobim",
+    "year": 1972,
+    "genre": "Brazilian",
+    "subgenre": "MPB",
+    "difficulty": "intermediate",
+    "tags": ["premium", "bossa nova", "mpb", "brazilian", "jobim"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "C7", "F", "Fm", "C", "G7", "C"],
+      "chorus": ["C", "Dm7", "G7", "Cmaj7", "C7", "F", "G7", "C"]
+    },
+    "fullProgression": ["C", "C7", "F", "Fm", "C", "G7", "C", "C", "Dm7", "G7", "Cmaj7", "C7", "F", "G7", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_003",
+    "title": "Corcovado (Quiet Nights of Quiet Stars)",
+    "artist": "Tom Jobim",
+    "year": 1960,
+    "genre": "Brazilian",
+    "subgenre": "Bossa Nova",
+    "difficulty": "intermediate",
+    "tags": ["premium", "bossa nova", "brazilian", "jazz", "jobim"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Cmaj7", "C#dim7", "Dm7", "G7"],
+      "bridge": ["Em7", "A7", "Dm7", "G7", "Cmaj7", "Am7", "Dm7", "G7"]
+    },
+    "fullProgression": ["Cmaj7", "C#dim7", "Dm7", "G7", "Cmaj7", "C#dim7", "Dm7", "G7", "Em7", "A7", "Dm7", "G7", "Cmaj7", "Am7", "Dm7", "G7"],
+    "songStructure": ["verse", "verse", "bridge", "verse"]
+  },
+  {
+    "id": "prem03_004",
+    "title": "Sozinho",
+    "artist": "Caetano Veloso",
+    "year": 1998,
+    "genre": "Brazilian",
+    "subgenre": "MPB",
+    "difficulty": "intermediate",
+    "tags": ["premium", "mpb", "brazilian", "romantic", "caetano veloso"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dmaj7", "Em7", "A7", "Dmaj7"],
+      "chorus": ["Bm7", "Em7", "A7", "D", "G", "A7", "D"]
+    },
+    "fullProgression": ["Dmaj7", "Em7", "A7", "Dmaj7", "Bm7", "Em7", "A7", "D", "G", "A7", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_005",
+    "title": "Anunciacao",
+    "artist": "Caetano Veloso",
+    "year": 1982,
+    "genre": "Brazilian",
+    "subgenre": "MPB",
+    "difficulty": "beginner",
+    "tags": ["premium", "mpb", "brazilian", "caetano veloso", "acoustic"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D7"],
+      "chorus": ["Em", "C", "D7", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D7", "Em", "C", "D7", "G"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_006",
+    "title": "Aquele Abraco",
+    "artist": "Gilberto Gil",
+    "year": 1969,
+    "genre": "Brazilian",
+    "subgenre": "MPB",
+    "difficulty": "beginner",
+    "tags": ["premium", "mpb", "brazilian", "gilberto gil", "tropicalia"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "G7", "C", "Cm", "G", "D7", "G"],
+      "chorus": ["G", "C", "D7", "G"]
+    },
+    "fullProgression": ["G", "G7", "C", "Cm", "G", "D7", "G", "G", "C", "D7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_007",
+    "title": "Toda Menina Baiana",
+    "artist": "Gilberto Gil",
+    "year": 1979,
+    "genre": "Brazilian",
+    "subgenre": "MPB",
+    "difficulty": "beginner",
+    "tags": ["premium", "mpb", "brazilian", "gilberto gil", "baiao"],
+    "capo": 2,
+    "key": "E",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "E", "B7"],
+      "chorus": ["A", "E", "B7", "E"]
+    },
+    "fullProgression": ["E", "A", "E", "B7", "A", "E", "B7", "E"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_008",
+    "title": "Construcao",
+    "artist": "Chico Buarque",
+    "year": 1971,
+    "genre": "Brazilian",
+    "subgenre": "MPB",
+    "difficulty": "intermediate",
+    "tags": ["premium", "mpb", "brazilian", "chico buarque", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Cm", "Fm", "G7", "Cm"],
+      "bridge": ["Eb", "Bb", "G7", "Cm"]
+    },
+    "fullProgression": ["Cm", "Fm", "G7", "Cm", "Eb", "Bb", "G7", "Cm"],
+    "songStructure": ["verse", "verse", "bridge", "verse"]
+  },
+  {
+    "id": "prem03_009",
+    "title": "A Banda",
+    "artist": "Chico Buarque",
+    "year": 1966,
+    "genre": "Brazilian",
+    "subgenre": "MPB",
+    "difficulty": "beginner",
+    "tags": ["premium", "mpb", "brazilian", "chico buarque", "marcha"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 115,
+    "timeSignature": "2/4",
+    "sections": {
+      "verse": ["C", "G7", "C", "F"],
+      "chorus": ["C", "F", "G7", "C"]
+    },
+    "fullProgression": ["C", "G7", "C", "F", "C", "F", "G7", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_010",
+    "title": "Flor de Lis",
+    "artist": "Djavan",
+    "year": 1976,
+    "genre": "Brazilian",
+    "subgenre": "MPB",
+    "difficulty": "intermediate",
+    "tags": ["premium", "mpb", "brazilian", "djavan", "romantic"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Ebmaj7", "Fm7", "Bb7", "Ebmaj7"],
+      "chorus": ["Cm7", "Fm7", "Bb7", "Gm7", "Cm7", "Fm7", "Bb7", "Eb"]
+    },
+    "fullProgression": ["Ebmaj7", "Fm7", "Bb7", "Ebmaj7", "Cm7", "Fm7", "Bb7", "Gm7", "Cm7", "Fm7", "Bb7", "Eb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_011",
+    "title": "Oceano",
+    "artist": "Djavan",
+    "year": 1989,
+    "genre": "Brazilian",
+    "subgenre": "MPB",
+    "difficulty": "intermediate",
+    "tags": ["premium", "mpb", "brazilian", "djavan", "romantic"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bbmaj7", "Cm7", "F7", "Dm7", "Gm7"],
+      "chorus": ["Cm7", "F7", "Bb", "Gm7", "Cm7", "F7", "Bb"]
+    },
+    "fullProgression": ["Bbmaj7", "Cm7", "F7", "Dm7", "Gm7", "Cm7", "F7", "Bb", "Gm7", "Cm7", "F7", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_012",
+    "title": "Travessia",
+    "artist": "Milton Nascimento",
+    "year": 1967,
+    "genre": "Brazilian",
+    "subgenre": "MPB",
+    "difficulty": "advanced",
+    "tags": ["premium", "mpb", "brazilian", "milton nascimento", "classic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm7", "Em7", "Am7", "Dm7"],
+      "chorus": ["Fmaj7", "Em7", "A7", "Dm7", "Gm7", "A7", "Dm7"]
+    },
+    "fullProgression": ["Dm7", "Em7", "Am7", "Dm7", "Fmaj7", "Em7", "A7", "Dm7", "Gm7", "A7", "Dm7"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_013",
+    "title": "Tamacun",
+    "artist": "Rodrigo y Gabriela",
+    "year": 2006,
+    "genre": "Flamenco",
+    "subgenre": "Nuevo Flamenco",
+    "difficulty": "advanced",
+    "tags": ["premium", "flamenco", "acoustic", "instrumental", "rodrigo y gabriela"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 160,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["Am", "G", "F", "E"],
+      "bridge": ["Am", "F", "C", "G", "Am", "F", "E"]
+    },
+    "fullProgression": ["Am", "G", "F", "E", "Am", "G", "F", "E", "Am", "F", "C", "G", "Am", "F", "E"],
+    "songStructure": ["main", "main", "bridge", "main"]
+  },
+  {
+    "id": "prem03_014",
+    "title": "Diablo Rojo",
+    "artist": "Rodrigo y Gabriela",
+    "year": 2006,
+    "genre": "Flamenco",
+    "subgenre": "Nuevo Flamenco",
+    "difficulty": "advanced",
+    "tags": ["premium", "flamenco", "acoustic", "instrumental", "rodrigo y gabriela"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 155,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["Dm", "C", "Bb", "A"],
+      "chorus": ["Dm", "Bb", "F", "C", "Dm", "A"]
+    },
+    "fullProgression": ["Dm", "C", "Bb", "A", "Dm", "Bb", "F", "C", "Dm", "A"],
+    "songStructure": ["main", "main", "chorus", "main"]
+  },
+  {
+    "id": "prem03_015",
+    "title": "Entre dos Aguas",
+    "artist": "Paco de Lucia",
+    "year": 1973,
+    "genre": "Flamenco",
+    "subgenre": "Rumba Flamenca",
+    "difficulty": "intermediate",
+    "tags": ["premium", "flamenco", "spanish", "instrumental", "paco de lucia"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 140,
+    "timeSignature": "4/4",
+    "sections": {
+      "intro": ["Am", "G", "F", "E"],
+      "verse": ["Am", "E7", "Am", "G", "F", "E"],
+      "chorus": ["Am", "Dm", "Am", "E7", "Am"]
+    },
+    "fullProgression": ["Am", "G", "F", "E", "Am", "E7", "Am", "G", "F", "E", "Am", "Dm", "Am", "E7", "Am"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_016",
+    "title": "Bamboleo",
+    "artist": "Gipsy Kings",
+    "year": 1987,
+    "genre": "Flamenco",
+    "subgenre": "Rumba Catalana",
+    "difficulty": "intermediate",
+    "tags": ["premium", "flamenco", "gipsy kings", "rumba", "world"],
+    "capo": 1,
+    "key": "Am",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "Dm", "E7", "Am"],
+      "chorus": ["Am", "F", "G", "E7", "Am"]
+    },
+    "fullProgression": ["Am", "Dm", "E7", "Am", "Am", "F", "G", "E7", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_017",
+    "title": "Volare (Nel Blu Dipinto Di Blu)",
+    "artist": "Domenico Modugno",
+    "year": 1958,
+    "genre": "Italian",
+    "subgenre": "Canzone Italiana",
+    "difficulty": "beginner",
+    "tags": ["premium", "italian", "classic", "pop", "romantic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Am", "Dm", "G7"],
+      "chorus": ["C", "F", "Dm", "G7", "C"]
+    },
+    "fullProgression": ["C", "Am", "Dm", "G7", "C", "F", "Dm", "G7", "C"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_018",
+    "title": "O Sole Mio",
+    "artist": "Eduardo di Capua",
+    "year": 1898,
+    "genre": "Italian",
+    "subgenre": "Neapolitan Song",
+    "difficulty": "beginner",
+    "tags": ["premium", "italian", "classic", "traditional", "romantic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 70,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["G", "D7", "G", "D7"],
+      "chorus": ["G", "G7", "C", "Cm", "G", "D7", "G"]
+    },
+    "fullProgression": ["G", "D7", "G", "D7", "G", "G7", "C", "Cm", "G", "D7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_019",
+    "title": "That's Amore",
+    "artist": "Dean Martin",
+    "year": 1953,
+    "genre": "Italian",
+    "subgenre": "Italian-American Pop",
+    "difficulty": "beginner",
+    "tags": ["premium", "italian", "classic", "pop", "romantic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 132,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["G", "D7", "G"],
+      "chorus": ["G", "G7", "C", "Am", "D7", "G"]
+    },
+    "fullProgression": ["G", "D7", "G", "G", "G7", "C", "Am", "D7", "G"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_020",
+    "title": "La Vie en Rose",
+    "artist": "Edith Piaf",
+    "year": 1945,
+    "genre": "French Chanson",
+    "subgenre": "Chanson Francaise",
+    "difficulty": "beginner",
+    "tags": ["premium", "french", "chanson", "romantic", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "E7", "Am", "F", "Dm7", "G7"],
+      "chorus": ["C", "Cmaj7", "C7", "F", "Fm", "C", "G7", "C"]
+    },
+    "fullProgression": ["C", "E7", "Am", "F", "Dm7", "G7", "C", "Cmaj7", "C7", "F", "Fm", "C", "G7", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_021",
+    "title": "Non Je Ne Regrette Rien",
+    "artist": "Edith Piaf",
+    "year": 1960,
+    "genre": "French Chanson",
+    "subgenre": "Chanson Francaise",
+    "difficulty": "beginner",
+    "tags": ["premium", "french", "chanson", "classic", "piaf"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G7", "C", "F"],
+      "chorus": ["F", "C", "Am", "G7", "C"]
+    },
+    "fullProgression": ["C", "G7", "C", "F", "F", "C", "Am", "G7", "C"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_022",
+    "title": "La Boheme",
+    "artist": "Charles Aznavour",
+    "year": 1965,
+    "genre": "French Chanson",
+    "subgenre": "Chanson Francaise",
+    "difficulty": "intermediate",
+    "tags": ["premium", "french", "chanson", "classic", "aznavour"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["G", "Bm", "C", "D7"],
+      "chorus": ["G", "Em", "C", "D7", "G"]
+    },
+    "fullProgression": ["G", "Bm", "C", "D7", "G", "Em", "C", "D7", "G"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_023",
+    "title": "Ne Me Quitte Pas",
+    "artist": "Jacques Brel",
+    "year": 1959,
+    "genre": "French Chanson",
+    "subgenre": "Chanson Francaise",
+    "difficulty": "intermediate",
+    "tags": ["premium", "french", "chanson", "classic", "brel"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Gm", "A7", "Dm"],
+      "chorus": ["Bb", "F", "Gm", "A7", "Dm"]
+    },
+    "fullProgression": ["Dm", "Gm", "A7", "Dm", "Bb", "F", "Gm", "A7", "Dm"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_024",
+    "title": "Amsterdam",
+    "artist": "Jacques Brel",
+    "year": 1964,
+    "genre": "French Chanson",
+    "subgenre": "Chanson Francaise",
+    "difficulty": "intermediate",
+    "tags": ["premium", "french", "chanson", "brel", "storytelling"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 95,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["Dm", "A7", "Dm", "Gm"],
+      "chorus": ["Dm", "Bb", "C", "A7", "Dm"]
+    },
+    "fullProgression": ["Dm", "A7", "Dm", "Gm", "Dm", "Bb", "C", "A7", "Dm"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_025",
+    "title": "Fairytale of New York",
+    "artist": "The Pogues",
+    "year": 1987,
+    "genre": "Irish",
+    "subgenre": "Celtic Punk",
+    "difficulty": "beginner",
+    "tags": ["premium", "irish", "celtic", "pogues", "christmas"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A"],
+      "chorus": ["D", "G", "A", "D", "Bm", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "D", "A", "D", "G", "A", "D", "Bm", "G", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_026",
+    "title": "Dirty Old Town",
+    "artist": "The Pogues",
+    "year": 1985,
+    "genre": "Irish",
+    "subgenre": "Celtic Folk",
+    "difficulty": "beginner",
+    "tags": ["premium", "irish", "celtic", "pogues", "folk"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 115,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["G", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "G", "Em", "C", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_027",
+    "title": "Streams of Whiskey",
+    "artist": "The Pogues",
+    "year": 1984,
+    "genre": "Irish",
+    "subgenre": "Celtic Punk",
+    "difficulty": "beginner",
+    "tags": ["premium", "irish", "celtic", "pogues", "drinking song"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 168,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D"],
+      "chorus": ["G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "A", "D", "G", "D", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_028",
+    "title": "The Rare Ould Times",
+    "artist": "The Dubliners",
+    "year": 1979,
+    "genre": "Irish",
+    "subgenre": "Irish Folk",
+    "difficulty": "beginner",
+    "tags": ["premium", "irish", "folk", "dubliners", "traditional"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 100,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D"],
+      "chorus": ["D", "Bm", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "A", "D", "D", "Bm", "G", "A", "D"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_029",
+    "title": "The Irish Rover",
+    "artist": "The Dubliners",
+    "year": 1967,
+    "genre": "Irish",
+    "subgenre": "Irish Folk",
+    "difficulty": "beginner",
+    "tags": ["premium", "irish", "folk", "dubliners", "sea shanty"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 126,
+    "timeSignature": "6/8",
+    "sections": {
+      "verse": ["G", "C", "G", "D7", "G"],
+      "chorus": ["G", "Em", "C", "D7", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D7", "G", "G", "Em", "C", "D7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_030",
+    "title": "Whiskey in the Jar",
+    "artist": "Luke Kelly",
+    "year": 1972,
+    "genre": "Irish",
+    "subgenre": "Irish Folk",
+    "difficulty": "beginner",
+    "tags": ["premium", "irish", "folk", "traditional", "luke kelly"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Em", "C", "D", "G"],
+      "chorus": ["G", "Em", "C", "D7", "G"]
+    },
+    "fullProgression": ["G", "Em", "C", "D", "G", "G", "Em", "C", "D7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_031",
+    "title": "Ride On",
+    "artist": "Christy Moore",
+    "year": 1984,
+    "genre": "Irish",
+    "subgenre": "Irish Folk",
+    "difficulty": "beginner",
+    "tags": ["premium", "irish", "folk", "christy moore", "ballad"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "Em", "C", "D7"],
+      "chorus": ["G", "Em", "C", "D7", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "Em", "C", "D7", "G", "Em", "C", "D7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_032",
+    "title": "Savane",
+    "artist": "Ali Farka Toure",
+    "year": 2006,
+    "genre": "African",
+    "subgenre": "Desert Blues",
+    "difficulty": "intermediate",
+    "tags": ["premium", "african", "mali", "blues", "world music"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["E", "A", "E", "B7", "E"],
+      "bridge": ["A", "E", "B7", "E"]
+    },
+    "fullProgression": ["E", "A", "E", "B7", "E", "A", "E", "B7", "E"],
+    "songStructure": ["main", "main", "bridge", "main"]
+  },
+  {
+    "id": "prem03_033",
+    "title": "Ai Du",
+    "artist": "Ali Farka Toure",
+    "year": 1999,
+    "genre": "African",
+    "subgenre": "Desert Blues",
+    "difficulty": "intermediate",
+    "tags": ["premium", "african", "mali", "blues", "world music"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["Am", "Dm", "Am", "E7"],
+      "bridge": ["Am", "F", "E7", "Am"]
+    },
+    "fullProgression": ["Am", "Dm", "Am", "E7", "Am", "F", "E7", "Am"],
+    "songStructure": ["main", "main", "bridge", "main"]
+  },
+  {
+    "id": "prem03_034",
+    "title": "Chet Boghassa",
+    "artist": "Tinariwen",
+    "year": 2011,
+    "genre": "African",
+    "subgenre": "Tuareg Rock",
+    "difficulty": "intermediate",
+    "tags": ["premium", "african", "tuareg", "desert rock", "tinariwen"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["Em", "D", "C", "Em"],
+      "chorus": ["Em", "G", "D", "C", "Em"]
+    },
+    "fullProgression": ["Em", "D", "C", "Em", "Em", "G", "D", "C", "Em"],
+    "songStructure": ["main", "main", "chorus", "main"]
+  },
+  {
+    "id": "prem03_035",
+    "title": "Tar Hani",
+    "artist": "Bombino",
+    "year": 2013,
+    "genre": "African",
+    "subgenre": "Tuareg Rock",
+    "difficulty": "intermediate",
+    "tags": ["premium", "african", "niger", "tuareg", "bombino"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["Am", "G", "F", "E7"],
+      "chorus": ["Am", "Dm", "G", "E7", "Am"]
+    },
+    "fullProgression": ["Am", "G", "F", "E7", "Am", "Dm", "G", "E7", "Am"],
+    "songStructure": ["main", "main", "chorus", "main"]
+  },
+  {
+    "id": "prem03_036",
+    "title": "Imuhar",
+    "artist": "Bombino",
+    "year": 2011,
+    "genre": "African",
+    "subgenre": "Tuareg Rock",
+    "difficulty": "beginner",
+    "tags": ["premium", "african", "niger", "tuareg", "bombino"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["E", "D", "A", "E"],
+      "chorus": ["A", "E", "D", "A", "E"]
+    },
+    "fullProgression": ["E", "D", "A", "E", "A", "E", "D", "A", "E"],
+    "songStructure": ["main", "main", "chorus", "main"]
+  },
+  {
+    "id": "prem03_037",
+    "title": "Within You Without You",
+    "artist": "The Beatles",
+    "year": 1967,
+    "genre": "Rock",
+    "subgenre": "Psychedelic Rock",
+    "difficulty": "intermediate",
+    "tags": ["premium", "beatles", "indian influenced", "psychedelic", "classic rock"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Gm", "Dm", "A7"],
+      "bridge": ["Dm", "Bb", "Dm", "A7", "Dm"]
+    },
+    "fullProgression": ["Dm", "Gm", "Dm", "A7", "Dm", "Bb", "Dm", "A7", "Dm"],
+    "songStructure": ["verse", "verse", "bridge", "verse"]
+  },
+  {
+    "id": "prem03_038",
+    "title": "Love You To",
+    "artist": "The Beatles",
+    "year": 1966,
+    "genre": "Rock",
+    "subgenre": "Psychedelic Rock",
+    "difficulty": "intermediate",
+    "tags": ["premium", "beatles", "indian influenced", "psychedelic", "classic rock"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "Dm", "Am", "E7"],
+      "chorus": ["Am", "F", "Dm", "E7", "Am"]
+    },
+    "fullProgression": ["Am", "Dm", "Am", "E7", "Am", "F", "Dm", "E7", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_039",
+    "title": "Waltzing Matilda",
+    "artist": "Traditional Australian",
+    "year": 1895,
+    "genre": "Australian Folk",
+    "subgenre": "Bush Ballad",
+    "difficulty": "beginner",
+    "tags": ["premium", "australian", "folk", "traditional", "bush ballad"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 112,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D7"],
+      "chorus": ["G", "G7", "C", "Am", "G", "D7", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D7", "G", "G7", "C", "Am", "G", "D7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_040",
+    "title": "And the Band Played Waltzing Matilda",
+    "artist": "Eric Bogle",
+    "year": 1971,
+    "genre": "Australian Folk",
+    "subgenre": "Anti-War Folk",
+    "difficulty": "beginner",
+    "tags": ["premium", "australian", "folk", "anti-war", "eric bogle"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D", "Em", "C", "D7"],
+      "chorus": ["G", "Em", "C", "D7", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "Em", "C", "D7", "G", "Em", "C", "D7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_041",
+    "title": "Khe Sanh",
+    "artist": "Cold Chisel",
+    "year": 1978,
+    "genre": "Australian Rock",
+    "subgenre": "Pub Rock",
+    "difficulty": "beginner",
+    "tags": ["premium", "australian", "rock", "cold chisel", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "Em", "C", "G", "C", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_042",
+    "title": "Cruel Sea",
+    "artist": "The Cruel Sea",
+    "year": 1993,
+    "genre": "Australian Rock",
+    "subgenre": "Alternative Rock",
+    "difficulty": "beginner",
+    "tags": ["premium", "australian", "rock", "90s", "alternative"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "E", "B"],
+      "chorus": ["A", "E", "B", "A", "E"]
+    },
+    "fullProgression": ["E", "A", "E", "B", "A", "E", "B", "A", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_043",
+    "title": "Hikaru Nara (Your Lie in April OP)",
+    "artist": "Goose House",
+    "year": 2014,
+    "genre": "Anime",
+    "subgenre": "Anime J-Pop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "anime", "j-pop", "your lie in april", "japanese"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 168,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["C", "G", "D", "Em", "C", "G", "D"]
+    },
+    "fullProgression": ["G", "D", "Em", "C", "C", "G", "D", "Em", "C", "G", "D"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_044",
+    "title": "Again (Your Lie in April ED)",
+    "artist": "Yui",
+    "year": 2014,
+    "genre": "Anime",
+    "subgenre": "Anime J-Pop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "anime", "j-pop", "your lie in april", "yui"],
+    "capo": 3,
+    "key": "A",
+    "bpm": 152,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["F", "C", "G", "Am", "F", "G", "C"]
+    },
+    "fullProgression": ["Am", "F", "C", "G", "F", "C", "G", "Am", "F", "G", "C"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_045",
+    "title": "Silhouette (Naruto Shippuden OP)",
+    "artist": "KANA-BOON",
+    "year": 2014,
+    "genre": "Anime",
+    "subgenre": "Anime J-Rock",
+    "difficulty": "intermediate",
+    "tags": ["premium", "anime", "j-rock", "naruto", "japanese"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 190,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["C", "G", "Am", "F", "C", "G", "F", "G"]
+    },
+    "fullProgression": ["Am", "F", "C", "G", "C", "G", "Am", "F", "C", "G", "F", "G"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_046",
+    "title": "Blue Bird (Naruto Shippuden OP)",
+    "artist": "Ikimono-gakari",
+    "year": 2008,
+    "genre": "Anime",
+    "subgenre": "Anime J-Pop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "anime", "j-pop", "naruto", "japanese"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 170,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "F#m", "D", "E"],
+      "chorus": ["D", "A", "E", "F#m", "D", "E", "A"]
+    },
+    "fullProgression": ["A", "F#m", "D", "E", "D", "A", "E", "F#m", "D", "E", "A"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_047",
+    "title": "Guren no Yumiya (Attack on Titan OP)",
+    "artist": "Linked Horizon",
+    "year": 2013,
+    "genre": "Anime",
+    "subgenre": "Anime J-Rock",
+    "difficulty": "advanced",
+    "tags": ["premium", "anime", "j-rock", "attack on titan", "japanese"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 184,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Bb", "F", "C"],
+      "chorus": ["Dm", "A", "Bb", "F", "C", "Dm"]
+    },
+    "fullProgression": ["Dm", "Bb", "F", "C", "Dm", "A", "Bb", "F", "C", "Dm"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_048",
+    "title": "Shinzou wo Sasageyo (Attack on Titan S2 OP)",
+    "artist": "Linked Horizon",
+    "year": 2017,
+    "genre": "Anime",
+    "subgenre": "Anime J-Rock",
+    "difficulty": "advanced",
+    "tags": ["premium", "anime", "j-rock", "attack on titan", "japanese"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 190,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Gm", "Bb", "A"],
+      "chorus": ["Dm", "F", "Bb", "C", "Dm", "A"]
+    },
+    "fullProgression": ["Dm", "Gm", "Bb", "A", "Dm", "F", "Bb", "C", "Dm", "A"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_049",
+    "title": "Always With Me (Spirited Away Theme)",
+    "artist": "Yumi Kimura",
+    "year": 2001,
+    "genre": "Anime",
+    "subgenre": "Studio Ghibli",
+    "difficulty": "beginner",
+    "tags": ["premium", "anime", "studio ghibli", "spirited away", "japanese"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Am", "F", "G"],
+      "chorus": ["F", "G", "Em", "Am", "F", "G", "C"]
+    },
+    "fullProgression": ["C", "Am", "F", "G", "F", "G", "Em", "Am", "F", "G", "C"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_050",
+    "title": "My Neighbor Totoro Theme",
+    "artist": "Joe Hisaishi",
+    "year": 1988,
+    "genre": "Anime",
+    "subgenre": "Studio Ghibli",
+    "difficulty": "beginner",
+    "tags": ["premium", "anime", "studio ghibli", "totoro", "japanese"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D7"],
+      "chorus": ["G", "Em", "C", "D7", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D7", "G", "Em", "C", "D7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_051",
+    "title": "Spring Day",
+    "artist": "BTS",
+    "year": 2017,
+    "genre": "K-Pop",
+    "subgenre": "K-Pop Ballad",
+    "difficulty": "intermediate",
+    "tags": ["premium", "k-pop", "bts", "acoustic", "korean"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "prechorus": ["Am", "Em", "D"],
+      "chorus": ["G", "D", "Em", "C", "G", "D", "C"]
+    },
+    "fullProgression": ["G", "D", "Em", "C", "Am", "Em", "D", "G", "D", "Em", "C", "G", "D", "C"],
+    "songStructure": ["verse", "prechorus", "chorus", "verse", "prechorus", "chorus"]
+  },
+  {
+    "id": "prem03_052",
+    "title": "Dynamite (Acoustic)",
+    "artist": "BTS",
+    "year": 2020,
+    "genre": "K-Pop",
+    "subgenre": "K-Pop Disco Pop",
+    "difficulty": "beginner",
+    "tags": ["premium", "k-pop", "bts", "acoustic", "korean"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 114,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Am", "F", "G"],
+      "chorus": ["C", "G", "Am", "F", "C", "G", "F"]
+    },
+    "fullProgression": ["C", "Am", "F", "G", "C", "G", "Am", "F", "C", "G", "F"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_053",
+    "title": "Butter (Acoustic)",
+    "artist": "BTS",
+    "year": 2021,
+    "genre": "K-Pop",
+    "subgenre": "K-Pop Funk Pop",
+    "difficulty": "beginner",
+    "tags": ["premium", "k-pop", "bts", "acoustic", "korean"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Am", "C", "G"]
+    },
+    "fullProgression": ["G", "D", "Em", "C", "G", "D", "Am", "C", "G"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_054",
+    "title": "Solo",
+    "artist": "BLACKPINK (Jennie)",
+    "year": 2018,
+    "genre": "K-Pop",
+    "subgenre": "K-Pop R&B",
+    "difficulty": "intermediate",
+    "tags": ["premium", "k-pop", "blackpink", "korean", "acoustic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm7", "Cm7", "Ebmaj7", "F7"],
+      "chorus": ["Gm", "Cm", "Eb", "F", "Gm"]
+    },
+    "fullProgression": ["Gm7", "Cm7", "Ebmaj7", "F7", "Gm", "Cm", "Eb", "F", "Gm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_055",
+    "title": "Lovesick Girls",
+    "artist": "BLACKPINK",
+    "year": 2020,
+    "genre": "K-Pop",
+    "subgenre": "K-Pop Dance Pop",
+    "difficulty": "beginner",
+    "tags": ["premium", "k-pop", "blackpink", "korean", "acoustic"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 101,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "G", "F", "C", "Am", "G", "F"]
+    },
+    "fullProgression": ["Am", "F", "C", "G", "Am", "G", "F", "C", "Am", "G", "F"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_056",
+    "title": "Through the Night",
+    "artist": "IU",
+    "year": 2017,
+    "genre": "K-Pop",
+    "subgenre": "K-Pop Ballad",
+    "difficulty": "intermediate",
+    "tags": ["premium", "k-pop", "iu", "korean", "ballad"],
+    "capo": 4,
+    "key": "G",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Em", "C", "D"],
+      "chorus": ["G", "Bm", "C", "D", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "Em", "C", "D", "G", "Bm", "C", "D", "Em", "C", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_057",
+    "title": "Love Poem",
+    "artist": "IU",
+    "year": 2019,
+    "genre": "K-Pop",
+    "subgenre": "K-Pop Ballad",
+    "difficulty": "intermediate",
+    "tags": ["premium", "k-pop", "iu", "korean", "ballad"],
+    "capo": 3,
+    "key": "G",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D/F#", "Em", "C"],
+      "chorus": ["C", "D", "Bm", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "D/F#", "Em", "C", "C", "D", "Bm", "Em", "C", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_058",
+    "title": "Blueming",
+    "artist": "IU",
+    "year": 2019,
+    "genre": "K-Pop",
+    "subgenre": "K-Pop Indie Pop",
+    "difficulty": "beginner",
+    "tags": ["premium", "k-pop", "iu", "korean", "indie pop"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 105,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["C", "G", "D", "Em", "C", "G", "D"]
+    },
+    "fullProgression": ["G", "D", "Em", "C", "C", "G", "D", "Em", "C", "G", "D"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_059",
+    "title": "Eight",
+    "artist": "IU ft. Suga",
+    "year": 2020,
+    "genre": "K-Pop",
+    "subgenre": "K-Pop Indie Pop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "k-pop", "iu", "bts", "korean"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "C#m", "A", "B"],
+      "chorus": ["A", "E", "B", "C#m", "A", "E", "B"]
+    },
+    "fullProgression": ["E", "C#m", "A", "B", "A", "E", "B", "C#m", "A", "E", "B"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_060",
+    "title": "Tum Hi Ho",
+    "artist": "Arijit Singh",
+    "year": 2013,
+    "genre": "Bollywood",
+    "subgenre": "Bollywood Ballad",
+    "difficulty": "beginner",
+    "tags": ["premium", "bollywood", "hindi", "romantic", "arijit singh"],
+    "capo": 4,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Em", "C", "D"],
+      "chorus": ["G", "D", "Em", "C", "G", "D", "C"]
+    },
+    "fullProgression": ["G", "Em", "C", "D", "G", "D", "Em", "C", "G", "D", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_061",
+    "title": "Kal Ho Naa Ho",
+    "artist": "Shankar Mahadevan",
+    "year": 2003,
+    "genre": "Bollywood",
+    "subgenre": "Bollywood Pop",
+    "difficulty": "beginner",
+    "tags": ["premium", "bollywood", "hindi", "motivational", "classic"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["C", "G", "D", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "Em", "C", "C", "G", "D", "Em", "C", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_062",
+    "title": "Tujhe Dekha Toh",
+    "artist": "Kumar Sanu",
+    "year": 1995,
+    "genre": "Bollywood",
+    "subgenre": "Bollywood Romantic",
+    "difficulty": "beginner",
+    "tags": ["premium", "bollywood", "hindi", "romantic", "90s"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "D7", "G"],
+      "chorus": ["G", "Em", "C", "D7", "G"]
+    },
+    "fullProgression": ["G", "C", "D7", "G", "G", "Em", "C", "D7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_063",
+    "title": "Chaiyya Chaiyya",
+    "artist": "Sukhwinder Singh",
+    "year": 1998,
+    "genre": "Bollywood",
+    "subgenre": "Bollywood Sufi Pop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "bollywood", "hindi", "sufi", "ar rahman"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "Am", "Em", "B7"],
+      "chorus": ["Em", "D", "Am", "B7", "Em"]
+    },
+    "fullProgression": ["Em", "Am", "Em", "B7", "Em", "D", "Am", "B7", "Em"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_064",
+    "title": "Chura Liya Hai Tumne",
+    "artist": "Mohammed Rafi & Asha Bhosle",
+    "year": 1973,
+    "genre": "Bollywood",
+    "subgenre": "Bollywood Classic",
+    "difficulty": "beginner",
+    "tags": ["premium", "bollywood", "hindi", "classic", "romantic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Am", "F", "G7"],
+      "chorus": ["C", "F", "G7", "Am", "F", "G7", "C"]
+    },
+    "fullProgression": ["C", "Am", "F", "G7", "C", "F", "G7", "Am", "F", "G7", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_065",
+    "title": "Lag Ja Gale",
+    "artist": "Lata Mangeshkar",
+    "year": 1964,
+    "genre": "Bollywood",
+    "subgenre": "Bollywood Classic",
+    "difficulty": "beginner",
+    "tags": ["premium", "bollywood", "hindi", "classic", "romantic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 64,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Am", "Dm", "G7"],
+      "chorus": ["C", "F", "Dm7", "G7", "C"]
+    },
+    "fullProgression": ["C", "Am", "Dm", "G7", "C", "F", "Dm7", "G7", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_066",
+    "title": "Bella Ciao",
+    "artist": "Traditional Italian",
+    "year": 1919,
+    "genre": "Italian",
+    "subgenre": "Italian Folk",
+    "difficulty": "beginner",
+    "tags": ["premium", "italian", "folk", "traditional", "resistance song"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 112,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["Dm", "A7", "Dm"],
+      "chorus": ["Dm", "Gm", "A7", "Dm"]
+    },
+    "fullProgression": ["Dm", "A7", "Dm", "Dm", "Gm", "A7", "Dm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_067",
+    "title": "Azzurro",
+    "artist": "Adriano Celentano",
+    "year": 1968,
+    "genre": "Italian",
+    "subgenre": "Canzone Italiana",
+    "difficulty": "beginner",
+    "tags": ["premium", "italian", "pop", "classic", "celentano"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D7"],
+      "chorus": ["G", "D7", "G", "C", "D7", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D7", "G", "D7", "G", "C", "D7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_068",
+    "title": "Caruso",
+    "artist": "Lucio Dalla",
+    "year": 1986,
+    "genre": "Italian",
+    "subgenre": "Canzone Italiana",
+    "difficulty": "intermediate",
+    "tags": ["premium", "italian", "pop", "classic", "ballad"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 62,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Am", "Bb", "F", "Gm", "A7"],
+      "chorus": ["Dm", "Gm", "A7", "Dm", "Bb", "F", "Gm", "A7", "Dm"]
+    },
+    "fullProgression": ["Dm", "Am", "Bb", "F", "Gm", "A7", "Dm", "Gm", "A7", "Dm", "Bb", "F", "Gm", "A7", "Dm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_069",
+    "title": "Con te Partiro (Time to Say Goodbye)",
+    "artist": "Andrea Bocelli",
+    "year": 1995,
+    "genre": "Italian",
+    "subgenre": "Italian Pop Opera",
+    "difficulty": "intermediate",
+    "tags": ["premium", "italian", "pop", "classic", "romantic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Am", "F", "G"],
+      "chorus": ["F", "G", "Em", "Am", "F", "G", "C"]
+    },
+    "fullProgression": ["C", "Am", "F", "G", "F", "G", "Em", "Am", "F", "G", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_070",
+    "title": "Funiculi Funicula",
+    "artist": "Traditional Neapolitan",
+    "year": 1880,
+    "genre": "Italian",
+    "subgenre": "Neapolitan Song",
+    "difficulty": "beginner",
+    "tags": ["premium", "italian", "folk", "traditional", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 160,
+    "timeSignature": "2/4",
+    "sections": {
+      "verse": ["G", "D7", "G"],
+      "chorus": ["G", "B7", "Em", "D7", "G"]
+    },
+    "fullProgression": ["G", "D7", "G", "G", "B7", "Em", "D7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_071",
+    "title": "La Playa (Senza Fine)",
+    "artist": "Ornella Vanoni",
+    "year": 1966,
+    "genre": "Italian",
+    "subgenre": "Canzone Italiana",
+    "difficulty": "intermediate",
+    "tags": ["premium", "italian", "jazz pop", "classic", "bossa influenced"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Cmaj7", "Am7", "Dm7", "G7"],
+      "chorus": ["Fmaj7", "Em7", "Am7", "D7", "Dm7", "G7", "C"]
+    },
+    "fullProgression": ["Cmaj7", "Am7", "Dm7", "G7", "Fmaj7", "Em7", "Am7", "D7", "Dm7", "G7", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_072",
+    "title": "Voce de Minha Vida",
+    "artist": "Djavan",
+    "year": 1982,
+    "genre": "Brazilian",
+    "subgenre": "MPB",
+    "difficulty": "intermediate",
+    "tags": ["premium", "mpb", "brazilian", "djavan", "romantic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Amaj7", "Bm7", "E7", "Amaj7"],
+      "chorus": ["F#m7", "Bm7", "E7", "C#m7", "F#m7", "Bm7", "E7", "A"]
+    },
+    "fullProgression": ["Amaj7", "Bm7", "E7", "Amaj7", "F#m7", "Bm7", "E7", "C#m7", "F#m7", "Bm7", "E7", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_073",
+    "title": "Doce de Coco",
+    "artist": "Djavan",
+    "year": 1980,
+    "genre": "Brazilian",
+    "subgenre": "MPB",
+    "difficulty": "intermediate",
+    "tags": ["premium", "mpb", "brazilian", "djavan", "funk influenced"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm7", "Cm7", "F7", "Gm7"],
+      "chorus": ["Eb", "D7", "Gm", "Cm7", "D7", "Gm"]
+    },
+    "fullProgression": ["Gm7", "Cm7", "F7", "Gm7", "Eb", "D7", "Gm", "Cm7", "D7", "Gm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_074",
+    "title": "O Que Sera",
+    "artist": "Chico Buarque",
+    "year": 1977,
+    "genre": "Brazilian",
+    "subgenre": "MPB",
+    "difficulty": "intermediate",
+    "tags": ["premium", "mpb", "brazilian", "chico buarque", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Am", "Dm", "G7"],
+      "chorus": ["C", "F", "G7", "C", "Am", "Dm", "G7", "C"]
+    },
+    "fullProgression": ["C", "Am", "Dm", "G7", "C", "F", "G7", "C", "Am", "Dm", "G7", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_075",
+    "title": "Cotidiano",
+    "artist": "Chico Buarque",
+    "year": 1971,
+    "genre": "Brazilian",
+    "subgenre": "MPB",
+    "difficulty": "beginner",
+    "tags": ["premium", "mpb", "brazilian", "chico buarque", "folk"],
+    "capo": 2,
+    "key": "D",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "A", "Bm", "G", "Em", "A", "D"],
+      "chorus": ["G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "A", "Bm", "G", "Em", "A", "D", "G", "D", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_076",
+    "title": "Canto de Ossanha",
+    "artist": "Baden Powell & Vinicius de Moraes",
+    "year": 1966,
+    "genre": "Brazilian",
+    "subgenre": "Afro Samba",
+    "difficulty": "intermediate",
+    "tags": ["premium", "mpb", "brazilian", "afro samba", "bossa nova"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "Dm", "Am", "E7"],
+      "chorus": ["Am", "F", "Dm", "E7", "Am"]
+    },
+    "fullProgression": ["Am", "Dm", "Am", "E7", "Am", "F", "Dm", "E7", "Am"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_077",
+    "title": "Manha de Carnaval",
+    "artist": "Luiz Bonfa",
+    "year": 1959,
+    "genre": "Brazilian",
+    "subgenre": "Bossa Nova",
+    "difficulty": "intermediate",
+    "tags": ["premium", "bossa nova", "brazilian", "classic", "soundtrack"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "Am7", "Dm7", "E7", "Am"],
+      "bridge": ["Fmaj7", "E7", "Am", "Dm7", "G7", "Cmaj7", "F7", "E7"]
+    },
+    "fullProgression": ["Am", "Am7", "Dm7", "E7", "Am", "Fmaj7", "E7", "Am", "Dm7", "G7", "Cmaj7", "F7", "E7"],
+    "songStructure": ["verse", "verse", "bridge", "verse"]
+  },
+  {
+    "id": "prem03_078",
+    "title": "Chega de Saudade (No More Blues)",
+    "artist": "Tom Jobim & Joao Gilberto",
+    "year": 1958,
+    "genre": "Brazilian",
+    "subgenre": "Bossa Nova",
+    "difficulty": "advanced",
+    "tags": ["premium", "bossa nova", "brazilian", "classic", "jobim"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm7", "G7", "Cmaj7", "A7", "Dm7", "G7", "Em7", "A7"],
+      "chorus": ["Fmaj7", "Em7", "A7", "Dm7", "Db7", "Cmaj7", "A7", "Dm7", "G7", "C"]
+    },
+    "fullProgression": ["Dm7", "G7", "Cmaj7", "A7", "Dm7", "G7", "Em7", "A7", "Fmaj7", "Em7", "A7", "Dm7", "Db7", "Cmaj7", "A7", "Dm7", "G7", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_079",
+    "title": "Tristeza",
+    "artist": "Haroldo Lobo & Niltinho",
+    "year": 1966,
+    "genre": "Brazilian",
+    "subgenre": "Samba",
+    "difficulty": "beginner",
+    "tags": ["premium", "samba", "brazilian", "classic", "carnival"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 128,
+    "timeSignature": "2/4",
+    "sections": {
+      "verse": ["G", "D7", "G", "C"],
+      "chorus": ["G", "C", "D7", "G"]
+    },
+    "fullProgression": ["G", "D7", "G", "C", "G", "C", "D7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_080",
+    "title": "Hotel California (Acoustic)",
+    "artist": "Eagles",
+    "year": 1976,
+    "genre": "Rock",
+    "subgenre": "Soft Rock",
+    "difficulty": "intermediate",
+    "tags": ["premium", "acoustic", "rock", "eagles", "classic rock"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 75,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bm", "F#", "A", "E", "G", "D", "Em", "F#"],
+      "chorus": ["G", "D", "F#", "Bm", "G", "Em", "F#"]
+    },
+    "fullProgression": ["Bm", "F#", "A", "E", "G", "D", "Em", "F#", "G", "D", "F#", "Bm", "G", "Em", "F#"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_081",
+    "title": "Galway Girl",
+    "artist": "Ed Sheeran",
+    "year": 2017,
+    "genre": "Irish",
+    "subgenre": "Celtic Pop",
+    "difficulty": "beginner",
+    "tags": ["premium", "irish", "folk pop", "ed sheeran", "celtic"],
+    "capo": 2,
+    "key": "D",
+    "bpm": 160,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A"],
+      "chorus": ["D", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "D", "A", "D", "G", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_082",
+    "title": "Gipsy",
+    "artist": "Shakira",
+    "year": 2009,
+    "genre": "Latin Pop",
+    "subgenre": "Flamenco Pop",
+    "difficulty": "beginner",
+    "tags": ["premium", "latin", "flamenco pop", "shakira", "acoustic"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "F", "E"],
+      "chorus": ["Am", "F", "C", "G", "Am"]
+    },
+    "fullProgression": ["Am", "G", "F", "E", "Am", "F", "C", "G", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_083",
+    "title": "La Bamba",
+    "artist": "Traditional Mexican / Ritchie Valens",
+    "year": 1958,
+    "genre": "Latin",
+    "subgenre": "Son Jarocho",
+    "difficulty": "beginner",
+    "tags": ["premium", "latin", "mexican", "traditional", "son"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 160,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["C", "F", "G7", "C"]
+    },
+    "fullProgression": ["C", "F", "G7", "C", "C", "F", "G7", "C"],
+    "songStructure": ["main", "main", "main", "main"]
+  },
+  {
+    "id": "prem03_084",
+    "title": "Besame Mucho",
+    "artist": "Consuelo Velazquez",
+    "year": 1940,
+    "genre": "Latin",
+    "subgenre": "Bolero",
+    "difficulty": "intermediate",
+    "tags": ["premium", "latin", "bolero", "classic", "romantic"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Edim7", "A7", "Dm"],
+      "bridge": ["Dm", "D7", "Gm", "Bb", "A7", "Dm"]
+    },
+    "fullProgression": ["Dm", "Edim7", "A7", "Dm", "Dm", "D7", "Gm", "Bb", "A7", "Dm"],
+    "songStructure": ["verse", "verse", "bridge", "verse"]
+  },
+  {
+    "id": "prem03_085",
+    "title": "Guantanamera",
+    "artist": "Jose Fernandez / Pete Seeger",
+    "year": 1929,
+    "genre": "Latin",
+    "subgenre": "Son Cubano",
+    "difficulty": "beginner",
+    "tags": ["premium", "latin", "cuban", "traditional", "folk"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "F", "G7", "C"],
+      "chorus": ["C", "F", "G7", "C"]
+    },
+    "fullProgression": ["C", "F", "G7", "C", "C", "F", "G7", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_086",
+    "title": "Libertango",
+    "artist": "Astor Piazzolla",
+    "year": 1974,
+    "genre": "Latin",
+    "subgenre": "Nuevo Tango",
+    "difficulty": "advanced",
+    "tags": ["premium", "tango", "argentina", "piazzolla", "instrumental"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["Am", "Dm", "G7", "C", "F", "Bdim", "E7", "Am"],
+      "bridge": ["Am", "E7", "Am"]
+    },
+    "fullProgression": ["Am", "Dm", "G7", "C", "F", "Bdim", "E7", "Am", "Am", "E7", "Am"],
+    "songStructure": ["main", "main", "bridge", "main"]
+  },
+  {
+    "id": "prem03_087",
+    "title": "Oblivion",
+    "artist": "Astor Piazzolla",
+    "year": 1984,
+    "genre": "Latin",
+    "subgenre": "Nuevo Tango",
+    "difficulty": "advanced",
+    "tags": ["premium", "tango", "argentina", "piazzolla", "instrumental"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 58,
+    "timeSignature": "3/4",
+    "sections": {
+      "main": ["Dm", "Gm", "A7", "Dm"],
+      "bridge": ["Bb", "F", "Gm", "A7", "Dm", "A7", "Dm"]
+    },
+    "fullProgression": ["Dm", "Gm", "A7", "Dm", "Bb", "F", "Gm", "A7", "Dm", "A7", "Dm"],
+    "songStructure": ["main", "main", "bridge", "main"]
+  },
+  {
+    "id": "prem03_088",
+    "title": "Summertime",
+    "artist": "George Gershwin",
+    "year": 1935,
+    "genre": "Jazz",
+    "subgenre": "Blues Jazz",
+    "difficulty": "intermediate",
+    "tags": ["premium", "jazz", "blues", "gershwin", "standard"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "Dm", "Am", "E7", "Am", "Dm", "Am", "E7"],
+      "bridge": ["C", "G7", "C", "E7", "Am", "E7", "Am"]
+    },
+    "fullProgression": ["Am", "Dm", "Am", "E7", "Am", "Dm", "Am", "E7", "C", "G7", "C", "E7", "Am", "E7", "Am"],
+    "songStructure": ["verse", "bridge", "verse"]
+  },
+  {
+    "id": "prem03_089",
+    "title": "Misirlou",
+    "artist": "Dick Dale",
+    "year": 1963,
+    "genre": "World",
+    "subgenre": "Greek / Surf Rock",
+    "difficulty": "intermediate",
+    "tags": ["premium", "world", "greek", "surf rock", "instrumental"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["Em", "F", "E", "Am", "Dm", "E7", "Am"],
+      "chorus": ["Am", "Dm", "Am", "E7", "Am"]
+    },
+    "fullProgression": ["Em", "F", "E", "Am", "Dm", "E7", "Am", "Am", "Dm", "Am", "E7", "Am"],
+    "songStructure": ["main", "main", "chorus", "main"]
+  },
+  {
+    "id": "prem03_090",
+    "title": "Caravane",
+    "artist": "Rachid Taha",
+    "year": 2006,
+    "genre": "African",
+    "subgenre": "Raï Rock",
+    "difficulty": "intermediate",
+    "tags": ["premium", "african", "algerian", "world music", "rai"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "C", "Bb", "A"],
+      "chorus": ["Dm", "Gm", "C", "A7", "Dm"]
+    },
+    "fullProgression": ["Dm", "C", "Bb", "A", "Dm", "Gm", "C", "A7", "Dm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_091",
+    "title": "Hau Hau",
+    "artist": "Ali Farka Toure & Toumani Diabate",
+    "year": 2005,
+    "genre": "African",
+    "subgenre": "Desert Blues",
+    "difficulty": "intermediate",
+    "tags": ["premium", "african", "mali", "kora", "world music"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["E", "A", "E", "B7"],
+      "bridge": ["A", "G#m", "A", "E", "B7", "E"]
+    },
+    "fullProgression": ["E", "A", "E", "B7", "A", "G#m", "A", "E", "B7", "E"],
+    "songStructure": ["main", "main", "bridge", "main"]
+  },
+  {
+    "id": "prem03_092",
+    "title": "Lagan Lagi",
+    "artist": "A.R. Rahman",
+    "year": 2009,
+    "genre": "Bollywood",
+    "subgenre": "Bollywood Fusion",
+    "difficulty": "intermediate",
+    "tags": ["premium", "bollywood", "hindi", "ar rahman", "fusion"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Bb", "F", "C"],
+      "chorus": ["Dm", "Gm", "A7", "Dm"]
+    },
+    "fullProgression": ["Dm", "Bb", "F", "C", "Dm", "Gm", "A7", "Dm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_093",
+    "title": "Jai Ho",
+    "artist": "A.R. Rahman",
+    "year": 2008,
+    "genre": "Bollywood",
+    "subgenre": "Bollywood Fusion",
+    "difficulty": "intermediate",
+    "tags": ["premium", "bollywood", "hindi", "ar rahman", "slumdog millionaire"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 115,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "F", "E7"],
+      "chorus": ["Am", "Dm", "G", "C", "F", "E7", "Am"]
+    },
+    "fullProgression": ["Am", "G", "F", "E7", "Am", "Dm", "G", "C", "F", "E7", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_094",
+    "title": "Kuch Kuch Hota Hai",
+    "artist": "Udit Narayan & Kavita Krishnamurthy",
+    "year": 1998,
+    "genre": "Bollywood",
+    "subgenre": "Bollywood Romantic",
+    "difficulty": "beginner",
+    "tags": ["premium", "bollywood", "hindi", "classic", "90s"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Em", "Am", "D7"],
+      "chorus": ["G", "D", "Em", "C", "Am", "D7", "G"]
+    },
+    "fullProgression": ["G", "Em", "Am", "D7", "G", "D", "Em", "C", "Am", "D7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_095",
+    "title": "Dilwale Dulhania Le Jayenge (Tujhe Dekha Toh)",
+    "artist": "Kumar Sanu & Lata Mangeshkar",
+    "year": 1995,
+    "genre": "Bollywood",
+    "subgenre": "Bollywood Romantic",
+    "difficulty": "beginner",
+    "tags": ["premium", "bollywood", "hindi", "classic", "ddlj"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D7"],
+      "chorus": ["G", "Em", "C", "D7", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D7", "G", "Em", "C", "D7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_096",
+    "title": "Aaj Ki Raat (Don 2)",
+    "artist": "Shreya Ghoshal & Mohit Chauhan",
+    "year": 2011,
+    "genre": "Bollywood",
+    "subgenre": "Bollywood Item Song",
+    "difficulty": "intermediate",
+    "tags": ["premium", "bollywood", "hindi", "modern", "dance"],
+    "capo": 0,
+    "key": "Cm",
+    "bpm": 105,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Cm", "Gm", "Fm", "G7"],
+      "chorus": ["Cm", "Ab", "Bb", "G7", "Cm"]
+    },
+    "fullProgression": ["Cm", "Gm", "Fm", "G7", "Cm", "Ab", "Bb", "G7", "Cm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_097",
+    "title": "Musunde Ibashite (Naruto ED)",
+    "artist": "Stance Punks",
+    "year": 2004,
+    "genre": "Anime",
+    "subgenre": "Anime J-Rock",
+    "difficulty": "intermediate",
+    "tags": ["premium", "anime", "j-rock", "naruto", "japanese"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 180,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "E", "A"],
+      "chorus": ["A", "F#m", "D", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "E", "A", "A", "F#m", "D", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_098",
+    "title": "Cruel Angel's Thesis (Neon Genesis Evangelion OP)",
+    "artist": "Yoko Takahashi",
+    "year": 1995,
+    "genre": "Anime",
+    "subgenre": "Anime J-Pop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "anime", "j-pop", "evangelion", "japanese"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Gm", "A7", "Dm", "Bb", "F", "C", "A7"],
+      "chorus": ["Dm", "Gm", "C", "F", "Bb", "A7", "Dm"]
+    },
+    "fullProgression": ["Dm", "Gm", "A7", "Dm", "Bb", "F", "C", "A7", "Dm", "Gm", "C", "F", "Bb", "A7", "Dm"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_099",
+    "title": "Dynamite (Acoustic) (IU Cover Style)",
+    "artist": "IU",
+    "year": 2021,
+    "genre": "K-Pop",
+    "subgenre": "K-Pop Acoustic Cover",
+    "difficulty": "beginner",
+    "tags": ["premium", "k-pop", "iu", "cover", "acoustic"],
+    "capo": 3,
+    "key": "G",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["C", "G", "D", "Em", "C", "G", "D"]
+    },
+    "fullProgression": ["G", "D", "Em", "C", "C", "G", "D", "Em", "C", "G", "D"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "prem03_100",
+    "title": "Paloma Negra",
+    "artist": "Chavela Vargas",
+    "year": 1954,
+    "genre": "Latin",
+    "subgenre": "Ranchera",
+    "difficulty": "intermediate",
+    "tags": ["premium", "latin", "mexican", "ranchera", "classic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 68,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["D", "A7", "D", "G"],
+      "chorus": ["D", "Bm", "G", "A7", "D"]
+    },
+    "fullProgression": ["D", "A7", "D", "G", "D", "Bm", "G", "A7", "D"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  }
+]

@@ -1,0 +1,2005 @@
+[
+  {
+    "id": "heartless-kanye-west",
+    "title": "Heartless",
+    "artist": "Kanye West",
+    "year": 2008,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "kanye", "emotional"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "G", "F", "G"]},
+      {"name": "Chorus", "chords": ["Am", "G", "F", "E"]}
+    ],
+    "fullProgression": ["Am", "G", "F", "G", "Am", "G", "F", "G", "Am", "G", "F", "E", "Am", "G", "F", "E", "Am", "G", "F", "G", "Am", "G", "F", "E"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "runaway-kanye-west",
+    "title": "Runaway",
+    "artist": "Kanye West",
+    "year": 2010,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "kanye", "introspective"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Bm", "A", "G", "A"]},
+      {"name": "Chorus", "chords": ["Bm", "A", "G", "F#m"]}
+    ],
+    "fullProgression": ["Bm", "A", "G", "A", "Bm", "A", "G", "A", "Bm", "A", "G", "F#m", "Bm", "A", "G", "F#m", "Bm", "A", "G", "A", "Bm", "A", "G", "F#m"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "all-of-the-lights-kanye-west",
+    "title": "All of the Lights",
+    "artist": "Kanye West",
+    "year": 2010,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "kanye", "anthemic"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Dm", "Bb", "C", "Am"]},
+      {"name": "Chorus", "chords": ["Dm", "Bb", "F", "C"]}
+    ],
+    "fullProgression": ["Dm", "Bb", "C", "Am", "Dm", "Bb", "C", "Am", "Dm", "Bb", "F", "C", "Dm", "Bb", "F", "C", "Dm", "Bb", "C", "Am", "Dm", "Bb", "F", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "stronger-kanye-west",
+    "title": "Stronger",
+    "artist": "Kanye West",
+    "year": 2007,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "kanye", "energetic"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "F", "C", "G"]},
+      {"name": "Chorus", "chords": ["Am", "G", "F", "Em"]}
+    ],
+    "fullProgression": ["Am", "F", "C", "G", "Am", "F", "C", "G", "Am", "G", "F", "Em", "Am", "G", "F", "Em", "Am", "F", "C", "G", "Am", "G", "F", "Em"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "gold-digger-kanye-west",
+    "title": "Gold Digger",
+    "artist": "Kanye West",
+    "year": 2005,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "kanye", "funk"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "F", "G", "F"]},
+      {"name": "Chorus", "chords": ["G7", "F", "G7", "F"]}
+    ],
+    "fullProgression": ["G", "F", "G", "F", "G", "F", "G", "F", "G7", "F", "G7", "F", "G7", "F", "G7", "F", "G", "F", "G", "F", "G7", "F", "G7", "F"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "jesus-walks-kanye-west",
+    "title": "Jesus Walks",
+    "artist": "Kanye West",
+    "year": 2004,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "kanye", "gospel"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Dm", "Am", "Bb", "C"]},
+      {"name": "Chorus", "chords": ["Dm", "Bb", "C", "Dm"]}
+    ],
+    "fullProgression": ["Dm", "Am", "Bb", "C", "Dm", "Am", "Bb", "C", "Dm", "Bb", "C", "Dm", "Dm", "Bb", "C", "Dm", "Dm", "Am", "Bb", "C", "Dm", "Bb", "C", "Dm"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "flashing-lights-kanye-west",
+    "title": "Flashing Lights",
+    "artist": "Kanye West",
+    "year": 2007,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "kanye", "moody"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Em", "D", "C", "B7"]},
+      {"name": "Chorus", "chords": ["Em", "Am", "D", "G"]}
+    ],
+    "fullProgression": ["Em", "D", "C", "B7", "Em", "D", "C", "B7", "Em", "Am", "D", "G", "Em", "Am", "D", "G", "Em", "D", "C", "B7", "Em", "Am", "D", "G"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "ultralight-beam-kanye-west",
+    "title": "Ultralight Beam",
+    "artist": "Kanye West",
+    "year": 2016,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "kanye", "gospel", "spiritual"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "Em", "C", "D"]},
+      {"name": "Chorus", "chords": ["G", "D", "Em", "C"]},
+      {"name": "Bridge", "chords": ["Cmaj7", "G", "D", "Em"]}
+    ],
+    "fullProgression": ["G", "Em", "C", "D", "G", "Em", "C", "D", "G", "D", "Em", "C", "G", "D", "Em", "C", "Cmaj7", "G", "D", "Em", "G", "D", "Em", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "ghost-town-kanye-west",
+    "title": "Ghost Town",
+    "artist": "Kanye West",
+    "year": 2018,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "kanye", "anthemic", "emotional"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["C", "Am", "F", "G"]},
+      {"name": "Chorus", "chords": ["F", "G", "Am", "C"]},
+      {"name": "Bridge", "chords": ["Am", "F", "C", "G"]}
+    ],
+    "fullProgression": ["C", "Am", "F", "G", "C", "Am", "F", "G", "F", "G", "Am", "C", "F", "G", "Am", "C", "Am", "F", "C", "G", "F", "G", "Am", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "lose-yourself-eminem",
+    "title": "Lose Yourself",
+    "artist": "Eminem",
+    "year": 2002,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "eminem", "motivational", "classic"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 86,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Dm", "Bb", "C", "Dm"]},
+      {"name": "Chorus", "chords": ["Dm", "C", "Bb", "C"]}
+    ],
+    "fullProgression": ["Dm", "Bb", "C", "Dm", "Dm", "Bb", "C", "Dm", "Dm", "C", "Bb", "C", "Dm", "C", "Bb", "C", "Dm", "Bb", "C", "Dm", "Dm", "C", "Bb", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "stan-eminem",
+    "title": "Stan",
+    "artist": "Eminem",
+    "year": 2000,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "eminem", "dark", "storytelling"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Dm", "C", "Bb", "Am"]},
+      {"name": "Chorus", "chords": ["Dm", "Bb", "F", "C"]}
+    ],
+    "fullProgression": ["Dm", "C", "Bb", "Am", "Dm", "C", "Bb", "Am", "Dm", "Bb", "F", "C", "Dm", "Bb", "F", "C", "Dm", "C", "Bb", "Am", "Dm", "Bb", "F", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "not-afraid-eminem",
+    "title": "Not Afraid",
+    "artist": "Eminem",
+    "year": 2010,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "eminem", "motivational"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "Em", "C", "D"]},
+      {"name": "Chorus", "chords": ["G", "D", "Em", "C"]}
+    ],
+    "fullProgression": ["G", "Em", "C", "D", "G", "Em", "C", "D", "G", "D", "Em", "C", "G", "D", "Em", "C", "G", "Em", "C", "D", "G", "D", "Em", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "love-the-way-you-lie-eminem",
+    "title": "Love the Way You Lie",
+    "artist": "Eminem ft. Rihanna",
+    "year": 2010,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "eminem", "emotional", "popular"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 87,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["C", "G", "Am", "F"]},
+      {"name": "Chorus", "chords": ["C", "G", "Am", "F"]}
+    ],
+    "fullProgression": ["C", "G", "Am", "F", "C", "G", "Am", "F", "C", "G", "Am", "F", "C", "G", "Am", "F", "C", "G", "Am", "F", "C", "G", "Am", "F"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "mockingbird-eminem",
+    "title": "Mockingbird",
+    "artist": "Eminem",
+    "year": 2004,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "eminem", "emotional", "fingerpicking"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 75,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["C", "Am", "F", "G"]},
+      {"name": "Chorus", "chords": ["Am", "F", "C", "G"]}
+    ],
+    "fullProgression": ["C", "Am", "F", "G", "C", "Am", "F", "G", "Am", "F", "C", "G", "Am", "F", "C", "G", "C", "Am", "F", "G", "Am", "F", "C", "G"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "beautiful-eminem",
+    "title": "Beautiful",
+    "artist": "Eminem",
+    "year": 2009,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "eminem", "emotional", "uplifting"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "D", "Em", "C"]},
+      {"name": "Chorus", "chords": ["G", "Em", "C", "D"]}
+    ],
+    "fullProgression": ["G", "D", "Em", "C", "G", "D", "Em", "C", "G", "Em", "C", "D", "G", "Em", "C", "D", "G", "D", "Em", "C", "G", "Em", "C", "D"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "when-im-gone-eminem",
+    "title": "When I'm Gone",
+    "artist": "Eminem",
+    "year": 2005,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "eminem", "emotional", "storytelling"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "G", "F", "E"]},
+      {"name": "Chorus", "chords": ["Am", "F", "C", "G"]}
+    ],
+    "fullProgression": ["Am", "G", "F", "E", "Am", "G", "F", "E", "Am", "F", "C", "G", "Am", "F", "C", "G", "Am", "G", "F", "E", "Am", "F", "C", "G"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "space-bound-eminem",
+    "title": "Space Bound",
+    "artist": "Eminem",
+    "year": 2010,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "eminem", "emotional", "dark"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Dm", "Am", "Bb", "F"]},
+      {"name": "Chorus", "chords": ["Bb", "F", "C", "Dm"]}
+    ],
+    "fullProgression": ["Dm", "Am", "Bb", "F", "Dm", "Am", "Bb", "F", "Bb", "F", "C", "Dm", "Bb", "F", "C", "Dm", "Dm", "Am", "Bb", "F", "Bb", "F", "C", "Dm"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "swimming-pools-kendrick-lamar",
+    "title": "Swimming Pools (Drank)",
+    "artist": "Kendrick Lamar",
+    "year": 2012,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "kendrick", "dark", "introspective"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "Am", "G", "F"]},
+      {"name": "Chorus", "chords": ["Am", "F", "G", "Am"]}
+    ],
+    "fullProgression": ["Am", "Am", "G", "F", "Am", "Am", "G", "F", "Am", "F", "G", "Am", "Am", "F", "G", "Am", "Am", "Am", "G", "F", "Am", "F", "G", "Am"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "humble-kendrick-lamar",
+    "title": "HUMBLE.",
+    "artist": "Kendrick Lamar",
+    "year": 2017,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "kendrick", "aggressive", "minimalist"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 150,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Em", "D", "C", "B7"]},
+      {"name": "Chorus", "chords": ["Em", "Em", "D", "C"]}
+    ],
+    "fullProgression": ["Em", "D", "C", "B7", "Em", "D", "C", "B7", "Em", "Em", "D", "C", "Em", "Em", "D", "C", "Em", "D", "C", "B7", "Em", "Em", "D", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "love-kendrick-lamar",
+    "title": "LOVE.",
+    "artist": "Kendrick Lamar ft. Zacari",
+    "year": 2017,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "kendrick", "romantic", "smooth"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "Em", "Am", "D"]},
+      {"name": "Chorus", "chords": ["G", "D", "Em", "C"]}
+    ],
+    "fullProgression": ["G", "Em", "Am", "D", "G", "Em", "Am", "D", "G", "D", "Em", "C", "G", "D", "Em", "C", "G", "Em", "Am", "D", "G", "D", "Em", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "poetic-justice-kendrick-lamar",
+    "title": "Poetic Justice",
+    "artist": "Kendrick Lamar ft. Drake",
+    "year": 2012,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "kendrick", "romantic", "smooth"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["F", "Dm", "Bb", "C"]},
+      {"name": "Chorus", "chords": ["Dm", "Bb", "F", "C"]}
+    ],
+    "fullProgression": ["F", "Dm", "Bb", "C", "F", "Dm", "Bb", "C", "Dm", "Bb", "F", "C", "Dm", "Bb", "F", "C", "F", "Dm", "Bb", "C", "Dm", "Bb", "F", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "money-trees-kendrick-lamar",
+    "title": "Money Trees",
+    "artist": "Kendrick Lamar ft. Jay Rock",
+    "year": 2012,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "kendrick", "laid-back", "storytelling"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["D", "A", "Bm", "G"]},
+      {"name": "Chorus", "chords": ["D", "G", "A", "Bm"]}
+    ],
+    "fullProgression": ["D", "A", "Bm", "G", "D", "A", "Bm", "G", "D", "G", "A", "Bm", "D", "G", "A", "Bm", "D", "A", "Bm", "G", "D", "G", "A", "Bm"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "alright-kendrick-lamar",
+    "title": "Alright",
+    "artist": "Kendrick Lamar",
+    "year": 2015,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "kendrick", "uplifting", "jazz"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 94,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "Dm", "G", "C"]},
+      {"name": "Chorus", "chords": ["Am7", "Dm7", "G", "Cmaj7"]}
+    ],
+    "fullProgression": ["Am", "Dm", "G", "C", "Am", "Dm", "G", "C", "Am7", "Dm7", "G", "Cmaj7", "Am7", "Dm7", "G", "Cmaj7", "Am", "Dm", "G", "C", "Am7", "Dm7", "G", "Cmaj7"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "these-walls-kendrick-lamar",
+    "title": "These Walls",
+    "artist": "Kendrick Lamar",
+    "year": 2015,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "kendrick", "smooth", "jazz"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 73,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Dm7", "Gm7", "C7", "Fmaj7"]},
+      {"name": "Chorus", "chords": ["Fmaj7", "Dm7", "Gm7", "C7"]}
+    ],
+    "fullProgression": ["Dm7", "Gm7", "C7", "Fmaj7", "Dm7", "Gm7", "C7", "Fmaj7", "Fmaj7", "Dm7", "Gm7", "C7", "Fmaj7", "Dm7", "Gm7", "C7", "Dm7", "Gm7", "C7", "Fmaj7", "Fmaj7", "Dm7", "Gm7", "C7"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "passionfruit-drake",
+    "title": "Passionfruit",
+    "artist": "Drake",
+    "year": 2017,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "drake", "smooth", "dancehall"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 105,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Dm7", "Am7", "Gm7", "Bb"]},
+      {"name": "Chorus", "chords": ["Gm7", "Dm7", "Am7", "Bb"]}
+    ],
+    "fullProgression": ["Dm7", "Am7", "Gm7", "Bb", "Dm7", "Am7", "Gm7", "Bb", "Gm7", "Dm7", "Am7", "Bb", "Gm7", "Dm7", "Am7", "Bb", "Dm7", "Am7", "Gm7", "Bb", "Gm7", "Dm7", "Am7", "Bb"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "hold-on-were-going-home-drake",
+    "title": "Hold On, We're Going Home",
+    "artist": "Drake",
+    "year": 2013,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "drake", "romantic", "smooth", "r&b"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 94,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["F", "Dm", "Bb", "C"]},
+      {"name": "Chorus", "chords": ["Dm", "Bb", "F", "C"]}
+    ],
+    "fullProgression": ["F", "Dm", "Bb", "C", "F", "Dm", "Bb", "C", "Dm", "Bb", "F", "C", "Dm", "Bb", "F", "C", "F", "Dm", "Bb", "C", "Dm", "Bb", "F", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "best-i-ever-had-drake",
+    "title": "Best I Ever Had",
+    "artist": "Drake",
+    "year": 2009,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "drake", "romantic", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["C", "Am", "F", "G"]},
+      {"name": "Chorus", "chords": ["F", "G", "Am", "C"]}
+    ],
+    "fullProgression": ["C", "Am", "F", "G", "C", "Am", "F", "G", "F", "G", "Am", "C", "F", "G", "Am", "C", "C", "Am", "F", "G", "F", "G", "Am", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "take-care-drake",
+    "title": "Take Care",
+    "artist": "Drake ft. Rihanna",
+    "year": 2011,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "drake", "emotional", "r&b"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Bm", "G", "D", "A"]},
+      {"name": "Chorus", "chords": ["G", "D", "A", "Bm"]}
+    ],
+    "fullProgression": ["Bm", "G", "D", "A", "Bm", "G", "D", "A", "G", "D", "A", "Bm", "G", "D", "A", "Bm", "Bm", "G", "D", "A", "G", "D", "A", "Bm"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "marvins-room-drake",
+    "title": "Marvins Room",
+    "artist": "Drake",
+    "year": 2011,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "drake", "emotional", "dark", "fingerpicking"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 66,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am7", "Em7", "Dm7", "G"]},
+      {"name": "Chorus", "chords": ["Fmaj7", "Am7", "Em7", "Dm7"]}
+    ],
+    "fullProgression": ["Am7", "Em7", "Dm7", "G", "Am7", "Em7", "Dm7", "G", "Fmaj7", "Am7", "Em7", "Dm7", "Fmaj7", "Am7", "Em7", "Dm7", "Am7", "Em7", "Dm7", "G", "Fmaj7", "Am7", "Em7", "Dm7"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "one-dance-drake",
+    "title": "One Dance",
+    "artist": "Drake",
+    "year": 2016,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "drake", "afrobeats", "danceable"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Dm", "Bb", "F", "C"]},
+      {"name": "Chorus", "chords": ["Dm", "Bb", "F", "C"]}
+    ],
+    "fullProgression": ["Dm", "Bb", "F", "C", "Dm", "Bb", "F", "C", "Dm", "Bb", "F", "C", "Dm", "Bb", "F", "C", "Dm", "Bb", "F", "C"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "gods-plan-drake",
+    "title": "God's Plan",
+    "artist": "Drake",
+    "year": 2018,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "drake", "anthemic", "popular"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 77,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "F", "C", "G"]},
+      {"name": "Chorus", "chords": ["F", "C", "G", "Am"]}
+    ],
+    "fullProgression": ["Am", "F", "C", "G", "Am", "F", "C", "G", "F", "C", "G", "Am", "F", "C", "G", "Am", "Am", "F", "C", "G", "F", "C", "G", "Am"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "see-you-again-tyler-the-creator",
+    "title": "See You Again",
+    "artist": "Tyler, the Creator ft. Kali Uchis",
+    "year": 2017,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "tyler the creator", "romantic", "jazz"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Eb", "Cm", "Ab", "Bb"]},
+      {"name": "Chorus", "chords": ["Cm", "Ab", "Eb", "Bb"]}
+    ],
+    "fullProgression": ["Eb", "Cm", "Ab", "Bb", "Eb", "Cm", "Ab", "Bb", "Cm", "Ab", "Eb", "Bb", "Cm", "Ab", "Eb", "Bb", "Eb", "Cm", "Ab", "Bb", "Cm", "Ab", "Eb", "Bb"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "earfquake-tyler-the-creator",
+    "title": "EARFQUAKE",
+    "artist": "Tyler, the Creator",
+    "year": 2019,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "tyler the creator", "emotional", "neo-soul"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Gmaj7", "Em7", "Cmaj7", "D"]},
+      {"name": "Chorus", "chords": ["Em7", "Cmaj7", "Gmaj7", "D"]}
+    ],
+    "fullProgression": ["Gmaj7", "Em7", "Cmaj7", "D", "Gmaj7", "Em7", "Cmaj7", "D", "Em7", "Cmaj7", "Gmaj7", "D", "Em7", "Cmaj7", "Gmaj7", "D", "Gmaj7", "Em7", "Cmaj7", "D", "Em7", "Cmaj7", "Gmaj7", "D"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "gone-gone-thank-you-tyler-the-creator",
+    "title": "GONE, GONE / THANK YOU",
+    "artist": "Tyler, the Creator",
+    "year": 2019,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "advanced",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "tyler the creator", "jazz", "complex"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Bbmaj7", "Gm7", "Ebmaj7", "F7"]},
+      {"name": "Chorus", "chords": ["Gm7", "Cm7", "F7", "Bbmaj7"]}
+    ],
+    "fullProgression": ["Bbmaj7", "Gm7", "Ebmaj7", "F7", "Bbmaj7", "Gm7", "Ebmaj7", "F7", "Gm7", "Cm7", "F7", "Bbmaj7", "Gm7", "Cm7", "F7", "Bbmaj7", "Bbmaj7", "Gm7", "Ebmaj7", "F7", "Gm7", "Cm7", "F7", "Bbmaj7"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "boredom-tyler-the-creator",
+    "title": "Boredom",
+    "artist": "Tyler, the Creator",
+    "year": 2017,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "tyler the creator", "jazz", "laid-back"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Cmaj7", "Am7", "Fmaj7", "G"]},
+      {"name": "Chorus", "chords": ["Am7", "Dm7", "G7", "Cmaj7"]}
+    ],
+    "fullProgression": ["Cmaj7", "Am7", "Fmaj7", "G", "Cmaj7", "Am7", "Fmaj7", "G", "Am7", "Dm7", "G7", "Cmaj7", "Am7", "Dm7", "G7", "Cmaj7", "Cmaj7", "Am7", "Fmaj7", "G", "Am7", "Dm7", "G7", "Cmaj7"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "self-care-mac-miller",
+    "title": "Self Care",
+    "artist": "Mac Miller",
+    "year": 2018,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "mac miller", "introspective", "alternative"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 83,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "G", "F", "Em"]},
+      {"name": "Chorus", "chords": ["F", "G", "Am", "E"]}
+    ],
+    "fullProgression": ["Am", "G", "F", "Em", "Am", "G", "F", "Em", "F", "G", "Am", "E", "F", "G", "Am", "E", "Am", "G", "F", "Em", "F", "G", "Am", "E"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "good-news-mac-miller",
+    "title": "Good News",
+    "artist": "Mac Miller",
+    "year": 2020,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "mac miller", "emotional", "bittersweet"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["D", "Bm", "G", "A"]},
+      {"name": "Chorus", "chords": ["G", "A", "Bm", "D"]}
+    ],
+    "fullProgression": ["D", "Bm", "G", "A", "D", "Bm", "G", "A", "G", "A", "Bm", "D", "G", "A", "Bm", "D", "D", "Bm", "G", "A", "G", "A", "Bm", "D"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "circles-mac-miller",
+    "title": "Circles",
+    "artist": "Mac Miller",
+    "year": 2020,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "mac miller", "emotional", "fingerpicking"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "Em", "C", "D"]},
+      {"name": "Chorus", "chords": ["C", "G", "D", "Em"]}
+    ],
+    "fullProgression": ["G", "Em", "C", "D", "G", "Em", "C", "D", "C", "G", "D", "Em", "C", "G", "D", "Em", "G", "Em", "C", "D", "C", "G", "D", "Em"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "blue-world-mac-miller",
+    "title": "Blue World",
+    "artist": "Mac Miller",
+    "year": 2018,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "mac miller", "smooth", "jazz"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Dm7", "Am7", "Bb", "C"]},
+      {"name": "Chorus", "chords": ["Bb", "Dm7", "Am7", "C"]}
+    ],
+    "fullProgression": ["Dm7", "Am7", "Bb", "C", "Dm7", "Am7", "Bb", "C", "Bb", "Dm7", "Am7", "C", "Bb", "Dm7", "Am7", "C", "Dm7", "Am7", "Bb", "C", "Bb", "Dm7", "Am7", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "thats-on-me-mac-miller",
+    "title": "That's On Me",
+    "artist": "Mac Miller",
+    "year": 2016,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "mac miller", "smooth", "laid-back"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 79,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Fmaj7", "Dm7", "Gm7", "C7"]},
+      {"name": "Chorus", "chords": ["Dm7", "Gm7", "C7", "Fmaj7"]}
+    ],
+    "fullProgression": ["Fmaj7", "Dm7", "Gm7", "C7", "Fmaj7", "Dm7", "Gm7", "C7", "Dm7", "Gm7", "C7", "Fmaj7", "Dm7", "Gm7", "C7", "Fmaj7", "Fmaj7", "Dm7", "Gm7", "C7", "Dm7", "Gm7", "C7", "Fmaj7"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "wet-dreamz-j-cole",
+    "title": "Wet Dreamz",
+    "artist": "J. Cole",
+    "year": 2014,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "j cole", "storytelling", "smooth"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["C", "Am", "F", "G"]},
+      {"name": "Chorus", "chords": ["Am", "F", "C", "G"]}
+    ],
+    "fullProgression": ["C", "Am", "F", "G", "C", "Am", "F", "G", "Am", "F", "C", "G", "Am", "F", "C", "G", "C", "Am", "F", "G", "Am", "F", "C", "G"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "no-role-modelz-j-cole",
+    "title": "No Role Modelz",
+    "artist": "J. Cole",
+    "year": 2014,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "j cole", "boom bap", "storytelling"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Dm", "C", "Bb", "F"]},
+      {"name": "Chorus", "chords": ["F", "C", "Dm", "Bb"]}
+    ],
+    "fullProgression": ["Dm", "C", "Bb", "F", "Dm", "C", "Bb", "F", "F", "C", "Dm", "Bb", "F", "C", "Dm", "Bb", "Dm", "C", "Bb", "F", "F", "C", "Dm", "Bb"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "love-yourz-j-cole",
+    "title": "Love Yourz",
+    "artist": "J. Cole",
+    "year": 2014,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "j cole", "emotional", "introspective"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "Em", "Am", "D"]},
+      {"name": "Chorus", "chords": ["G", "D", "Em", "C"]}
+    ],
+    "fullProgression": ["G", "Em", "Am", "D", "G", "Em", "Am", "D", "G", "D", "Em", "C", "G", "D", "Em", "C", "G", "Em", "Am", "D", "G", "D", "Em", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "crooked-smile-j-cole",
+    "title": "Crooked Smile",
+    "artist": "J. Cole ft. TLC",
+    "year": 2013,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "j cole", "uplifting", "emotional"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["C", "G", "Am", "F"]},
+      {"name": "Chorus", "chords": ["F", "C", "G", "Am"]}
+    ],
+    "fullProgression": ["C", "G", "Am", "F", "C", "G", "Am", "F", "F", "C", "G", "Am", "F", "C", "G", "Am", "C", "G", "Am", "F", "F", "C", "G", "Am"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "middle-child-j-cole",
+    "title": "Middle Child",
+    "artist": "J. Cole",
+    "year": 2019,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "j cole", "aggressive", "boom bap"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "G", "F", "E7"]},
+      {"name": "Chorus", "chords": ["Am", "F", "G", "E7"]}
+    ],
+    "fullProgression": ["Am", "G", "F", "E7", "Am", "G", "F", "E7", "Am", "F", "G", "E7", "Am", "F", "G", "E7", "Am", "G", "F", "E7", "Am", "F", "G", "E7"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "lucid-dreams-juice-wrld",
+    "title": "Lucid Dreams",
+    "artist": "Juice WRLD",
+    "year": 2018,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "juice wrld", "emotional", "emo rap"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Dm", "Bb", "F", "C"]},
+      {"name": "Chorus", "chords": ["Dm", "Bb", "F", "C"]}
+    ],
+    "fullProgression": ["Dm", "Bb", "F", "C", "Dm", "Bb", "F", "C", "Dm", "Bb", "F", "C", "Dm", "Bb", "F", "C", "Dm", "Bb", "F", "C"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "robbery-juice-wrld",
+    "title": "Robbery",
+    "artist": "Juice WRLD",
+    "year": 2019,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "juice wrld", "emotional", "emo rap"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "F", "C", "G"]},
+      {"name": "Chorus", "chords": ["Am", "G", "F", "C"]}
+    ],
+    "fullProgression": ["Am", "F", "C", "G", "Am", "F", "C", "G", "Am", "G", "F", "C", "Am", "G", "F", "C", "Am", "F", "C", "G", "Am", "G", "F", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "lean-wit-me-juice-wrld",
+    "title": "Lean Wit Me",
+    "artist": "Juice WRLD",
+    "year": 2018,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "juice wrld", "emotional", "melodic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "D", "Em", "C"]},
+      {"name": "Chorus", "chords": ["Em", "C", "G", "D"]}
+    ],
+    "fullProgression": ["G", "D", "Em", "C", "G", "D", "Em", "C", "Em", "C", "G", "D", "Em", "C", "G", "D", "G", "D", "Em", "C", "Em", "C", "G", "D"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "jocelyn-flores-xxxtentacion",
+    "title": "Jocelyn Flores",
+    "artist": "XXXTENTACION",
+    "year": 2017,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "xxxtentacion", "emotional", "dark", "fingerpicking"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "F", "C", "G"]},
+      {"name": "Chorus", "chords": ["Am", "F", "G", "Am"]}
+    ],
+    "fullProgression": ["Am", "F", "C", "G", "Am", "F", "C", "G", "Am", "F", "G", "Am", "Am", "F", "G", "Am", "Am", "F", "C", "G", "Am", "F", "G", "Am"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "moonlight-xxxtentacion",
+    "title": "Moonlight",
+    "artist": "XXXTENTACION",
+    "year": 2018,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "xxxtentacion", "emotional", "melodic"],
+    "capo": 0,
+    "key": "Cm",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Cm", "Ab", "Eb", "Bb"]},
+      {"name": "Chorus", "chords": ["Ab", "Eb", "Bb", "Cm"]}
+    ],
+    "fullProgression": ["Cm", "Ab", "Eb", "Bb", "Cm", "Ab", "Eb", "Bb", "Ab", "Eb", "Bb", "Cm", "Ab", "Eb", "Bb", "Cm", "Cm", "Ab", "Eb", "Bb", "Ab", "Eb", "Bb", "Cm"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "changes-xxxtentacion",
+    "title": "Changes",
+    "artist": "XXXTENTACION",
+    "year": 2018,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "xxxtentacion", "emotional", "romantic"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Dm", "Am", "Bb", "C"]},
+      {"name": "Chorus", "chords": ["Bb", "C", "Dm", "Am"]}
+    ],
+    "fullProgression": ["Dm", "Am", "Bb", "C", "Dm", "Am", "Bb", "C", "Bb", "C", "Dm", "Am", "Bb", "C", "Dm", "Am", "Dm", "Am", "Bb", "C", "Bb", "C", "Dm", "Am"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "sad-xxxtentacion",
+    "title": "SAD!",
+    "artist": "XXXTENTACION",
+    "year": 2018,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "xxxtentacion", "emotional", "popular"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "G", "F", "E"]},
+      {"name": "Chorus", "chords": ["Am", "F", "G", "E"]}
+    ],
+    "fullProgression": ["Am", "G", "F", "E", "Am", "G", "F", "E", "Am", "F", "G", "E", "Am", "F", "G", "E", "Am", "G", "F", "E", "Am", "F", "G", "E"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "day-n-nite-kid-cudi",
+    "title": "Day 'N' Nite",
+    "artist": "Kid Cudi",
+    "year": 2008,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "kid cudi", "psychedelic", "dreamy"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 93,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Em", "G", "D", "C"]},
+      {"name": "Chorus", "chords": ["Em", "C", "G", "D"]}
+    ],
+    "fullProgression": ["Em", "G", "D", "C", "Em", "G", "D", "C", "Em", "C", "G", "D", "Em", "C", "G", "D", "Em", "G", "D", "C", "Em", "C", "G", "D"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "pursuit-of-happiness-kid-cudi",
+    "title": "Pursuit of Happiness",
+    "artist": "Kid Cudi ft. MGMT",
+    "year": 2009,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "beginner",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "kid cudi", "psychedelic", "anthemic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 98,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["C", "G", "Am", "F"]},
+      {"name": "Chorus", "chords": ["Am", "F", "C", "G"]}
+    ],
+    "fullProgression": ["C", "G", "Am", "F", "C", "G", "Am", "F", "Am", "F", "C", "G", "Am", "F", "C", "G", "C", "G", "Am", "F", "Am", "F", "C", "G"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "mr-rager-kid-cudi",
+    "title": "Mr. Rager",
+    "artist": "Kid Cudi",
+    "year": 2010,
+    "genre": "hip-hop",
+    "subgenre": "acoustic hip-hop",
+    "difficulty": "intermediate",
+    "tags": ["premium", "hip-hop", "acoustic arrangement", "kid cudi", "psychedelic", "emotional", "fingerpicking"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "Em", "F", "G"]},
+      {"name": "Chorus", "chords": ["F", "Am", "G", "Em"]}
+    ],
+    "fullProgression": ["Am", "Em", "F", "G", "Am", "Em", "F", "G", "F", "Am", "G", "Em", "F", "Am", "G", "Em", "Am", "Em", "F", "G", "F", "Am", "G", "Em"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "waiting-for-love-avicii",
+    "title": "Waiting for Love",
+    "artist": "Avicii",
+    "year": 2015,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "avicii", "uplifting", "folk EDM"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "Em", "C", "D"]},
+      {"name": "Chorus", "chords": ["G", "D", "Em", "C"]}
+    ],
+    "fullProgression": ["G", "Em", "C", "D", "G", "Em", "C", "D", "G", "D", "Em", "C", "G", "D", "Em", "C", "G", "Em", "C", "D", "G", "D", "Em", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "hey-brother-avicii",
+    "title": "Hey Brother",
+    "artist": "Avicii",
+    "year": 2013,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "avicii", "folk EDM", "uplifting"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["D", "G", "A", "Bm"]},
+      {"name": "Chorus", "chords": ["D", "A", "Bm", "G"]}
+    ],
+    "fullProgression": ["D", "G", "A", "Bm", "D", "G", "A", "Bm", "D", "A", "Bm", "G", "D", "A", "Bm", "G", "D", "G", "A", "Bm", "D", "A", "Bm", "G"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "the-nights-avicii",
+    "title": "The Nights",
+    "artist": "Avicii",
+    "year": 2014,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "avicii", "anthemic", "folk EDM"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["C", "G", "Am", "F"]},
+      {"name": "Chorus", "chords": ["Am", "F", "C", "G"]}
+    ],
+    "fullProgression": ["C", "G", "Am", "F", "C", "G", "Am", "F", "Am", "F", "C", "G", "Am", "F", "C", "G", "C", "G", "Am", "F", "Am", "F", "C", "G"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "without-you-avicii",
+    "title": "Without You",
+    "artist": "Avicii ft. Sandro Cavazza",
+    "year": 2017,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "avicii", "emotional", "melodic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "D", "Em", "C"]},
+      {"name": "Chorus", "chords": ["Em", "C", "G", "D"]}
+    ],
+    "fullProgression": ["G", "D", "Em", "C", "G", "D", "Em", "C", "Em", "C", "G", "D", "Em", "C", "G", "D", "G", "D", "Em", "C", "Em", "C", "G", "D"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "get-lucky-daft-punk",
+    "title": "Get Lucky",
+    "artist": "Daft Punk ft. Pharrell Williams",
+    "year": 2013,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "daft punk", "funk", "danceable"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Bm", "D", "F#m", "E"]},
+      {"name": "Chorus", "chords": ["Bm", "D", "F#m", "E"]}
+    ],
+    "fullProgression": ["Bm", "D", "F#m", "E", "Bm", "D", "F#m", "E", "Bm", "D", "F#m", "E", "Bm", "D", "F#m", "E", "Bm", "D", "F#m", "E"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "something-about-us-daft-punk",
+    "title": "Something About Us",
+    "artist": "Daft Punk",
+    "year": 2001,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "intermediate",
+    "tags": ["premium", "electronic", "acoustic arrangement", "daft punk", "romantic", "smooth", "fingerpicking"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Dm7", "Cm7", "Bbmaj7", "Am7"]},
+      {"name": "Chorus", "chords": ["Gm7", "C7", "Fmaj7", "Dm7"]}
+    ],
+    "fullProgression": ["Dm7", "Cm7", "Bbmaj7", "Am7", "Dm7", "Cm7", "Bbmaj7", "Am7", "Gm7", "C7", "Fmaj7", "Dm7", "Gm7", "C7", "Fmaj7", "Dm7", "Dm7", "Cm7", "Bbmaj7", "Am7", "Gm7", "C7", "Fmaj7", "Dm7"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "digital-love-daft-punk",
+    "title": "Digital Love",
+    "artist": "Daft Punk",
+    "year": 2001,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "intermediate",
+    "tags": ["premium", "electronic", "acoustic arrangement", "daft punk", "romantic", "upbeat"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 124,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "E7", "Am", "D"]},
+      {"name": "Chorus", "chords": ["G", "D", "Em", "C"]}
+    ],
+    "fullProgression": ["G", "E7", "Am", "D", "G", "E7", "Am", "D", "G", "D", "Em", "C", "G", "D", "Em", "C", "G", "E7", "Am", "D", "G", "D", "Em", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "instant-crush-daft-punk",
+    "title": "Instant Crush",
+    "artist": "Daft Punk ft. Julian Casablancas",
+    "year": 2013,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "intermediate",
+    "tags": ["premium", "electronic", "acoustic arrangement", "daft punk", "indie", "emotional"],
+    "capo": 0,
+    "key": "Cm",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Cm", "Ab", "Eb", "Bb"]},
+      {"name": "Chorus", "chords": ["Ab", "Bb", "Cm", "Eb"]}
+    ],
+    "fullProgression": ["Cm", "Ab", "Eb", "Bb", "Cm", "Ab", "Eb", "Bb", "Ab", "Bb", "Cm", "Eb", "Ab", "Bb", "Cm", "Eb", "Cm", "Ab", "Eb", "Bb", "Ab", "Bb", "Cm", "Eb"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "within-daft-punk",
+    "title": "Within",
+    "artist": "Daft Punk",
+    "year": 2013,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "intermediate",
+    "tags": ["premium", "electronic", "acoustic arrangement", "daft punk", "ambient", "introspective", "fingerpicking"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Dm7", "Am7", "Gm7", "Bbmaj7"]},
+      {"name": "Bridge", "chords": ["Bbmaj7", "C", "Dm7", "Am7"]}
+    ],
+    "fullProgression": ["Dm7", "Am7", "Gm7", "Bbmaj7", "Dm7", "Am7", "Gm7", "Bbmaj7", "Bbmaj7", "C", "Dm7", "Am7", "Bbmaj7", "C", "Dm7", "Am7", "Dm7", "Am7", "Gm7", "Bbmaj7", "Bbmaj7", "C", "Dm7", "Am7"],
+    "songStructure": ["Verse", "Verse", "Bridge", "Verse", "Bridge"]
+  },
+  {
+    "id": "i-remember-deadmau5",
+    "title": "I Remember",
+    "artist": "Deadmau5 & Kaskade",
+    "year": 2008,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "deadmau5", "emotional", "progressive house"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "F", "C", "G"]},
+      {"name": "Chorus", "chords": ["F", "C", "G", "Am"]}
+    ],
+    "fullProgression": ["Am", "F", "C", "G", "Am", "F", "C", "G", "F", "C", "G", "Am", "F", "C", "G", "Am", "Am", "F", "C", "G", "F", "C", "G", "Am"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "the-veldt-deadmau5",
+    "title": "The Veldt",
+    "artist": "Deadmau5 ft. Chris James",
+    "year": 2012,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "intermediate",
+    "tags": ["premium", "electronic", "acoustic arrangement", "deadmau5", "dreamy", "ethereal"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Dm", "Am", "Bb", "F"]},
+      {"name": "Chorus", "chords": ["Bb", "F", "Am", "Dm"]}
+    ],
+    "fullProgression": ["Dm", "Am", "Bb", "F", "Dm", "Am", "Bb", "F", "Bb", "F", "Am", "Dm", "Bb", "F", "Am", "Dm", "Dm", "Am", "Bb", "F", "Bb", "F", "Am", "Dm"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "firestone-kygo",
+    "title": "Firestone",
+    "artist": "Kygo ft. Conrad Sewell",
+    "year": 2014,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "kygo", "tropical house", "emotional"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "F", "C", "G"]},
+      {"name": "Chorus", "chords": ["C", "G", "Am", "F"]}
+    ],
+    "fullProgression": ["Am", "F", "C", "G", "Am", "F", "C", "G", "C", "G", "Am", "F", "C", "G", "Am", "F", "Am", "F", "C", "G", "C", "G", "Am", "F"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "stole-the-show-kygo",
+    "title": "Stole the Show",
+    "artist": "Kygo ft. Parson James",
+    "year": 2015,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "kygo", "tropical house", "uplifting"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "Em", "C", "D"]},
+      {"name": "Chorus", "chords": ["Em", "C", "G", "D"]}
+    ],
+    "fullProgression": ["G", "Em", "C", "D", "G", "Em", "C", "D", "Em", "C", "G", "D", "Em", "C", "G", "D", "G", "Em", "C", "D", "Em", "C", "G", "D"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "stay-kygo",
+    "title": "Stay",
+    "artist": "Kygo ft. Maty Noyes",
+    "year": 2016,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "kygo", "tropical house", "emotional"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "G", "F", "C"]},
+      {"name": "Chorus", "chords": ["F", "C", "Am", "G"]}
+    ],
+    "fullProgression": ["Am", "G", "F", "C", "Am", "G", "F", "C", "F", "C", "Am", "G", "F", "C", "Am", "G", "Am", "G", "F", "C", "F", "C", "Am", "G"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "it-aint-me-kygo",
+    "title": "It Ain't Me",
+    "artist": "Kygo & Selena Gomez",
+    "year": 2017,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "kygo", "tropical house", "popular"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Dm", "Bb", "F", "C"]},
+      {"name": "Chorus", "chords": ["Bb", "F", "C", "Dm"]}
+    ],
+    "fullProgression": ["Dm", "Bb", "F", "C", "Dm", "Bb", "F", "C", "Bb", "F", "C", "Dm", "Bb", "F", "C", "Dm", "Dm", "Bb", "F", "C", "Bb", "F", "C", "Dm"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "feel-so-close-calvin-harris",
+    "title": "Feel So Close",
+    "artist": "Calvin Harris",
+    "year": 2011,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "calvin harris", "uplifting", "danceable"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["E", "C#m", "A", "B"]},
+      {"name": "Chorus", "chords": ["A", "E", "B", "C#m"]}
+    ],
+    "fullProgression": ["E", "C#m", "A", "B", "E", "C#m", "A", "B", "A", "E", "B", "C#m", "A", "E", "B", "C#m", "E", "C#m", "A", "B", "A", "E", "B", "C#m"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "summer-calvin-harris",
+    "title": "Summer",
+    "artist": "Calvin Harris",
+    "year": 2014,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "calvin harris", "upbeat", "summer"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "Em", "C", "D"]},
+      {"name": "Chorus", "chords": ["G", "D", "Em", "C"]}
+    ],
+    "fullProgression": ["G", "Em", "C", "D", "G", "Em", "C", "D", "G", "D", "Em", "C", "G", "D", "Em", "C", "G", "Em", "C", "D", "G", "D", "Em", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "sweet-nothing-calvin-harris",
+    "title": "Sweet Nothing",
+    "artist": "Calvin Harris ft. Florence Welch",
+    "year": 2012,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "intermediate",
+    "tags": ["premium", "electronic", "acoustic arrangement", "calvin harris", "emotional", "indie"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "F", "C", "G"]},
+      {"name": "Chorus", "chords": ["C", "G", "Am", "F"]}
+    ],
+    "fullProgression": ["Am", "F", "C", "G", "Am", "F", "C", "G", "C", "G", "Am", "F", "C", "G", "Am", "F", "Am", "F", "C", "G", "C", "G", "Am", "F"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "this-is-what-you-came-for-calvin-harris",
+    "title": "This Is What You Came For",
+    "artist": "Calvin Harris ft. Rihanna",
+    "year": 2016,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "calvin harris", "danceable", "popular"],
+    "capo": 0,
+    "key": "C#m",
+    "bpm": 124,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["C#m", "A", "E", "B"]},
+      {"name": "Chorus", "chords": ["A", "E", "B", "C#m"]}
+    ],
+    "fullProgression": ["C#m", "A", "E", "B", "C#m", "A", "E", "B", "A", "E", "B", "C#m", "A", "E", "B", "C#m", "C#m", "A", "E", "B", "A", "E", "B", "C#m"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "slide-calvin-harris",
+    "title": "Slide",
+    "artist": "Calvin Harris ft. Frank Ocean & Migos",
+    "year": 2017,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "calvin harris", "groovy", "smooth"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am7", "Dm7", "G7", "Cmaj7"]},
+      {"name": "Chorus", "chords": ["Fmaj7", "Am7", "Dm7", "G7"]}
+    ],
+    "fullProgression": ["Am7", "Dm7", "G7", "Cmaj7", "Am7", "Dm7", "G7", "Cmaj7", "Fmaj7", "Am7", "Dm7", "G7", "Fmaj7", "Am7", "Dm7", "G7", "Am7", "Dm7", "G7", "Cmaj7", "Fmaj7", "Am7", "Dm7", "G7"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "shelter-porter-robinson-madeon",
+    "title": "Shelter",
+    "artist": "Porter Robinson & Madeon",
+    "year": 2016,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "intermediate",
+    "tags": ["premium", "electronic", "acoustic arrangement", "porter robinson", "emotional", "dreamy"],
+    "capo": 0,
+    "key": "Db",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Db", "Ab", "Bbm", "Gb"]},
+      {"name": "Chorus", "chords": ["Gb", "Db", "Ab", "Bbm"]}
+    ],
+    "fullProgression": ["Db", "Ab", "Bbm", "Gb", "Db", "Ab", "Bbm", "Gb", "Gb", "Db", "Ab", "Bbm", "Gb", "Db", "Ab", "Bbm", "Db", "Ab", "Bbm", "Gb", "Gb", "Db", "Ab", "Bbm"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "sad-machine-porter-robinson",
+    "title": "Sad Machine",
+    "artist": "Porter Robinson",
+    "year": 2014,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "intermediate",
+    "tags": ["premium", "electronic", "acoustic arrangement", "porter robinson", "emotional", "dreamy"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "F", "G", "C"]},
+      {"name": "Chorus", "chords": ["F", "Am", "C", "G"]}
+    ],
+    "fullProgression": ["Am", "F", "G", "C", "Am", "F", "G", "C", "F", "Am", "C", "G", "F", "Am", "C", "G", "Am", "F", "G", "C", "F", "Am", "C", "G"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "happier-marshmello",
+    "title": "Happier",
+    "artist": "Marshmello & Bastille",
+    "year": 2018,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "marshmello", "emotional", "popular"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["C", "G", "Am", "F"]},
+      {"name": "Chorus", "chords": ["Am", "F", "C", "G"]}
+    ],
+    "fullProgression": ["C", "G", "Am", "F", "C", "G", "Am", "F", "Am", "F", "C", "G", "Am", "F", "C", "G", "C", "G", "Am", "F", "Am", "F", "C", "G"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "friends-marshmello",
+    "title": "Friends",
+    "artist": "Marshmello & Anne-Marie",
+    "year": 2018,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "marshmello", "upbeat", "playful"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "D", "Em", "C"]},
+      {"name": "Chorus", "chords": ["G", "C", "D", "Em"]}
+    ],
+    "fullProgression": ["G", "D", "Em", "C", "G", "D", "Em", "C", "G", "C", "D", "Em", "G", "C", "D", "Em", "G", "D", "Em", "C", "G", "C", "D", "Em"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "alone-marshmello",
+    "title": "Alone",
+    "artist": "Marshmello",
+    "year": 2016,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "marshmello", "emotional", "uplifting"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "F", "C", "G"]},
+      {"name": "Chorus", "chords": ["F", "C", "G", "Am"]}
+    ],
+    "fullProgression": ["Am", "F", "C", "G", "Am", "F", "C", "G", "F", "C", "G", "Am", "F", "C", "G", "Am", "Am", "F", "C", "G", "F", "C", "G", "Am"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "levels-avicii",
+    "title": "Levels",
+    "artist": "Avicii",
+    "year": 2011,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "avicii", "euphoric", "classic EDM"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Bb", "Gm", "Eb", "F"]},
+      {"name": "Chorus", "chords": ["Gm", "Eb", "Bb", "F"]}
+    ],
+    "fullProgression": ["Bb", "Gm", "Eb", "F", "Bb", "Gm", "Eb", "F", "Gm", "Eb", "Bb", "F", "Gm", "Eb", "Bb", "F", "Bb", "Gm", "Eb", "F", "Gm", "Eb", "Bb", "F"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "lonely-together-avicii",
+    "title": "Lonely Together",
+    "artist": "Avicii ft. Rita Ora",
+    "year": 2017,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "avicii", "emotional", "melodic"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "F", "C", "G"]},
+      {"name": "Chorus", "chords": ["C", "G", "Am", "F"]}
+    ],
+    "fullProgression": ["Am", "F", "C", "G", "Am", "F", "C", "G", "C", "G", "Am", "F", "C", "G", "Am", "F", "Am", "F", "C", "G", "C", "G", "Am", "F"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "strobe-deadmau5",
+    "title": "Strobe",
+    "artist": "Deadmau5",
+    "year": 2009,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "intermediate",
+    "tags": ["premium", "electronic", "acoustic arrangement", "deadmau5", "ambient", "emotional", "fingerpicking"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Intro", "chords": ["Am", "F", "C", "G"]},
+      {"name": "Build", "chords": ["Am", "Em", "F", "C"]},
+      {"name": "Drop", "chords": ["Am", "F", "C", "G"]}
+    ],
+    "fullProgression": ["Am", "F", "C", "G", "Am", "F", "C", "G", "Am", "Em", "F", "C", "Am", "Em", "F", "C", "Am", "F", "C", "G", "Am", "F", "C", "G"],
+    "songStructure": ["Intro", "Build", "Drop", "Build", "Drop"]
+  },
+  {
+    "id": "seasons-odesza",
+    "title": "Say My Name",
+    "artist": "ODESZA ft. Zyra",
+    "year": 2014,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "intermediate",
+    "tags": ["premium", "electronic", "acoustic arrangement", "odesza", "dreamy", "indie electronic"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Bm", "G", "D", "A"]},
+      {"name": "Chorus", "chords": ["G", "D", "A", "Bm"]}
+    ],
+    "fullProgression": ["Bm", "G", "D", "A", "Bm", "G", "D", "A", "G", "D", "A", "Bm", "G", "D", "A", "Bm", "Bm", "G", "D", "A", "G", "D", "A", "Bm"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "never-be-like-you-flume",
+    "title": "Never Be Like You",
+    "artist": "Flume ft. Kai",
+    "year": 2016,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "intermediate",
+    "tags": ["premium", "electronic", "acoustic arrangement", "flume", "emotional", "indie electronic"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Dm7", "Am7", "Fmaj7", "C"]},
+      {"name": "Chorus", "chords": ["Fmaj7", "C", "Dm7", "Am7"]}
+    ],
+    "fullProgression": ["Dm7", "Am7", "Fmaj7", "C", "Dm7", "Am7", "Fmaj7", "C", "Fmaj7", "C", "Dm7", "Am7", "Fmaj7", "C", "Dm7", "Am7", "Dm7", "Am7", "Fmaj7", "C", "Fmaj7", "C", "Dm7", "Am7"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "line-of-sight-odesza",
+    "title": "Line of Sight",
+    "artist": "ODESZA ft. WYNNE & Mansionair",
+    "year": 2017,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "intermediate",
+    "tags": ["premium", "electronic", "acoustic arrangement", "odesza", "euphoric", "indie electronic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "Em", "Cmaj7", "D"]},
+      {"name": "Chorus", "chords": ["Em", "Cmaj7", "G", "D"]}
+    ],
+    "fullProgression": ["G", "Em", "Cmaj7", "D", "G", "Em", "Cmaj7", "D", "Em", "Cmaj7", "G", "D", "Em", "Cmaj7", "G", "D", "G", "Em", "Cmaj7", "D", "Em", "Cmaj7", "G", "D"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "skinny-love-bon-iver-acoustic-hiphop",
+    "title": "Ultraviolet (Light My Way)",
+    "artist": "U2 / Kygo arrangement",
+    "year": 2016,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "kygo", "emotional", "classic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["D", "G", "Bm", "A"]},
+      {"name": "Chorus", "chords": ["G", "D", "A", "Bm"]}
+    ],
+    "fullProgression": ["D", "G", "Bm", "A", "D", "G", "Bm", "A", "G", "D", "A", "Bm", "G", "D", "A", "Bm", "D", "G", "Bm", "A", "G", "D", "A", "Bm"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "clocks-coldplay-kygo",
+    "title": "A Sky Full of Stars (acoustic)",
+    "artist": "Coldplay / Avicii arrangement",
+    "year": 2014,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "avicii", "anthemic", "uplifting"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 125,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["E", "C#m", "A", "B"]},
+      {"name": "Chorus", "chords": ["A", "B", "E", "C#m"]}
+    ],
+    "fullProgression": ["E", "C#m", "A", "B", "E", "C#m", "A", "B", "A", "B", "E", "C#m", "A", "B", "E", "C#m", "E", "C#m", "A", "B", "A", "B", "E", "C#m"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "youth-daughter-flume",
+    "title": "Say It",
+    "artist": "Flume ft. Tove Lo",
+    "year": 2016,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "intermediate",
+    "tags": ["premium", "electronic", "acoustic arrangement", "flume", "emotional", "minimalist"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "Em", "G", "D"]},
+      {"name": "Chorus", "chords": ["G", "D", "Am", "Em"]}
+    ],
+    "fullProgression": ["Am", "Em", "G", "D", "Am", "Em", "G", "D", "G", "D", "Am", "Em", "G", "D", "Am", "Em", "Am", "Em", "G", "D", "G", "D", "Am", "Em"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "higher-love-kygo-whitney",
+    "title": "Higher Love",
+    "artist": "Kygo & Whitney Houston",
+    "year": 2019,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "kygo", "uplifting", "soulful"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 124,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "C", "Em", "D"]},
+      {"name": "Chorus", "chords": ["C", "G", "D", "Em"]}
+    ],
+    "fullProgression": ["G", "C", "Em", "D", "G", "C", "Em", "D", "C", "G", "D", "Em", "C", "G", "D", "Em", "G", "C", "Em", "D", "C", "G", "D", "Em"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "dont-you-worry-child-swedish-house",
+    "title": "Don't You Worry Child",
+    "artist": "Swedish House Mafia ft. John Martin",
+    "year": 2012,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "swedish house mafia", "anthemic", "emotional"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "D", "Am", "C"]},
+      {"name": "Chorus", "chords": ["G", "D", "Am", "C"]}
+    ],
+    "fullProgression": ["G", "D", "Am", "C", "G", "D", "Am", "C", "G", "D", "Am", "C", "G", "D", "Am", "C", "G", "D", "Am", "C"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "beneath-with-me-odesza",
+    "title": "Beneath With Me",
+    "artist": "ODESZA ft. Jenni Potts",
+    "year": 2017,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "intermediate",
+    "tags": ["premium", "electronic", "acoustic arrangement", "odesza", "emotional", "dreamy"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Em", "C", "G", "D"]},
+      {"name": "Chorus", "chords": ["C", "G", "D", "Em"]}
+    ],
+    "fullProgression": ["Em", "C", "G", "D", "Em", "C", "G", "D", "C", "G", "D", "Em", "C", "G", "D", "Em", "Em", "C", "G", "D", "C", "G", "D", "Em"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "youth-troye-sivan-acoustic",
+    "title": "Youth",
+    "artist": "Troye Sivan / Kygo arrangement",
+    "year": 2016,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "kygo", "uplifting", "indie pop"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 124,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "F", "C", "G"]},
+      {"name": "Chorus", "chords": ["C", "Am", "F", "G"]}
+    ],
+    "fullProgression": ["Am", "F", "C", "G", "Am", "F", "C", "G", "C", "Am", "F", "G", "C", "Am", "F", "G", "Am", "F", "C", "G", "C", "Am", "F", "G"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "concrete-angel-gareth-emery",
+    "title": "U",
+    "artist": "Gareth Emery ft. Bo Bruce",
+    "year": 2014,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "trance", "emotional", "melodic"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "G", "F", "C"]},
+      {"name": "Chorus", "chords": ["F", "Am", "G", "C"]}
+    ],
+    "fullProgression": ["Am", "G", "F", "C", "Am", "G", "F", "C", "F", "Am", "G", "C", "F", "Am", "G", "C", "Am", "G", "F", "C", "F", "Am", "G", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "closer-chainsmokers-acoustic",
+    "title": "Closer",
+    "artist": "The Chainsmokers ft. Halsey",
+    "year": 2016,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "chainsmokers", "popular", "indie pop"],
+    "capo": 0,
+    "key": "Db",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Ab", "Ebm", "Gb", "Db"]},
+      {"name": "Chorus", "chords": ["Db", "Ab", "Ebm", "Gb"]}
+    ],
+    "fullProgression": ["Ab", "Ebm", "Gb", "Db", "Ab", "Ebm", "Gb", "Db", "Db", "Ab", "Ebm", "Gb", "Db", "Ab", "Ebm", "Gb", "Ab", "Ebm", "Gb", "Db", "Db", "Ab", "Ebm", "Gb"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "roses-saint-jhn-imanbek",
+    "title": "Roses (Imanbek Remix)",
+    "artist": "SAINt JHN",
+    "year": 2020,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "emotional", "popular", "r&b"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 93,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Dm", "Am", "Bb", "F"]},
+      {"name": "Chorus", "chords": ["Bb", "F", "Dm", "Am"]}
+    ],
+    "fullProgression": ["Dm", "Am", "Bb", "F", "Dm", "Am", "Bb", "F", "Bb", "F", "Dm", "Am", "Bb", "F", "Dm", "Am", "Dm", "Am", "Bb", "F", "Bb", "F", "Dm", "Am"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "blinding-lights-weeknd-acoustic",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "year": 2019,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "weeknd", "synthwave", "popular"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 171,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "F", "C", "G"]},
+      {"name": "Chorus", "chords": ["Am", "G", "F", "C"]}
+    ],
+    "fullProgression": ["Am", "F", "C", "G", "Am", "F", "C", "G", "Am", "G", "F", "C", "Am", "G", "F", "C", "Am", "F", "C", "G", "Am", "G", "F", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "scared-to-be-lonely-martin-garrix",
+    "title": "Scared to Be Lonely",
+    "artist": "Martin Garrix & Dua Lipa",
+    "year": 2017,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "martin garrix", "emotional", "pop"],
+    "capo": 0,
+    "key": "Cm",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Cm", "Ab", "Eb", "Bb"]},
+      {"name": "Chorus", "chords": ["Eb", "Bb", "Cm", "Ab"]}
+    ],
+    "fullProgression": ["Cm", "Ab", "Eb", "Bb", "Cm", "Ab", "Eb", "Bb", "Eb", "Bb", "Cm", "Ab", "Eb", "Bb", "Cm", "Ab", "Cm", "Ab", "Eb", "Bb", "Eb", "Bb", "Cm", "Ab"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "animals-martin-garrix-acoustic",
+    "title": "Animals",
+    "artist": "Martin Garrix",
+    "year": 2013,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "martin garrix", "energetic", "anthemic"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Em", "C", "G", "D"]},
+      {"name": "Chorus", "chords": ["Em", "G", "C", "D"]}
+    ],
+    "fullProgression": ["Em", "C", "G", "D", "Em", "C", "G", "D", "Em", "G", "C", "D", "Em", "G", "C", "D", "Em", "C", "G", "D", "Em", "G", "C", "D"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "stay-with-me-calvin-harris-acoustic",
+    "title": "By Your Side",
+    "artist": "Calvin Harris ft. Tom Grennan",
+    "year": 2021,
+    "genre": "electronic",
+    "subgenre": "acoustic EDM",
+    "difficulty": "beginner",
+    "tags": ["premium", "electronic", "acoustic arrangement", "calvin harris", "uplifting", "emotional"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 122,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "Em", "C", "D"]},
+      {"name": "Chorus", "chords": ["C", "D", "Em", "G"]}
+    ],
+    "fullProgression": ["G", "Em", "C", "D", "G", "Em", "C", "D", "C", "D", "Em", "G", "C", "D", "Em", "G", "G", "Em", "C", "D", "C", "D", "Em", "G"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  }
+]

@@ -1,0 +1,1679 @@
+[
+  {
+    "id": "old-time-rock-and-roll-bob-seger",
+    "title": "Old Time Rock and Roll",
+    "artist": "Bob Seger",
+    "year": 1979,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "beginner",
+    "tags": ["classic rock", "piano rock", "feel-good", "80s", "singalong"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["G"] },
+      { "name": "Verse", "chords": ["G", "C", "D"] },
+      { "name": "Chorus", "chords": ["G", "C", "D", "G"] }
+    ],
+    "fullProgression": [
+      "G",
+      "G", "C", "D", "G",
+      "G", "C", "D", "G",
+      "G", "C", "D", "G",
+      "G", "C", "D", "G",
+      "G", "C", "D", "G",
+      "G", "C", "D", "G"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "night-moves-bob-seger",
+    "title": "Night Moves",
+    "artist": "Bob Seger",
+    "year": 1976,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "intermediate",
+    "tags": ["classic rock", "storytelling", "nostalgic", "70s"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["G", "F", "C"] },
+      { "name": "Verse", "chords": ["G", "F", "C", "G", "F", "C"] },
+      { "name": "Pre-Chorus", "chords": ["Em", "Cmaj7", "Em", "Cmaj7"] },
+      { "name": "Chorus", "chords": ["G", "F", "C"] }
+    ],
+    "fullProgression": [
+      "G", "F", "C",
+      "G", "F", "C", "G", "F", "C",
+      "G", "F", "C", "G", "F", "C",
+      "Em", "Cmaj7", "Em", "Cmaj7",
+      "G", "F", "C",
+      "G", "F", "C", "G", "F", "C",
+      "Em", "Cmaj7", "Em", "Cmaj7",
+      "G", "F", "C"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Pre-Chorus", "Chorus", "Verse", "Pre-Chorus", "Chorus"]
+  },
+  {
+    "id": "running-on-empty-jackson-browne",
+    "title": "Running on Empty",
+    "artist": "Jackson Browne",
+    "year": 1977,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "intermediate",
+    "tags": ["classic rock", "70s", "road song", "live"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 152,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["E", "A", "E", "B"] },
+      { "name": "Chorus", "chords": ["A", "E", "B", "E"] }
+    ],
+    "fullProgression": [
+      "E", "A", "E", "B",
+      "E", "A", "E", "B",
+      "A", "E", "B", "E",
+      "E", "A", "E", "B",
+      "E", "A", "E", "B",
+      "A", "E", "B", "E"
+    ],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Verse", "Chorus"]
+  },
+  {
+    "id": "american-girl-tom-petty",
+    "title": "American Girl",
+    "artist": "Tom Petty and the Heartbreakers",
+    "year": 1976,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "beginner",
+    "tags": ["classic rock", "jangly", "70s", "singalong", "power pop"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 182,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["D", "E", "G", "A"] },
+      { "name": "Verse", "chords": ["D", "E", "G", "A"] },
+      { "name": "Chorus", "chords": ["G", "A", "D", "Bm", "G", "A", "D"] }
+    ],
+    "fullProgression": [
+      "D", "E", "G", "A",
+      "D", "E", "G", "A",
+      "D", "E", "G", "A",
+      "G", "A", "D", "Bm", "G", "A", "D",
+      "D", "E", "G", "A",
+      "D", "E", "G", "A",
+      "G", "A", "D", "Bm", "G", "A", "D"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Verse", "Chorus"]
+  },
+  {
+    "id": "refugee-tom-petty",
+    "title": "Refugee",
+    "artist": "Tom Petty and the Heartbreakers",
+    "year": 1979,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "intermediate",
+    "tags": ["classic rock", "driving", "80s", "riff-based"],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 122,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["F#m", "A", "E", "F#m"] },
+      { "name": "Verse", "chords": ["F#m", "A", "E", "F#m"] },
+      { "name": "Chorus", "chords": ["A", "E", "F#m", "D", "A", "E"] }
+    ],
+    "fullProgression": [
+      "F#m", "A", "E", "F#m",
+      "F#m", "A", "E", "F#m",
+      "F#m", "A", "E", "F#m",
+      "A", "E", "F#m", "D", "A", "E",
+      "F#m", "A", "E", "F#m",
+      "F#m", "A", "E", "F#m",
+      "A", "E", "F#m", "D", "A", "E"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Verse", "Chorus"]
+  },
+  {
+    "id": "free-fallin-tom-petty",
+    "title": "Free Fallin'",
+    "artist": "Tom Petty",
+    "year": 1989,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "beginner",
+    "tags": ["classic rock", "acoustic", "singalong", "80s", "easy"],
+    "capo": 1,
+    "key": "F",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["F", "Bb", "F", "Bb"] },
+      { "name": "Chorus", "chords": ["F", "Bb", "F", "Bb"] }
+    ],
+    "fullProgression": [
+      "F", "Bb", "F", "Bb",
+      "F", "Bb", "F", "Bb",
+      "F", "Bb", "F", "Bb",
+      "F", "Bb", "F", "Bb",
+      "F", "Bb", "F", "Bb",
+      "F", "Bb", "F", "Bb"
+    ],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Verse", "Chorus"]
+  },
+  {
+    "id": "the-waiting-tom-petty",
+    "title": "The Waiting",
+    "artist": "Tom Petty and the Heartbreakers",
+    "year": 1981,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "beginner",
+    "tags": ["classic rock", "jangly", "80s", "singalong"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 136,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "D", "C", "G"] },
+      { "name": "Chorus", "chords": ["D", "C", "G"] }
+    ],
+    "fullProgression": [
+      "G", "D", "C", "G",
+      "G", "D", "C", "G",
+      "D", "C", "G",
+      "G", "D", "C", "G",
+      "G", "D", "C", "G",
+      "D", "C", "G"
+    ],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Verse", "Chorus"]
+  },
+  {
+    "id": "born-to-be-wild-steppenwolf",
+    "title": "Born to Be Wild",
+    "artist": "Steppenwolf",
+    "year": 1968,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "beginner",
+    "tags": ["classic rock", "biker anthem", "60s", "riff", "motorcycle"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 144,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["E"] },
+      { "name": "Verse", "chords": ["E", "D", "E"] },
+      { "name": "Chorus", "chords": ["G", "A", "E"] }
+    ],
+    "fullProgression": [
+      "E",
+      "E", "D", "E",
+      "E", "D", "E",
+      "G", "A", "E",
+      "E", "D", "E",
+      "E", "D", "E",
+      "G", "A", "E"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Verse", "Chorus"]
+  },
+  {
+    "id": "walk-this-way-aerosmith",
+    "title": "Walk This Way",
+    "artist": "Aerosmith",
+    "year": 1975,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "intermediate",
+    "tags": ["classic rock", "riff", "70s", "blues rock", "funk"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Riff", "chords": ["C5"] },
+      { "name": "Verse", "chords": ["C5", "F5", "C5"] },
+      { "name": "Chorus", "chords": ["G5", "F5", "C5"] }
+    ],
+    "fullProgression": [
+      "C5",
+      "C5", "F5", "C5",
+      "C5", "F5", "C5",
+      "G5", "F5", "C5",
+      "C5", "F5", "C5",
+      "C5", "F5", "C5",
+      "G5", "F5", "C5",
+      "C5"
+    ],
+    "songStructure": ["Riff", "Verse", "Verse", "Chorus", "Verse", "Verse", "Chorus", "Riff"]
+  },
+  {
+    "id": "sweet-emotion-aerosmith",
+    "title": "Sweet Emotion",
+    "artist": "Aerosmith",
+    "year": 1975,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "intermediate",
+    "tags": ["classic rock", "riff", "70s", "blues rock"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["A", "D/A"] },
+      { "name": "Verse", "chords": ["A", "D", "A", "E"] },
+      { "name": "Chorus", "chords": ["D", "A", "E", "A"] }
+    ],
+    "fullProgression": [
+      "A", "D/A", "A", "D/A",
+      "A", "D", "A", "E",
+      "A", "D", "A", "E",
+      "D", "A", "E", "A",
+      "A", "D", "A", "E",
+      "A", "D", "A", "E",
+      "D", "A", "E", "A"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Verse", "Chorus"]
+  },
+  {
+    "id": "dude-looks-like-a-lady-aerosmith",
+    "title": "Dude (Looks Like a Lady)",
+    "artist": "Aerosmith",
+    "year": 1987,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "intermediate",
+    "tags": ["classic rock", "80s", "glam", "riff"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 124,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["E5", "G5", "A5"] },
+      { "name": "Verse", "chords": ["E5", "G5", "A5", "E5"] },
+      { "name": "Chorus", "chords": ["A5", "B5", "E5"] }
+    ],
+    "fullProgression": [
+      "E5", "G5", "A5",
+      "E5", "G5", "A5", "E5",
+      "E5", "G5", "A5", "E5",
+      "A5", "B5", "E5",
+      "E5", "G5", "A5", "E5",
+      "E5", "G5", "A5", "E5",
+      "A5", "B5", "E5"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Verse", "Chorus"]
+  },
+  {
+    "id": "jessies-girl-rick-springfield",
+    "title": "Jessie's Girl",
+    "artist": "Rick Springfield",
+    "year": 1981,
+    "genre": "rock",
+    "subgenre": "power pop",
+    "difficulty": "intermediate",
+    "tags": ["80s", "power pop", "singalong", "new wave"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["D", "A", "Bm", "G"] },
+      { "name": "Pre-Chorus", "chords": ["A", "G", "A"] },
+      { "name": "Chorus", "chords": ["D", "A", "G", "D"] }
+    ],
+    "fullProgression": [
+      "D", "A", "Bm", "G",
+      "D", "A", "Bm", "G",
+      "A", "G", "A",
+      "D", "A", "G", "D",
+      "D", "A", "Bm", "G",
+      "D", "A", "Bm", "G",
+      "A", "G", "A",
+      "D", "A", "G", "D"
+    ],
+    "songStructure": ["Verse", "Verse", "Pre-Chorus", "Chorus", "Verse", "Verse", "Pre-Chorus", "Chorus"]
+  },
+  {
+    "id": "owner-of-a-lonely-heart-yes",
+    "title": "Owner of a Lonely Heart",
+    "artist": "Yes",
+    "year": 1983,
+    "genre": "rock",
+    "subgenre": "progressive rock",
+    "difficulty": "intermediate",
+    "tags": ["prog rock", "80s", "synth", "new wave"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["A", "G", "C", "D"] },
+      { "name": "Verse", "chords": ["A", "G", "C", "D"] },
+      { "name": "Chorus", "chords": ["A", "G", "D", "A"] }
+    ],
+    "fullProgression": [
+      "A", "G", "C", "D",
+      "A", "G", "C", "D",
+      "A", "G", "C", "D",
+      "A", "G", "D", "A",
+      "A", "G", "C", "D",
+      "A", "G", "C", "D",
+      "A", "G", "D", "A"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Verse", "Chorus"]
+  },
+  {
+    "id": "limelight-rush",
+    "title": "Limelight",
+    "artist": "Rush",
+    "year": 1981,
+    "genre": "rock",
+    "subgenre": "progressive rock",
+    "difficulty": "advanced",
+    "tags": ["prog rock", "80s", "complex", "guitar solo"],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["F#m", "E", "D", "A"] },
+      { "name": "Verse", "chords": ["F#m", "E", "D", "A", "Bm", "E"] },
+      { "name": "Chorus", "chords": ["A", "E", "D", "A"] }
+    ],
+    "fullProgression": [
+      "F#m", "E", "D", "A",
+      "F#m", "E", "D", "A", "Bm", "E",
+      "F#m", "E", "D", "A", "Bm", "E",
+      "A", "E", "D", "A",
+      "F#m", "E", "D", "A", "Bm", "E",
+      "A", "E", "D", "A"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "the-spirit-of-radio-rush",
+    "title": "The Spirit of Radio",
+    "artist": "Rush",
+    "year": 1980,
+    "genre": "rock",
+    "subgenre": "progressive rock",
+    "difficulty": "advanced",
+    "tags": ["prog rock", "80s", "complex", "fast picking"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 184,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["E", "D", "A", "E"] },
+      { "name": "Verse", "chords": ["E", "A", "D", "G", "D", "A"] },
+      { "name": "Chorus", "chords": ["A", "D", "E", "A"] }
+    ],
+    "fullProgression": [
+      "E", "D", "A", "E",
+      "E", "A", "D", "G", "D", "A",
+      "E", "A", "D", "G", "D", "A",
+      "A", "D", "E", "A",
+      "E", "A", "D", "G", "D", "A",
+      "A", "D", "E", "A"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "closer-to-the-heart-rush",
+    "title": "Closer to the Heart",
+    "artist": "Rush",
+    "year": 1977,
+    "genre": "rock",
+    "subgenre": "progressive rock",
+    "difficulty": "intermediate",
+    "tags": ["prog rock", "70s", "acoustic intro"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["C", "G", "Am", "F"] },
+      { "name": "Verse", "chords": ["C", "G", "Am", "F", "C"] },
+      { "name": "Chorus", "chords": ["F", "G", "C", "Am", "F", "G", "C"] }
+    ],
+    "fullProgression": [
+      "C", "G", "Am", "F",
+      "C", "G", "Am", "F", "C",
+      "C", "G", "Am", "F", "C",
+      "F", "G", "C", "Am", "F", "G", "C",
+      "C", "G", "Am", "F", "C",
+      "F", "G", "C", "Am", "F", "G", "C"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "la-grange-zz-top",
+    "title": "La Grange",
+    "artist": "ZZ Top",
+    "year": 1973,
+    "genre": "rock",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["blues rock", "southern rock", "70s", "boogie", "riff"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 160,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["A5"] },
+      { "name": "Main Riff", "chords": ["A5", "C5", "D5"] },
+      { "name": "Boogie Section", "chords": ["A7", "D7", "A7", "E7", "D7", "A7"] }
+    ],
+    "fullProgression": [
+      "A5",
+      "A5", "C5", "D5", "A5", "C5", "D5",
+      "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7",
+      "A5", "C5", "D5", "A5", "C5", "D5",
+      "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7"
+    ],
+    "songStructure": ["Intro", "Main Riff", "Boogie Section", "Main Riff", "Boogie Section"]
+  },
+  {
+    "id": "sharp-dressed-man-zz-top",
+    "title": "Sharp Dressed Man",
+    "artist": "ZZ Top",
+    "year": 1983,
+    "genre": "rock",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["blues rock", "80s", "riff", "MTV"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["G5"] },
+      { "name": "Verse", "chords": ["G5", "C5", "G5"] },
+      { "name": "Chorus", "chords": ["C5", "D5", "G5"] }
+    ],
+    "fullProgression": [
+      "G5",
+      "G5", "C5", "G5",
+      "G5", "C5", "G5",
+      "C5", "D5", "G5",
+      "G5", "C5", "G5",
+      "C5", "D5", "G5"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "gimme-all-your-lovin-zz-top",
+    "title": "Gimme All Your Lovin'",
+    "artist": "ZZ Top",
+    "year": 1983,
+    "genre": "rock",
+    "subgenre": "blues rock",
+    "difficulty": "beginner",
+    "tags": ["blues rock", "80s", "riff", "boogie"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["A5", "D5", "A5"] },
+      { "name": "Chorus", "chords": ["D5", "E5", "A5"] }
+    ],
+    "fullProgression": [
+      "A5", "D5", "A5",
+      "A5", "D5", "A5",
+      "D5", "E5", "A5",
+      "A5", "D5", "A5",
+      "D5", "E5", "A5"
+    ],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "tuesday-s-gone-lynyrd-skynyrd",
+    "title": "Tuesday's Gone",
+    "artist": "Lynyrd Skynyrd",
+    "year": 1973,
+    "genre": "rock",
+    "subgenre": "southern rock",
+    "difficulty": "intermediate",
+    "tags": ["southern rock", "70s", "ballad", "slide guitar"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["A", "E", "D", "A"] },
+      { "name": "Verse", "chords": ["A", "E", "D", "A", "E", "D"] },
+      { "name": "Chorus", "chords": ["F#m", "D", "A", "E"] }
+    ],
+    "fullProgression": [
+      "A", "E", "D", "A",
+      "A", "E", "D", "A", "E", "D",
+      "A", "E", "D", "A", "E", "D",
+      "F#m", "D", "A", "E",
+      "A", "E", "D", "A", "E", "D",
+      "F#m", "D", "A", "E"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "gimme-three-steps-lynyrd-skynyrd",
+    "title": "Gimme Three Steps",
+    "artist": "Lynyrd Skynyrd",
+    "year": 1973,
+    "genre": "rock",
+    "subgenre": "southern rock",
+    "difficulty": "intermediate",
+    "tags": ["southern rock", "70s", "storytelling", "shuffle"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["D", "A", "G", "D"] },
+      { "name": "Chorus", "chords": ["G", "D", "A", "D"] }
+    ],
+    "fullProgression": [
+      "D", "A", "G", "D",
+      "D", "A", "G", "D",
+      "G", "D", "A", "D",
+      "D", "A", "G", "D",
+      "D", "A", "G", "D",
+      "G", "D", "A", "D"
+    ],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Verse", "Chorus"]
+  },
+  {
+    "id": "whipping-post-allman-brothers",
+    "title": "Whipping Post",
+    "artist": "The Allman Brothers Band",
+    "year": 1969,
+    "genre": "rock",
+    "subgenre": "southern rock",
+    "difficulty": "advanced",
+    "tags": ["southern rock", "blues rock", "70s", "jam", "complex"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 152,
+    "timeSignature": "6/8",
+    "sections": [
+      { "name": "Intro", "chords": ["Am"] },
+      { "name": "Verse", "chords": ["Am", "B", "C", "B", "Am"] },
+      { "name": "Chorus", "chords": ["G", "F", "G", "F", "Am"] }
+    ],
+    "fullProgression": [
+      "Am",
+      "Am", "B", "C", "B", "Am",
+      "Am", "B", "C", "B", "Am",
+      "G", "F", "G", "F", "Am",
+      "Am", "B", "C", "B", "Am",
+      "G", "F", "G", "F", "Am"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "melissa-allman-brothers",
+    "title": "Melissa",
+    "artist": "The Allman Brothers Band",
+    "year": 1972,
+    "genre": "rock",
+    "subgenre": "southern rock",
+    "difficulty": "intermediate",
+    "tags": ["southern rock", "70s", "acoustic", "ballad"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["E", "Emaj7", "E7", "A", "Asus2", "A"] },
+      { "name": "Chorus", "chords": ["F#m", "A", "B", "E"] }
+    ],
+    "fullProgression": [
+      "E", "Emaj7", "E7", "A", "Asus2", "A",
+      "E", "Emaj7", "E7", "A", "Asus2", "A",
+      "F#m", "A", "B", "E",
+      "E", "Emaj7", "E7", "A", "Asus2", "A",
+      "F#m", "A", "B", "E"
+    ],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "ramblin-man-allman-brothers",
+    "title": "Ramblin' Man",
+    "artist": "The Allman Brothers Band",
+    "year": 1973,
+    "genre": "rock",
+    "subgenre": "southern rock",
+    "difficulty": "intermediate",
+    "tags": ["southern rock", "70s", "country rock", "singalong"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["G", "D", "C", "G"] },
+      { "name": "Verse", "chords": ["G", "D", "C", "G", "Em", "C", "G", "D"] },
+      { "name": "Chorus", "chords": ["C", "G", "D", "G"] }
+    ],
+    "fullProgression": [
+      "G", "D", "C", "G",
+      "G", "D", "C", "G", "Em", "C", "G", "D",
+      "G", "D", "C", "G", "Em", "C", "G", "D",
+      "C", "G", "D", "G",
+      "G", "D", "C", "G", "Em", "C", "G", "D",
+      "C", "G", "D", "G"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "cocaine-eric-clapton",
+    "title": "Cocaine",
+    "artist": "Eric Clapton",
+    "year": 1977,
+    "genre": "rock",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["blues rock", "70s", "riff", "shuffle"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Main Riff", "chords": ["E", "D", "E"] },
+      { "name": "Verse", "chords": ["E", "D", "E"] },
+      { "name": "Chorus", "chords": ["B", "C", "B", "E"] }
+    ],
+    "fullProgression": [
+      "E", "D", "E",
+      "E", "D", "E",
+      "E", "D", "E",
+      "B", "C", "B", "E",
+      "E", "D", "E",
+      "E", "D", "E",
+      "B", "C", "B", "E"
+    ],
+    "songStructure": ["Main Riff", "Verse", "Verse", "Chorus", "Verse", "Verse", "Chorus"]
+  },
+  {
+    "id": "wonderful-tonight-eric-clapton",
+    "title": "Wonderful Tonight",
+    "artist": "Eric Clapton",
+    "year": 1977,
+    "genre": "rock",
+    "subgenre": "blues rock",
+    "difficulty": "beginner",
+    "tags": ["blues rock", "70s", "ballad", "romantic", "easy"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["G", "D", "C", "D"] },
+      { "name": "Verse", "chords": ["G", "D", "C", "D"] },
+      { "name": "Chorus", "chords": ["C", "D", "G", "Em", "C", "D"] }
+    ],
+    "fullProgression": [
+      "G", "D", "C", "D",
+      "G", "D", "C", "D",
+      "G", "D", "C", "D",
+      "C", "D", "G", "Em", "C", "D",
+      "G", "D", "C", "D",
+      "G", "D", "C", "D",
+      "C", "D", "G", "Em", "C", "D"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Verse", "Chorus"]
+  },
+  {
+    "id": "tears-in-heaven-eric-clapton",
+    "title": "Tears in Heaven",
+    "artist": "Eric Clapton",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["blues rock", "90s", "ballad", "fingerpicking", "acoustic"],
+    "capo": 2,
+    "key": "A",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["A", "E/G#", "F#m", "A/E", "D/F#", "E7sus4", "E7", "A"] },
+      { "name": "Chorus", "chords": ["E", "F#m", "D", "A", "E", "A"] }
+    ],
+    "fullProgression": [
+      "A", "E/G#", "F#m", "A/E", "D/F#", "E7sus4", "E7", "A",
+      "A", "E/G#", "F#m", "A/E", "D/F#", "E7sus4", "E7", "A",
+      "E", "F#m", "D", "A", "E", "A",
+      "A", "E/G#", "F#m", "A/E", "D/F#", "E7sus4", "E7", "A",
+      "E", "F#m", "D", "A", "E", "A"
+    ],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "pride-and-joy-stevie-ray-vaughan",
+    "title": "Pride and Joy",
+    "artist": "Stevie Ray Vaughan",
+    "year": 1983,
+    "genre": "rock",
+    "subgenre": "blues rock",
+    "difficulty": "advanced",
+    "tags": ["blues rock", "80s", "shuffle", "Texas blues"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["E7"] },
+      { "name": "Verse", "chords": ["E7", "A7", "E7", "B7", "A7", "E7"] }
+    ],
+    "fullProgression": [
+      "E7",
+      "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "E7",
+      "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "E7",
+      "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "E7"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "texas-flood-stevie-ray-vaughan",
+    "title": "Texas Flood",
+    "artist": "Stevie Ray Vaughan",
+    "year": 1983,
+    "genre": "rock",
+    "subgenre": "blues rock",
+    "difficulty": "advanced",
+    "tags": ["blues rock", "80s", "slow blues", "Texas blues"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 56,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"] }
+    ],
+    "fullProgression": [
+      "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7",
+      "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7",
+      "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"
+    ],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "little-wing-jimi-hendrix",
+    "title": "Little Wing",
+    "artist": "Jimi Hendrix",
+    "year": 1967,
+    "genre": "rock",
+    "subgenre": "blues rock",
+    "difficulty": "advanced",
+    "tags": ["blues rock", "60s", "psychedelic", "fingerstyle", "ballad"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["Em", "G", "Am", "Em", "Bm", "Bb", "Am", "C", "G", "F", "C", "D"] },
+      { "name": "Verse", "chords": ["Em", "G", "Am", "Em", "Bm", "Bb", "Am", "C", "G", "F", "C", "D"] }
+    ],
+    "fullProgression": [
+      "Em", "G", "Am", "Em", "Bm", "Bb", "Am", "C", "G", "F", "C", "D",
+      "Em", "G", "Am", "Em", "Bm", "Bb", "Am", "C", "G", "F", "C", "D",
+      "Em", "G", "Am", "Em", "Bm", "Bb", "Am", "C", "G", "F", "C", "D"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse"]
+  },
+  {
+    "id": "voodoo-child-slight-return-jimi-hendrix",
+    "title": "Voodoo Child (Slight Return)",
+    "artist": "Jimi Hendrix",
+    "year": 1968,
+    "genre": "rock",
+    "subgenre": "blues rock",
+    "difficulty": "advanced",
+    "tags": ["blues rock", "60s", "psychedelic", "wah pedal", "riff"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["E7"] },
+      { "name": "Verse", "chords": ["E7", "G", "A", "E7"] }
+    ],
+    "fullProgression": [
+      "E7",
+      "E7", "G", "A", "E7",
+      "E7", "G", "A", "E7",
+      "E7",
+      "E7", "G", "A", "E7",
+      "E7", "G", "A", "E7"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Intro", "Verse", "Verse"]
+  },
+  {
+    "id": "foxy-lady-jimi-hendrix",
+    "title": "Foxy Lady",
+    "artist": "Jimi Hendrix",
+    "year": 1967,
+    "genre": "rock",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["blues rock", "60s", "psychedelic", "riff", "fuzz"],
+    "capo": 0,
+    "key": "F#",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["F#m"] },
+      { "name": "Verse", "chords": ["F#m", "A5", "B5", "F#m"] },
+      { "name": "Chorus", "chords": ["D", "E", "F#m"] }
+    ],
+    "fullProgression": [
+      "F#m",
+      "F#m", "A5", "B5", "F#m",
+      "F#m", "A5", "B5", "F#m",
+      "D", "E", "F#m",
+      "F#m", "A5", "B5", "F#m",
+      "D", "E", "F#m"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "ziggy-stardust-david-bowie",
+    "title": "Hang On to Yourself",
+    "artist": "David Bowie",
+    "year": 1972,
+    "genre": "rock",
+    "subgenre": "glam rock",
+    "difficulty": "intermediate",
+    "tags": ["glam rock", "70s", "punk influence", "Ziggy Stardust"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 176,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["E", "A", "B", "E"] },
+      { "name": "Chorus", "chords": ["A", "D", "A", "E"] }
+    ],
+    "fullProgression": [
+      "E", "A", "B", "E",
+      "E", "A", "B", "E",
+      "A", "D", "A", "E",
+      "E", "A", "B", "E",
+      "A", "D", "A", "E"
+    ],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "rebel-rebel-david-bowie",
+    "title": "Rebel Rebel",
+    "artist": "David Bowie",
+    "year": 1974,
+    "genre": "rock",
+    "subgenre": "glam rock",
+    "difficulty": "beginner",
+    "tags": ["glam rock", "70s", "riff", "singalong"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["D", "E"] },
+      { "name": "Verse", "chords": ["D", "E", "D", "E"] },
+      { "name": "Chorus", "chords": ["D", "E", "G", "A"] }
+    ],
+    "fullProgression": [
+      "D", "E",
+      "D", "E", "D", "E",
+      "D", "E", "D", "E",
+      "D", "E", "G", "A",
+      "D", "E", "D", "E",
+      "D", "E", "G", "A"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "suffragette-city-david-bowie",
+    "title": "Suffragette City",
+    "artist": "David Bowie",
+    "year": 1972,
+    "genre": "rock",
+    "subgenre": "glam rock",
+    "difficulty": "intermediate",
+    "tags": ["glam rock", "70s", "piano rock", "riff"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 152,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["A", "D", "A", "G", "D"] },
+      { "name": "Chorus", "chords": ["E", "F", "E", "A"] }
+    ],
+    "fullProgression": [
+      "A", "D", "A", "G", "D",
+      "A", "D", "A", "G", "D",
+      "E", "F", "E", "A",
+      "A", "D", "A", "G", "D",
+      "E", "F", "E", "A"
+    ],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "get-it-on-t-rex",
+    "title": "Get It On (Bang a Gong)",
+    "artist": "T. Rex",
+    "year": 1971,
+    "genre": "rock",
+    "subgenre": "glam rock",
+    "difficulty": "beginner",
+    "tags": ["glam rock", "70s", "boogie", "riff"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 119,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["E7"] },
+      { "name": "Verse", "chords": ["E7", "A7", "E7"] },
+      { "name": "Chorus", "chords": ["A7", "E7"] }
+    ],
+    "fullProgression": [
+      "E7",
+      "E7", "A7", "E7",
+      "E7", "A7", "E7",
+      "A7", "E7",
+      "E7", "A7", "E7",
+      "A7", "E7"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "jeepster-t-rex",
+    "title": "Jeepster",
+    "artist": "T. Rex",
+    "year": 1971,
+    "genre": "rock",
+    "subgenre": "glam rock",
+    "difficulty": "beginner",
+    "tags": ["glam rock", "70s", "boogie", "riff"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 136,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["A", "D", "A"] },
+      { "name": "Chorus", "chords": ["D", "E", "A"] }
+    ],
+    "fullProgression": [
+      "A", "D", "A",
+      "A", "D", "A",
+      "D", "E", "A",
+      "A", "D", "A",
+      "D", "E", "A"
+    ],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "i-want-you-to-want-me-cheap-trick",
+    "title": "I Want You to Want Me",
+    "artist": "Cheap Trick",
+    "year": 1977,
+    "genre": "rock",
+    "subgenre": "power pop",
+    "difficulty": "beginner",
+    "tags": ["power pop", "70s", "singalong", "catchy"],
+    "capo": 2,
+    "key": "A",
+    "bpm": 162,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["A", "E", "D", "A"] },
+      { "name": "Chorus", "chords": ["D", "A", "E", "A"] }
+    ],
+    "fullProgression": [
+      "A", "E", "D", "A",
+      "A", "E", "D", "A",
+      "D", "A", "E", "A",
+      "A", "E", "D", "A",
+      "D", "A", "E", "A"
+    ],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "surrender-cheap-trick",
+    "title": "Surrender",
+    "artist": "Cheap Trick",
+    "year": 1978,
+    "genre": "rock",
+    "subgenre": "power pop",
+    "difficulty": "intermediate",
+    "tags": ["power pop", "70s", "singalong", "punk influence"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 158,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["A", "D", "A", "D"] },
+      { "name": "Pre-Chorus", "chords": ["Bm", "E", "Bm", "E"] },
+      { "name": "Chorus", "chords": ["A", "E", "D", "A"] }
+    ],
+    "fullProgression": [
+      "A", "D", "A", "D",
+      "A", "D", "A", "D",
+      "Bm", "E", "Bm", "E",
+      "A", "E", "D", "A",
+      "A", "D", "A", "D",
+      "Bm", "E", "Bm", "E",
+      "A", "E", "D", "A"
+    ],
+    "songStructure": ["Verse", "Verse", "Pre-Chorus", "Chorus", "Verse", "Pre-Chorus", "Chorus"]
+  },
+  {
+    "id": "september-gurls-big-star",
+    "title": "September Gurls",
+    "artist": "Big Star",
+    "year": 1974,
+    "genre": "rock",
+    "subgenre": "power pop",
+    "difficulty": "intermediate",
+    "tags": ["power pop", "70s", "jangly", "indie"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["A", "F#m", "D", "E"] },
+      { "name": "Chorus", "chords": ["D", "A", "E", "A"] }
+    ],
+    "fullProgression": [
+      "A", "F#m", "D", "E",
+      "A", "F#m", "D", "E",
+      "D", "A", "E", "A",
+      "A", "F#m", "D", "E",
+      "D", "A", "E", "A"
+    ],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "hurricane-bob-dylan",
+    "title": "Hurricane",
+    "artist": "Bob Dylan",
+    "year": 1975,
+    "genre": "rock",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": ["folk rock", "70s", "protest", "storytelling", "violin"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 140,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["Am", "G", "Am", "G"] },
+      { "name": "Chorus", "chords": ["F", "G", "Am"] }
+    ],
+    "fullProgression": [
+      "Am", "G", "Am", "G",
+      "Am", "G", "Am", "G",
+      "F", "G", "Am",
+      "Am", "G", "Am", "G",
+      "Am", "G", "Am", "G",
+      "F", "G", "Am"
+    ],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Verse", "Chorus"]
+  },
+  {
+    "id": "like-a-rolling-stone-bob-dylan",
+    "title": "Like a Rolling Stone",
+    "artist": "Bob Dylan",
+    "year": 1965,
+    "genre": "rock",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": ["folk rock", "60s", "classic", "singalong"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["C", "Dm", "Em", "F", "G"] },
+      { "name": "Chorus", "chords": ["C", "F", "G", "C"] }
+    ],
+    "fullProgression": [
+      "C", "Dm", "Em", "F", "G",
+      "C", "Dm", "Em", "F", "G",
+      "C", "F", "G", "C",
+      "C", "Dm", "Em", "F", "G",
+      "C", "Dm", "Em", "F", "G",
+      "C", "F", "G", "C"
+    ],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Verse", "Chorus"]
+  },
+  {
+    "id": "the-times-they-are-a-changin-bob-dylan",
+    "title": "The Times They Are a-Changin'",
+    "artist": "Bob Dylan",
+    "year": 1964,
+    "genre": "rock",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": ["folk rock", "60s", "protest", "acoustic", "singalong"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 92,
+    "timeSignature": "3/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "C", "G", "Am", "C", "G", "D", "G"] },
+      { "name": "Chorus", "chords": ["C", "G", "D", "G"] }
+    ],
+    "fullProgression": [
+      "G", "C", "G", "Am", "C", "G", "D", "G",
+      "C", "G", "D", "G",
+      "G", "C", "G", "Am", "C", "G", "D", "G",
+      "C", "G", "D", "G",
+      "G", "C", "G", "Am", "C", "G", "D", "G",
+      "C", "G", "D", "G"
+    ],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "brain-stew-green-day",
+    "title": "Brain Stew",
+    "artist": "Green Day",
+    "year": 1996,
+    "genre": "rock",
+    "subgenre": "punk rock",
+    "difficulty": "beginner",
+    "tags": ["punk rock", "90s", "beginner", "power chords", "grunge"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Main Riff", "chords": ["A5", "G#5", "F#5", "F5", "E5"] }
+    ],
+    "fullProgression": [
+      "A5", "G#5", "F#5", "F5", "E5",
+      "A5", "G#5", "F#5", "F5", "E5",
+      "A5", "G#5", "F#5", "F5", "E5",
+      "A5", "G#5", "F#5", "F5", "E5",
+      "A5", "G#5", "F#5", "F5", "E5"
+    ],
+    "songStructure": ["Main Riff", "Main Riff", "Main Riff", "Main Riff", "Main Riff"]
+  },
+  {
+    "id": "minority-green-day",
+    "title": "Minority",
+    "artist": "Green Day",
+    "year": 2000,
+    "genre": "rock",
+    "subgenre": "punk rock",
+    "difficulty": "beginner",
+    "tags": ["punk rock", "2000s", "political", "singalong"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 172,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["G", "C", "D", "Em"] },
+      { "name": "Verse", "chords": ["G", "C", "D", "Em"] },
+      { "name": "Chorus", "chords": ["C", "G", "D", "Em"] }
+    ],
+    "fullProgression": [
+      "G", "C", "D", "Em",
+      "G", "C", "D", "Em",
+      "G", "C", "D", "Em",
+      "C", "G", "D", "Em",
+      "G", "C", "D", "Em",
+      "C", "G", "D", "Em"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "warning-green-day",
+    "title": "Warning",
+    "artist": "Green Day",
+    "year": 2000,
+    "genre": "rock",
+    "subgenre": "punk rock",
+    "difficulty": "beginner",
+    "tags": ["punk rock", "2000s", "acoustic", "pop punk", "singalong"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 176,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["D", "G", "A"] },
+      { "name": "Chorus", "chords": ["D", "G", "A", "D"] }
+    ],
+    "fullProgression": [
+      "D", "G", "A",
+      "D", "G", "A",
+      "D", "G", "A", "D",
+      "D", "G", "A",
+      "D", "G", "A", "D"
+    ],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "rooster-alice-in-chains",
+    "title": "Rooster",
+    "artist": "Alice in Chains",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["grunge", "90s", "heavy", "seattle"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["Em", "D", "G"] },
+      { "name": "Verse", "chords": ["Em", "D", "G", "Em"] },
+      { "name": "Chorus", "chords": ["D", "A", "Em"] }
+    ],
+    "fullProgression": [
+      "Em", "D", "G",
+      "Em", "D", "G", "Em",
+      "Em", "D", "G", "Em",
+      "D", "A", "Em",
+      "Em", "D", "G", "Em",
+      "D", "A", "Em"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "would-alice-in-chains",
+    "title": "Would?",
+    "artist": "Alice in Chains",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["grunge", "90s", "heavy", "seattle", "riff"],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["F#5", "B5", "E5"] },
+      { "name": "Verse", "chords": ["F#5", "B5", "E5", "F#5"] },
+      { "name": "Chorus", "chords": ["B5", "A5", "E5", "F#5"] }
+    ],
+    "fullProgression": [
+      "F#5", "B5", "E5",
+      "F#5", "B5", "E5", "F#5",
+      "F#5", "B5", "E5", "F#5",
+      "B5", "A5", "E5", "F#5",
+      "F#5", "B5", "E5", "F#5",
+      "B5", "A5", "E5", "F#5"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "down-in-a-hole-alice-in-chains",
+    "title": "Down in a Hole",
+    "artist": "Alice in Chains",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["grunge", "90s", "heavy", "ballad", "seattle"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["Em", "D", "C", "G"] },
+      { "name": "Verse", "chords": ["Em", "D", "C", "G", "Em"] },
+      { "name": "Chorus", "chords": ["C", "G", "D", "Em"] }
+    ],
+    "fullProgression": [
+      "Em", "D", "C", "G",
+      "Em", "D", "C", "G", "Em",
+      "Em", "D", "C", "G", "Em",
+      "C", "G", "D", "Em",
+      "Em", "D", "C", "G", "Em",
+      "C", "G", "D", "Em"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "black-hole-sun-soundgarden",
+    "title": "Black Hole Sun",
+    "artist": "Soundgarden",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["grunge", "90s", "psychedelic", "seattle", "open tuning"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 54,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "Bb", "F", "Ab", "Eb"] },
+      { "name": "Chorus", "chords": ["D", "Eb", "E", "F", "G"] }
+    ],
+    "fullProgression": [
+      "G", "Bb", "F", "Ab", "Eb",
+      "G", "Bb", "F", "Ab", "Eb",
+      "D", "Eb", "E", "F", "G",
+      "G", "Bb", "F", "Ab", "Eb",
+      "D", "Eb", "E", "F", "G"
+    ],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "spoonman-soundgarden",
+    "title": "Spoonman",
+    "artist": "Soundgarden",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "advanced",
+    "tags": ["grunge", "90s", "odd time", "seattle", "heavy"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["D5", "C5", "G5"] },
+      { "name": "Verse", "chords": ["D5", "C5", "G5", "D5"] },
+      { "name": "Chorus", "chords": ["Bb5", "C5", "D5"] }
+    ],
+    "fullProgression": [
+      "D5", "C5", "G5",
+      "D5", "C5", "G5", "D5",
+      "D5", "C5", "G5", "D5",
+      "Bb5", "C5", "D5",
+      "D5", "C5", "G5", "D5",
+      "Bb5", "C5", "D5"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "wicked-game-chris-isaak",
+    "title": "Wicked Game",
+    "artist": "Chris Isaak",
+    "year": 1989,
+    "genre": "rock",
+    "subgenre": "rockabilly",
+    "difficulty": "intermediate",
+    "tags": ["rockabilly", "90s", "ballad", "atmospheric", "fingerpicking"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 55,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["Bm", "A", "E"] },
+      { "name": "Verse", "chords": ["Bm", "A", "E", "Bm"] },
+      { "name": "Chorus", "chords": ["Bm", "A", "E", "Bm", "A", "E"] }
+    ],
+    "fullProgression": [
+      "Bm", "A", "E",
+      "Bm", "A", "E", "Bm",
+      "Bm", "A", "E", "Bm",
+      "Bm", "A", "E", "Bm", "A", "E",
+      "Bm", "A", "E", "Bm",
+      "Bm", "A", "E", "Bm", "A", "E"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "the-joker-steve-miller-band",
+    "title": "The Joker",
+    "artist": "Steve Miller Band",
+    "year": 1973,
+    "genre": "rock",
+    "subgenre": "classic rock",
+    "difficulty": "beginner",
+    "tags": ["classic rock", "70s", "singalong", "easy", "feel-good"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 85,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["G", "C", "G", "D"] },
+      { "name": "Verse", "chords": ["G", "C", "G", "D", "G"] },
+      { "name": "Chorus", "chords": ["C", "G", "D", "G"] }
+    ],
+    "fullProgression": [
+      "G", "C", "G", "D",
+      "G", "C", "G", "D", "G",
+      "G", "C", "G", "D", "G",
+      "C", "G", "D", "G",
+      "G", "C", "G", "D", "G",
+      "C", "G", "D", "G"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "fly-like-an-eagle-steve-miller-band",
+    "title": "Fly Like an Eagle",
+    "artist": "Steve Miller Band",
+    "year": 1976,
+    "genre": "rock",
+    "subgenre": "classic rock",
+    "difficulty": "beginner",
+    "tags": ["classic rock", "70s", "psychedelic", "feel-good"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["Am"] },
+      { "name": "Verse", "chords": ["Am", "G", "Am"] },
+      { "name": "Chorus", "chords": ["G", "Am", "G", "Am"] }
+    ],
+    "fullProgression": [
+      "Am",
+      "Am", "G", "Am",
+      "Am", "G", "Am",
+      "G", "Am", "G", "Am",
+      "Am", "G", "Am",
+      "G", "Am", "G", "Am"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "alive-pearl-jam-vs",
+    "title": "Better Man",
+    "artist": "Pearl Jam",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["grunge", "90s", "acoustic", "ballad", "seattle"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["F", "Bb", "C", "F"] },
+      { "name": "Verse", "chords": ["F", "Bb", "C", "F", "Bb", "C"] },
+      { "name": "Chorus", "chords": ["Bb", "F", "C", "Bb", "F", "C"] }
+    ],
+    "fullProgression": [
+      "F", "Bb", "C", "F",
+      "F", "Bb", "C", "F", "Bb", "C",
+      "F", "Bb", "C", "F", "Bb", "C",
+      "Bb", "F", "C", "Bb", "F", "C",
+      "F", "Bb", "C", "F", "Bb", "C",
+      "Bb", "F", "C", "Bb", "F", "C"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "daughter-pearl-jam",
+    "title": "Daughter",
+    "artist": "Pearl Jam",
+    "year": 1993,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["grunge", "90s", "open G tuning", "seattle"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["G", "D", "C", "G"] },
+      { "name": "Verse", "chords": ["G", "D", "C", "G"] },
+      { "name": "Chorus", "chords": ["Em", "D", "C", "G"] }
+    ],
+    "fullProgression": [
+      "G", "D", "C", "G",
+      "G", "D", "C", "G",
+      "G", "D", "C", "G",
+      "Em", "D", "C", "G",
+      "G", "D", "C", "G",
+      "Em", "D", "C", "G"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "yellow-ledbetter-pearl-jam",
+    "title": "Yellow Ledbetter",
+    "artist": "Pearl Jam",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["grunge", "90s", "blues rock", "seattle", "fingerpicking"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Main", "chords": ["E", "B/D#", "A", "E", "B/D#", "A"] }
+    ],
+    "fullProgression": [
+      "E", "B/D#", "A", "E", "B/D#", "A",
+      "E", "B/D#", "A", "E", "B/D#", "A",
+      "E", "B/D#", "A", "E", "B/D#", "A",
+      "E", "B/D#", "A", "E", "B/D#", "A"
+    ],
+    "songStructure": ["Main", "Main", "Main", "Main"]
+  },
+  {
+    "id": "creeping-death-metallica",
+    "title": "For Whom the Bell Tolls",
+    "artist": "Metallica",
+    "year": 1984,
+    "genre": "rock",
+    "subgenre": "heavy metal",
+    "difficulty": "advanced",
+    "tags": ["heavy metal", "80s", "heavy", "riff", "palm muting"],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["F#5"] },
+      { "name": "Verse", "chords": ["F#5", "A5", "E5", "F#5"] },
+      { "name": "Chorus", "chords": ["D5", "E5", "F#5"] }
+    ],
+    "fullProgression": [
+      "F#5",
+      "F#5", "A5", "E5", "F#5",
+      "F#5", "A5", "E5", "F#5",
+      "D5", "E5", "F#5",
+      "F#5", "A5", "E5", "F#5",
+      "D5", "E5", "F#5"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "fade-to-black-metallica",
+    "title": "Fade to Black",
+    "artist": "Metallica",
+    "year": 1984,
+    "genre": "rock",
+    "subgenre": "heavy metal",
+    "difficulty": "advanced",
+    "tags": ["heavy metal", "80s", "ballad", "acoustic intro", "guitar solo"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["Bm", "G", "Bm", "G", "Em", "G", "A"] },
+      { "name": "Verse", "chords": ["Bm", "G", "Bm", "G", "Em", "G", "A"] },
+      { "name": "Chorus", "chords": ["G", "D", "A", "Bm"] }
+    ],
+    "fullProgression": [
+      "Bm", "G", "Bm", "G", "Em", "G", "A",
+      "Bm", "G", "Bm", "G", "Em", "G", "A",
+      "Bm", "G", "Bm", "G", "Em", "G", "A",
+      "G", "D", "A", "Bm",
+      "Bm", "G", "Bm", "G", "Em", "G", "A",
+      "G", "D", "A", "Bm"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "the-unforgiven-metallica",
+    "title": "The Unforgiven",
+    "artist": "Metallica",
+    "year": 1991,
+    "genre": "rock",
+    "subgenre": "heavy metal",
+    "difficulty": "intermediate",
+    "tags": ["heavy metal", "90s", "ballad", "orchestral", "guitar solo"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["Am", "C", "G", "D", "Am"] },
+      { "name": "Verse", "chords": ["Am", "C", "G", "D"] },
+      { "name": "Chorus", "chords": ["F", "G", "Am", "F", "G", "E"] }
+    ],
+    "fullProgression": [
+      "Am", "C", "G", "D", "Am",
+      "Am", "C", "G", "D",
+      "Am", "C", "G", "D",
+      "F", "G", "Am", "F", "G", "E",
+      "Am", "C", "G", "D",
+      "F", "G", "Am", "F", "G", "E"
+    ],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "battery-metallica",
+    "title": "Battery",
+    "artist": "Metallica",
+    "year": 1986,
+    "genre": "rock",
+    "subgenre": "heavy metal",
+    "difficulty": "advanced",
+    "tags": ["heavy metal", "80s", "thrash", "fast", "acoustic intro"],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 212,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["F#m", "Em", "Dm", "C"] },
+      { "name": "Main Riff", "chords": ["F#5", "A5", "E5", "C#5"] },
+      { "name": "Chorus", "chords": ["D5", "E5", "F#5"] }
+    ],
+    "fullProgression": [
+      "F#m", "Em", "Dm", "C",
+      "F#5", "A5", "E5", "C#5",
+      "F#5", "A5", "E5", "C#5",
+      "D5", "E5", "F#5",
+      "F#5", "A5", "E5", "C#5",
+      "D5", "E5", "F#5"
+    ],
+    "songStructure": ["Intro", "Main Riff", "Main Riff", "Chorus", "Main Riff", "Chorus"]
+  }
+]

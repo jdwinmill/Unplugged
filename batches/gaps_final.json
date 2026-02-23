@@ -1,0 +1,7552 @@
+[
+  {
+    "id": "respect-aretha-franklin",
+    "title": "Respect",
+    "artist": "Aretha Franklin",
+    "year": 1967,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic",
+      "soul",
+      "empowerment",
+      "horn-driven",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 114,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C7",
+          "C7",
+          "C7",
+          "C7",
+          "F7",
+          "F7",
+          "C7",
+          "C7",
+          "G7",
+          "F7",
+          "C7",
+          "C7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C7",
+          "F7",
+          "C7",
+          "G7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C7",
+      "C7",
+      "C7",
+      "C7",
+      "F7",
+      "F7",
+      "C7",
+      "C7",
+      "G7",
+      "F7",
+      "C7",
+      "C7",
+      "C7",
+      "F7",
+      "C7",
+      "G7",
+      "C7",
+      "C7",
+      "C7",
+      "C7",
+      "F7",
+      "F7",
+      "C7",
+      "C7",
+      "G7",
+      "F7",
+      "C7",
+      "C7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "natural-woman-aretha-franklin",
+    "title": "(You Make Me Feel Like) A Natural Woman",
+    "artist": "Aretha Franklin",
+    "year": 1967,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic",
+      "soul",
+      "ballad",
+      "emotional",
+      "piano-driven"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "C",
+          "F",
+          "F",
+          "C",
+          "C",
+          "G",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Am",
+          "Am",
+          "D7",
+          "D7",
+          "F",
+          "G",
+          "C",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "C",
+      "F",
+      "F",
+      "C",
+      "C",
+      "G",
+      "G",
+      "C",
+      "C",
+      "F",
+      "F",
+      "C",
+      "C",
+      "G",
+      "G",
+      "Am",
+      "Am",
+      "D7",
+      "D7",
+      "F",
+      "G",
+      "C",
+      "C",
+      "Am",
+      "Am",
+      "D7",
+      "D7",
+      "F",
+      "G",
+      "C",
+      "C"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "chain-of-fools-aretha-franklin",
+    "title": "Chain of Fools",
+    "artist": "Aretha Franklin",
+    "year": 1967,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "soul",
+      "groove",
+      "horn-driven",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Cm7",
+          "Cm7",
+          "Cm7",
+          "Cm7"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "Fm7",
+          "Fm7",
+          "Cm7",
+          "Cm7",
+          "G7",
+          "G7",
+          "Cm7",
+          "Cm7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Cm7",
+      "Cm7",
+      "Cm7",
+      "Cm7",
+      "Cm7",
+      "Cm7",
+      "Cm7",
+      "Cm7",
+      "Fm7",
+      "Fm7",
+      "Cm7",
+      "Cm7",
+      "G7",
+      "G7",
+      "Cm7",
+      "Cm7",
+      "Cm7",
+      "Cm7",
+      "Cm7",
+      "Cm7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Bridge",
+      "Verse"
+    ]
+  },
+  {
+    "id": "think-aretha-franklin",
+    "title": "Think",
+    "artist": "Aretha Franklin",
+    "year": 1968,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic",
+      "soul",
+      "freedom",
+      "upbeat",
+      "horn-driven"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "E7",
+          "E7",
+          "A7",
+          "A7",
+          "E7",
+          "E7",
+          "B7",
+          "A7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "E",
+          "E",
+          "A",
+          "A",
+          "E",
+          "B7",
+          "E",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E7",
+      "E7",
+      "A7",
+      "A7",
+      "E7",
+      "E7",
+      "B7",
+      "A7",
+      "E",
+      "E",
+      "A",
+      "A",
+      "E",
+      "B7",
+      "E",
+      "E",
+      "E7",
+      "E7",
+      "A7",
+      "A7",
+      "E7",
+      "E7",
+      "B7",
+      "A7",
+      "E",
+      "E",
+      "A",
+      "A",
+      "E",
+      "B7",
+      "E",
+      "E"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "i-say-a-little-prayer-aretha-franklin",
+    "title": "I Say a Little Prayer",
+    "artist": "Aretha Franklin",
+    "year": 1968,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic",
+      "soul",
+      "pop",
+      "romantic",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Bm",
+          "E7",
+          "A",
+          "Dmaj7",
+          "C#m7",
+          "F#7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Gmaj7",
+          "F#m7",
+          "Bm7",
+          "E7",
+          "Dmaj7",
+          "E",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bm",
+      "E7",
+      "A",
+      "Dmaj7",
+      "C#m7",
+      "F#7",
+      "Bm",
+      "E7",
+      "A",
+      "Gmaj7",
+      "F#m7",
+      "Bm7",
+      "E7",
+      "Dmaj7",
+      "E",
+      "A",
+      "Bm",
+      "E7",
+      "A",
+      "Dmaj7",
+      "C#m7",
+      "F#7",
+      "Gmaj7",
+      "F#m7",
+      "Bm7",
+      "E7",
+      "Dmaj7",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "rock-steady-aretha-franklin",
+    "title": "Rock Steady",
+    "artist": "Aretha Franklin",
+    "year": 1971,
+    "genre": "soul",
+    "subgenre": "funk soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "funk",
+      "soul",
+      "groove",
+      "danceable",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C7",
+          "C7",
+          "C7",
+          "C7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F7",
+          "F7",
+          "C7",
+          "C7",
+          "G7",
+          "F7",
+          "C7",
+          "C7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C7",
+      "C7",
+      "C7",
+      "C7",
+      "C7",
+      "C7",
+      "C7",
+      "C7",
+      "F7",
+      "F7",
+      "C7",
+      "C7",
+      "G7",
+      "F7",
+      "C7",
+      "C7",
+      "C7",
+      "C7",
+      "C7",
+      "C7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "bridge-over-troubled-water-aretha-franklin",
+    "title": "Bridge Over Troubled Water",
+    "artist": "Aretha Franklin",
+    "year": 1971,
+    "genre": "soul",
+    "subgenre": "gospel soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "gospel",
+      "soul",
+      "emotional",
+      "cover",
+      "piano-driven"
+    ],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Bb",
+          "F",
+          "Bb",
+          "Eb",
+          "Bb",
+          "F",
+          "Bb",
+          "Eb"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Eb",
+          "Ebm",
+          "Bb",
+          "G7",
+          "Cm",
+          "F7",
+          "Bb",
+          "Bb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bb",
+      "F",
+      "Bb",
+      "Eb",
+      "Bb",
+      "F",
+      "Bb",
+      "Eb",
+      "Eb",
+      "Ebm",
+      "Bb",
+      "G7",
+      "Cm",
+      "F7",
+      "Bb",
+      "Bb",
+      "Bb",
+      "F",
+      "Bb",
+      "Eb",
+      "Bb",
+      "F",
+      "Bb",
+      "Eb",
+      "Eb",
+      "Ebm",
+      "Bb",
+      "G7",
+      "Cm",
+      "F7",
+      "Bb",
+      "Bb"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "day-dreaming-aretha-franklin",
+    "title": "Day Dreaming",
+    "artist": "Aretha Franklin",
+    "year": 1972,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "beginner",
+    "tags": [
+      "soul",
+      "mellow",
+      "romantic",
+      "classic",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Gmaj7",
+          "Am7",
+          "Gmaj7",
+          "Am7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Cmaj7",
+          "Bm7",
+          "Am7",
+          "G",
+          "D7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Gmaj7",
+      "Am7",
+      "Gmaj7",
+      "Am7",
+      "Gmaj7",
+      "Am7",
+      "Gmaj7",
+      "Am7",
+      "Cmaj7",
+      "Bm7",
+      "Am7",
+      "G",
+      "D7",
+      "Gmaj7",
+      "Am7",
+      "Gmaj7",
+      "Am7",
+      "Cmaj7",
+      "Bm7",
+      "Am7",
+      "G",
+      "D7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "until-you-come-back-aretha-franklin",
+    "title": "Until You Come Back to Me",
+    "artist": "Aretha Franklin",
+    "year": 1973,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "soul",
+      "romantic",
+      "classic",
+      "emotional"
+    ],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Eb",
+          "Cm7",
+          "Fm7",
+          "Bb7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Abmaj7",
+          "Bb7",
+          "Gm7",
+          "Cm7",
+          "Fm7",
+          "Bb7",
+          "Eb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Eb",
+      "Cm7",
+      "Fm7",
+      "Bb7",
+      "Eb",
+      "Cm7",
+      "Fm7",
+      "Bb7",
+      "Abmaj7",
+      "Bb7",
+      "Gm7",
+      "Cm7",
+      "Fm7",
+      "Bb7",
+      "Eb",
+      "Eb",
+      "Cm7",
+      "Fm7",
+      "Bb7",
+      "Abmaj7",
+      "Bb7",
+      "Gm7",
+      "Cm7",
+      "Fm7",
+      "Bb7",
+      "Eb"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "spanish-harlem-aretha-franklin",
+    "title": "Spanish Harlem",
+    "artist": "Aretha Franklin",
+    "year": 1971,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "beginner",
+    "tags": [
+      "soul",
+      "classic",
+      "cover",
+      "romantic",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "D",
+          "A",
+          "D",
+          "A",
+          "D",
+          "E7",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "A",
+          "E7",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "D",
+      "A",
+      "D",
+      "A",
+      "D",
+      "E7",
+      "A",
+      "D",
+      "A",
+      "E7",
+      "A",
+      "A",
+      "D",
+      "A",
+      "D",
+      "A",
+      "D",
+      "E7",
+      "A",
+      "D",
+      "A",
+      "E7",
+      "A"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "lets-stay-together-al-green",
+    "title": "Let's Stay Together",
+    "artist": "Al Green",
+    "year": 1971,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "soul",
+      "classic",
+      "romantic",
+      "smooth",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Ab",
+          "Bbm7",
+          "Eb7",
+          "Ab"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Dbmaj7",
+          "Cm7",
+          "Bbm7",
+          "Eb7",
+          "Ab"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Ab",
+      "Bbm7",
+      "Eb7",
+      "Ab",
+      "Ab",
+      "Bbm7",
+      "Eb7",
+      "Ab",
+      "Dbmaj7",
+      "Cm7",
+      "Bbm7",
+      "Eb7",
+      "Ab",
+      "Ab",
+      "Bbm7",
+      "Eb7",
+      "Ab",
+      "Dbmaj7",
+      "Cm7",
+      "Bbm7",
+      "Eb7",
+      "Ab"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "tired-of-being-alone-al-green",
+    "title": "Tired of Being Alone",
+    "artist": "Al Green",
+    "year": 1971,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "beginner",
+    "tags": [
+      "soul",
+      "classic",
+      "mellow",
+      "romantic"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "D",
+          "A",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "A",
+          "E",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "D",
+      "A",
+      "E",
+      "A",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A",
+      "E",
+      "A",
+      "A",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "love-and-happiness-al-green",
+    "title": "Love and Happiness",
+    "artist": "Al Green",
+    "year": 1972,
+    "genre": "soul",
+    "subgenre": "funk soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "soul",
+      "funk",
+      "groove",
+      "classic",
+      "danceable"
+    ],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 98,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Abm7",
+          "Abm7",
+          "Abm7",
+          "Abm7"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "Dbm7",
+          "Dbm7",
+          "Abm7",
+          "Abm7",
+          "Eb7",
+          "Eb7",
+          "Abm7",
+          "Abm7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Abm7",
+      "Abm7",
+      "Abm7",
+      "Abm7",
+      "Abm7",
+      "Abm7",
+      "Abm7",
+      "Abm7",
+      "Dbm7",
+      "Dbm7",
+      "Abm7",
+      "Abm7",
+      "Eb7",
+      "Eb7",
+      "Abm7",
+      "Abm7",
+      "Abm7",
+      "Abm7",
+      "Abm7",
+      "Abm7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Bridge",
+      "Verse"
+    ]
+  },
+  {
+    "id": "how-can-you-mend-al-green",
+    "title": "How Can You Mend a Broken Heart",
+    "artist": "Al Green",
+    "year": 1972,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "soul",
+      "cover",
+      "ballad",
+      "emotional",
+      "romantic"
+    ],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Bb",
+          "Bbmaj7",
+          "Bb7",
+          "Eb",
+          "Ebm",
+          "Bb"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Gm",
+          "Cm7",
+          "F7",
+          "Bb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bb",
+      "Bbmaj7",
+      "Bb7",
+      "Eb",
+      "Ebm",
+      "Bb",
+      "Bb",
+      "Bbmaj7",
+      "Bb7",
+      "Eb",
+      "Ebm",
+      "Bb",
+      "Gm",
+      "Cm7",
+      "F7",
+      "Bb",
+      "Bb",
+      "Bbmaj7",
+      "Bb7",
+      "Eb",
+      "Ebm",
+      "Bb",
+      "Gm",
+      "Cm7",
+      "F7",
+      "Bb"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "im-still-in-love-al-green",
+    "title": "I'm Still in Love with You",
+    "artist": "Al Green",
+    "year": 1972,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "soul",
+      "classic",
+      "romantic",
+      "smooth"
+    ],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Eb",
+          "Gm7",
+          "Ab",
+          "Bb7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Abmaj7",
+          "Gm7",
+          "Fm7",
+          "Bb7",
+          "Eb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Eb",
+      "Gm7",
+      "Ab",
+      "Bb7",
+      "Eb",
+      "Gm7",
+      "Ab",
+      "Bb7",
+      "Abmaj7",
+      "Gm7",
+      "Fm7",
+      "Bb7",
+      "Eb",
+      "Eb",
+      "Gm7",
+      "Ab",
+      "Bb7",
+      "Abmaj7",
+      "Gm7",
+      "Fm7",
+      "Bb7",
+      "Eb"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "simply-beautiful-al-green",
+    "title": "Simply Beautiful",
+    "artist": "Al Green",
+    "year": 1972,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "soul",
+      "romantic",
+      "smooth",
+      "mellow"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Gmaj7",
+          "Am7",
+          "Bm7",
+          "C",
+          "D7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Cmaj7",
+          "Bm7",
+          "Am7",
+          "D7",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Gmaj7",
+      "Am7",
+      "Bm7",
+      "C",
+      "D7",
+      "Gmaj7",
+      "Am7",
+      "Bm7",
+      "C",
+      "D7",
+      "Cmaj7",
+      "Bm7",
+      "Am7",
+      "D7",
+      "G",
+      "Gmaj7",
+      "Am7",
+      "Bm7",
+      "C",
+      "D7",
+      "Cmaj7",
+      "Bm7",
+      "Am7",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "call-me-al-green",
+    "title": "Call Me (Come Back Home)",
+    "artist": "Al Green",
+    "year": 1973,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "beginner",
+    "tags": [
+      "soul",
+      "classic",
+      "romantic",
+      "mellow"
+    ],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Bb",
+          "Eb",
+          "Bb",
+          "F7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Eb",
+          "Bb",
+          "Gm",
+          "Cm7",
+          "F7",
+          "Bb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bb",
+      "Eb",
+      "Bb",
+      "F7",
+      "Bb",
+      "Eb",
+      "Bb",
+      "F7",
+      "Eb",
+      "Bb",
+      "Gm",
+      "Cm7",
+      "F7",
+      "Bb",
+      "Bb",
+      "Eb",
+      "Bb",
+      "F7",
+      "Eb",
+      "Bb",
+      "Gm",
+      "Cm7",
+      "F7",
+      "Bb"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "take-me-to-the-river-al-green",
+    "title": "Take Me to the River",
+    "artist": "Al Green",
+    "year": 1974,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "beginner",
+    "tags": [
+      "soul",
+      "classic",
+      "gospel",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 98,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "F",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "C",
+          "G",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "F",
+      "C",
+      "G",
+      "C",
+      "F",
+      "C",
+      "G",
+      "F",
+      "C",
+      "G",
+      "C",
+      "C",
+      "F",
+      "C",
+      "G",
+      "F",
+      "C",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "lean-on-me-bill-withers",
+    "title": "Lean on Me",
+    "artist": "Bill Withers",
+    "year": 1972,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "soul",
+      "singalong",
+      "uplifting",
+      "campfire"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "Em",
+          "F",
+          "C",
+          "C",
+          "G",
+          "Am",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "C",
+          "F",
+          "C",
+          "G",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "Em",
+      "F",
+      "C",
+      "C",
+      "G",
+      "Am",
+      "G",
+      "C",
+      "Em",
+      "F",
+      "C",
+      "C",
+      "G",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "F",
+      "C",
+      "G",
+      "C",
+      "C",
+      "Em",
+      "F",
+      "C",
+      "C",
+      "G",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "F",
+      "C",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "aint-no-sunshine-bill-withers",
+    "title": "Ain't No Sunshine",
+    "artist": "Bill Withers",
+    "year": 1971,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "soul",
+      "emotional",
+      "fingerpicking",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Am7",
+          "Em7",
+          "G",
+          "Am7"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "Dm7",
+          "Dm7",
+          "Am7",
+          "Am7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am7",
+      "Em7",
+      "G",
+      "Am7",
+      "Am7",
+      "Em7",
+      "G",
+      "Am7",
+      "Dm7",
+      "Dm7",
+      "Am7",
+      "Am7",
+      "Am7",
+      "Em7",
+      "G",
+      "Am7",
+      "Am7",
+      "Em7",
+      "G",
+      "Am7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Bridge",
+      "Verse"
+    ]
+  },
+  {
+    "id": "use-me-bill-withers",
+    "title": "Use Me",
+    "artist": "Bill Withers",
+    "year": 1972,
+    "genre": "soul",
+    "subgenre": "funk soul",
+    "difficulty": "beginner",
+    "tags": [
+      "funk",
+      "soul",
+      "groove",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 106,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Em7",
+          "Em7",
+          "Em7",
+          "Em7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Am7",
+          "Am7",
+          "Em7",
+          "Em7",
+          "B7",
+          "Am7",
+          "Em7",
+          "Em7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Em7",
+      "Em7",
+      "Em7",
+      "Em7",
+      "Em7",
+      "Em7",
+      "Em7",
+      "Em7",
+      "Am7",
+      "Am7",
+      "Em7",
+      "Em7",
+      "B7",
+      "Am7",
+      "Em7",
+      "Em7",
+      "Em7",
+      "Em7",
+      "Em7",
+      "Em7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "just-the-two-of-us-bill-withers",
+    "title": "Just the Two of Us",
+    "artist": "Bill Withers",
+    "year": 1981,
+    "genre": "r&b",
+    "subgenre": "soul jazz",
+    "difficulty": "intermediate",
+    "tags": [
+      "smooth",
+      "jazz",
+      "r&b",
+      "romantic",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 97,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Dbmaj7",
+          "Cm7",
+          "Fm7",
+          "Dbmaj7",
+          "Cm7",
+          "Fm7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Dbmaj7",
+          "Cm7",
+          "Fm7",
+          "Bb7",
+          "Ebmaj7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dbmaj7",
+      "Cm7",
+      "Fm7",
+      "Dbmaj7",
+      "Cm7",
+      "Fm7",
+      "Dbmaj7",
+      "Cm7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7",
+      "Dbmaj7",
+      "Cm7",
+      "Fm7",
+      "Dbmaj7",
+      "Cm7",
+      "Fm7",
+      "Dbmaj7",
+      "Cm7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "lovely-day-bill-withers",
+    "title": "Lovely Day",
+    "artist": "Bill Withers",
+    "year": 1977,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "soul",
+      "uplifting",
+      "classic",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "F",
+    "bpm": 98,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "F",
+          "Bb",
+          "C",
+          "F"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Bb",
+          "F",
+          "Gm7",
+          "C7",
+          "F"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F",
+      "Bb",
+      "C",
+      "F",
+      "F",
+      "Bb",
+      "C",
+      "F",
+      "Bb",
+      "F",
+      "Gm7",
+      "C7",
+      "F",
+      "F",
+      "Bb",
+      "C",
+      "F",
+      "Bb",
+      "F",
+      "Gm7",
+      "C7",
+      "F"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "grandmas-hands-bill-withers",
+    "title": "Grandma's Hands",
+    "artist": "Bill Withers",
+    "year": 1971,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "beginner",
+    "tags": [
+      "soul",
+      "classic",
+      "fingerpicking",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "Dmaj7",
+          "D7",
+          "G",
+          "Gm",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "D",
+          "A7",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "Dmaj7",
+      "D7",
+      "G",
+      "Gm",
+      "D",
+      "D",
+      "Dmaj7",
+      "D7",
+      "G",
+      "Gm",
+      "D",
+      "G",
+      "D",
+      "A7",
+      "D",
+      "D",
+      "Dmaj7",
+      "D7",
+      "G",
+      "Gm",
+      "D",
+      "G",
+      "D",
+      "A7",
+      "D"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "who-is-he-bill-withers",
+    "title": "Who Is He (And What Is He to You)",
+    "artist": "Bill Withers",
+    "year": 1972,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "beginner",
+    "tags": [
+      "soul",
+      "classic",
+      "mellow",
+      "groove"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Gm7",
+          "Gm7",
+          "Cm7",
+          "Gm7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Cm7",
+          "Gm7",
+          "D7",
+          "Gm7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Gm7",
+      "Gm7",
+      "Cm7",
+      "Gm7",
+      "Gm7",
+      "Gm7",
+      "Cm7",
+      "Gm7",
+      "Cm7",
+      "Gm7",
+      "D7",
+      "Gm7",
+      "Gm7",
+      "Gm7",
+      "Cm7",
+      "Gm7",
+      "Cm7",
+      "Gm7",
+      "D7",
+      "Gm7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "lovin-you-minnie-riperton",
+    "title": "Lovin' You",
+    "artist": "Minnie Riperton",
+    "year": 1975,
+    "genre": "soul",
+    "subgenre": "soft soul",
+    "difficulty": "beginner",
+    "tags": [
+      "soul",
+      "romantic",
+      "ballad",
+      "mellow",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "Db",
+    "bpm": 64,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Dbmaj7",
+          "Ebmaj7",
+          "Dbmaj7",
+          "Ebmaj7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Abmaj7",
+          "Dbmaj7",
+          "Eb7",
+          "Abmaj7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dbmaj7",
+      "Ebmaj7",
+      "Dbmaj7",
+      "Ebmaj7",
+      "Dbmaj7",
+      "Ebmaj7",
+      "Dbmaj7",
+      "Ebmaj7",
+      "Abmaj7",
+      "Dbmaj7",
+      "Eb7",
+      "Abmaj7",
+      "Dbmaj7",
+      "Ebmaj7",
+      "Dbmaj7",
+      "Ebmaj7",
+      "Abmaj7",
+      "Dbmaj7",
+      "Eb7",
+      "Abmaj7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "aint-nobody-chaka-khan",
+    "title": "Ain't Nobody",
+    "artist": "Chaka Khan",
+    "year": 1983,
+    "genre": "r&b",
+    "subgenre": "funk r&b",
+    "difficulty": "intermediate",
+    "tags": [
+      "r&b",
+      "funk",
+      "classic",
+      "danceable",
+      "groove"
+    ],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Abm7",
+          "Dbm7",
+          "Abm7",
+          "Dbm7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Gbmaj7",
+          "Abm7",
+          "Dbm7",
+          "Eb7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Abm7",
+      "Dbm7",
+      "Abm7",
+      "Dbm7",
+      "Abm7",
+      "Dbm7",
+      "Abm7",
+      "Dbm7",
+      "Gbmaj7",
+      "Abm7",
+      "Dbm7",
+      "Eb7",
+      "Abm7",
+      "Dbm7",
+      "Abm7",
+      "Dbm7",
+      "Gbmaj7",
+      "Abm7",
+      "Dbm7",
+      "Eb7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "tell-me-something-good-chaka-khan",
+    "title": "Tell Me Something Good",
+    "artist": "Chaka Khan",
+    "year": 1974,
+    "genre": "r&b",
+    "subgenre": "funk r&b",
+    "difficulty": "beginner",
+    "tags": [
+      "funk",
+      "r&b",
+      "groove",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 102,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Gm7",
+          "Gm7",
+          "Gm7",
+          "Gm7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Cm7",
+          "Cm7",
+          "Gm7",
+          "Gm7",
+          "D7",
+          "Gm7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Gm7",
+      "Gm7",
+      "Gm7",
+      "Gm7",
+      "Gm7",
+      "Gm7",
+      "Gm7",
+      "Gm7",
+      "Cm7",
+      "Cm7",
+      "Gm7",
+      "Gm7",
+      "D7",
+      "Gm7",
+      "Gm7",
+      "Gm7",
+      "Gm7",
+      "Gm7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse"
+    ]
+  },
+  {
+    "id": "killing-me-softly-roberta-flack",
+    "title": "Killing Me Softly with His Song",
+    "artist": "Roberta Flack",
+    "year": 1973,
+    "genre": "soul",
+    "subgenre": "soft soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "soul",
+      "classic",
+      "ballad",
+      "emotional",
+      "romantic"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Am7",
+          "D7",
+          "Gmaj7",
+          "Cmaj7",
+          "Am7",
+          "D7",
+          "E7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Fmaj7",
+          "C",
+          "Fmaj7",
+          "C",
+          "Am7",
+          "D7",
+          "G",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am7",
+      "D7",
+      "Gmaj7",
+      "Cmaj7",
+      "Am7",
+      "D7",
+      "E7",
+      "Fmaj7",
+      "C",
+      "Fmaj7",
+      "C",
+      "Am7",
+      "D7",
+      "G",
+      "G",
+      "Am7",
+      "D7",
+      "Gmaj7",
+      "Cmaj7",
+      "Am7",
+      "D7",
+      "E7",
+      "Fmaj7",
+      "C",
+      "Fmaj7",
+      "C",
+      "Am7",
+      "D7",
+      "G",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "feel-like-making-love-roberta-flack",
+    "title": "Feel Like Makin' Love",
+    "artist": "Roberta Flack",
+    "year": 1974,
+    "genre": "soul",
+    "subgenre": "soft soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "soul",
+      "romantic",
+      "classic",
+      "smooth"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Dmaj7",
+          "D7",
+          "Gmaj7",
+          "Gm7",
+          "Dmaj7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F#m7",
+          "Bm7",
+          "Em7",
+          "A7",
+          "Dmaj7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dmaj7",
+      "D7",
+      "Gmaj7",
+      "Gm7",
+      "Dmaj7",
+      "Dmaj7",
+      "D7",
+      "Gmaj7",
+      "Gm7",
+      "Dmaj7",
+      "F#m7",
+      "Bm7",
+      "Em7",
+      "A7",
+      "Dmaj7",
+      "Dmaj7",
+      "D7",
+      "Gmaj7",
+      "Gm7",
+      "Dmaj7",
+      "F#m7",
+      "Bm7",
+      "Em7",
+      "A7",
+      "Dmaj7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "feeling-good-nina-simone",
+    "title": "Feeling Good",
+    "artist": "Nina Simone",
+    "year": 1965,
+    "genre": "soul",
+    "subgenre": "jazz soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "soul",
+      "jazz",
+      "classic",
+      "empowerment",
+      "emotional"
+    ],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Gm",
+          "Gm",
+          "Cm",
+          "D7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Gm",
+          "Gm",
+          "Eb",
+          "D7",
+          "Gm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Gm",
+      "Gm",
+      "Cm",
+      "D7",
+      "Gm",
+      "Gm",
+      "Cm",
+      "D7",
+      "Gm",
+      "Gm",
+      "Eb",
+      "D7",
+      "Gm",
+      "Gm",
+      "Gm",
+      "Cm",
+      "D7",
+      "Gm",
+      "Gm",
+      "Eb",
+      "D7",
+      "Gm"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "i-put-a-spell-on-you-nina-simone",
+    "title": "I Put a Spell on You",
+    "artist": "Nina Simone",
+    "year": 1965,
+    "genre": "soul",
+    "subgenre": "jazz soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "soul",
+      "jazz",
+      "classic",
+      "emotional",
+      "dark"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 66,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "Am7",
+          "Dm",
+          "Am",
+          "E7",
+          "Am"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Dm",
+          "Am",
+          "E7",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "Am7",
+      "Dm",
+      "Am",
+      "E7",
+      "Am",
+      "Am",
+      "Am7",
+      "Dm",
+      "Am",
+      "E7",
+      "Am",
+      "Dm",
+      "Am",
+      "E7",
+      "Am",
+      "Am",
+      "Am7",
+      "Dm",
+      "Am",
+      "E7",
+      "Am",
+      "Dm",
+      "Am",
+      "E7",
+      "Am"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "no-scrubs-tlc",
+    "title": "No Scrubs",
+    "artist": "TLC",
+    "year": 1999,
+    "genre": "r&b",
+    "subgenre": "90s r&b",
+    "difficulty": "beginner",
+    "tags": [
+      "r&b",
+      "90s",
+      "classic",
+      "singalong",
+      "pop"
+    ],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Abm7",
+          "Gb",
+          "Abm7",
+          "Gb"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Dbmaj7",
+          "Gb",
+          "Abm7",
+          "Eb7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Abm7",
+      "Gb",
+      "Abm7",
+      "Gb",
+      "Abm7",
+      "Gb",
+      "Abm7",
+      "Gb",
+      "Dbmaj7",
+      "Gb",
+      "Abm7",
+      "Eb7",
+      "Abm7",
+      "Gb",
+      "Abm7",
+      "Gb",
+      "Dbmaj7",
+      "Gb",
+      "Abm7",
+      "Eb7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "over-summer-walker",
+    "title": "Over It",
+    "artist": "Summer Walker",
+    "year": 2019,
+    "genre": "r&b",
+    "subgenre": "contemporary r&b",
+    "difficulty": "beginner",
+    "tags": [
+      "r&b",
+      "contemporary",
+      "emotional",
+      "mellow",
+      "modern"
+    ],
+    "capo": 0,
+    "key": "Db",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Dbmaj7",
+          "Bbm7",
+          "Ebm7",
+          "Ab7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Gbmaj7",
+          "Ebm7",
+          "Bbm7",
+          "Ab7",
+          "Db"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dbmaj7",
+      "Bbm7",
+      "Ebm7",
+      "Ab7",
+      "Dbmaj7",
+      "Bbm7",
+      "Ebm7",
+      "Ab7",
+      "Gbmaj7",
+      "Ebm7",
+      "Bbm7",
+      "Ab7",
+      "Db",
+      "Dbmaj7",
+      "Bbm7",
+      "Ebm7",
+      "Ab7",
+      "Gbmaj7",
+      "Ebm7",
+      "Bbm7",
+      "Ab7",
+      "Db"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "coming-to-my-senses-summer-walker",
+    "title": "Coming to My Senses",
+    "artist": "Summer Walker",
+    "year": 2022,
+    "genre": "r&b",
+    "subgenre": "contemporary r&b",
+    "difficulty": "beginner",
+    "tags": [
+      "r&b",
+      "modern",
+      "emotional",
+      "mellow"
+    ],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Bbmaj7",
+          "Gm7",
+          "Cm7",
+          "F7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Ebmaj7",
+          "Dm7",
+          "Cm7",
+          "F7",
+          "Bb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bbmaj7",
+      "Gm7",
+      "Cm7",
+      "F7",
+      "Bbmaj7",
+      "Gm7",
+      "Cm7",
+      "F7",
+      "Ebmaj7",
+      "Dm7",
+      "Cm7",
+      "F7",
+      "Bb",
+      "Bbmaj7",
+      "Gm7",
+      "Cm7",
+      "F7",
+      "Ebmaj7",
+      "Dm7",
+      "Cm7",
+      "F7",
+      "Bb"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "snoh-aalegra-i-want-you-around",
+    "title": "I Want You Around",
+    "artist": "Snoh Aalegra",
+    "year": 2017,
+    "genre": "r&b",
+    "subgenre": "neo soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "neo-soul",
+      "r&b",
+      "modern",
+      "smooth",
+      "jazzy"
+    ],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Ebmaj7",
+          "Cm7",
+          "Abmaj7",
+          "Bb7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Fm7",
+          "Bb7",
+          "Gm7",
+          "Cm7",
+          "Abmaj7",
+          "Bb7",
+          "Eb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Ebmaj7",
+      "Cm7",
+      "Abmaj7",
+      "Bb7",
+      "Ebmaj7",
+      "Cm7",
+      "Abmaj7",
+      "Bb7",
+      "Fm7",
+      "Bb7",
+      "Gm7",
+      "Cm7",
+      "Abmaj7",
+      "Bb7",
+      "Eb",
+      "Ebmaj7",
+      "Cm7",
+      "Abmaj7",
+      "Bb7",
+      "Fm7",
+      "Bb7",
+      "Gm7",
+      "Cm7",
+      "Abmaj7",
+      "Bb7",
+      "Eb"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "lost-and-found-jorja-smith",
+    "title": "Lost & Found",
+    "artist": "Jorja Smith",
+    "year": 2018,
+    "genre": "r&b",
+    "subgenre": "neo soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "r&b",
+      "neo-soul",
+      "modern",
+      "emotional",
+      "UK"
+    ],
+    "capo": 0,
+    "key": "Fm",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Fm7",
+          "Bbm7",
+          "Dbmaj7",
+          "Ab"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Dbmaj7",
+          "Bbm7",
+          "Fm7",
+          "Eb",
+          "Ab"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Fm7",
+      "Bbm7",
+      "Dbmaj7",
+      "Ab",
+      "Fm7",
+      "Bbm7",
+      "Dbmaj7",
+      "Ab",
+      "Dbmaj7",
+      "Bbm7",
+      "Fm7",
+      "Eb",
+      "Ab",
+      "Fm7",
+      "Bbm7",
+      "Dbmaj7",
+      "Ab",
+      "Dbmaj7",
+      "Bbm7",
+      "Fm7",
+      "Eb",
+      "Ab"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "lucky-daye-roll-some-mo",
+    "title": "Roll Some Mo",
+    "artist": "Lucky Daye",
+    "year": 2019,
+    "genre": "r&b",
+    "subgenre": "contemporary r&b",
+    "difficulty": "intermediate",
+    "tags": [
+      "r&b",
+      "neo-soul",
+      "modern",
+      "groove",
+      "smooth"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Gmaj7",
+          "C9",
+          "Gmaj7",
+          "C9"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Fmaj7",
+          "Em7",
+          "Dm7",
+          "G7",
+          "Cmaj7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Gmaj7",
+      "C9",
+      "Gmaj7",
+      "C9",
+      "Gmaj7",
+      "C9",
+      "Gmaj7",
+      "C9",
+      "Fmaj7",
+      "Em7",
+      "Dm7",
+      "G7",
+      "Cmaj7",
+      "Gmaj7",
+      "C9",
+      "Gmaj7",
+      "C9",
+      "Fmaj7",
+      "Em7",
+      "Dm7",
+      "G7",
+      "Cmaj7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "heartbreak-anniversary-giveon",
+    "title": "Heartbreak Anniversary",
+    "artist": "Giveon",
+    "year": 2020,
+    "genre": "r&b",
+    "subgenre": "contemporary r&b",
+    "difficulty": "intermediate",
+    "tags": [
+      "r&b",
+      "modern",
+      "ballad",
+      "emotional",
+      "romantic"
+    ],
+    "capo": 0,
+    "key": "Db",
+    "bpm": 60,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Dbmaj7",
+          "Bbm7",
+          "Gbmaj7",
+          "Ab7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Gbmaj7",
+          "Ebm7",
+          "Bbm7",
+          "Ab7",
+          "Db"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dbmaj7",
+      "Bbm7",
+      "Gbmaj7",
+      "Ab7",
+      "Dbmaj7",
+      "Bbm7",
+      "Gbmaj7",
+      "Ab7",
+      "Gbmaj7",
+      "Ebm7",
+      "Bbm7",
+      "Ab7",
+      "Db",
+      "Dbmaj7",
+      "Bbm7",
+      "Gbmaj7",
+      "Ab7",
+      "Gbmaj7",
+      "Ebm7",
+      "Bbm7",
+      "Ab7",
+      "Db"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "ari-lennox-shea-butter-baby",
+    "title": "Shea Butter Baby",
+    "artist": "Ari Lennox",
+    "year": 2019,
+    "genre": "r&b",
+    "subgenre": "neo soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "neo-soul",
+      "r&b",
+      "modern",
+      "smooth",
+      "romantic"
+    ],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Ebmaj7",
+          "Abmaj7",
+          "Gm7",
+          "Cm7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Abmaj7",
+          "Gm7",
+          "Fm7",
+          "Bb7",
+          "Ebmaj7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Ebmaj7",
+      "Abmaj7",
+      "Gm7",
+      "Cm7",
+      "Ebmaj7",
+      "Abmaj7",
+      "Gm7",
+      "Cm7",
+      "Abmaj7",
+      "Gm7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7",
+      "Ebmaj7",
+      "Abmaj7",
+      "Gm7",
+      "Cm7",
+      "Abmaj7",
+      "Gm7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "ari-lennox-age-sex-location",
+    "title": "Age/Sex/Location",
+    "artist": "Ari Lennox",
+    "year": 2022,
+    "genre": "r&b",
+    "subgenre": "neo soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "neo-soul",
+      "r&b",
+      "modern",
+      "groove"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Gm7",
+          "Cm7",
+          "Gm7",
+          "Cm7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Ebmaj7",
+          "Dm7",
+          "Cm7",
+          "D7",
+          "Gm7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Gm7",
+      "Cm7",
+      "Gm7",
+      "Cm7",
+      "Gm7",
+      "Cm7",
+      "Gm7",
+      "Cm7",
+      "Ebmaj7",
+      "Dm7",
+      "Cm7",
+      "D7",
+      "Gm7",
+      "Gm7",
+      "Cm7",
+      "Gm7",
+      "Cm7",
+      "Ebmaj7",
+      "Dm7",
+      "Cm7",
+      "D7",
+      "Gm7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "snoh-aalegra-situationship",
+    "title": "Situationship",
+    "artist": "Snoh Aalegra",
+    "year": 2021,
+    "genre": "r&b",
+    "subgenre": "neo soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "neo-soul",
+      "r&b",
+      "modern",
+      "emotional",
+      "smooth"
+    ],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Bbmaj7",
+          "Gm7",
+          "Ebmaj7",
+          "F7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Ebmaj7",
+          "Dm7",
+          "Gm7",
+          "Cm7",
+          "F7",
+          "Bb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bbmaj7",
+      "Gm7",
+      "Ebmaj7",
+      "F7",
+      "Bbmaj7",
+      "Gm7",
+      "Ebmaj7",
+      "F7",
+      "Ebmaj7",
+      "Dm7",
+      "Gm7",
+      "Cm7",
+      "F7",
+      "Bb",
+      "Bbmaj7",
+      "Gm7",
+      "Ebmaj7",
+      "F7",
+      "Ebmaj7",
+      "Dm7",
+      "Gm7",
+      "Cm7",
+      "F7",
+      "Bb"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "jorja-smith-blue-lights",
+    "title": "Blue Lights",
+    "artist": "Jorja Smith",
+    "year": 2016,
+    "genre": "r&b",
+    "subgenre": "neo soul",
+    "difficulty": "beginner",
+    "tags": [
+      "r&b",
+      "neo-soul",
+      "UK",
+      "modern",
+      "emotional"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "G",
+          "F",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "C",
+          "G",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "F",
+      "C",
+      "G",
+      "Am"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "lucky-daye-how-much-does-your-love-cost",
+    "title": "How Much Does Your Love Cost?",
+    "artist": "Lucky Daye",
+    "year": 2022,
+    "genre": "r&b",
+    "subgenre": "contemporary r&b",
+    "difficulty": "intermediate",
+    "tags": [
+      "r&b",
+      "neo-soul",
+      "modern",
+      "smooth"
+    ],
+    "capo": 0,
+    "key": "F",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Fmaj7",
+          "Dm7",
+          "Bbmaj7",
+          "C7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Bbmaj7",
+          "Am7",
+          "Gm7",
+          "C7",
+          "F"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Fmaj7",
+      "Dm7",
+      "Bbmaj7",
+      "C7",
+      "Fmaj7",
+      "Dm7",
+      "Bbmaj7",
+      "C7",
+      "Bbmaj7",
+      "Am7",
+      "Gm7",
+      "C7",
+      "F",
+      "Fmaj7",
+      "Dm7",
+      "Bbmaj7",
+      "C7",
+      "Bbmaj7",
+      "Am7",
+      "Gm7",
+      "C7",
+      "F"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "giveon-like-i-want-you",
+    "title": "Like I Want You",
+    "artist": "Giveon",
+    "year": 2021,
+    "genre": "r&b",
+    "subgenre": "contemporary r&b",
+    "difficulty": "beginner",
+    "tags": [
+      "r&b",
+      "modern",
+      "ballad",
+      "smooth",
+      "romantic"
+    ],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 56,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Abmaj7",
+          "Fm7",
+          "Dbmaj7",
+          "Eb7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Dbmaj7",
+          "Bbm7",
+          "Fm7",
+          "Eb7",
+          "Ab"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Abmaj7",
+      "Fm7",
+      "Dbmaj7",
+      "Eb7",
+      "Abmaj7",
+      "Fm7",
+      "Dbmaj7",
+      "Eb7",
+      "Dbmaj7",
+      "Bbm7",
+      "Fm7",
+      "Eb7",
+      "Ab",
+      "Abmaj7",
+      "Fm7",
+      "Dbmaj7",
+      "Eb7",
+      "Dbmaj7",
+      "Bbm7",
+      "Fm7",
+      "Eb7",
+      "Ab"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "you-send-me-sam-cooke",
+    "title": "You Send Me",
+    "artist": "Sam Cooke",
+    "year": 1957,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "beginner",
+    "tags": [
+      "soul",
+      "classic",
+      "romantic",
+      "doo-wop",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "F#m",
+          "D",
+          "E7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "D",
+          "A",
+          "E7",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "F#m",
+      "D",
+      "E7",
+      "A",
+      "F#m",
+      "D",
+      "E7",
+      "A",
+      "D",
+      "A",
+      "E7",
+      "A",
+      "A",
+      "F#m",
+      "D",
+      "E7",
+      "A",
+      "D",
+      "A",
+      "E7",
+      "A"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "a-change-is-gonna-come-sam-cooke",
+    "title": "A Change Is Gonna Come",
+    "artist": "Sam Cooke",
+    "year": 1964,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "soul",
+      "civil rights",
+      "emotional",
+      "classic",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Bb",
+          "Bb",
+          "Eb",
+          "Bb",
+          "Gm",
+          "Cm",
+          "F7",
+          "Bb"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "Eb",
+          "Eb",
+          "Bb",
+          "Bb",
+          "Db",
+          "Db",
+          "Bb",
+          "F7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bb",
+      "Bb",
+      "Eb",
+      "Bb",
+      "Gm",
+      "Cm",
+      "F7",
+      "Bb",
+      "Bb",
+      "Bb",
+      "Eb",
+      "Bb",
+      "Gm",
+      "Cm",
+      "F7",
+      "Bb",
+      "Eb",
+      "Eb",
+      "Bb",
+      "Bb",
+      "Db",
+      "Db",
+      "Bb",
+      "F7",
+      "Bb",
+      "Bb",
+      "Eb",
+      "Bb",
+      "Gm",
+      "Cm",
+      "F7",
+      "Bb"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Bridge",
+      "Verse"
+    ]
+  },
+  {
+    "id": "sexual-healing-marvin-gaye",
+    "title": "Sexual Healing",
+    "artist": "Marvin Gaye",
+    "year": 1982,
+    "genre": "r&b",
+    "subgenre": "classic r&b",
+    "difficulty": "beginner",
+    "tags": [
+      "r&b",
+      "soul",
+      "classic",
+      "romantic",
+      "groove"
+    ],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 101,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Ebm7",
+          "Abm7",
+          "Ebm7",
+          "Abm7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Dbmaj7",
+          "Abm7",
+          "Ebm7",
+          "Bb7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Ebm7",
+      "Abm7",
+      "Ebm7",
+      "Abm7",
+      "Ebm7",
+      "Abm7",
+      "Ebm7",
+      "Abm7",
+      "Dbmaj7",
+      "Abm7",
+      "Ebm7",
+      "Bb7",
+      "Ebm7",
+      "Abm7",
+      "Ebm7",
+      "Abm7",
+      "Dbmaj7",
+      "Abm7",
+      "Ebm7",
+      "Bb7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "whats-going-on-marvin-gaye",
+    "title": "What's Going On",
+    "artist": "Marvin Gaye",
+    "year": 1971,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "soul",
+      "classic",
+      "protest",
+      "smooth",
+      "jazzy"
+    ],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Ebmaj7",
+          "Cm7",
+          "Ebmaj7",
+          "Cm7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Abmaj7",
+          "Gm7",
+          "Fm7",
+          "Bb7",
+          "Ebmaj7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Ebmaj7",
+      "Cm7",
+      "Ebmaj7",
+      "Cm7",
+      "Ebmaj7",
+      "Cm7",
+      "Ebmaj7",
+      "Cm7",
+      "Abmaj7",
+      "Gm7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7",
+      "Ebmaj7",
+      "Cm7",
+      "Ebmaj7",
+      "Cm7",
+      "Abmaj7",
+      "Gm7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "i-heard-it-through-the-grapevine-marvin-gaye",
+    "title": "I Heard It Through the Grapevine",
+    "artist": "Marvin Gaye",
+    "year": 1968,
+    "genre": "soul",
+    "subgenre": "classic soul",
+    "difficulty": "beginner",
+    "tags": [
+      "soul",
+      "classic",
+      "groove",
+      "singalong",
+      "motown"
+    ],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Em",
+          "A7",
+          "Em",
+          "A7",
+          "Em",
+          "B7",
+          "A7",
+          "Em"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Em",
+          "A7",
+          "Em",
+          "A7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Em",
+      "A7",
+      "Em",
+      "A7",
+      "Em",
+      "B7",
+      "A7",
+      "Em",
+      "Em",
+      "A7",
+      "Em",
+      "A7",
+      "Em",
+      "A7",
+      "Em",
+      "A7",
+      "Em",
+      "B7",
+      "A7",
+      "Em",
+      "Em",
+      "A7",
+      "Em",
+      "A7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "agua-de-beber-joao-gilberto",
+    "title": "Água de Beber",
+    "artist": "João Gilberto",
+    "year": 1961,
+    "genre": "latin",
+    "subgenre": "bossa nova",
+    "difficulty": "intermediate",
+    "tags": [
+      "bossa nova",
+      "classic",
+      "fingerpicking",
+      "jazz-influenced"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "Dm7",
+          "G7",
+          "C",
+          "Dm7",
+          "G7",
+          "Cmaj7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Fm7",
+          "Bb7",
+          "Cmaj7",
+          "Am7",
+          "Dm7",
+          "G7",
+          "Cmaj7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "Dm7",
+      "G7",
+      "C",
+      "Dm7",
+      "G7",
+      "Cmaj7",
+      "Fm7",
+      "Bb7",
+      "Cmaj7",
+      "Am7",
+      "Dm7",
+      "G7",
+      "Cmaj7",
+      "C",
+      "Dm7",
+      "G7",
+      "C",
+      "Dm7",
+      "G7",
+      "Cmaj7",
+      "Fm7",
+      "Bb7",
+      "Cmaj7",
+      "Am7",
+      "Dm7",
+      "G7",
+      "Cmaj7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "meditacao-antonio-carlos-jobim",
+    "title": "Meditação (Meditation)",
+    "artist": "Antonio Carlos Jobim",
+    "year": 1963,
+    "genre": "latin",
+    "subgenre": "bossa nova",
+    "difficulty": "intermediate",
+    "tags": [
+      "bossa nova",
+      "classic",
+      "jazz",
+      "mellow",
+      "fingerpicking"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Gmaj7",
+          "G6",
+          "F#m7",
+          "B7",
+          "Em7",
+          "Eb7",
+          "Dm7",
+          "G7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Cmaj7",
+          "Cdim7",
+          "Gmaj7",
+          "E7",
+          "Am7",
+          "D7",
+          "Gmaj7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Gmaj7",
+      "G6",
+      "F#m7",
+      "B7",
+      "Em7",
+      "Eb7",
+      "Dm7",
+      "G7",
+      "Cmaj7",
+      "Cdim7",
+      "Gmaj7",
+      "E7",
+      "Am7",
+      "D7",
+      "Gmaj7",
+      "Gmaj7",
+      "G6",
+      "F#m7",
+      "B7",
+      "Em7",
+      "Eb7",
+      "Dm7",
+      "G7",
+      "Cmaj7",
+      "Cdim7",
+      "Gmaj7",
+      "E7",
+      "Am7",
+      "D7",
+      "Gmaj7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "how-insensitive-antonio-carlos-jobim",
+    "title": "How Insensitive (Insensatez)",
+    "artist": "Antonio Carlos Jobim",
+    "year": 1963,
+    "genre": "latin",
+    "subgenre": "bossa nova",
+    "difficulty": "advanced",
+    "tags": [
+      "bossa nova",
+      "classic",
+      "jazz",
+      "fingerpicking",
+      "complex"
+    ],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Dm",
+          "Db7",
+          "Cm7",
+          "Cdim7",
+          "Bm7",
+          "Bbmaj7",
+          "Am7",
+          "Abmaj7"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "Gm7",
+          "Gb7",
+          "Fmaj7",
+          "Ebmaj7",
+          "Em7",
+          "A7",
+          "Dm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "Db7",
+      "Cm7",
+      "Cdim7",
+      "Bm7",
+      "Bbmaj7",
+      "Am7",
+      "Abmaj7",
+      "Gm7",
+      "Gb7",
+      "Fmaj7",
+      "Ebmaj7",
+      "Em7",
+      "A7",
+      "Dm",
+      "Dm",
+      "Db7",
+      "Cm7",
+      "Cdim7",
+      "Bm7",
+      "Bbmaj7",
+      "Am7",
+      "Abmaj7",
+      "Gm7",
+      "Gb7",
+      "Fmaj7",
+      "Ebmaj7",
+      "Em7",
+      "A7",
+      "Dm"
+    ],
+    "songStructure": [
+      "Verse",
+      "Bridge",
+      "Verse",
+      "Bridge"
+    ]
+  },
+  {
+    "id": "one-note-samba-antonio-carlos-jobim",
+    "title": "One Note Samba (Samba de Uma Nota Só)",
+    "artist": "Antonio Carlos Jobim",
+    "year": 1960,
+    "genre": "latin",
+    "subgenre": "bossa nova",
+    "difficulty": "advanced",
+    "tags": [
+      "bossa nova",
+      "classic",
+      "jazz",
+      "complex",
+      "fingerpicking"
+    ],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Dbm7",
+          "Gb7",
+          "Dm7",
+          "G7",
+          "Dbm7",
+          "Gb7",
+          "Bbmaj7"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "Bb7",
+          "Ebmaj7",
+          "Bb7",
+          "Ebmaj7",
+          "Em7",
+          "A7",
+          "Bbmaj7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dbm7",
+      "Gb7",
+      "Dm7",
+      "G7",
+      "Dbm7",
+      "Gb7",
+      "Bbmaj7",
+      "Bb7",
+      "Ebmaj7",
+      "Bb7",
+      "Ebmaj7",
+      "Em7",
+      "A7",
+      "Bbmaj7",
+      "Dbm7",
+      "Gb7",
+      "Dm7",
+      "G7",
+      "Dbm7",
+      "Gb7",
+      "Bbmaj7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Bridge",
+      "Verse"
+    ]
+  },
+  {
+    "id": "mas-que-nada-sergio-mendes",
+    "title": "Mas Que Nada",
+    "artist": "Sergio Mendes & Brasil '66",
+    "year": 1966,
+    "genre": "latin",
+    "subgenre": "bossa nova",
+    "difficulty": "intermediate",
+    "tags": [
+      "bossa nova",
+      "classic",
+      "upbeat",
+      "danceable",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Gm7",
+          "C7",
+          "Gm7",
+          "C7",
+          "Gm7",
+          "D7",
+          "Gm7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Cm7",
+          "F7",
+          "Bbmaj7",
+          "Eb7",
+          "Am7",
+          "D7",
+          "Gm7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Gm7",
+      "C7",
+      "Gm7",
+      "C7",
+      "Gm7",
+      "D7",
+      "Gm7",
+      "Cm7",
+      "F7",
+      "Bbmaj7",
+      "Eb7",
+      "Am7",
+      "D7",
+      "Gm7",
+      "Gm7",
+      "C7",
+      "Gm7",
+      "C7",
+      "Gm7",
+      "D7",
+      "Gm7",
+      "Cm7",
+      "F7",
+      "Bbmaj7",
+      "Eb7",
+      "Am7",
+      "D7",
+      "Gm7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "shadow-of-your-smile-antonio-carlos-jobim",
+    "title": "The Shadow of Your Smile",
+    "artist": "Antonio Carlos Jobim",
+    "year": 1965,
+    "genre": "latin",
+    "subgenre": "bossa nova",
+    "difficulty": "intermediate",
+    "tags": [
+      "bossa nova",
+      "jazz",
+      "classic",
+      "fingerpicking",
+      "romantic"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "F#m7",
+          "B7",
+          "Emaj7",
+          "E6",
+          "C#m7",
+          "F#7",
+          "F#m7",
+          "B7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Emaj7",
+          "Am7",
+          "D7",
+          "Gmaj7",
+          "C#m7",
+          "F#7",
+          "Bm7",
+          "E7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F#m7",
+      "B7",
+      "Emaj7",
+      "E6",
+      "C#m7",
+      "F#7",
+      "F#m7",
+      "B7",
+      "Emaj7",
+      "Am7",
+      "D7",
+      "Gmaj7",
+      "C#m7",
+      "F#7",
+      "Bm7",
+      "E7",
+      "F#m7",
+      "B7",
+      "Emaj7",
+      "E6",
+      "C#m7",
+      "F#7",
+      "F#m7",
+      "B7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse"
+    ]
+  },
+  {
+    "id": "triste-antonio-carlos-jobim",
+    "title": "Triste",
+    "artist": "Antonio Carlos Jobim",
+    "year": 1967,
+    "genre": "latin",
+    "subgenre": "bossa nova",
+    "difficulty": "intermediate",
+    "tags": [
+      "bossa nova",
+      "jazz",
+      "fingerpicking",
+      "mellow",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Abmaj7",
+          "Abm7",
+          "Db7",
+          "Gbmaj7",
+          "Bm7",
+          "E7",
+          "Amaj7"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "F#m7",
+          "B7",
+          "Emaj7",
+          "Fm7",
+          "Bb7",
+          "Ebmaj7",
+          "Abmaj7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Abmaj7",
+      "Abm7",
+      "Db7",
+      "Gbmaj7",
+      "Bm7",
+      "E7",
+      "Amaj7",
+      "F#m7",
+      "B7",
+      "Emaj7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7",
+      "Abmaj7",
+      "Abmaj7",
+      "Abm7",
+      "Db7",
+      "Gbmaj7",
+      "Bm7",
+      "E7",
+      "Amaj7",
+      "F#m7",
+      "B7",
+      "Emaj7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7",
+      "Abmaj7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Bridge",
+      "Verse",
+      "Bridge"
+    ]
+  },
+  {
+    "id": "dindi-antonio-carlos-jobim",
+    "title": "Dindi",
+    "artist": "Antonio Carlos Jobim",
+    "year": 1965,
+    "genre": "latin",
+    "subgenre": "bossa nova",
+    "difficulty": "intermediate",
+    "tags": [
+      "bossa nova",
+      "romantic",
+      "fingerpicking",
+      "mellow",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Ebmaj7",
+          "Abmaj7",
+          "Ebmaj7",
+          "Abmaj7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Fm7",
+          "Bb7",
+          "Ebmaj7",
+          "Abm7",
+          "Db7",
+          "Gbmaj7",
+          "Bb7",
+          "Ebmaj7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Ebmaj7",
+      "Abmaj7",
+      "Ebmaj7",
+      "Abmaj7",
+      "Ebmaj7",
+      "Abmaj7",
+      "Ebmaj7",
+      "Abmaj7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7",
+      "Abm7",
+      "Db7",
+      "Gbmaj7",
+      "Bb7",
+      "Ebmaj7",
+      "Ebmaj7",
+      "Abmaj7",
+      "Ebmaj7",
+      "Abmaj7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7",
+      "Abm7",
+      "Db7",
+      "Gbmaj7",
+      "Bb7",
+      "Ebmaj7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "chega-de-saudade-joao-gilberto",
+    "title": "Chega de Saudade (No More Blues)",
+    "artist": "João Gilberto",
+    "year": 1959,
+    "genre": "latin",
+    "subgenre": "bossa nova",
+    "difficulty": "advanced",
+    "tags": [
+      "bossa nova",
+      "classic",
+      "jazz",
+      "complex",
+      "fingerpicking"
+    ],
+    "capo": 0,
+    "key": "F",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Fm",
+          "Gm7",
+          "C7",
+          "Fm",
+          "Bb7",
+          "Eb",
+          "Ab",
+          "Db7",
+          "C7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Fmaj7",
+          "G9",
+          "Gm7",
+          "C7",
+          "Am7",
+          "D7",
+          "Gm7",
+          "C7",
+          "Fmaj7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Fm",
+      "Gm7",
+      "C7",
+      "Fm",
+      "Bb7",
+      "Eb",
+      "Ab",
+      "Db7",
+      "C7",
+      "Fmaj7",
+      "G9",
+      "Gm7",
+      "C7",
+      "Am7",
+      "D7",
+      "Gm7",
+      "C7",
+      "Fmaj7",
+      "Fm",
+      "Gm7",
+      "C7",
+      "Fm",
+      "Bb7",
+      "Eb",
+      "Ab",
+      "Db7",
+      "C7",
+      "Fmaj7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "insensatez-antonio-carlos-jobim",
+    "title": "Insensatez",
+    "artist": "Antonio Carlos Jobim",
+    "year": 1963,
+    "genre": "latin",
+    "subgenre": "bossa nova",
+    "difficulty": "advanced",
+    "tags": [
+      "bossa nova",
+      "jazz",
+      "classic",
+      "fingerpicking",
+      "complex"
+    ],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Dm",
+          "Db7",
+          "Cm7",
+          "Cdim7",
+          "Bm7",
+          "Bbmaj7",
+          "Am7"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "Gm7",
+          "C7",
+          "Fmaj7",
+          "Dm7",
+          "Em7",
+          "A7",
+          "Dm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "Db7",
+      "Cm7",
+      "Cdim7",
+      "Bm7",
+      "Bbmaj7",
+      "Am7",
+      "Gm7",
+      "C7",
+      "Fmaj7",
+      "Dm7",
+      "Em7",
+      "A7",
+      "Dm",
+      "Dm",
+      "Db7",
+      "Cm7",
+      "Cdim7",
+      "Bm7",
+      "Bbmaj7",
+      "Am7",
+      "Gm7",
+      "C7",
+      "Fmaj7",
+      "Dm7",
+      "Em7",
+      "A7",
+      "Dm"
+    ],
+    "songStructure": [
+      "Verse",
+      "Bridge",
+      "Verse",
+      "Bridge"
+    ]
+  },
+  {
+    "id": "de-musica-ligera-soda-stereo",
+    "title": "De Musica Ligera",
+    "artist": "Soda Stereo",
+    "year": 1990,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "latin rock",
+      "Argentina",
+      "90s",
+      "rock",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "E",
+          "B",
+          "F#m",
+          "A",
+          "E",
+          "B"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "A",
+      "E",
+      "B",
+      "F#m",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "A",
+      "A",
+      "E",
+      "B",
+      "F#m",
+      "A",
+      "E",
+      "B"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "persiana-americana-soda-stereo",
+    "title": "Persiana Americana",
+    "artist": "Soda Stereo",
+    "year": 1992,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "latin rock",
+      "Argentina",
+      "90s",
+      "rock",
+      "new wave"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Dm",
+          "G",
+          "Dm",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "C",
+          "Bb",
+          "G",
+          "Dm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "G",
+      "Dm",
+      "G",
+      "Dm",
+      "G",
+      "Dm",
+      "G",
+      "F",
+      "C",
+      "Bb",
+      "G",
+      "Dm",
+      "Dm",
+      "G",
+      "Dm",
+      "G",
+      "F",
+      "C",
+      "Bb",
+      "G",
+      "Dm"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "nada-personal-soda-stereo",
+    "title": "Nada Personal",
+    "artist": "Soda Stereo",
+    "year": 1985,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "beginner",
+    "tags": [
+      "latin rock",
+      "Argentina",
+      "80s",
+      "new wave",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "G",
+          "F",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "G",
+      "F",
+      "E",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "C",
+      "G",
+      "Am",
+      "E",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "C",
+      "G",
+      "Am",
+      "E"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "rayando-el-sol-mana",
+    "title": "Rayando el Sol",
+    "artist": "Maná",
+    "year": 1990,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "beginner",
+    "tags": [
+      "latin rock",
+      "Mexico",
+      "90s",
+      "romantic",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "D",
+          "Bm",
+          "Em",
+          "Am",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "C",
+      "D",
+      "Bm",
+      "Em",
+      "Am",
+      "D",
+      "G",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "C",
+      "D",
+      "Bm",
+      "Em",
+      "Am",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "mariposa-traicionera-mana",
+    "title": "Mariposa Traicionera",
+    "artist": "Maná",
+    "year": 2002,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "latin rock",
+      "Mexico",
+      "2000s",
+      "upbeat",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Em",
+          "C",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "Em"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G",
+      "D",
+      "Em"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "vivir-sin-aire-mana",
+    "title": "Vivir Sin Aire",
+    "artist": "Maná",
+    "year": 1993,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "latin rock",
+      "Mexico",
+      "90s",
+      "ballad",
+      "romantic"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "F",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "G",
+          "Em",
+          "Am",
+          "F",
+          "G",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "F",
+      "G",
+      "Em",
+      "Am",
+      "F",
+      "G",
+      "C",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "F",
+      "G",
+      "Em",
+      "Am",
+      "F",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "oye-mi-amor-mana",
+    "title": "Oye Mi Amor",
+    "artist": "Maná",
+    "year": 1992,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "beginner",
+    "tags": [
+      "latin rock",
+      "Mexico",
+      "90s",
+      "upbeat",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "D",
+          "A",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "E",
+          "F#m",
+          "D",
+          "E",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "D",
+      "A",
+      "D",
+      "A",
+      "D",
+      "A",
+      "D",
+      "D",
+      "E",
+      "F#m",
+      "D",
+      "E",
+      "A",
+      "A",
+      "D",
+      "A",
+      "D",
+      "D",
+      "E",
+      "F#m",
+      "D",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "clavado-en-un-bar-mana",
+    "title": "Clavado en un Bar",
+    "artist": "Maná",
+    "year": 1994,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "beginner",
+    "tags": [
+      "latin rock",
+      "Mexico",
+      "90s",
+      "acoustic",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "Em",
+          "Am",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Em",
+      "Am",
+      "D",
+      "G",
+      "Em",
+      "Am",
+      "D",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "G",
+      "G",
+      "Em",
+      "Am",
+      "D",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "la-ingrata-cafe-tacvba",
+    "title": "La Ingrata",
+    "artist": "Café Tacvba",
+    "year": 1994,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "latin rock",
+      "Mexico",
+      "90s",
+      "norteño",
+      "upbeat"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 142,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "A",
+          "D",
+          "A7",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "A7",
+      "D",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "A7",
+      "D"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "eres-cafe-tacvba",
+    "title": "Eres",
+    "artist": "Café Tacvba",
+    "year": 1994,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "latin rock",
+      "Mexico",
+      "90s",
+      "ballad",
+      "romantic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Gmaj7",
+          "Bm7",
+          "Cmaj7",
+          "Am7",
+          "D7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Cmaj7",
+          "D7",
+          "Bm7",
+          "Em7",
+          "Am7",
+          "D7",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Gmaj7",
+      "Bm7",
+      "Cmaj7",
+      "Am7",
+      "D7",
+      "Gmaj7",
+      "Bm7",
+      "Cmaj7",
+      "Am7",
+      "D7",
+      "Cmaj7",
+      "D7",
+      "Bm7",
+      "Em7",
+      "Am7",
+      "D7",
+      "G",
+      "Gmaj7",
+      "Bm7",
+      "Cmaj7",
+      "Am7",
+      "D7",
+      "Cmaj7",
+      "D7",
+      "Bm7",
+      "Em7",
+      "Am7",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "la-negra-tomasa-caifanes",
+    "title": "La Negra Tomasa",
+    "artist": "Caifanes",
+    "year": 1990,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "beginner",
+    "tags": [
+      "latin rock",
+      "Mexico",
+      "90s",
+      "cumbia",
+      "upbeat"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "Dm",
+          "Am",
+          "E7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Am",
+          "F",
+          "C",
+          "E7",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "Dm",
+      "Am",
+      "E7",
+      "Am",
+      "Dm",
+      "Am",
+      "E7",
+      "Am",
+      "F",
+      "C",
+      "E7",
+      "Am",
+      "Am",
+      "Dm",
+      "Am",
+      "E7",
+      "Am",
+      "F",
+      "C",
+      "E7",
+      "Am"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "afuera-caifanes",
+    "title": "Afuera",
+    "artist": "Caifanes",
+    "year": 1992,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "latin rock",
+      "Mexico",
+      "90s",
+      "dark",
+      "rock"
+    ],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 122,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Dm",
+          "Bb",
+          "C",
+          "Dm"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Bb",
+          "F",
+          "C",
+          "Dm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "Bb",
+      "C",
+      "Dm",
+      "Dm",
+      "Bb",
+      "C",
+      "Dm",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "Dm",
+      "Bb",
+      "C",
+      "Dm",
+      "Bb",
+      "F",
+      "C",
+      "Dm"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "chan-chan-compay-segundo",
+    "title": "Chan Chan",
+    "artist": "Compay Segundo",
+    "year": 1997,
+    "genre": "latin",
+    "subgenre": "son cubano",
+    "difficulty": "intermediate",
+    "tags": [
+      "son",
+      "Cuba",
+      "classic",
+      "acoustic",
+      "fingerpicking"
+    ],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "F#m",
+          "B7",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "A",
+          "E7",
+          "A",
+          "F#m"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F#m",
+      "B7",
+      "E",
+      "A",
+      "F#m",
+      "B7",
+      "E",
+      "A",
+      "D",
+      "A",
+      "E7",
+      "A",
+      "F#m",
+      "F#m",
+      "B7",
+      "E",
+      "A",
+      "D",
+      "A",
+      "E7",
+      "A",
+      "F#m"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "el-cuarto-de-tula-compay-segundo",
+    "title": "El Cuarto de Tula",
+    "artist": "Compay Segundo",
+    "year": 1997,
+    "genre": "latin",
+    "subgenre": "son cubano",
+    "difficulty": "intermediate",
+    "tags": [
+      "son",
+      "Cuba",
+      "classic",
+      "groove",
+      "danceable"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "A7",
+          "D7",
+          "A7",
+          "E7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D7",
+          "A7",
+          "E7",
+          "A7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A7",
+      "D7",
+      "A7",
+      "E7",
+      "A7",
+      "D7",
+      "A7",
+      "E7",
+      "D7",
+      "A7",
+      "E7",
+      "A7",
+      "A7",
+      "D7",
+      "A7",
+      "E7",
+      "D7",
+      "A7",
+      "E7",
+      "A7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "dos-gardenias-buena-vista",
+    "title": "Dos Gardenias",
+    "artist": "Buena Vista Social Club",
+    "year": 1997,
+    "genre": "latin",
+    "subgenre": "bolero cubano",
+    "difficulty": "intermediate",
+    "tags": [
+      "bolero",
+      "Cuba",
+      "classic",
+      "romantic",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Bb",
+          "F7",
+          "Bb",
+          "Bb7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Eb",
+          "Ebm",
+          "Bb",
+          "Cm7",
+          "F7",
+          "Bb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bb",
+      "F7",
+      "Bb",
+      "Bb7",
+      "Bb",
+      "F7",
+      "Bb",
+      "Bb7",
+      "Eb",
+      "Ebm",
+      "Bb",
+      "Cm7",
+      "F7",
+      "Bb",
+      "Bb",
+      "F7",
+      "Bb",
+      "Bb7",
+      "Eb",
+      "Ebm",
+      "Bb",
+      "Cm7",
+      "F7",
+      "Bb"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "candela-buena-vista",
+    "title": "Candela",
+    "artist": "Buena Vista Social Club",
+    "year": 1997,
+    "genre": "latin",
+    "subgenre": "son cubano",
+    "difficulty": "intermediate",
+    "tags": [
+      "son",
+      "Cuba",
+      "classic",
+      "upbeat",
+      "danceable"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Cm",
+          "G7",
+          "Cm",
+          "G7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Fm",
+          "Cm",
+          "G7",
+          "Cm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Cm",
+      "G7",
+      "Cm",
+      "G7",
+      "Cm",
+      "G7",
+      "Cm",
+      "G7",
+      "Fm",
+      "Cm",
+      "G7",
+      "Cm",
+      "Cm",
+      "G7",
+      "Cm",
+      "G7",
+      "Fm",
+      "Cm",
+      "G7",
+      "Cm"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "corre-jesse-joy",
+    "title": "Corre",
+    "artist": "Jesse & Joy",
+    "year": 2011,
+    "genre": "latin",
+    "subgenre": "latin pop",
+    "difficulty": "beginner",
+    "tags": [
+      "latin pop",
+      "Mexico",
+      "2010s",
+      "singalong",
+      "acoustic"
+    ],
+    "capo": 2,
+    "key": "G",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "G",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "me-voy-jesse-joy",
+    "title": "Me Voy",
+    "artist": "Jesse & Joy",
+    "year": 2007,
+    "genre": "latin",
+    "subgenre": "latin pop",
+    "difficulty": "beginner",
+    "tags": [
+      "latin pop",
+      "Mexico",
+      "2000s",
+      "singalong",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "F",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "G",
+          "Am",
+          "Em",
+          "F",
+          "G",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "F",
+      "G",
+      "Am",
+      "Em",
+      "F",
+      "G",
+      "C",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "F",
+      "G",
+      "Am",
+      "Em",
+      "F",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "hasta-la-raiz-natalia-lafourcade",
+    "title": "Hasta la Raíz",
+    "artist": "Natalia Lafourcade",
+    "year": 2015,
+    "genre": "latin",
+    "subgenre": "latin pop",
+    "difficulty": "beginner",
+    "tags": [
+      "latin pop",
+      "Mexico",
+      "acoustic",
+      "romantic",
+      "fingerpicking"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Dm",
+          "Am",
+          "Bb",
+          "F",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Bb",
+          "F",
+          "Gm",
+          "C",
+          "F"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "Am",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "Am",
+      "Bb",
+      "F",
+      "C",
+      "Bb",
+      "F",
+      "Gm",
+      "C",
+      "F",
+      "Dm",
+      "Am",
+      "Bb",
+      "F",
+      "C",
+      "Bb",
+      "F",
+      "Gm",
+      "C",
+      "F"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "tu-si-sabes-quererme-natalia-lafourcade",
+    "title": "Tú Sí Sabes Quererme",
+    "artist": "Natalia Lafourcade",
+    "year": 2015,
+    "genre": "latin",
+    "subgenre": "latin pop",
+    "difficulty": "beginner",
+    "tags": [
+      "latin pop",
+      "Mexico",
+      "acoustic",
+      "romantic",
+      "mellow"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "Em",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "G",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "al-otro-lado-del-rio-jorge-drexler",
+    "title": "Al Otro Lado del Río",
+    "artist": "Jorge Drexler",
+    "year": 2004,
+    "genre": "latin",
+    "subgenre": "latin folk",
+    "difficulty": "beginner",
+    "tags": [
+      "latin folk",
+      "Uruguay",
+      "acoustic",
+      "fingerpicking",
+      "oscar-winning"
+    ],
+    "capo": 2,
+    "key": "C",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "Am",
+          "F",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "G",
+          "Em",
+          "Am",
+          "F",
+          "G",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "Am",
+      "F",
+      "G",
+      "C",
+      "Am",
+      "F",
+      "G",
+      "F",
+      "G",
+      "Em",
+      "Am",
+      "F",
+      "G",
+      "C",
+      "C",
+      "Am",
+      "F",
+      "G",
+      "F",
+      "G",
+      "Em",
+      "Am",
+      "F",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "guantanamera-traditional",
+    "title": "Guantanamera",
+    "artist": "Traditional (Cuba)",
+    "year": 1929,
+    "genre": "latin",
+    "subgenre": "son cubano",
+    "difficulty": "beginner",
+    "tags": [
+      "traditional",
+      "Cuba",
+      "classic",
+      "singalong",
+      "campfire"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "F",
+          "G7",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "F",
+          "G7",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "F",
+      "G7",
+      "C",
+      "C",
+      "F",
+      "G7",
+      "C",
+      "C",
+      "F",
+      "G7",
+      "C",
+      "C",
+      "F",
+      "G7",
+      "C",
+      "C",
+      "F",
+      "G7",
+      "C"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Verse"
+    ]
+  },
+  {
+    "id": "la-bamba-traditional",
+    "title": "La Bamba",
+    "artist": "Traditional (Mexico)",
+    "year": 1958,
+    "genre": "latin",
+    "subgenre": "son jarocho",
+    "difficulty": "beginner",
+    "tags": [
+      "traditional",
+      "Mexico",
+      "classic",
+      "upbeat",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 144,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "F",
+          "G7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "F",
+          "G7",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "F",
+      "G7",
+      "C",
+      "F",
+      "G7",
+      "C",
+      "F",
+      "G7",
+      "C",
+      "F",
+      "G7",
+      "C",
+      "F",
+      "G7",
+      "C",
+      "F",
+      "G7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "cielito-lindo-traditional",
+    "title": "Cielito Lindo",
+    "artist": "Traditional (Mexico)",
+    "year": 1882,
+    "genre": "latin",
+    "subgenre": "ranchera",
+    "difficulty": "beginner",
+    "tags": [
+      "traditional",
+      "Mexico",
+      "classic",
+      "singalong",
+      "waltz"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 132,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "G7",
+          "C",
+          "G7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "F",
+          "C",
+          "G7",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "G7",
+      "C",
+      "G7",
+      "C",
+      "G7",
+      "C",
+      "C",
+      "F",
+      "C",
+      "G7",
+      "C",
+      "C",
+      "G7",
+      "C",
+      "G7",
+      "C",
+      "F",
+      "C",
+      "G7",
+      "C"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "malaguena-traditional",
+    "title": "Malagueña",
+    "artist": "Traditional (Spain)",
+    "year": 1920,
+    "genre": "latin",
+    "subgenre": "flamenco",
+    "difficulty": "advanced",
+    "tags": [
+      "flamenco",
+      "Spain",
+      "traditional",
+      "fingerpicking",
+      "classical"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "G",
+          "F",
+          "E",
+          "Am",
+          "G",
+          "F",
+          "E7"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "Am",
+          "E7",
+          "Am",
+          "E7",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "G",
+      "F",
+      "E",
+      "Am",
+      "G",
+      "F",
+      "E7",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "Am",
+      "G",
+      "F",
+      "E7",
+      "Am",
+      "E7",
+      "Am",
+      "E7",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "Am",
+      "G",
+      "F",
+      "E7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Bridge",
+      "Verse"
+    ]
+  },
+  {
+    "id": "besame-mucho-consuelo-velazquez",
+    "title": "Bésame Mucho",
+    "artist": "Consuelo Velázquez",
+    "year": 1940,
+    "genre": "latin",
+    "subgenre": "bolero",
+    "difficulty": "intermediate",
+    "tags": [
+      "bolero",
+      "Mexico",
+      "classic",
+      "romantic",
+      "fingerpicking"
+    ],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Dm",
+          "E7",
+          "Am",
+          "A7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Dm",
+          "Gm",
+          "Dm",
+          "A7",
+          "Dm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "E7",
+      "Am",
+      "A7",
+      "Dm",
+      "Gm",
+      "Dm",
+      "A7",
+      "Dm",
+      "Dm",
+      "E7",
+      "Am",
+      "A7",
+      "Dm",
+      "Gm",
+      "Dm",
+      "A7",
+      "Dm"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "perfidia-alberto-dominguez",
+    "title": "Perfidia",
+    "artist": "Alberto Domínguez",
+    "year": 1939,
+    "genre": "latin",
+    "subgenre": "bolero",
+    "difficulty": "intermediate",
+    "tags": [
+      "bolero",
+      "Mexico",
+      "classic",
+      "romantic",
+      "jazz-influenced"
+    ],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Dm",
+          "A7",
+          "Dm",
+          "A7",
+          "Dm"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Gm",
+          "A7",
+          "Dm",
+          "Gm",
+          "A7",
+          "Dm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "A7",
+      "Dm",
+      "A7",
+      "Dm",
+      "Dm",
+      "A7",
+      "Dm",
+      "A7",
+      "Dm",
+      "Gm",
+      "A7",
+      "Dm",
+      "Gm",
+      "A7",
+      "Dm",
+      "Dm",
+      "A7",
+      "Dm",
+      "Gm",
+      "A7",
+      "Dm"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "sabor-a-mi-alvaro-carrillo",
+    "title": "Sábor a Mí",
+    "artist": "Álvaro Carrillo",
+    "year": 1959,
+    "genre": "latin",
+    "subgenre": "bolero",
+    "difficulty": "intermediate",
+    "tags": [
+      "bolero",
+      "Mexico",
+      "classic",
+      "romantic",
+      "fingerpicking"
+    ],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Ebmaj7",
+          "Abmaj7",
+          "Ebmaj7",
+          "Cm7",
+          "Fm7",
+          "Bb7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Abmaj7",
+          "Bb7",
+          "Gm7",
+          "Cm7",
+          "Fm7",
+          "Bb7",
+          "Ebmaj7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Ebmaj7",
+      "Abmaj7",
+      "Ebmaj7",
+      "Cm7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7",
+      "Abmaj7",
+      "Ebmaj7",
+      "Cm7",
+      "Fm7",
+      "Bb7",
+      "Abmaj7",
+      "Bb7",
+      "Gm7",
+      "Cm7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7",
+      "Ebmaj7",
+      "Abmaj7",
+      "Ebmaj7",
+      "Cm7",
+      "Fm7",
+      "Bb7",
+      "Abmaj7",
+      "Bb7",
+      "Gm7",
+      "Cm7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "solamente-una-vez-agustin-lara",
+    "title": "Solamente una Vez",
+    "artist": "Agustín Lara",
+    "year": 1941,
+    "genre": "latin",
+    "subgenre": "bolero",
+    "difficulty": "intermediate",
+    "tags": [
+      "bolero",
+      "Mexico",
+      "classic",
+      "romantic",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "E7",
+          "Am",
+          "D7",
+          "G7",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "Fm",
+          "C",
+          "G7",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "E7",
+      "Am",
+      "D7",
+      "G7",
+      "C",
+      "C",
+      "E7",
+      "Am",
+      "D7",
+      "G7",
+      "C",
+      "F",
+      "Fm",
+      "C",
+      "G7",
+      "C",
+      "C",
+      "E7",
+      "Am",
+      "D7",
+      "G7",
+      "C",
+      "F",
+      "Fm",
+      "C",
+      "G7",
+      "C"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "historia-de-un-amor-carlos-eleta-almaran",
+    "title": "Historia de un Amor",
+    "artist": "Carlos Eleta Almarán",
+    "year": 1955,
+    "genre": "latin",
+    "subgenre": "bolero",
+    "difficulty": "intermediate",
+    "tags": [
+      "bolero",
+      "Panama",
+      "classic",
+      "romantic",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Dm",
+          "E7",
+          "Am",
+          "A7",
+          "Dm"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Gm",
+          "Dm",
+          "A7",
+          "Dm",
+          "Bb7",
+          "A7",
+          "Dm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "E7",
+      "Am",
+      "A7",
+      "Dm",
+      "Dm",
+      "E7",
+      "Am",
+      "A7",
+      "Dm",
+      "Gm",
+      "Dm",
+      "A7",
+      "Dm",
+      "Bb7",
+      "A7",
+      "Dm",
+      "Dm",
+      "E7",
+      "Am",
+      "A7",
+      "Dm",
+      "Gm",
+      "Dm",
+      "A7",
+      "Dm",
+      "Bb7",
+      "A7",
+      "Dm"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "el-condor-pasa-traditional",
+    "title": "El Cóndor Pasa",
+    "artist": "Traditional (Peru)",
+    "year": 1913,
+    "genre": "latin",
+    "subgenre": "andean folk",
+    "difficulty": "beginner",
+    "tags": [
+      "traditional",
+      "Peru",
+      "folk",
+      "fingerpicking",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "G",
+          "Am",
+          "G",
+          "Am"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "E7",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "G",
+      "Am",
+      "G",
+      "Am",
+      "Am",
+      "G",
+      "Am",
+      "G",
+      "Am",
+      "C",
+      "G",
+      "Am",
+      "E7",
+      "Am",
+      "Am",
+      "G",
+      "Am",
+      "G",
+      "Am",
+      "C",
+      "G",
+      "Am",
+      "E7",
+      "Am"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "ojos-azules-traditional",
+    "title": "Ojos Azules",
+    "artist": "Traditional (Peru)",
+    "year": 1940,
+    "genre": "latin",
+    "subgenre": "andean folk",
+    "difficulty": "beginner",
+    "tags": [
+      "traditional",
+      "Peru",
+      "folk",
+      "acoustic",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 100,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "E7",
+          "Am",
+          "Dm",
+          "E7",
+          "Am"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Dm",
+          "Am",
+          "E7",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "E7",
+      "Am",
+      "Dm",
+      "E7",
+      "Am",
+      "Am",
+      "E7",
+      "Am",
+      "Dm",
+      "E7",
+      "Am",
+      "Dm",
+      "Am",
+      "E7",
+      "Am",
+      "Am",
+      "E7",
+      "Am",
+      "Dm",
+      "E7",
+      "Am",
+      "Dm",
+      "Am",
+      "E7",
+      "Am"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "que-sera-que-sera-jose-alfredo-jimenez",
+    "title": "El Rey",
+    "artist": "José Alfredo Jiménez",
+    "year": 1971,
+    "genre": "latin",
+    "subgenre": "ranchera",
+    "difficulty": "beginner",
+    "tags": [
+      "ranchera",
+      "Mexico",
+      "classic",
+      "singalong",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 100,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "G7",
+          "C",
+          "F",
+          "G7",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "C",
+          "G7",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "G7",
+      "C",
+      "F",
+      "G7",
+      "C",
+      "C",
+      "G7",
+      "C",
+      "F",
+      "G7",
+      "C",
+      "F",
+      "C",
+      "G7",
+      "C",
+      "C",
+      "G7",
+      "C",
+      "F",
+      "G7",
+      "C",
+      "F",
+      "C",
+      "G7",
+      "C"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "cucurrucucu-paloma-traditional",
+    "title": "Cucurrucucú Paloma",
+    "artist": "Traditional (Mexico)",
+    "year": 1954,
+    "genre": "latin",
+    "subgenre": "ranchera",
+    "difficulty": "intermediate",
+    "tags": [
+      "ranchera",
+      "Mexico",
+      "classic",
+      "ballad",
+      "romantic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "D7",
+          "G",
+          "D7",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "D7",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D7",
+      "G",
+      "D7",
+      "G",
+      "G",
+      "D7",
+      "G",
+      "D7",
+      "G",
+      "C",
+      "G",
+      "Am",
+      "D7",
+      "G",
+      "G",
+      "D7",
+      "G",
+      "D7",
+      "G",
+      "C",
+      "G",
+      "Am",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "amor-eterno-rocio-durcal",
+    "title": "Amor Eterno",
+    "artist": "Rocío Dúrcal",
+    "year": 1984,
+    "genre": "latin",
+    "subgenre": "ranchera",
+    "difficulty": "intermediate",
+    "tags": [
+      "ranchera",
+      "Mexico",
+      "classic",
+      "ballad",
+      "emotional"
+    ],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 68,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Bb",
+          "F7",
+          "Bb",
+          "Eb",
+          "F7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Eb",
+          "Bb",
+          "Gm",
+          "Cm",
+          "F7",
+          "Bb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bb",
+      "F7",
+      "Bb",
+      "Eb",
+      "F7",
+      "Bb",
+      "F7",
+      "Bb",
+      "Eb",
+      "F7",
+      "Eb",
+      "Bb",
+      "Gm",
+      "Cm",
+      "F7",
+      "Bb",
+      "Bb",
+      "F7",
+      "Bb",
+      "Eb",
+      "F7",
+      "Eb",
+      "Bb",
+      "Gm",
+      "Cm",
+      "F7",
+      "Bb"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "quizas-quizas-quizas-osvaldo-farres",
+    "title": "Quizás, Quizás, Quizás",
+    "artist": "Osvaldo Farrés",
+    "year": 1947,
+    "genre": "latin",
+    "subgenre": "bolero cubano",
+    "difficulty": "beginner",
+    "tags": [
+      "bolero",
+      "Cuba",
+      "classic",
+      "romantic",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "E7",
+          "Am",
+          "G7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "Fm",
+          "C",
+          "G7",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "E7",
+      "Am",
+      "G7",
+      "C",
+      "E7",
+      "Am",
+      "G7",
+      "F",
+      "Fm",
+      "C",
+      "G7",
+      "C",
+      "C",
+      "E7",
+      "Am",
+      "G7",
+      "F",
+      "Fm",
+      "C",
+      "G7",
+      "C"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "somos-novios-armando-manzanero",
+    "title": "Somos Novios",
+    "artist": "Armando Manzanero",
+    "year": 1968,
+    "genre": "latin",
+    "subgenre": "bolero",
+    "difficulty": "intermediate",
+    "tags": [
+      "bolero",
+      "Mexico",
+      "classic",
+      "romantic",
+      "smooth"
+    ],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 66,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Bbmaj7",
+          "Gm7",
+          "Cm7",
+          "F7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Ebmaj7",
+          "Cm7",
+          "Fm7",
+          "Bb7",
+          "Ebmaj7",
+          "Dm7",
+          "Cm7",
+          "F7",
+          "Bb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bbmaj7",
+      "Gm7",
+      "Cm7",
+      "F7",
+      "Bbmaj7",
+      "Gm7",
+      "Cm7",
+      "F7",
+      "Ebmaj7",
+      "Cm7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7",
+      "Dm7",
+      "Cm7",
+      "F7",
+      "Bb",
+      "Bbmaj7",
+      "Gm7",
+      "Cm7",
+      "F7",
+      "Ebmaj7",
+      "Cm7",
+      "Fm7",
+      "Bb7",
+      "Ebmaj7",
+      "Dm7",
+      "Cm7",
+      "F7",
+      "Bb"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "volveré-y-será-tan-diferente-carlos-rivera",
+    "title": "Bello Embustero",
+    "artist": "Pedro Infante",
+    "year": 1951,
+    "genre": "latin",
+    "subgenre": "bolero",
+    "difficulty": "beginner",
+    "tags": [
+      "bolero",
+      "Mexico",
+      "classic",
+      "romantic",
+      "traditional"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "D7",
+          "G",
+          "Am",
+          "D7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "D7",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D7",
+      "G",
+      "Am",
+      "D7",
+      "G",
+      "D7",
+      "G",
+      "Am",
+      "D7",
+      "C",
+      "G",
+      "Am",
+      "D7",
+      "G",
+      "G",
+      "D7",
+      "G",
+      "Am",
+      "D7",
+      "C",
+      "G",
+      "Am",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "bamboleo-gipsy-kings",
+    "title": "Bamboleo",
+    "artist": "Gipsy Kings",
+    "year": 1987,
+    "genre": "latin",
+    "subgenre": "flamenco pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "flamenco",
+      "rumba",
+      "upbeat",
+      "France",
+      "danceable"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 142,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "Dm",
+          "E7",
+          "Am"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "C",
+          "Dm",
+          "E7",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "Dm",
+      "E7",
+      "Am",
+      "Am",
+      "Dm",
+      "E7",
+      "Am",
+      "F",
+      "C",
+      "Dm",
+      "E7",
+      "Am",
+      "Am",
+      "Dm",
+      "E7",
+      "Am",
+      "F",
+      "C",
+      "Dm",
+      "E7",
+      "Am"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "volare-gipsy-kings",
+    "title": "Volare",
+    "artist": "Gipsy Kings",
+    "year": 1989,
+    "genre": "latin",
+    "subgenre": "flamenco pop",
+    "difficulty": "beginner",
+    "tags": [
+      "flamenco",
+      "rumba",
+      "upbeat",
+      "classic",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 146,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "Am",
+          "F",
+          "G7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G7",
+          "C",
+          "F",
+          "G7",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "Am",
+      "F",
+      "G7",
+      "C",
+      "Am",
+      "F",
+      "G7",
+      "C",
+      "G7",
+      "C",
+      "F",
+      "G7",
+      "C",
+      "C",
+      "Am",
+      "F",
+      "G7",
+      "C",
+      "G7",
+      "C",
+      "F",
+      "G7",
+      "C"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  }
+]

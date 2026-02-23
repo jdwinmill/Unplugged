@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "pop_02_001",
+    "title": "Thinking Out Loud",
+    "artist": "Ed Sheeran",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "pop soul",
+    "difficulty": "intermediate",
+    "tags": ["romantic", "slow", "soul", "ballad"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 79,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "D/F#", "G", "A"],
+      "chorus": ["D", "D/F#", "G", "A", "Em7", "A"]
+    },
+    "fullProgression": ["D", "D/F#", "G", "A"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_002",
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "year": 2017,
+    "genre": "pop",
+    "subgenre": "pop ballad",
+    "difficulty": "beginner",
+    "tags": ["romantic", "wedding", "acoustic", "ballad"],
+    "capo": 1,
+    "key": "Ab",
+    "bpm": 95,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["G", "Em", "C", "D"],
+      "chorus": ["G", "Em", "C", "D"]
+    },
+    "fullProgression": ["G", "Em", "C", "D"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_003",
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "year": 2017,
+    "genre": "pop",
+    "subgenre": "dance pop",
+    "difficulty": "beginner",
+    "tags": ["catchy", "danceable", "upbeat"],
+    "capo": 0,
+    "key": "C#m",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C#m", "F#m", "A", "B"],
+      "chorus": ["C#m", "F#m", "A", "B"]
+    },
+    "fullProgression": ["C#m", "F#m", "A", "B"],
+    "songStructure": ["verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_004",
+    "title": "Photograph",
+    "artist": "Ed Sheeran",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "pop ballad",
+    "difficulty": "beginner",
+    "tags": ["nostalgic", "acoustic", "emotional"],
+    "capo": 4,
+    "key": "E",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "C#m", "A", "B"],
+      "chorus": ["E", "C#m", "A", "B"]
+    },
+    "fullProgression": ["E", "C#m", "A", "B"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_005",
+    "title": "Castle on the Hill",
+    "artist": "Ed Sheeran",
+    "year": 2017,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "intermediate",
+    "tags": ["anthemic", "nostalgic", "upbeat", "driving"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 135,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "Bm", "G", "D"],
+      "chorus": ["D", "G", "A", "Bm", "G"]
+    },
+    "fullProgression": ["D", "Bm", "G", "D", "G", "A"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_006",
+    "title": "Happier",
+    "artist": "Ed Sheeran",
+    "year": 2017,
+    "genre": "pop",
+    "subgenre": "pop ballad",
+    "difficulty": "beginner",
+    "tags": ["emotional", "breakup", "sad", "acoustic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["C", "G", "Am", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_007",
+    "title": "Galway Girl",
+    "artist": "Ed Sheeran",
+    "year": 2017,
+    "genre": "pop",
+    "subgenre": "celtic pop",
+    "difficulty": "intermediate",
+    "tags": ["upbeat", "irish", "folk pop", "fun"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A"],
+      "chorus": ["D", "Bm", "G", "A"]
+    },
+    "fullProgression": ["D", "G", "D", "A", "Bm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_008",
+    "title": "Dive",
+    "artist": "Ed Sheeran",
+    "year": 2017,
+    "genre": "pop",
+    "subgenre": "pop soul",
+    "difficulty": "intermediate",
+    "tags": ["soul", "romantic", "groovy"],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 86,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F#m", "Dmaj7", "A", "E"],
+      "chorus": ["F#m", "D", "A", "E"]
+    },
+    "fullProgression": ["F#m", "Dmaj7", "A", "E"],
+    "songStructure": ["verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_009",
+    "title": "The A Team",
+    "artist": "Ed Sheeran",
+    "year": 2011,
+    "genre": "pop",
+    "subgenre": "indie pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "sad", "emotional", "fingerpicking"],
+    "capo": 3,
+    "key": "A",
+    "bpm": 87,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "E", "Bm", "D"],
+      "chorus": ["A", "E", "Bm", "D"]
+    },
+    "fullProgression": ["A", "E", "Bm", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_010",
+    "title": "Lego House",
+    "artist": "Ed Sheeran",
+    "year": 2011,
+    "genre": "pop",
+    "subgenre": "indie pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "romantic", "upbeat"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 97,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["C", "G", "Am", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_011",
+    "title": "Give Me Love",
+    "artist": "Ed Sheeran",
+    "year": 2011,
+    "genre": "pop",
+    "subgenre": "indie pop",
+    "difficulty": "intermediate",
+    "tags": ["emotional", "slow", "acoustic", "ballad"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 69,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Cadd9", "G", "Cadd9"],
+      "chorus": ["Em", "Cadd9", "G", "D"]
+    },
+    "fullProgression": ["G", "Cadd9", "Em", "D"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_012",
+    "title": "Sing",
+    "artist": "Ed Sheeran",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "funk pop",
+    "difficulty": "intermediate",
+    "tags": ["funk", "upbeat", "danceable"],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F#m", "D", "A", "E"],
+      "chorus": ["F#m", "D", "A", "E"]
+    },
+    "fullProgression": ["F#m", "D", "A", "E"],
+    "songStructure": ["verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_013",
+    "title": "Drunk",
+    "artist": "Ed Sheeran",
+    "year": 2011,
+    "genre": "pop",
+    "subgenre": "indie pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "emotional", "laid-back"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_014",
+    "title": "Love Story",
+    "artist": "Taylor Swift",
+    "year": 2008,
+    "genre": "pop",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["romantic", "story", "upbeat", "country"],
+    "capo": 2,
+    "key": "D",
+    "bpm": 119,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "Dsus4", "D", "G"],
+      "chorus": ["D", "A", "Bm", "G"]
+    },
+    "fullProgression": ["D", "Dsus4", "G", "A", "Bm"],
+    "songStructure": ["verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_015",
+    "title": "You Belong with Me",
+    "artist": "Taylor Swift",
+    "year": 2008,
+    "genre": "pop",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["upbeat", "fun", "country", "catchy"],
+    "capo": 4,
+    "key": "C",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_016",
+    "title": "Shake It Off",
+    "artist": "Taylor Swift",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "dance pop",
+    "difficulty": "beginner",
+    "tags": ["upbeat", "fun", "danceable", "catchy"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 160,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Am", "C", "G"],
+      "chorus": ["G", "Am", "C", "G"]
+    },
+    "fullProgression": ["G", "Am", "C"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_017",
+    "title": "Blank Space",
+    "artist": "Taylor Swift",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "synth pop",
+    "difficulty": "beginner",
+    "tags": ["sarcastic", "catchy", "fun"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "F#m", "D", "E"],
+      "chorus": ["A", "F#m", "D", "E"]
+    },
+    "fullProgression": ["A", "F#m", "D", "E"],
+    "songStructure": ["verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_018",
+    "title": "All Too Well (10 Minute Version)",
+    "artist": "Taylor Swift",
+    "year": 2021,
+    "genre": "pop",
+    "subgenre": "indie folk pop",
+    "difficulty": "intermediate",
+    "tags": ["emotional", "storytelling", "heartbreak", "acoustic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Cadd9", "Em", "D"],
+      "chorus": ["G", "Cadd9", "Em", "D"]
+    },
+    "fullProgression": ["G", "Cadd9", "Em", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "pop_02_019",
+    "title": "Cardigan",
+    "artist": "Taylor Swift",
+    "year": 2020,
+    "genre": "pop",
+    "subgenre": "indie folk pop",
+    "difficulty": "intermediate",
+    "tags": ["dreamy", "emotional", "indie", "nostalgic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 99,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "E", "D", "A"],
+      "chorus": ["A", "E", "F#m", "D"]
+    },
+    "fullProgression": ["A", "E", "D", "F#m"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_020",
+    "title": "Cruel Summer",
+    "artist": "Taylor Swift",
+    "year": 2019,
+    "genre": "pop",
+    "subgenre": "synth pop",
+    "difficulty": "intermediate",
+    "tags": ["upbeat", "summery", "catchy", "danceable"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 170,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "E", "F#m", "D"],
+      "chorus": ["A", "E", "F#m", "D"]
+    },
+    "fullProgression": ["A", "E", "F#m", "D"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_021",
+    "title": "Anti-Hero",
+    "artist": "Taylor Swift",
+    "year": 2022,
+    "genre": "pop",
+    "subgenre": "synth pop",
+    "difficulty": "beginner",
+    "tags": ["introspective", "catchy", "modern"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 97,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["C", "G", "Am", "F"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_022",
+    "title": "Style",
+    "artist": "Taylor Swift",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "synth pop",
+    "difficulty": "beginner",
+    "tags": ["cool", "dreamy", "romantic"],
+    "capo": 0,
+    "key": "C#m",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C#m", "A", "E", "B"],
+      "chorus": ["C#m", "A", "E", "B"]
+    },
+    "fullProgression": ["C#m", "A", "E", "B"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_023",
+    "title": "Enchanted",
+    "artist": "Taylor Swift",
+    "year": 2010,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "intermediate",
+    "tags": ["dreamy", "romantic", "whimsical"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "A", "Bm", "G"],
+      "chorus": ["D", "A", "Bm", "G"]
+    },
+    "fullProgression": ["D", "A", "Bm", "G"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_024",
+    "title": "Teardrops on My Guitar",
+    "artist": "Taylor Swift",
+    "year": 2006,
+    "genre": "pop",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["sad", "acoustic", "country", "heartbreak"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_025",
+    "title": "Tim McGraw",
+    "artist": "Taylor Swift",
+    "year": 2006,
+    "genre": "pop",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["nostalgic", "country", "sweet", "summery"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 89,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "C", "G"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_026",
+    "title": "Back to December",
+    "artist": "Taylor Swift",
+    "year": 2010,
+    "genre": "pop",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["sad", "apology", "heartbreak", "acoustic"],
+    "capo": 4,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Am", "C"],
+      "chorus": ["G", "D", "Am", "C"]
+    },
+    "fullProgression": ["G", "D", "Am", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_027",
+    "title": "Delicate",
+    "artist": "Taylor Swift",
+    "year": 2017,
+    "genre": "pop",
+    "subgenre": "synth pop",
+    "difficulty": "intermediate",
+    "tags": ["dreamy", "romantic", "ethereal"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bm", "G", "D", "A"],
+      "chorus": ["Bm", "G", "D", "A"]
+    },
+    "fullProgression": ["Bm", "G", "D", "A"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_028",
+    "title": "Willow",
+    "artist": "Taylor Swift",
+    "year": 2020,
+    "genre": "pop",
+    "subgenre": "indie folk pop",
+    "difficulty": "intermediate",
+    "tags": ["mystical", "whimsical", "acoustic", "dreamy"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Dsus2", "Cadd9", "G"],
+      "chorus": ["G", "Cadd9", "Em", "D"]
+    },
+    "fullProgression": ["G", "Dsus2", "Cadd9", "Em"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "pop_02_029",
+    "title": "Gravity",
+    "artist": "John Mayer",
+    "year": 2005,
+    "genre": "pop",
+    "subgenre": "blues pop",
+    "difficulty": "advanced",
+    "tags": ["blues", "soulful", "emotional", "guitar"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Gmaj7", "C9", "G"],
+      "chorus": ["C9", "G", "D", "C9"]
+    },
+    "fullProgression": ["G", "Gmaj7", "C9", "D"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "solo", "chorus", "outro"]
+  },
+  {
+    "id": "pop_02_030",
+    "title": "Waiting on the World to Change",
+    "artist": "John Mayer",
+    "year": 2006,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "beginner",
+    "tags": ["laid-back", "hopeful", "feel-good"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "F#m", "G", "D"],
+      "chorus": ["D", "A", "Bm", "G"]
+    },
+    "fullProgression": ["D", "F#m", "G", "A", "Bm"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_031",
+    "title": "Slow Dancing in a Burning Room",
+    "artist": "John Mayer",
+    "year": 2006,
+    "genre": "pop",
+    "subgenre": "blues pop",
+    "difficulty": "advanced",
+    "tags": ["heartbreak", "blues", "emotional", "guitar"],
+    "capo": 0,
+    "key": "C#m",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C#m", "A", "E", "B"],
+      "chorus": ["C#m", "A", "E", "B"]
+    },
+    "fullProgression": ["C#m", "A", "E", "B"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "solo", "chorus", "outro"]
+  },
+  {
+    "id": "pop_02_032",
+    "title": "Daughters",
+    "artist": "John Mayer",
+    "year": 2003,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "intermediate",
+    "tags": ["tender", "emotional", "acoustic", "thoughtful"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Am7", "Cmaj7", "G"],
+      "chorus": ["G", "Am7", "Cmaj7", "G"]
+    },
+    "fullProgression": ["G", "Am7", "Cmaj7", "G"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_033",
+    "title": "Your Body Is a Wonderland",
+    "artist": "John Mayer",
+    "year": 2001,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "intermediate",
+    "tags": ["romantic", "groovy", "acoustic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "E", "A"],
+      "chorus": ["E", "A", "B", "A"]
+    },
+    "fullProgression": ["E", "A", "B"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_034",
+    "title": "Stop This Train",
+    "artist": "John Mayer",
+    "year": 2006,
+    "genre": "pop",
+    "subgenre": "folk pop",
+    "difficulty": "advanced",
+    "tags": ["introspective", "acoustic", "fingerpicking", "emotional"],
+    "capo": 5,
+    "key": "D",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "D/F#", "G", "D"],
+      "chorus": ["D", "G", "D", "A"]
+    },
+    "fullProgression": ["D", "D/F#", "G", "A"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "pop_02_035",
+    "title": "Neon",
+    "artist": "John Mayer",
+    "year": 2001,
+    "genre": "pop",
+    "subgenre": "folk pop",
+    "difficulty": "advanced",
+    "tags": ["fingerpicking", "intricate", "groovy", "guitar"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "Em7", "D", "C"],
+      "chorus": ["Em", "D", "C", "B"]
+    },
+    "fullProgression": ["Em", "Em7", "D", "C", "B"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "solo", "outro"]
+  },
+  {
+    "id": "pop_02_036",
+    "title": "Why Georgia",
+    "artist": "John Mayer",
+    "year": 2001,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "intermediate",
+    "tags": ["introspective", "acoustic", "groovy"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 98,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Cadd9", "G", "Em", "Dsus4"],
+      "chorus": ["Cadd9", "G", "Em", "Dsus4"]
+    },
+    "fullProgression": ["Cadd9", "G", "Em", "Dsus4"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_037",
+    "title": "No Such Thing",
+    "artist": "John Mayer",
+    "year": 2001,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "intermediate",
+    "tags": ["upbeat", "feel-good", "acoustic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "C#m", "A", "B"],
+      "chorus": ["E", "C#m", "A", "B"]
+    },
+    "fullProgression": ["E", "C#m", "A", "B"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_038",
+    "title": "Half of My Heart",
+    "artist": "John Mayer",
+    "year": 2009,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "intermediate",
+    "tags": ["emotional", "acoustic", "duet"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Am", "C"],
+      "chorus": ["G", "D", "Am", "C"]
+    },
+    "fullProgression": ["G", "D", "Am", "C"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_039",
+    "title": "Free Fallin'",
+    "artist": "John Mayer",
+    "year": 2007,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "beginner",
+    "tags": ["classic", "acoustic", "feel-good", "cover"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 85,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "Fsus4", "F", "Bb"],
+      "chorus": ["F", "Fsus4", "Bb", "F"]
+    },
+    "fullProgression": ["F", "Fsus4", "Bb"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_040",
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "year": 2000,
+    "genre": "pop",
+    "subgenre": "alternative pop",
+    "difficulty": "beginner",
+    "tags": ["classic", "emotional", "iconic"],
+    "capo": 0,
+    "key": "B",
+    "bpm": 87,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["B", "Bsus2", "E", "B"],
+      "chorus": ["B", "Bsus2", "E", "B"]
+    },
+    "fullProgression": ["B", "Bsus2", "E", "Esus4"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "pop_02_041",
+    "title": "Fix You",
+    "artist": "Coldplay",
+    "year": 2005,
+    "genre": "pop",
+    "subgenre": "alternative pop",
+    "difficulty": "beginner",
+    "tags": ["emotional", "uplifting", "iconic", "ballad"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 69,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["F", "Am", "G", "C"]
+    },
+    "fullProgression": ["C", "G", "Am", "F"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "outro"]
+  },
+  {
+    "id": "pop_02_042",
+    "title": "The Scientist",
+    "artist": "Coldplay",
+    "year": 2002,
+    "genre": "pop",
+    "subgenre": "alternative pop",
+    "difficulty": "intermediate",
+    "tags": ["sad", "piano", "emotional", "classic"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 75,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm7", "Bb", "F", "Fsus2"],
+      "chorus": ["F", "Bb", "Dm7", "Bb"]
+    },
+    "fullProgression": ["Dm7", "Bb", "F", "Fsus2"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "pop_02_043",
+    "title": "Clocks",
+    "artist": "Coldplay",
+    "year": 2002,
+    "genre": "pop",
+    "subgenre": "alternative pop",
+    "difficulty": "intermediate",
+    "tags": ["energetic", "iconic", "piano-driven"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Eb", "Bbm", "Fm", "Eb"],
+      "chorus": ["Eb", "Bbm", "Fm", "Cm"]
+    },
+    "fullProgression": ["Eb", "Bbm", "Fm"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "pop_02_044",
+    "title": "Viva la Vida",
+    "artist": "Coldplay",
+    "year": 2008,
+    "genre": "pop",
+    "subgenre": "baroque pop",
+    "difficulty": "beginner",
+    "tags": ["anthemic", "orchestral", "epic"],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Ab", "Eb", "Fm", "Db"],
+      "chorus": ["Ab", "Eb", "Fm", "Db"]
+    },
+    "fullProgression": ["Ab", "Eb", "Fm", "Db"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "pop_02_045",
+    "title": "Paradise",
+    "artist": "Coldplay",
+    "year": 2011,
+    "genre": "pop",
+    "subgenre": "alternative pop",
+    "difficulty": "beginner",
+    "tags": ["upbeat", "dreamy", "feel-good"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 127,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "C", "Dm", "Bb"],
+      "chorus": ["F", "C", "Dm", "Bb"]
+    },
+    "fullProgression": ["F", "C", "Dm", "Bb"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_046",
+    "title": "A Sky Full of Stars",
+    "artist": "Coldplay",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "EDM pop",
+    "difficulty": "beginner",
+    "tags": ["anthemic", "euphoric", "uplifting"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 125,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Bb", "F", "C"],
+      "chorus": ["Dm", "Bb", "F", "C"]
+    },
+    "fullProgression": ["Dm", "Bb", "F", "C"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "drop", "chorus", "outro"]
+  },
+  {
+    "id": "pop_02_047",
+    "title": "Speed of Sound",
+    "artist": "Coldplay",
+    "year": 2005,
+    "genre": "pop",
+    "subgenre": "alternative pop",
+    "difficulty": "intermediate",
+    "tags": ["atmospheric", "uplifting", "piano"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "F#m", "D", "A"],
+      "chorus": ["D", "A", "E", "F#m"]
+    },
+    "fullProgression": ["A", "F#m", "D", "E"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_048",
+    "title": "In My Place",
+    "artist": "Coldplay",
+    "year": 2002,
+    "genre": "pop",
+    "subgenre": "alternative pop",
+    "difficulty": "beginner",
+    "tags": ["energetic", "emotional", "guitar-driven"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 136,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "F#m", "D", "A"],
+      "chorus": ["D", "A", "E", "A"]
+    },
+    "fullProgression": ["A", "F#m", "D", "E"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_049",
+    "title": "Shiver",
+    "artist": "Coldplay",
+    "year": 2000,
+    "genre": "pop",
+    "subgenre": "alternative pop",
+    "difficulty": "beginner",
+    "tags": ["early", "guitar-driven", "emotional"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 122,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "F", "C"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["Am", "G", "F", "C"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_050",
+    "title": "Green Eyes",
+    "artist": "Coldplay",
+    "year": 2002,
+    "genre": "pop",
+    "subgenre": "alternative pop",
+    "difficulty": "beginner",
+    "tags": ["sweet", "acoustic", "romantic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "outro"]
+  },
+  {
+    "id": "pop_02_051",
+    "title": "Trouble",
+    "artist": "Coldplay",
+    "year": 2000,
+    "genre": "pop",
+    "subgenre": "alternative pop",
+    "difficulty": "beginner",
+    "tags": ["melancholic", "early", "acoustic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Bm", "C", "G"],
+      "chorus": ["G", "Bm", "C", "G"]
+    },
+    "fullProgression": ["G", "Bm", "C"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_052",
+    "title": "Magic",
+    "artist": "Coldplay",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "alternative pop",
+    "difficulty": "beginner",
+    "tags": ["dreamy", "romantic", "catchy"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "C", "G", "F"],
+      "chorus": ["Am", "C", "G", "F"]
+    },
+    "fullProgression": ["Am", "C", "G", "F"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_053",
+    "title": "Something Just Like This",
+    "artist": "Coldplay",
+    "year": 2017,
+    "genre": "pop",
+    "subgenre": "EDM pop",
+    "difficulty": "beginner",
+    "tags": ["feel-good", "uplifting", "danceable"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 103,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "B", "E"],
+      "chorus": ["E", "A", "B", "E"]
+    },
+    "fullProgression": ["E", "A", "B"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_054",
+    "title": "She Will Be Loved",
+    "artist": "Maroon 5",
+    "year": 2004,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "beginner",
+    "tags": ["romantic", "classic", "acoustic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 94,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_055",
+    "title": "This Love",
+    "artist": "Maroon 5",
+    "year": 2004,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "intermediate",
+    "tags": ["rock", "guitar-driven", "passionate"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bm", "G", "D", "A"],
+      "chorus": ["Bm", "G", "D", "A"]
+    },
+    "fullProgression": ["Bm", "G", "D", "A"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_056",
+    "title": "Sunday Morning",
+    "artist": "Maroon 5",
+    "year": 2002,
+    "genre": "pop",
+    "subgenre": "pop soul",
+    "difficulty": "intermediate",
+    "tags": ["laid-back", "groovy", "chill", "soul"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Cmaj7", "Cmaj7", "Am7", "Am7"],
+      "chorus": ["C", "Am7", "Fmaj7", "G"]
+    },
+    "fullProgression": ["Cmaj7", "Am7", "Fmaj7", "G"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_057",
+    "title": "Payphone",
+    "artist": "Maroon 5",
+    "year": 2012,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["emotional", "breakup", "catchy"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Am", "C"],
+      "chorus": ["G", "D", "Am", "C"]
+    },
+    "fullProgression": ["G", "D", "Am", "C"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_058",
+    "title": "Maps",
+    "artist": "Maroon 5",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["upbeat", "catchy", "danceable"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 115,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bm", "G", "D", "A"],
+      "chorus": ["Bm", "G", "D", "A"]
+    },
+    "fullProgression": ["Bm", "G", "D", "A"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_059",
+    "title": "Sugar",
+    "artist": "Maroon 5",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "funk pop",
+    "difficulty": "beginner",
+    "tags": ["upbeat", "fun", "danceable", "catchy"],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 122,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Ab", "Eb", "Fm", "Db"],
+      "chorus": ["Ab", "Eb", "Fm", "Db"]
+    },
+    "fullProgression": ["Ab", "Eb", "Fm", "Db"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_060",
+    "title": "Girls Like You",
+    "artist": "Maroon 5",
+    "year": 2017,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["romantic", "feel-good", "upbeat"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["C", "G", "Am", "F"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_061",
+    "title": "Memories",
+    "artist": "Maroon 5",
+    "year": 2019,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["nostalgic", "emotional", "acoustic", "beautiful"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["C", "G", "Am", "F"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_062",
+    "title": "Harder to Breathe",
+    "artist": "Maroon 5",
+    "year": 2002,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "intermediate",
+    "tags": ["energetic", "rock", "guitar-driven"],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F#m", "E", "D", "A"],
+      "chorus": ["F#m", "E", "D", "A"]
+    },
+    "fullProgression": ["F#m", "E", "D", "A"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_063",
+    "title": "Won't Go Home Without You",
+    "artist": "Maroon 5",
+    "year": 2007,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "beginner",
+    "tags": ["emotional", "heartbreak", "passionate"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "F#m", "D", "E"],
+      "chorus": ["A", "F#m", "D", "E"]
+    },
+    "fullProgression": ["A", "F#m", "D", "E"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_064",
+    "title": "Dynamite",
+    "artist": "BTS",
+    "year": 2020,
+    "genre": "pop",
+    "subgenre": "disco pop",
+    "difficulty": "beginner",
+    "tags": ["upbeat", "fun", "feel-good", "danceable"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 114,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "Em", "G", "A"],
+      "chorus": ["D", "A", "Em", "G"]
+    },
+    "fullProgression": ["D", "Em", "G", "A"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_065",
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "year": 2020,
+    "genre": "pop",
+    "subgenre": "disco pop",
+    "difficulty": "beginner",
+    "tags": ["upbeat", "danceable", "fun", "retro"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 103,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bm", "G", "D", "A"],
+      "chorus": ["Bm", "G", "D", "A"]
+    },
+    "fullProgression": ["Bm", "G", "D", "A"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_066",
+    "title": "Don't Start Now",
+    "artist": "Dua Lipa",
+    "year": 2019,
+    "genre": "pop",
+    "subgenre": "nu-disco",
+    "difficulty": "beginner",
+    "tags": ["upbeat", "danceable", "catchy", "confident"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 124,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bm", "Em", "A", "D"],
+      "chorus": ["Bm", "Em", "A", "D"]
+    },
+    "fullProgression": ["Bm", "Em", "A", "D"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_067",
+    "title": "Watermelon Sugar",
+    "artist": "Harry Styles",
+    "year": 2019,
+    "genre": "pop",
+    "subgenre": "indie pop",
+    "difficulty": "beginner",
+    "tags": ["summery", "fun", "upbeat", "catchy"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "Am", "Bb", "F"],
+      "chorus": ["F", "Am", "Bb", "C"]
+    },
+    "fullProgression": ["F", "Am", "Bb", "C"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_068",
+    "title": "Adore You",
+    "artist": "Harry Styles",
+    "year": 2019,
+    "genre": "pop",
+    "subgenre": "indie pop",
+    "difficulty": "beginner",
+    "tags": ["romantic", "upbeat", "feel-good"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "Gm", "Bb", "F"],
+      "chorus": ["F", "Gm", "Bb", "C"]
+    },
+    "fullProgression": ["F", "Gm", "Bb", "C"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_069",
+    "title": "As It Was",
+    "artist": "Harry Styles",
+    "year": 2022,
+    "genre": "pop",
+    "subgenre": "synth pop",
+    "difficulty": "beginner",
+    "tags": ["emotional", "catchy", "upbeat", "modern"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 174,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "F", "C", "G"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_070",
+    "title": "Golden",
+    "artist": "Harry Styles",
+    "year": 2019,
+    "genre": "pop",
+    "subgenre": "indie pop",
+    "difficulty": "beginner",
+    "tags": ["upbeat", "joyful", "sunny", "feel-good"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 143,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "E", "F#m", "D"],
+      "chorus": ["A", "E", "F#m", "D"]
+    },
+    "fullProgression": ["A", "E", "F#m", "D"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_071",
+    "title": "Heat Waves",
+    "artist": "Glass Animals",
+    "year": 2020,
+    "genre": "pop",
+    "subgenre": "indie pop",
+    "difficulty": "beginner",
+    "tags": ["dreamy", "summery", "nostalgic", "atmospheric"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Am", "F", "G"],
+      "chorus": ["C", "Am", "F", "G"]
+    },
+    "fullProgression": ["C", "Am", "F", "G"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_072",
+    "title": "Sign of the Times",
+    "artist": "Harry Styles",
+    "year": 2017,
+    "genre": "pop",
+    "subgenre": "art rock pop",
+    "difficulty": "intermediate",
+    "tags": ["epic", "emotional", "rock", "piano"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "C", "Bb", "F"],
+      "chorus": ["F", "Am", "Dm", "Bb"]
+    },
+    "fullProgression": ["F", "C", "Am", "Dm", "Bb"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "pop_02_073",
+    "title": "bad guy",
+    "artist": "Billie Eilish",
+    "year": 2019,
+    "genre": "pop",
+    "subgenre": "dark pop",
+    "difficulty": "beginner",
+    "tags": ["dark", "quirky", "bass-driven", "catchy"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 135,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm", "Eb", "Bb", "F"],
+      "chorus": ["Gm", "Eb", "Bb", "F"]
+    },
+    "fullProgression": ["Gm", "Eb", "Bb", "F"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_074",
+    "title": "Happier Than Ever",
+    "artist": "Billie Eilish",
+    "year": 2021,
+    "genre": "pop",
+    "subgenre": "indie pop",
+    "difficulty": "intermediate",
+    "tags": ["emotional", "acoustic", "powerful"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "F", "Gm", "Eb"],
+      "chorus": ["Bb", "F", "Gm", "Eb"]
+    },
+    "fullProgression": ["Bb", "F", "Gm", "Eb"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "outro"]
+  },
+  {
+    "id": "pop_02_075",
+    "title": "Drivers License",
+    "artist": "Olivia Rodrigo",
+    "year": 2021,
+    "genre": "pop",
+    "subgenre": "pop ballad",
+    "difficulty": "beginner",
+    "tags": ["emotional", "heartbreak", "piano", "sad"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "C", "Gm", "Bb"],
+      "chorus": ["F", "C", "Gm", "Bb"]
+    },
+    "fullProgression": ["F", "C", "Gm", "Bb"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_076",
+    "title": "good 4 u",
+    "artist": "Olivia Rodrigo",
+    "year": 2021,
+    "genre": "pop",
+    "subgenre": "pop punk",
+    "difficulty": "intermediate",
+    "tags": ["angry", "energetic", "breakup", "guitar"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 166,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm", "Dm", "Bb", "F"],
+      "chorus": ["Gm", "Dm", "Bb", "F"]
+    },
+    "fullProgression": ["Gm", "Dm", "Bb", "F"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_077",
+    "title": "Deja Vu",
+    "artist": "Olivia Rodrigo",
+    "year": 2021,
+    "genre": "pop",
+    "subgenre": "indie pop",
+    "difficulty": "intermediate",
+    "tags": ["nostalgic", "dreamy", "emotional"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Am", "C"],
+      "chorus": ["G", "D", "Am", "C"]
+    },
+    "fullProgression": ["G", "D", "Am", "C"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_078",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "year": 2019,
+    "genre": "pop",
+    "subgenre": "synth pop",
+    "difficulty": "beginner",
+    "tags": ["retro", "80s", "energetic", "catchy"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 171,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "F", "C", "G"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_079",
+    "title": "Save Your Tears",
+    "artist": "The Weeknd",
+    "year": 2020,
+    "genre": "pop",
+    "subgenre": "synth pop",
+    "difficulty": "beginner",
+    "tags": ["retro", "80s", "emotional", "catchy"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "F", "C"],
+      "chorus": ["C", "Am", "F", "G"]
+    },
+    "fullProgression": ["Am", "G", "F", "C"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_080",
+    "title": "Starboy",
+    "artist": "The Weeknd",
+    "year": 2016,
+    "genre": "pop",
+    "subgenre": "R&B pop",
+    "difficulty": "beginner",
+    "tags": ["dark", "cool", "bass-driven", "modern"],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 186,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F#m", "D", "A", "E"],
+      "chorus": ["F#m", "D", "A", "E"]
+    },
+    "fullProgression": ["F#m", "D", "A", "E"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_081",
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "year": 2011,
+    "genre": "pop",
+    "subgenre": "pop ballad",
+    "difficulty": "beginner",
+    "tags": ["emotional", "heartbreak", "iconic", "sad"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "E/G#", "F#m", "D"],
+      "chorus": ["A", "E", "F#m", "D"]
+    },
+    "fullProgression": ["A", "E/G#", "F#m", "D", "E"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_082",
+    "title": "Rolling in the Deep",
+    "artist": "Adele",
+    "year": 2010,
+    "genre": "pop",
+    "subgenre": "soul pop",
+    "difficulty": "intermediate",
+    "tags": ["powerful", "soulful", "emotional", "iconic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 105,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Cm", "Bb", "Ab", "G"],
+      "chorus": ["Cm", "Bb", "Ab", "G"]
+    },
+    "fullProgression": ["Cm", "Bb", "Ab", "G"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_083",
+    "title": "Hello",
+    "artist": "Adele",
+    "year": 2015,
+    "genre": "pop",
+    "subgenre": "pop ballad",
+    "difficulty": "beginner",
+    "tags": ["emotional", "iconic", "sad", "piano"],
+    "capo": 0,
+    "key": "Fm",
+    "bpm": 79,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Fm", "Ab", "Eb", "Db"],
+      "chorus": ["Fm", "Db", "Ab", "Eb"]
+    },
+    "fullProgression": ["Fm", "Ab", "Eb", "Db"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_084",
+    "title": "Skyfall",
+    "artist": "Adele",
+    "year": 2012,
+    "genre": "pop",
+    "subgenre": "pop ballad",
+    "difficulty": "intermediate",
+    "tags": ["cinematic", "epic", "dark", "powerful"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "Dm", "E7"],
+      "chorus": ["Am", "F", "Dm", "E"]
+    },
+    "fullProgression": ["Am", "F", "Dm", "E7"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_085",
+    "title": "Counting Stars",
+    "artist": "OneRepublic",
+    "year": 2013,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "beginner",
+    "tags": ["upbeat", "catchy", "feel-good"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 122,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "C", "G", "F"],
+      "chorus": ["Am", "C", "G", "F"]
+    },
+    "fullProgression": ["Am", "C", "G", "F"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_086",
+    "title": "Apologize",
+    "artist": "OneRepublic",
+    "year": 2006,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "beginner",
+    "tags": ["emotional", "heartbreak", "piano"],
+    "capo": 0,
+    "key": "Cm",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Cm", "Ab", "Eb", "Bb"],
+      "chorus": ["Cm", "Ab", "Eb", "Bb"]
+    },
+    "fullProgression": ["Cm", "Ab", "Eb", "Bb"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_087",
+    "title": "Roar",
+    "artist": "Katy Perry",
+    "year": 2013,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["empowering", "upbeat", "anthemic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["C", "G", "Am", "F"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_088",
+    "title": "Firework",
+    "artist": "Katy Perry",
+    "year": 2010,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["empowering", "uplifting", "anthemic"],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 124,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Ab", "Eb", "Fm", "Db"],
+      "chorus": ["Ab", "Eb", "Fm", "Db"]
+    },
+    "fullProgression": ["Ab", "Eb", "Fm", "Db"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_089",
+    "title": "Teenage Dream",
+    "artist": "Katy Perry",
+    "year": 2010,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["fun", "romantic", "summery", "upbeat"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "F", "Gm", "Eb"],
+      "chorus": ["Bb", "F", "Gm", "Eb"]
+    },
+    "fullProgression": ["Bb", "F", "Gm", "Eb"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_090",
+    "title": "E.T.",
+    "artist": "Katy Perry",
+    "year": 2011,
+    "genre": "pop",
+    "subgenre": "electropop",
+    "difficulty": "beginner",
+    "tags": ["dark", "space", "catchy", "electronic"],
+    "capo": 0,
+    "key": "Cm",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Cm", "Ab", "Bb", "Cm"],
+      "chorus": ["Cm", "Ab", "Eb", "Bb"]
+    },
+    "fullProgression": ["Cm", "Ab", "Eb", "Bb"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_091",
+    "title": "Can't Stop the Feeling!",
+    "artist": "Justin Timberlake",
+    "year": 2016,
+    "genre": "pop",
+    "subgenre": "funk pop",
+    "difficulty": "beginner",
+    "tags": ["upbeat", "fun", "danceable", "feel-good"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 113,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Am", "F", "G"],
+      "chorus": ["C", "Am", "F", "G"]
+    },
+    "fullProgression": ["C", "Am", "F", "G"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_092",
+    "title": "Mirrors",
+    "artist": "Justin Timberlake",
+    "year": 2013,
+    "genre": "pop",
+    "subgenre": "R&B pop",
+    "difficulty": "intermediate",
+    "tags": ["romantic", "epic", "feel-good"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 93,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "Bb", "C", "F"],
+      "chorus": ["F", "Dm", "Bb", "C"]
+    },
+    "fullProgression": ["F", "Dm", "Bb", "C"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_093",
+    "title": "Stitches",
+    "artist": "Shawn Mendes",
+    "year": 2015,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["heartbreak", "emotional", "catchy"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 149,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bm", "G", "D", "A"],
+      "chorus": ["Bm", "G", "D", "A"]
+    },
+    "fullProgression": ["Bm", "G", "D", "A"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_094",
+    "title": "Treat You Better",
+    "artist": "Shawn Mendes",
+    "year": 2016,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["romantic", "upbeat", "catchy"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 149,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Am", "C"],
+      "chorus": ["G", "D", "Am", "C"]
+    },
+    "fullProgression": ["G", "D", "Am", "C"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_095",
+    "title": "There's Nothing Holdin' Me Back",
+    "artist": "Shawn Mendes",
+    "year": 2017,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "beginner",
+    "tags": ["energetic", "fun", "upbeat"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 129,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "B", "C#m"],
+      "chorus": ["E", "A", "B", "C#m"]
+    },
+    "fullProgression": ["E", "A", "B", "C#m"],
+    "songStructure": ["intro", "verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_096",
+    "title": "Before He Cheats",
+    "artist": "Carrie Underwood",
+    "year": 2005,
+    "genre": "pop",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["country", "empowering", "dramatic", "guitar"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "F", "C", "G"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_097",
+    "title": "Just the Way You Are",
+    "artist": "Bruno Mars",
+    "year": 2010,
+    "genre": "pop",
+    "subgenre": "pop R&B",
+    "difficulty": "beginner",
+    "tags": ["romantic", "sweet", "upbeat", "feel-good"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 109,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "Dm", "Bb", "F"],
+      "chorus": ["F", "Dm", "Bb", "F"]
+    },
+    "fullProgression": ["F", "Dm", "Bb"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_098",
+    "title": "Grenade",
+    "artist": "Bruno Mars",
+    "year": 2010,
+    "genre": "pop",
+    "subgenre": "pop",
+    "difficulty": "beginner",
+    "tags": ["emotional", "heartbreak", "piano", "dramatic"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Bb", "F", "C"],
+      "chorus": ["Dm", "Bb", "F", "C"]
+    },
+    "fullProgression": ["Dm", "Bb", "F", "C"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_099",
+    "title": "When I Was Your Man",
+    "artist": "Bruno Mars",
+    "year": 2012,
+    "genre": "pop",
+    "subgenre": "pop ballad",
+    "difficulty": "beginner",
+    "tags": ["sad", "regret", "piano", "emotional"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 66,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "Dm"],
+      "chorus": ["F", "C", "G", "Am"]
+    },
+    "fullProgression": ["C", "G", "Am", "Dm", "F"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "pop_02_100",
+    "title": "Uptown Funk",
+    "artist": "Mark Ronson ft. Bruno Mars",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "funk pop",
+    "difficulty": "beginner",
+    "tags": ["funk", "upbeat", "danceable", "fun", "classic"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 115,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "G7", "Dm", "G7"],
+      "chorus": ["Dm", "G7", "Dm", "G7"]
+    },
+    "fullProgression": ["Dm", "G7"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  }
+]

@@ -1,0 +1,1258 @@
+[
+  {
+    "id": "cross-road-blues-robert-johnson",
+    "title": "Cross Road Blues",
+    "artist": "Robert Johnson",
+    "year": 1936,
+    "genre": "blues",
+    "subgenre": "delta blues",
+    "difficulty": "intermediate",
+    "tags": ["delta blues", "acoustic", "30s", "fingerpicking", "open tuning"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"]
+      }
+    ],
+    "fullProgression": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "sweet-home-chicago-robert-johnson",
+    "title": "Sweet Home Chicago",
+    "artist": "Robert Johnson",
+    "year": 1936,
+    "genre": "blues",
+    "subgenre": "delta blues",
+    "difficulty": "beginner",
+    "tags": ["delta blues", "acoustic", "30s", "12-bar blues", "classic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "love-in-vain-robert-johnson",
+    "title": "Love in Vain",
+    "artist": "Robert Johnson",
+    "year": 1937,
+    "genre": "blues",
+    "subgenre": "delta blues",
+    "difficulty": "intermediate",
+    "tags": ["delta blues", "acoustic", "30s", "fingerpicking", "slow blues"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"]
+      }
+    ],
+    "fullProgression": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "ramblin-on-my-mind-robert-johnson",
+    "title": "Ramblin on My Mind",
+    "artist": "Robert Johnson",
+    "year": 1936,
+    "genre": "blues",
+    "subgenre": "delta blues",
+    "difficulty": "intermediate",
+    "tags": ["delta blues", "acoustic", "30s", "fingerpicking", "open tuning"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "got-my-mojo-working-muddy-waters",
+    "title": "Got My Mojo Working",
+    "artist": "Muddy Waters",
+    "year": 1957,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "beginner",
+    "tags": ["chicago blues", "electric", "50s", "12-bar blues", "boogie"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"]
+      }
+    ],
+    "fullProgression": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "mannish-boy-muddy-waters",
+    "title": "Mannish Boy",
+    "artist": "Muddy Waters",
+    "year": 1955,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "beginner",
+    "tags": ["chicago blues", "electric", "50s", "one-chord", "boogie"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["A7", "A7", "E7", "E7", "B7", "A7", "E7", "E7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "E7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "E7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "hoochie-coochie-man-muddy-waters",
+    "title": "Hoochie Coochie Man",
+    "artist": "Muddy Waters",
+    "year": 1954,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "beginner",
+    "tags": ["chicago blues", "electric", "50s", "stop-time", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["A7", "A7", "A7", "A7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"]
+      }
+    ],
+    "fullProgression": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "rollin-stone-muddy-waters",
+    "title": "Rollin Stone",
+    "artist": "Muddy Waters",
+    "year": 1950,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "beginner",
+    "tags": ["chicago blues", "electric", "50s", "delta influence", "fingerpicking"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "the-thrill-is-gone-bb-king",
+    "title": "The Thrill Is Gone",
+    "artist": "BB King",
+    "year": 1969,
+    "genre": "blues",
+    "subgenre": "electric blues",
+    "difficulty": "intermediate",
+    "tags": ["electric blues", "minor blues", "60s", "vibrato", "classic"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 66,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Bm7", "Bm7", "Em7", "Bm7", "Gm7", "F#7", "Bm7", "Bm7"]
+      }
+    ],
+    "fullProgression": ["Bm7", "Bm7", "Em7", "Bm7", "Gm7", "F#7", "Bm7", "Bm7", "Bm7", "Bm7", "Em7", "Bm7", "Gm7", "F#7", "Bm7", "F#7", "Bm7", "Bm7", "Em7", "Bm7", "Gm7", "F#7", "Bm7", "Bm7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "every-day-i-have-the-blues-bb-king",
+    "title": "Every Day I Have the Blues",
+    "artist": "BB King",
+    "year": 1955,
+    "genre": "blues",
+    "subgenre": "electric blues",
+    "difficulty": "beginner",
+    "tags": ["electric blues", "12-bar blues", "50s", "shuffle", "classic"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7"]
+      }
+    ],
+    "fullProgression": ["Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7", "Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7", "Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "sweet-little-angel-bb-king",
+    "title": "Sweet Little Angel",
+    "artist": "BB King",
+    "year": 1956,
+    "genre": "blues",
+    "subgenre": "electric blues",
+    "difficulty": "intermediate",
+    "tags": ["electric blues", "slow blues", "50s", "vibrato", "lead guitar"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 60,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7"]
+      }
+    ],
+    "fullProgression": ["Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7", "Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "rock-me-baby-bb-king",
+    "title": "Rock Me Baby",
+    "artist": "BB King",
+    "year": 1964,
+    "genre": "blues",
+    "subgenre": "electric blues",
+    "difficulty": "beginner",
+    "tags": ["electric blues", "12-bar blues", "60s", "shuffle", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"]
+      }
+    ],
+    "fullProgression": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "smokestack-lightning-howlin-wolf",
+    "title": "Smokestack Lightning",
+    "artist": "Howlin Wolf",
+    "year": 1956,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "beginner",
+    "tags": ["chicago blues", "electric", "50s", "one-chord", "hypnotic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["A7", "A7", "E7", "E7", "B7", "A7", "E7", "E7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "E7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "E7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "spoonful-howlin-wolf",
+    "title": "Spoonful",
+    "artist": "Howlin Wolf",
+    "year": 1960,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "beginner",
+    "tags": ["chicago blues", "electric", "60s", "one-chord", "classic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["A7", "A7", "E7", "E7", "B7", "A7", "E7", "E7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "E7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "E7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "killing-floor-howlin-wolf",
+    "title": "Killing Floor",
+    "artist": "Howlin Wolf",
+    "year": 1964,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "intermediate",
+    "tags": ["chicago blues", "electric", "60s", "uptempo", "riff-based"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 168,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"]
+      }
+    ],
+    "fullProgression": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "little-red-rooster-howlin-wolf",
+    "title": "Little Red Rooster",
+    "artist": "Howlin Wolf",
+    "year": 1961,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "intermediate",
+    "tags": ["chicago blues", "electric", "60s", "slow blues", "slide"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"]
+      }
+    ],
+    "fullProgression": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "pride-and-joy-srv",
+    "title": "Pride and Joy",
+    "artist": "Stevie Ray Vaughan",
+    "year": 1983,
+    "genre": "blues",
+    "subgenre": "texas blues",
+    "difficulty": "intermediate",
+    "tags": ["texas blues", "electric", "80s", "shuffle", "classic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 186,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["E7", "E7"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"],
+    "songStructure": ["Intro", "Verse", "Chorus", "Verse", "Chorus", "Verse"]
+  },
+  {
+    "id": "texas-flood-srv",
+    "title": "Texas Flood",
+    "artist": "Stevie Ray Vaughan",
+    "year": 1983,
+    "genre": "blues",
+    "subgenre": "texas blues",
+    "difficulty": "intermediate",
+    "tags": ["texas blues", "electric", "80s", "slow blues", "lead guitar"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 58,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"]
+      }
+    ],
+    "fullProgression": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "cold-shot-srv",
+    "title": "Cold Shot",
+    "artist": "Stevie Ray Vaughan",
+    "year": 1983,
+    "genre": "blues",
+    "subgenre": "texas blues",
+    "difficulty": "intermediate",
+    "tags": ["texas blues", "electric", "80s", "minor blues", "shuffle"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Gm7", "Gm7", "Cm7", "Cm7", "Gm7", "Gm7", "D7", "Cm7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Gm7", "Cm7", "D7", "Gm7"]
+      }
+    ],
+    "fullProgression": ["Gm7", "Gm7", "Cm7", "Cm7", "Gm7", "Gm7", "D7", "Cm7", "Gm7", "Cm7", "D7", "Gm7", "Gm7", "Gm7", "Cm7", "Cm7", "Gm7", "Gm7", "D7", "Cm7", "Gm7", "Cm7", "D7", "Gm7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "life-by-the-drop-srv",
+    "title": "Life by the Drop",
+    "artist": "Stevie Ray Vaughan",
+    "year": 1991,
+    "genre": "blues",
+    "subgenre": "texas blues",
+    "difficulty": "beginner",
+    "tags": ["texas blues", "acoustic", "90s", "fingerpicking", "ballad"],
+    "capo": 4,
+    "key": "G",
+    "bpm": 68,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G", "Cadd9", "G", "D", "G", "Cadd9", "D", "G"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C", "G", "D", "G"]
+      }
+    ],
+    "fullProgression": ["G", "Cadd9", "G", "D", "G", "Cadd9", "D", "G", "C", "G", "D", "G", "G", "Cadd9", "G", "D", "G", "Cadd9", "D", "G", "C", "G", "D", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "lenny-srv",
+    "title": "Lenny",
+    "artist": "Stevie Ray Vaughan",
+    "year": 1983,
+    "genre": "blues",
+    "subgenre": "texas blues",
+    "difficulty": "advanced",
+    "tags": ["texas blues", "electric", "80s", "instrumental", "slow blues"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 52,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Main Theme",
+        "chords": ["E", "Emaj7", "E7", "Emaj7", "A/E", "Amaj7", "Am7", "E"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["F#m7", "B7", "E", "E7", "A", "Am7", "E", "B7"]
+      }
+    ],
+    "fullProgression": ["E", "Emaj7", "E7", "Emaj7", "A/E", "Amaj7", "Am7", "E", "F#m7", "B7", "E", "E7", "A", "Am7", "E", "B7", "E", "Emaj7", "E7", "Emaj7", "A/E", "Amaj7", "Am7", "E"],
+    "songStructure": ["Main Theme", "Bridge", "Main Theme"]
+  },
+  {
+    "id": "stone-crazy-buddy-guy",
+    "title": "Stone Crazy",
+    "artist": "Buddy Guy",
+    "year": 1961,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "intermediate",
+    "tags": ["chicago blues", "electric", "60s", "slow blues", "lead guitar"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 58,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"]
+      }
+    ],
+    "fullProgression": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "first-time-i-met-the-blues-buddy-guy",
+    "title": "First Time I Met the Blues",
+    "artist": "Buddy Guy",
+    "year": 1960,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "intermediate",
+    "tags": ["chicago blues", "electric", "60s", "12-bar blues", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"]
+      }
+    ],
+    "fullProgression": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "call-it-stormy-monday-t-bone-walker",
+    "title": "Call It Stormy Monday",
+    "artist": "T-Bone Walker",
+    "year": 1947,
+    "genre": "blues",
+    "subgenre": "jump blues",
+    "difficulty": "intermediate",
+    "tags": ["jump blues", "electric", "40s", "jazz blues", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"]
+      }
+    ],
+    "fullProgression": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "t-bone-shuffle-t-bone-walker",
+    "title": "T-Bone Shuffle",
+    "artist": "T-Bone Walker",
+    "year": 1950,
+    "genre": "blues",
+    "subgenre": "jump blues",
+    "difficulty": "intermediate",
+    "tags": ["jump blues", "electric", "50s", "shuffle", "instrumental"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 160,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7"]
+      }
+    ],
+    "fullProgression": ["Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7", "Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "born-under-a-bad-sign-albert-king",
+    "title": "Born Under a Bad Sign",
+    "artist": "Albert King",
+    "year": 1967,
+    "genre": "blues",
+    "subgenre": "electric blues",
+    "difficulty": "intermediate",
+    "tags": ["electric blues", "soul blues", "60s", "minor blues", "classic"],
+    "capo": 0,
+    "key": "C#m",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["C#7", "C#7"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["C#7", "C#7", "C#7", "C#7", "F#7", "F#7", "C#7", "C#7", "G#7", "F#7", "C#7", "G#7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C#7", "C#7", "F#7", "C#7"]
+      }
+    ],
+    "fullProgression": ["C#7", "C#7", "C#7", "C#7", "C#7", "C#7", "F#7", "F#7", "C#7", "C#7", "G#7", "F#7", "C#7", "G#7", "C#7", "C#7", "F#7", "C#7", "C#7", "C#7", "C#7", "C#7", "F#7", "F#7", "C#7", "C#7", "G#7", "F#7", "C#7", "G#7"],
+    "songStructure": ["Intro", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "crosscut-saw-albert-king",
+    "title": "Crosscut Saw",
+    "artist": "Albert King",
+    "year": 1967,
+    "genre": "blues",
+    "subgenre": "electric blues",
+    "difficulty": "intermediate",
+    "tags": ["electric blues", "soul blues", "60s", "shuffle", "classic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "hideaway-freddie-king",
+    "title": "Hideaway",
+    "artist": "Freddie King",
+    "year": 1961,
+    "genre": "blues",
+    "subgenre": "texas blues",
+    "difficulty": "intermediate",
+    "tags": ["texas blues", "electric", "60s", "instrumental", "shuffle"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 152,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Main Theme",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["E7", "E7", "A7", "A7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "A7", "A7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"],
+    "songStructure": ["Main Theme", "Bridge", "Main Theme"]
+  },
+  {
+    "id": "have-you-ever-loved-a-woman-freddie-king",
+    "title": "Have You Ever Loved a Woman",
+    "artist": "Freddie King",
+    "year": 1961,
+    "genre": "blues",
+    "subgenre": "texas blues",
+    "difficulty": "intermediate",
+    "tags": ["texas blues", "electric", "60s", "slow blues", "lead guitar"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 60,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["F7", "F7", "F7", "F7", "Bb7", "Bb7", "F7", "F7", "C7", "Bb7", "F7", "C7"]
+      }
+    ],
+    "fullProgression": ["F7", "F7", "F7", "F7", "Bb7", "Bb7", "F7", "F7", "C7", "Bb7", "F7", "C7", "F7", "F7", "F7", "F7", "Bb7", "Bb7", "F7", "F7", "C7", "Bb7", "F7", "C7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "boom-boom-john-lee-hooker",
+    "title": "Boom Boom",
+    "artist": "John Lee Hooker",
+    "year": 1962,
+    "genre": "blues",
+    "subgenre": "detroit blues",
+    "difficulty": "beginner",
+    "tags": ["detroit blues", "electric", "60s", "boogie", "classic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["A7", "A7", "E7", "E7", "B7", "A7", "E7", "E7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "E7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "E7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "one-bourbon-one-scotch-one-beer-john-lee-hooker",
+    "title": "One Bourbon, One Scotch, One Beer",
+    "artist": "John Lee Hooker",
+    "year": 1966,
+    "genre": "blues",
+    "subgenre": "detroit blues",
+    "difficulty": "beginner",
+    "tags": ["detroit blues", "electric", "60s", "boogie", "storytelling"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"]
+      }
+    ],
+    "fullProgression": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "boogie-chillen-john-lee-hooker",
+    "title": "Boogie Chillen",
+    "artist": "John Lee Hooker",
+    "year": 1948,
+    "genre": "blues",
+    "subgenre": "detroit blues",
+    "difficulty": "beginner",
+    "tags": ["detroit blues", "electric", "40s", "boogie", "one-chord"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 144,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "E7", "E7", "E7", "E7", "E7", "E7", "E7", "E7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "dust-my-broom-elmore-james",
+    "title": "Dust My Broom",
+    "artist": "Elmore James",
+    "year": 1951,
+    "genre": "blues",
+    "subgenre": "delta blues",
+    "difficulty": "intermediate",
+    "tags": ["delta blues", "electric", "50s", "slide guitar", "riff-based"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 152,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["E7", "E7"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"],
+    "songStructure": ["Intro", "Verse", "Verse"]
+  },
+  {
+    "id": "the-sky-is-crying-elmore-james",
+    "title": "The Sky Is Crying",
+    "artist": "Elmore James",
+    "year": 1960,
+    "genre": "blues",
+    "subgenre": "delta blues",
+    "difficulty": "intermediate",
+    "tags": ["delta blues", "electric", "60s", "slide guitar", "slow blues"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 62,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "shake-your-moneymaker-elmore-james",
+    "title": "Shake Your Moneymaker",
+    "artist": "Elmore James",
+    "year": 1961,
+    "genre": "blues",
+    "subgenre": "delta blues",
+    "difficulty": "beginner",
+    "tags": ["delta blues", "electric", "60s", "slide guitar", "boogie"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"]
+      }
+    ],
+    "fullProgression": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "juke-little-walter",
+    "title": "Juke",
+    "artist": "Little Walter",
+    "year": 1952,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "beginner",
+    "tags": ["chicago blues", "harmonica", "50s", "instrumental", "shuffle"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 160,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Main Theme",
+        "chords": ["Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7"]
+      }
+    ],
+    "fullProgression": ["Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7", "Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7"],
+    "songStructure": ["Main Theme", "Main Theme"]
+  },
+  {
+    "id": "last-night-little-walter",
+    "title": "Last Night",
+    "artist": "Little Walter",
+    "year": 1954,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "beginner",
+    "tags": ["chicago blues", "harmonica", "50s", "shuffle", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 140,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"]
+      }
+    ],
+    "fullProgression": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "my-babe-little-walter",
+    "title": "My Babe",
+    "artist": "Little Walter",
+    "year": 1955,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "beginner",
+    "tags": ["chicago blues", "harmonica", "50s", "shuffle", "gospel-influenced"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 152,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"]
+      }
+    ],
+    "fullProgression": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "still-got-the-blues-gary-moore",
+    "title": "Still Got the Blues",
+    "artist": "Gary Moore",
+    "year": 1990,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "advanced",
+    "tags": ["blues rock", "electric", "90s", "slow blues", "lead guitar"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 54,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["Am7", "Dm7", "Am7", "Dm7"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["Am7", "Dm7", "G7", "Cmaj7", "Fmaj7", "Bm7", "E7", "Am7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Dm7", "Am7", "E7", "Am7"]
+      }
+    ],
+    "fullProgression": ["Am7", "Dm7", "Am7", "Dm7", "Am7", "Dm7", "G7", "Cmaj7", "Fmaj7", "Bm7", "E7", "Am7", "Dm7", "Am7", "E7", "Am7", "Am7", "Dm7", "G7", "Cmaj7", "Fmaj7", "Bm7", "E7", "Am7", "Dm7", "Am7", "E7", "Am7"],
+    "songStructure": ["Intro", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "parisienne-walkways-gary-moore",
+    "title": "Parisienne Walkways",
+    "artist": "Gary Moore",
+    "year": 1979,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "advanced",
+    "tags": ["blues rock", "electric", "70s", "slow blues", "ballad"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 52,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am", "G", "F", "E7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Dm", "Am", "E7", "Am"]
+      }
+    ],
+    "fullProgression": ["Am", "G", "F", "E7", "Am", "G", "F", "E7", "Dm", "Am", "E7", "Am", "Am", "G", "F", "E7", "Am", "G", "F", "E7", "Dm", "Am", "E7", "Am"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "before-you-accuse-me-bo-diddley",
+    "title": "Before You Accuse Me",
+    "artist": "Bo Diddley",
+    "year": 1957,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "beginner",
+    "tags": ["chicago blues", "electric", "50s", "12-bar blues", "rock influence"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "five-long-years-eddie-boyd",
+    "title": "Five Long Years",
+    "artist": "Eddie Boyd",
+    "year": 1952,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "beginner",
+    "tags": ["chicago blues", "electric", "50s", "slow blues", "shuffle"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "the-same-love-that-made-me-laugh-hound-dog-taylor",
+    "title": "Give Me Back My Wig",
+    "artist": "Hound Dog Taylor",
+    "year": 1971,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "beginner",
+    "tags": ["chicago blues", "electric", "70s", "boogie", "slide"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 160,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"]
+      }
+    ],
+    "fullProgression": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "everyday-i-have-the-blues-memphis-slim",
+    "title": "Everyday I Have the Blues",
+    "artist": "Memphis Slim",
+    "year": 1948,
+    "genre": "blues",
+    "subgenre": "jump blues",
+    "difficulty": "beginner",
+    "tags": ["jump blues", "piano blues", "40s", "shuffle", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C7", "C7", "C7", "C7", "F7", "F7", "C7", "C7", "G7", "F7", "C7", "G7"]
+      }
+    ],
+    "fullProgression": ["C7", "C7", "C7", "C7", "F7", "F7", "C7", "C7", "G7", "F7", "C7", "G7", "C7", "C7", "C7", "C7", "F7", "F7", "C7", "C7", "G7", "F7", "C7", "G7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "bring-it-on-home-sonny-boy-williamson",
+    "title": "Bring It On Home",
+    "artist": "Sonny Boy Williamson",
+    "year": 1963,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "beginner",
+    "tags": ["chicago blues", "harmonica", "60s", "shuffle", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"]
+      }
+    ],
+    "fullProgression": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "help-me-sonny-boy-williamson-ii",
+    "title": "Help Me",
+    "artist": "Sonny Boy Williamson II",
+    "year": 1963,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "beginner",
+    "tags": ["chicago blues", "harmonica", "60s", "shuffle", "classic"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Eb7", "Eb7", "Eb7", "Eb7", "Ab7", "Ab7", "Eb7", "Eb7", "Bb7", "Ab7", "Eb7", "Bb7"]
+      }
+    ],
+    "fullProgression": ["Eb7", "Eb7", "Eb7", "Eb7", "Ab7", "Ab7", "Eb7", "Eb7", "Bb7", "Ab7", "Eb7", "Bb7", "Eb7", "Eb7", "Eb7", "Eb7", "Ab7", "Ab7", "Eb7", "Eb7", "Bb7", "Ab7", "Eb7", "Bb7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "sweet-sixteen-bb-king",
+    "title": "Sweet Sixteen",
+    "artist": "BB King",
+    "year": 1960,
+    "genre": "blues",
+    "subgenre": "electric blues",
+    "difficulty": "intermediate",
+    "tags": ["electric blues", "slow blues", "60s", "ballad", "lead guitar"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 56,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7"]
+      }
+    ],
+    "fullProgression": ["Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7", "Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "three-oclock-blues-bb-king",
+    "title": "Three O'Clock Blues",
+    "artist": "BB King",
+    "year": 1951,
+    "genre": "blues",
+    "subgenre": "electric blues",
+    "difficulty": "beginner",
+    "tags": ["electric blues", "slow blues", "50s", "classic", "shuffle"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 62,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Eb7", "Eb7", "Eb7", "Eb7", "Ab7", "Ab7", "Eb7", "Eb7", "Bb7", "Ab7", "Eb7", "Bb7"]
+      }
+    ],
+    "fullProgression": ["Eb7", "Eb7", "Eb7", "Eb7", "Ab7", "Ab7", "Eb7", "Eb7", "Bb7", "Ab7", "Eb7", "Bb7", "Eb7", "Eb7", "Eb7", "Eb7", "Ab7", "Ab7", "Eb7", "Eb7", "Bb7", "Ab7", "Eb7", "Bb7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "further-on-up-the-road-bobby-bland",
+    "title": "Further On Up the Road",
+    "artist": "Bobby Blue Bland",
+    "year": 1957,
+    "genre": "blues",
+    "subgenre": "texas blues",
+    "difficulty": "beginner",
+    "tags": ["texas blues", "electric", "50s", "12-bar blues", "classic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "wang-dang-doodle-howlin-wolf",
+    "title": "Wang Dang Doodle",
+    "artist": "Howlin Wolf",
+    "year": 1960,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "beginner",
+    "tags": ["chicago blues", "electric", "60s", "uptempo", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 144,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"]
+      }
+    ],
+    "fullProgression": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "shake-rattle-and-roll-big-joe-turner",
+    "title": "Shake, Rattle and Roll",
+    "artist": "Big Joe Turner",
+    "year": 1954,
+    "genre": "blues",
+    "subgenre": "jump blues",
+    "difficulty": "beginner",
+    "tags": ["jump blues", "electric", "50s", "boogie", "rock influence"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 164,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7"]
+      }
+    ],
+    "fullProgression": ["Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7", "Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7", "Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "i-got-my-eyes-on-you-albert-collins",
+    "title": "Frosty",
+    "artist": "Albert Collins",
+    "year": 1962,
+    "genre": "blues",
+    "subgenre": "texas blues",
+    "difficulty": "intermediate",
+    "tags": ["texas blues", "electric", "60s", "instrumental", "minor key"],
+    "capo": 0,
+    "key": "Fm",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Main Theme",
+        "chords": ["Fm", "Fm", "Cm7", "Fm", "Bbm7", "F7", "Fm", "Fm"]
+      }
+    ],
+    "fullProgression": ["Fm", "Fm", "Cm7", "Fm", "Bbm7", "F7", "Fm", "Fm", "Fm", "Fm", "Cm7", "Fm", "Bbm7", "F7", "Fm", "Fm"],
+    "songStructure": ["Main Theme", "Main Theme"]
+  },
+  {
+    "id": "texas-flood-larry-davis",
+    "title": "Reconsider Baby",
+    "artist": "Lowell Fulson",
+    "year": 1954,
+    "genre": "blues",
+    "subgenre": "west coast blues",
+    "difficulty": "beginner",
+    "tags": ["west coast blues", "electric", "50s", "slow blues", "shuffle"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 65,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "empty-bed-blues-bessie-smith",
+    "title": "Empty Bed Blues",
+    "artist": "Bessie Smith",
+    "year": 1928,
+    "genre": "blues",
+    "subgenre": "classic blues",
+    "difficulty": "intermediate",
+    "tags": ["classic blues", "acoustic", "20s", "jazz blues", "vocal blues"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"],
+    "songStructure": ["Verse", "Verse"]
+  }
+]

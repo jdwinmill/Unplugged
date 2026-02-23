@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "bright-lights-gary-clark-jr",
+    "title": "Bright Lights",
+    "artist": "Gary Clark Jr",
+    "year": 2011,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["blues rock", "electric", "2010s", "modern blues", "riff-based"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["E7", "E7", "E7", "E7"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["A7", "E7", "B7", "A7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "A7", "E7", "B7", "A7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "A7", "E7", "B7", "A7"],
+    "songStructure": ["Intro", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "when-my-train-pulls-in-gary-clark-jr",
+    "title": "When My Train Pulls In",
+    "artist": "Gary Clark Jr",
+    "year": 2012,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["blues rock", "electric", "2010s", "modern blues", "slow blues"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "come-together-gary-clark-jr",
+    "title": "Come Together",
+    "artist": "Gary Clark Jr",
+    "year": 2015,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["blues rock", "electric", "2010s", "cover", "riff-based"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Dm7", "Dm7", "Dm7", "Dm7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Gm7", "Dm7", "A7", "Dm7"]
+      }
+    ],
+    "fullProgression": ["Dm7", "Dm7", "Dm7", "Dm7", "Gm7", "Dm7", "A7", "Dm7", "Dm7", "Dm7", "Dm7", "Dm7", "Gm7", "Dm7", "A7", "Dm7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "blues-deluxe-joe-bonamassa",
+    "title": "Blues Deluxe",
+    "artist": "Joe Bonamassa",
+    "year": 2003,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["blues rock", "electric", "2000s", "modern blues", "lead guitar"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"]
+      }
+    ],
+    "fullProgression": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "a-new-day-yesterday-joe-bonamassa",
+    "title": "A New Day Yesterday",
+    "artist": "Joe Bonamassa",
+    "year": 2000,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "advanced",
+    "tags": ["blues rock", "electric", "2000s", "hard rock", "lead guitar"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 140,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["E7", "E7"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["D", "A", "E7", "E7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "D", "A", "E7", "E7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "D", "A", "E7", "E7"],
+    "songStructure": ["Intro", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "lie-to-me-jonny-lang",
+    "title": "Lie to Me",
+    "artist": "Jonny Lang",
+    "year": 1997,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["blues rock", "electric", "90s", "modern blues", "young artist"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C7", "G7", "D7", "C7"]
+      }
+    ],
+    "fullProgression": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "C7", "G7", "D7", "C7", "G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "C7", "G7", "D7", "C7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "still-rainin-jonny-lang",
+    "title": "Still Rainin'",
+    "artist": "Jonny Lang",
+    "year": 1997,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["blues rock", "electric", "90s", "slow blues", "ballad"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 60,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "blue-on-black-kenny-wayne-shepherd",
+    "title": "Blue on Black",
+    "artist": "Kenny Wayne Shepherd",
+    "year": 1997,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["blues rock", "electric", "90s", "modern blues", "minor key"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["Em", "D", "C", "Em"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["Em", "D", "C", "Em", "Em", "D", "C", "B7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Am", "Em", "Am", "Em", "B7", "Em"]
+      }
+    ],
+    "fullProgression": ["Em", "D", "C", "Em", "Em", "D", "C", "Em", "Em", "D", "C", "B7", "Am", "Em", "Am", "Em", "B7", "Em", "Em", "D", "C", "Em", "Em", "D", "C", "B7", "Am", "Em", "Am", "Em", "B7", "Em"],
+    "songStructure": ["Intro", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "i-found-love-christone-kingfish-ingram",
+    "title": "Outside of This Town",
+    "artist": "Christone Kingfish Ingram",
+    "year": 2019,
+    "genre": "blues",
+    "subgenre": "mississippi blues",
+    "difficulty": "intermediate",
+    "tags": ["mississippi blues", "electric", "2010s", "modern blues", "young artist"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C7", "G7", "D7", "G7"]
+      }
+    ],
+    "fullProgression": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "C7", "G7", "D7", "G7", "G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "C7", "G7", "D7", "G7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "662-christone-kingfish-ingram",
+    "title": "662",
+    "artist": "Christone Kingfish Ingram",
+    "year": 2020,
+    "genre": "blues",
+    "subgenre": "mississippi blues",
+    "difficulty": "intermediate",
+    "tags": ["mississippi blues", "electric", "2020s", "modern blues", "riff-based"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["A7", "E7", "B7", "A7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "A7", "E7", "B7", "A7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "A7", "E7", "B7", "A7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "before-you-accuse-me-eric-clapton",
+    "title": "Before You Accuse Me",
+    "artist": "Eric Clapton",
+    "year": 1989,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "beginner",
+    "tags": ["blues rock", "acoustic", "80s", "cover", "12-bar blues"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "motherless-children-eric-clapton",
+    "title": "Motherless Children",
+    "artist": "Eric Clapton",
+    "year": 1974,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["blues rock", "electric", "70s", "slide guitar", "classic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["E7", "E7", "A7", "E7"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "A7", "E7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"],
+    "songStructure": ["Intro", "Verse", "Verse"]
+  },
+  {
+    "id": "key-to-the-highway-eric-clapton",
+    "title": "Key to the Highway",
+    "artist": "Eric Clapton",
+    "year": 1970,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "beginner",
+    "tags": ["blues rock", "acoustic", "70s", "country blues", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"]
+      }
+    ],
+    "fullProgression": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "crossroads-eric-clapton",
+    "title": "Crossroads",
+    "artist": "Eric Clapton",
+    "year": 1969,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["blues rock", "electric", "60s", "cover", "12-bar blues"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 168,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"]
+      }
+    ],
+    "fullProgression": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "i-cant-make-you-love-me-bonnie-raitt",
+    "title": "I Can't Make You Love Me",
+    "artist": "Bonnie Raitt",
+    "year": 1991,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "beginner",
+    "tags": ["blues rock", "piano ballad", "90s", "emotional", "classic"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 64,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["F", "Bb", "F", "Bb", "F", "Gm7", "Bb", "F"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Bb", "F", "Bb", "Dm7", "Bb", "F", "Gm7", "Bb"]
+      }
+    ],
+    "fullProgression": ["F", "Bb", "F", "Bb", "F", "Gm7", "Bb", "F", "Bb", "F", "Bb", "Dm7", "Bb", "F", "Gm7", "Bb", "F", "Bb", "F", "Bb", "F", "Gm7", "Bb", "F", "Bb", "F", "Bb", "Dm7", "Bb", "F", "Gm7", "Bb"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "something-to-talk-about-bonnie-raitt",
+    "title": "Something to Talk About",
+    "artist": "Bonnie Raitt",
+    "year": 1991,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "beginner",
+    "tags": ["blues rock", "electric", "90s", "uptempo", "classic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["D", "A", "Bm7", "G", "D", "A", "G", "D"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["G", "D", "A", "G", "D"]
+      }
+    ],
+    "fullProgression": ["D", "A", "Bm7", "G", "D", "A", "G", "D", "G", "D", "A", "G", "D", "D", "A", "Bm7", "G", "D", "A", "G", "D", "G", "D", "A", "G", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "angel-from-montgomery-bonnie-raitt",
+    "title": "Angel from Montgomery",
+    "artist": "Bonnie Raitt",
+    "year": 1974,
+    "genre": "blues",
+    "subgenre": "folk blues",
+    "difficulty": "beginner",
+    "tags": ["folk blues", "acoustic", "70s", "fingerpicking", "cover"],
+    "capo": 2,
+    "key": "D",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["D", "G", "D", "G", "D", "Bm7", "G", "D"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["G", "D", "G", "A", "D"]
+      }
+    ],
+    "fullProgression": ["D", "G", "D", "G", "D", "Bm7", "G", "D", "G", "D", "G", "A", "D", "D", "G", "D", "G", "D", "Bm7", "G", "D", "G", "D", "G", "A", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "at-last-etta-james",
+    "title": "At Last",
+    "artist": "Etta James",
+    "year": 1961,
+    "genre": "blues",
+    "subgenre": "soul blues",
+    "difficulty": "intermediate",
+    "tags": ["soul blues", "ballad", "60s", "classic", "romantic"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["F", "Dm7", "Gm7", "C7", "F", "Dm7", "Gm7", "C7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["Bb", "F", "Gm7", "C7", "F"]
+      }
+    ],
+    "fullProgression": ["F", "Dm7", "Gm7", "C7", "F", "Dm7", "Gm7", "C7", "Bb", "F", "Gm7", "C7", "F", "F", "Dm7", "Gm7", "C7", "F", "Dm7", "Gm7", "C7", "Bb", "F", "Gm7", "C7", "F"],
+    "songStructure": ["Verse", "Bridge", "Verse", "Bridge"]
+  },
+  {
+    "id": "id-rather-go-blind-etta-james",
+    "title": "I'd Rather Go Blind",
+    "artist": "Etta James",
+    "year": 1968,
+    "genre": "blues",
+    "subgenre": "soul blues",
+    "difficulty": "beginner",
+    "tags": ["soul blues", "slow blues", "60s", "classic", "emotional"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 56,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "A7", "E7", "B7", "A7", "E7", "E7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["A7", "E7", "B7", "E7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "A7", "E7", "B7", "A7", "E7", "E7", "A7", "E7", "B7", "E7", "E7", "E7", "A7", "E7", "B7", "A7", "E7", "E7", "A7", "E7", "B7", "E7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "soul-man-blues-brothers",
+    "title": "Soul Man",
+    "artist": "Blues Brothers",
+    "year": 1978,
+    "genre": "blues",
+    "subgenre": "soul blues",
+    "difficulty": "beginner",
+    "tags": ["soul blues", "electric", "70s", "classic", "horn section"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["Bb7", "Bb7", "Eb7", "Bb7"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Eb7", "Bb7", "F7", "Bb7"]
+      }
+    ],
+    "fullProgression": ["Bb7", "Bb7", "Eb7", "Bb7", "Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7", "Eb7", "Bb7", "F7", "Bb7", "Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7", "Eb7", "Bb7", "F7", "Bb7"],
+    "songStructure": ["Intro", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "everybody-needs-somebody-blues-brothers",
+    "title": "Everybody Needs Somebody to Love",
+    "artist": "Blues Brothers",
+    "year": 1980,
+    "genre": "blues",
+    "subgenre": "soul blues",
+    "difficulty": "beginner",
+    "tags": ["soul blues", "electric", "80s", "classic", "horn section"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C7", "G7", "D7", "G7"]
+      }
+    ],
+    "fullProgression": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "C7", "G7", "D7", "G7", "G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "C7", "G7", "D7", "G7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "mustang-sally-wilson-pickett",
+    "title": "Mustang Sally",
+    "artist": "Wilson Pickett",
+    "year": 1966,
+    "genre": "blues",
+    "subgenre": "soul blues",
+    "difficulty": "beginner",
+    "tags": ["soul blues", "electric", "60s", "classic", "jam standard"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C7", "C7", "C7", "C7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["F7", "F7", "C7", "C7", "G7", "F7", "C7", "C7"]
+      }
+    ],
+    "fullProgression": ["C7", "C7", "C7", "C7", "F7", "F7", "C7", "C7", "G7", "F7", "C7", "C7", "C7", "C7", "C7", "C7", "F7", "F7", "C7", "C7", "G7", "F7", "C7", "C7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "further-on-up-the-road-eric-clapton",
+    "title": "Further On Up the Road",
+    "artist": "Eric Clapton",
+    "year": 1974,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "beginner",
+    "tags": ["blues rock", "electric", "70s", "cover", "jam standard"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "messin-with-the-kid-junior-wells",
+    "title": "Messin' with the Kid",
+    "artist": "Junior Wells",
+    "year": 1960,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "beginner",
+    "tags": ["chicago blues", "harmonica", "60s", "jam standard", "shuffle"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 136,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"]
+      }
+    ],
+    "fullProgression": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "born-under-a-bad-sign-cream",
+    "title": "Born Under a Bad Sign",
+    "artist": "Cream",
+    "year": 1968,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["blues rock", "electric", "60s", "cover", "jam standard"],
+    "capo": 0,
+    "key": "C#",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["C#7", "C#7"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["C#7", "C#7", "C#7", "C#7", "F#7", "F#7", "C#7", "C#7", "G#7", "F#7", "C#7", "G#7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["F#7", "C#7", "G#7", "F#7"]
+      }
+    ],
+    "fullProgression": ["C#7", "C#7", "C#7", "C#7", "C#7", "C#7", "F#7", "F#7", "C#7", "C#7", "G#7", "F#7", "C#7", "G#7", "F#7", "C#7", "G#7", "F#7", "C#7", "C#7", "C#7", "C#7", "F#7", "F#7", "C#7", "C#7", "G#7", "F#7", "C#7", "G#7", "F#7", "C#7", "G#7", "F#7"],
+    "songStructure": ["Intro", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "red-house-jimi-hendrix",
+    "title": "Red House",
+    "artist": "Jimi Hendrix",
+    "year": 1967,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["blues rock", "electric", "60s", "slow blues", "lead guitar"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 56,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["Bb7", "Bb7"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7"]
+      }
+    ],
+    "fullProgression": ["Bb7", "Bb7", "Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7", "Bb7", "Bb7", "Bb7", "Bb7", "Eb7", "Eb7", "Bb7", "Bb7", "F7", "Eb7", "Bb7", "F7"],
+    "songStructure": ["Intro", "Verse", "Verse"]
+  },
+  {
+    "id": "the-sky-is-crying-jam-standard",
+    "title": "The Sky Is Crying",
+    "artist": "Stevie Ray Vaughan",
+    "year": 1984,
+    "genre": "blues",
+    "subgenre": "texas blues",
+    "difficulty": "intermediate",
+    "tags": ["texas blues", "electric", "80s", "slide guitar", "jam standard"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 62,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "the-roadhouse-blues-the-doors",
+    "title": "Roadhouse Blues",
+    "artist": "The Doors",
+    "year": 1970,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["blues rock", "electric", "70s", "classic rock", "blues influence"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["A7", "E7", "B7", "A7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "A7", "E7", "B7", "A7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "A7", "E7", "B7", "A7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "when-the-levee-breaks-led-zeppelin",
+    "title": "When the Levee Breaks",
+    "artist": "Led Zeppelin",
+    "year": 1971,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["blues rock", "electric", "70s", "heavy blues", "classic"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["F7", "F7", "F7", "F7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Bb7", "F7", "C7", "F7"]
+      }
+    ],
+    "fullProgression": ["F7", "F7", "F7", "F7", "Bb7", "F7", "C7", "F7", "F7", "F7", "F7", "F7", "Bb7", "F7", "C7", "F7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "since-ive-been-loving-you-led-zeppelin",
+    "title": "Since I've Been Loving You",
+    "artist": "Led Zeppelin",
+    "year": 1970,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "advanced",
+    "tags": ["blues rock", "electric", "70s", "slow blues", "lead guitar"],
+    "capo": 0,
+    "key": "Cm",
+    "bpm": 56,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Cm7", "Cm7", "Fm7", "Cm7", "Abm7", "G7", "Cm7", "Cm7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Fm7", "Cm7", "G7", "Cm7"]
+      }
+    ],
+    "fullProgression": ["Cm7", "Cm7", "Fm7", "Cm7", "Abm7", "G7", "Cm7", "Cm7", "Fm7", "Cm7", "G7", "Cm7", "Cm7", "Cm7", "Fm7", "Cm7", "Abm7", "G7", "Cm7", "Cm7", "Fm7", "Cm7", "G7", "Cm7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "i-put-a-spell-on-you-screamin-jay-hawkins",
+    "title": "I Put a Spell on You",
+    "artist": "Screamin' Jay Hawkins",
+    "year": 1956,
+    "genre": "blues",
+    "subgenre": "electric blues",
+    "difficulty": "beginner",
+    "tags": ["electric blues", "50s", "classic", "rock influence", "novelty"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "A7", "E7", "B7", "A7", "E7", "E7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "A7", "E7", "B7", "A7", "E7", "E7", "E7", "E7", "A7", "E7", "B7", "A7", "E7", "E7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "whipping-post-allman-brothers",
+    "title": "Whipping Post",
+    "artist": "Allman Brothers Band",
+    "year": 1969,
+    "genre": "blues",
+    "subgenre": "southern blues rock",
+    "difficulty": "advanced",
+    "tags": ["southern blues rock", "electric", "60s", "minor blues", "progressive"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 88,
+    "timeSignature": "12/8",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["Am", "Am", "Am", "Am"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["Am", "G", "Am", "G", "Am", "G", "F", "E7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Dm", "Am", "E7", "Am"]
+      }
+    ],
+    "fullProgression": ["Am", "Am", "Am", "Am", "Am", "G", "Am", "G", "Am", "G", "F", "E7", "Dm", "Am", "E7", "Am", "Am", "G", "Am", "G", "Am", "G", "F", "E7", "Dm", "Am", "E7", "Am"],
+    "songStructure": ["Intro", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "melissa-allman-brothers",
+    "title": "Melissa",
+    "artist": "Allman Brothers Band",
+    "year": 1972,
+    "genre": "blues",
+    "subgenre": "southern blues rock",
+    "difficulty": "intermediate",
+    "tags": ["southern blues rock", "acoustic", "70s", "ballad", "fingerpicking"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E", "Emaj7", "E7", "A", "Asus4", "A", "E", "F#m", "A", "B7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["A", "B7", "E", "Emaj7", "A"]
+      }
+    ],
+    "fullProgression": ["E", "Emaj7", "E7", "A", "Asus4", "A", "E", "F#m", "A", "B7", "A", "B7", "E", "Emaj7", "A", "E", "Emaj7", "E7", "A", "Asus4", "A", "E", "F#m", "A", "B7", "A", "B7", "E", "Emaj7", "A"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "pride-and-joy-jam-standard",
+    "title": "Pride and Joy",
+    "artist": "Stevie Ray Vaughan",
+    "year": 1983,
+    "genre": "blues",
+    "subgenre": "texas blues",
+    "difficulty": "intermediate",
+    "tags": ["texas blues", "electric", "80s", "jam standard", "shuffle"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 186,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "B7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "voodoo-chile-jimi-hendrix",
+    "title": "Voodoo Chile (Slight Return)",
+    "artist": "Jimi Hendrix",
+    "year": 1968,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "advanced",
+    "tags": ["blues rock", "electric", "60s", "psychedelic blues", "lead guitar"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 102,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Riff",
+        "chords": ["Em7", "Em7", "Em7", "Em7"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["Em7", "Em7", "A7", "Em7", "B7", "A7", "Em7", "Em7"]
+      }
+    ],
+    "fullProgression": ["Em7", "Em7", "Em7", "Em7", "Em7", "Em7", "A7", "Em7", "B7", "A7", "Em7", "Em7", "Em7", "Em7", "Em7", "Em7", "Em7", "Em7", "A7", "Em7", "B7", "A7", "Em7", "Em7"],
+    "songStructure": ["Riff", "Verse", "Riff", "Verse"]
+  },
+  {
+    "id": "little-wing-jimi-hendrix",
+    "title": "Little Wing",
+    "artist": "Jimi Hendrix",
+    "year": 1967,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "advanced",
+    "tags": ["blues rock", "electric", "60s", "ballad", "fingerstyle"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["Em", "G", "Am", "Em", "Bm", "Bb", "Am", "C", "G", "F", "C", "D", "Em"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C", "G", "Am", "Em", "Am", "Em", "Am", "Em"]
+      }
+    ],
+    "fullProgression": ["Em", "G", "Am", "Em", "Bm", "Bb", "Am", "C", "G", "F", "C", "D", "Em", "C", "G", "Am", "Em", "Am", "Em", "Am", "Em", "Em", "G", "Am", "Em", "Bm", "Bb", "Am", "C", "G", "F", "C", "D", "Em"],
+    "songStructure": ["Intro", "Chorus", "Intro"]
+  },
+  {
+    "id": "the-harder-they-come-jimmy-cliff",
+    "title": "Who Do You Love",
+    "artist": "Bo Diddley",
+    "year": 1956,
+    "genre": "blues",
+    "subgenre": "chicago blues",
+    "difficulty": "beginner",
+    "tags": ["chicago blues", "electric", "50s", "Bo Diddley beat", "classic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "E7", "E7", "E7", "E7", "E7", "E7", "E7", "E7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "baby-please-dont-go-big-joe-williams",
+    "title": "Baby Please Don't Go",
+    "artist": "Big Joe Williams",
+    "year": 1935,
+    "genre": "blues",
+    "subgenre": "delta blues",
+    "difficulty": "beginner",
+    "tags": ["delta blues", "acoustic", "30s", "country blues", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 140,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"]
+      }
+    ],
+    "fullProgression": ["G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7", "G7", "G7", "G7", "G7", "C7", "C7", "G7", "G7", "D7", "C7", "G7", "D7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "i-feel-good-james-brown",
+    "title": "I Got You (I Feel Good)",
+    "artist": "James Brown",
+    "year": 1965,
+    "genre": "blues",
+    "subgenre": "soul blues",
+    "difficulty": "beginner",
+    "tags": ["soul blues", "electric", "60s", "funk influence", "classic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["D7", "D7", "D7", "D7", "G7", "G7", "D7", "D7", "A7", "G7", "D7", "A7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["G7", "G7", "D7", "D7"]
+      }
+    ],
+    "fullProgression": ["D7", "D7", "D7", "D7", "G7", "G7", "D7", "D7", "A7", "G7", "D7", "A7", "G7", "G7", "D7", "D7", "D7", "D7", "D7", "D7", "G7", "G7", "D7", "D7", "A7", "G7", "D7", "A7"],
+    "songStructure": ["Verse", "Bridge", "Verse"]
+  },
+  {
+    "id": "please-send-me-someone-to-love-percy-mayfield",
+    "title": "Please Send Me Someone to Love",
+    "artist": "Percy Mayfield",
+    "year": 1950,
+    "genre": "blues",
+    "subgenre": "jump blues",
+    "difficulty": "intermediate",
+    "tags": ["jump blues", "piano blues", "50s", "slow blues", "lyrical"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C7", "C7", "F7", "C7", "Dm7", "G7", "C7", "G7"]
+      }
+    ],
+    "fullProgression": ["C7", "C7", "F7", "C7", "Dm7", "G7", "C7", "G7", "C7", "C7", "F7", "C7", "Dm7", "G7", "C7", "G7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "aint-no-love-in-the-heart-of-the-city-bobby-bland",
+    "title": "Ain't No Love in the Heart of the City",
+    "artist": "Bobby Blue Bland",
+    "year": 1974,
+    "genre": "blues",
+    "subgenre": "soul blues",
+    "difficulty": "intermediate",
+    "tags": ["soul blues", "electric", "70s", "slow blues", "classic"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 58,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["F7", "Bb7", "F7", "F7", "Bb7", "Bb7", "F7", "F7", "C7", "Bb7", "F7", "C7"]
+      }
+    ],
+    "fullProgression": ["F7", "Bb7", "F7", "F7", "Bb7", "Bb7", "F7", "F7", "C7", "Bb7", "F7", "C7", "F7", "Bb7", "F7", "F7", "Bb7", "Bb7", "F7", "F7", "C7", "Bb7", "F7", "C7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "too-much-alcohol-muddy-waters-cover",
+    "title": "Mannish Boy",
+    "artist": "Rolling Stones",
+    "year": 1976,
+    "genre": "blues",
+    "subgenre": "blues rock",
+    "difficulty": "beginner",
+    "tags": ["blues rock", "electric", "70s", "cover", "classic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "E7", "E7", "E7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["A7", "A7", "E7", "E7", "B7", "A7", "E7", "E7"]
+      }
+    ],
+    "fullProgression": ["E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "E7", "E7", "E7", "E7", "E7", "A7", "A7", "E7", "E7", "B7", "A7", "E7", "E7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "so-many-roads-otis-rush",
+    "title": "So Many Roads, So Many Trains",
+    "artist": "Otis Rush",
+    "year": 1969,
+    "genre": "blues",
+    "subgenre": "west side blues",
+    "difficulty": "intermediate",
+    "tags": ["west side blues", "electric", "60s", "slow blues", "lead guitar"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 56,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am7", "Am7", "Dm7", "Am7", "Em7", "Dm7", "Am7", "E7"]
+      }
+    ],
+    "fullProgression": ["Am7", "Am7", "Dm7", "Am7", "Em7", "Dm7", "Am7", "E7", "Am7", "Am7", "Dm7", "Am7", "Em7", "Dm7", "Am7", "E7"],
+    "songStructure": ["Verse", "Verse"]
+  },
+  {
+    "id": "right-place-wrong-time-dr-john",
+    "title": "Right Place Wrong Time",
+    "artist": "Dr. John",
+    "year": 1973,
+    "genre": "blues",
+    "subgenre": "new orleans blues",
+    "difficulty": "beginner",
+    "tags": ["new orleans blues", "electric", "70s", "groove", "funk influence"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Eb7", "Eb7", "Ab7", "Eb7", "Bb7", "Ab7", "Eb7", "Bb7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Ab7", "Eb7", "Bb7", "Eb7"]
+      }
+    ],
+    "fullProgression": ["Eb7", "Eb7", "Ab7", "Eb7", "Bb7", "Ab7", "Eb7", "Bb7", "Ab7", "Eb7", "Bb7", "Eb7", "Eb7", "Eb7", "Ab7", "Eb7", "Bb7", "Ab7", "Eb7", "Bb7", "Ab7", "Eb7", "Bb7", "Eb7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "hallelujah-i-love-her-so-ray-charles",
+    "title": "Hallelujah I Love Her So",
+    "artist": "Ray Charles",
+    "year": 1956,
+    "genre": "blues",
+    "subgenre": "soul blues",
+    "difficulty": "beginner",
+    "tags": ["soul blues", "piano blues", "50s", "shuffle", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 144,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C7", "C7", "C7", "C7", "F7", "F7", "C7", "C7", "G7", "F7", "C7", "G7"]
+      }
+    ],
+    "fullProgression": ["C7", "C7", "C7", "C7", "F7", "F7", "C7", "C7", "G7", "F7", "C7", "G7", "C7", "C7", "C7", "C7", "F7", "F7", "C7", "C7", "G7", "F7", "C7", "G7", "C7", "C7", "C7", "C7", "F7", "F7", "C7", "C7", "G7", "F7", "C7", "G7"],
+    "songStructure": ["Verse", "Verse", "Verse"]
+  },
+  {
+    "id": "night-time-is-the-right-time-ray-charles",
+    "title": "Hit the Road Jack",
+    "artist": "Ray Charles",
+    "year": 1961,
+    "genre": "blues",
+    "subgenre": "soul blues",
+    "difficulty": "beginner",
+    "tags": ["soul blues", "piano blues", "60s", "classic", "call-response"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am", "G", "F", "E7", "Am", "G", "F", "E7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Am", "G", "F", "E7"]
+      }
+    ],
+    "fullProgression": ["Am", "G", "F", "E7", "Am", "G", "F", "E7", "Am", "G", "F", "E7", "Am", "G", "F", "E7", "Am", "G", "F", "E7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  }
+]

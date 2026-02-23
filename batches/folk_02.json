@@ -1,0 +1,1989 @@
+[
+  {
+    "id": "folk_02_001",
+    "title": "Tangled Up in Blue",
+    "artist": "Bob Dylan",
+    "year": 1975,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": ["bob dylan", "70s", "narrative", "fingerpicking", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "G", "A", "G", "A", "G", "A", "D", "E", "A"],
+      "chorus": ["D", "E", "A", "D", "E", "A"]
+    },
+    "fullProgression": ["A", "G", "A", "G", "A", "G", "A", "D", "E", "A", "D", "E", "A"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "verse", "chorus", "verse"]
+  },
+  {
+    "id": "folk_02_002",
+    "title": "Like a Rolling Stone",
+    "artist": "Bob Dylan",
+    "year": 1965,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": ["bob dylan", "60s", "classic rock", "electric folk", "anthem"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 97,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Dm", "Em", "F", "G"],
+      "chorus": ["C", "F", "G", "C"]
+    },
+    "fullProgression": ["C", "Dm", "Em", "F", "G", "C", "F", "G", "C"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_003",
+    "title": "Knockin' on Heaven's Door",
+    "artist": "Bob Dylan",
+    "year": 1973,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": ["bob dylan", "70s", "easy", "classic", "slow"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Am", "G", "D", "C"]
+    },
+    "fullProgression": ["G", "D", "Am", "G", "D", "C"],
+    "songStructure": ["verse", "verse", "verse", "verse"]
+  },
+  {
+    "id": "folk_02_004",
+    "title": "Mr. Tambourine Man",
+    "artist": "Bob Dylan",
+    "year": 1965,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "intermediate",
+    "tags": ["bob dylan", "60s", "psychedelic folk", "classic", "poetic"],
+    "capo": 4,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "chorus": ["G", "D", "C", "G", "C", "G", "D"],
+      "verse": ["G", "D", "C", "G", "D", "C", "G"]
+    },
+    "fullProgression": ["G", "D", "C", "G", "C", "G", "D", "G", "D", "C", "G"],
+    "songStructure": ["chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_005",
+    "title": "Lay Lady Lay",
+    "artist": "Bob Dylan",
+    "year": 1969,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "intermediate",
+    "tags": ["bob dylan", "60s", "country", "romantic", "brass"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "C#m", "G", "Bm", "A", "C#m", "G", "Bm"],
+      "bridge": ["E", "F#m", "A", "E", "F#m", "A"]
+    },
+    "fullProgression": ["A", "C#m", "G", "Bm", "E", "F#m", "A"],
+    "songStructure": ["verse", "verse", "bridge", "verse", "bridge"]
+  },
+  {
+    "id": "folk_02_006",
+    "title": "Shelter from the Storm",
+    "artist": "Bob Dylan",
+    "year": 1975,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": ["bob dylan", "70s", "narrative", "gentle", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "G", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "verse", "verse", "verse", "verse"]
+  },
+  {
+    "id": "folk_02_007",
+    "title": "Don't Think Twice, It's Alright",
+    "artist": "Bob Dylan",
+    "year": 1963,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "intermediate",
+    "tags": ["bob dylan", "60s", "fingerpicking", "breakup", "classic"],
+    "capo": 4,
+    "key": "C",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F", "C", "G", "C"]
+    },
+    "fullProgression": ["C", "G", "Am", "F", "C", "G", "C"],
+    "songStructure": ["verse", "verse", "verse", "verse"]
+  },
+  {
+    "id": "folk_02_008",
+    "title": "Just Like a Woman",
+    "artist": "Bob Dylan",
+    "year": 1966,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": ["bob dylan", "60s", "classic", "strumming"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "F", "Eb", "Bb"],
+      "chorus": ["Eb", "F", "Bb", "Eb", "F"]
+    },
+    "fullProgression": ["Bb", "F", "Eb", "Bb", "Eb", "F", "Bb"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_009",
+    "title": "Girl from the North Country",
+    "artist": "Bob Dylan",
+    "year": 1963,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "beginner",
+    "tags": ["bob dylan", "60s", "gentle", "acoustic", "nostalgic"],
+    "capo": 3,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D", "G", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "verse", "verse", "verse"]
+  },
+  {
+    "id": "folk_02_010",
+    "title": "I Shall Be Released",
+    "artist": "Bob Dylan",
+    "year": 1971,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": ["bob dylan", "the band", "70s", "spiritual", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "Bm", "C#m", "D", "A"],
+      "chorus": ["D", "E", "A", "D"]
+    },
+    "fullProgression": ["A", "Bm", "C#m", "D", "A", "D", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_011",
+    "title": "Forever Young",
+    "artist": "Bob Dylan",
+    "year": 1974,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": ["bob dylan", "70s", "inspirational", "gentle", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "C", "G"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "C", "G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_012",
+    "title": "It Ain't Me, Babe",
+    "artist": "Bob Dylan",
+    "year": 1964,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "beginner",
+    "tags": ["bob dylan", "60s", "breakup", "strumming", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["D", "C", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_013",
+    "title": "Masters of War",
+    "artist": "Bob Dylan",
+    "year": 1963,
+    "genre": "folk",
+    "subgenre": "protest folk",
+    "difficulty": "beginner",
+    "tags": ["bob dylan", "60s", "protest", "dark", "droning"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "C", "Dm"]
+    },
+    "fullProgression": ["Dm", "C", "Dm"],
+    "songStructure": ["verse", "verse", "verse", "verse", "verse", "verse", "verse"]
+  },
+  {
+    "id": "folk_02_014",
+    "title": "Simple Twist of Fate",
+    "artist": "Bob Dylan",
+    "year": 1975,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": ["bob dylan", "70s", "narrative", "fingerpicking", "bittersweet"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "E7", "A", "Am", "E", "B7", "E"]
+    },
+    "fullProgression": ["E", "E7", "A", "Am", "E", "B7", "E"],
+    "songStructure": ["verse", "verse", "verse", "verse", "verse"]
+  },
+  {
+    "id": "folk_02_015",
+    "title": "Visions of Johanna",
+    "artist": "Bob Dylan",
+    "year": 1966,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": ["bob dylan", "60s", "long", "poetic", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "E", "A"],
+      "refrain": ["D", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "A", "E", "A", "D", "E", "A"],
+    "songStructure": ["verse", "refrain", "verse", "refrain", "verse", "refrain"]
+  },
+  {
+    "id": "folk_02_016",
+    "title": "One More Cup of Coffee",
+    "artist": "Bob Dylan",
+    "year": 1976,
+    "genre": "folk",
+    "subgenre": "gypsy folk",
+    "difficulty": "intermediate",
+    "tags": ["bob dylan", "70s", "exotic", "minor", "desire album"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "F", "E", "Am"],
+      "chorus": ["Am", "Dm", "E", "Am"]
+    },
+    "fullProgression": ["Am", "G", "F", "E", "Am", "Dm", "E", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_017",
+    "title": "Hurricane",
+    "artist": "Bob Dylan",
+    "year": 1976,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": ["bob dylan", "70s", "protest", "narrative", "desire album"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "C", "G", "Am"],
+      "chorus": ["Dm", "Am", "E", "Am"]
+    },
+    "fullProgression": ["Am", "C", "G", "Am", "Dm", "Am", "E", "Am"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_018",
+    "title": "Subterranean Homesick Blues",
+    "artist": "Bob Dylan",
+    "year": 1965,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": ["bob dylan", "60s", "electric", "rapid fire", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 160,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "E", "D", "A"]
+    },
+    "fullProgression": ["A", "D", "A", "E", "D", "A"],
+    "songStructure": ["verse", "verse", "verse", "verse"]
+  },
+  {
+    "id": "folk_02_019",
+    "title": "The Boxer",
+    "artist": "Simon & Garfunkel",
+    "year": 1969,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": ["simon and garfunkel", "60s", "narrative", "classic", "iconic"],
+    "capo": 7,
+    "key": "C",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "C", "Am", "Am", "G", "Am", "G"],
+      "bridge": ["F", "C", "F", "G", "Am"]
+    },
+    "fullProgression": ["C", "Am", "G", "Am", "G", "F", "C", "F", "G", "Am"],
+    "songStructure": ["verse", "verse", "bridge", "verse", "verse", "bridge"]
+  },
+  {
+    "id": "folk_02_020",
+    "title": "Mrs. Robinson",
+    "artist": "Simon & Garfunkel",
+    "year": 1968,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": ["simon and garfunkel", "60s", "film", "upbeat", "classic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 136,
+    "timeSignature": "4/4",
+    "sections": {
+      "chorus": ["E", "E7", "A7", "D", "G", "Em"],
+      "verse": ["Em", "B7", "Em", "Am", "B7", "Em"]
+    },
+    "fullProgression": ["E", "E7", "A7", "D", "G", "Em", "B7", "Am"],
+    "songStructure": ["chorus", "verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_021",
+    "title": "Homeward Bound",
+    "artist": "Simon & Garfunkel",
+    "year": 1966,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": ["simon and garfunkel", "60s", "nostalgic", "touring", "classic"],
+    "capo": 3,
+    "key": "G",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "F#m", "Bm", "D", "C", "G"],
+      "chorus": ["Em", "G", "C", "G"]
+    },
+    "fullProgression": ["G", "F#m", "Bm", "D", "C", "G", "Em", "G", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_022",
+    "title": "April Come She Will",
+    "artist": "Simon & Garfunkel",
+    "year": 1966,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "beginner",
+    "tags": ["simon and garfunkel", "60s", "gentle", "seasons", "fingerpicking"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "F", "C", "G", "C"]
+    },
+    "fullProgression": ["C", "F", "C", "G", "C"],
+    "songStructure": ["verse", "verse", "verse", "verse", "verse"]
+  },
+  {
+    "id": "folk_02_023",
+    "title": "Kathy's Song",
+    "artist": "Paul Simon",
+    "year": 1965,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "intermediate",
+    "tags": ["paul simon", "60s", "fingerpicking", "love song", "introspective"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Cadd9", "G", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "Cadd9", "G", "Em", "C", "D", "G"],
+    "songStructure": ["verse", "verse", "verse", "verse"]
+  },
+  {
+    "id": "folk_02_024",
+    "title": "America",
+    "artist": "Simon & Garfunkel",
+    "year": 1968,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": ["simon and garfunkel", "60s", "road trip", "searching", "classic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "F#m", "A", "E", "B", "E"],
+      "chorus": ["A", "E", "B", "C#m", "A", "E"]
+    },
+    "fullProgression": ["E", "F#m", "A", "E", "B", "E", "A", "C#m"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_025",
+    "title": "For Emily, Whenever I May Find Her",
+    "artist": "Simon & Garfunkel",
+    "year": 1966,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "beginner",
+    "tags": ["simon and garfunkel", "60s", "dream", "gentle", "poetic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 60,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D", "C", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C", "G"],
+    "songStructure": ["verse", "verse", "verse"]
+  },
+  {
+    "id": "folk_02_026",
+    "title": "Bookends Theme",
+    "artist": "Simon & Garfunkel",
+    "year": 1968,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": ["simon and garfunkel", "60s", "short", "fingerpicking", "bittersweet"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 66,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "E7", "A"]
+    },
+    "fullProgression": ["A", "D", "A", "E7", "A"],
+    "songStructure": ["verse", "verse"]
+  },
+  {
+    "id": "folk_02_027",
+    "title": "I Am a Rock",
+    "artist": "Simon & Garfunkel",
+    "year": 1966,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": ["simon and garfunkel", "60s", "isolation", "strumming", "classic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "C", "G", "D"],
+      "chorus": ["D", "A", "D"]
+    },
+    "fullProgression": ["D", "C", "G", "D", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_028",
+    "title": "Kodachrome",
+    "artist": "Paul Simon",
+    "year": 1973,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": ["paul simon", "70s", "upbeat", "nostalgic", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "A7", "D", "G"],
+      "chorus": ["G", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["Em", "A7", "D", "G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_029",
+    "title": "Me and Julio Down by the Schoolyard",
+    "artist": "Paul Simon",
+    "year": 1972,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": ["paul simon", "70s", "upbeat", "playful", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 156,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "D", "G"],
+      "chorus": ["D", "C", "G", "D"]
+    },
+    "fullProgression": ["G", "C", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_030",
+    "title": "50 Ways to Leave Your Lover",
+    "artist": "Paul Simon",
+    "year": 1975,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": ["paul simon", "70s", "funky", "clever", "classic"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "Em7", "Bb", "A", "Em"],
+      "chorus": ["C", "G", "Cmaj7", "B7", "Em"]
+    },
+    "fullProgression": ["Em", "Em7", "Bb", "A", "Em", "C", "G", "B7", "Em"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_031",
+    "title": "Graceland",
+    "artist": "Paul Simon",
+    "year": 1986,
+    "genre": "folk",
+    "subgenre": "world folk",
+    "difficulty": "intermediate",
+    "tags": ["paul simon", "80s", "south african", "joyful", "iconic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D", "G"],
+      "chorus": ["D", "G", "C", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_032",
+    "title": "Diamonds on the Soles of Her Shoes",
+    "artist": "Paul Simon",
+    "year": 1986,
+    "genre": "folk",
+    "subgenre": "world folk",
+    "difficulty": "intermediate",
+    "tags": ["paul simon", "80s", "african", "rhythmic", "layered"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "E", "B7"],
+      "chorus": ["A", "E", "B7", "E"]
+    },
+    "fullProgression": ["E", "A", "E", "B7", "A", "E"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_033",
+    "title": "Late in the Evening",
+    "artist": "Paul Simon",
+    "year": 1980,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": ["paul simon", "80s", "upbeat", "rhythmic", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 140,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "G7", "C", "G", "D7", "G"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "G7", "C", "G", "D7", "G", "C", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_034",
+    "title": "Fire and Rain",
+    "artist": "James Taylor",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "soft rock folk",
+    "difficulty": "intermediate",
+    "tags": ["james taylor", "70s", "fingerpicking", "emotional", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "E7sus4", "E7", "D", "A"],
+      "chorus": ["D", "E", "A", "D", "A"]
+    },
+    "fullProgression": ["A", "E7sus4", "E7", "D", "A", "D", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_035",
+    "title": "You've Got a Friend",
+    "artist": "James Taylor",
+    "year": 1971,
+    "genre": "folk",
+    "subgenre": "soft rock folk",
+    "difficulty": "intermediate",
+    "tags": ["james taylor", "70s", "uplifting", "friendship", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "Amaj7", "A7", "D", "E", "A"],
+      "chorus": ["D", "C#m7", "F#m", "Bm7", "E", "A"]
+    },
+    "fullProgression": ["A", "Amaj7", "A7", "D", "E", "A", "D", "C#m7", "F#m", "Bm7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "folk_02_036",
+    "title": "Sweet Baby James",
+    "artist": "James Taylor",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "intermediate",
+    "tags": ["james taylor", "70s", "lullaby", "gentle", "classic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 84,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["D", "A", "Em7", "A", "D", "G", "D", "A"],
+      "chorus": ["G", "D", "A", "G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "A", "Em7", "A", "D", "G", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_037",
+    "title": "Carolina in My Mind",
+    "artist": "James Taylor",
+    "year": 1968,
+    "genre": "folk",
+    "subgenre": "soft rock folk",
+    "difficulty": "intermediate",
+    "tags": ["james taylor", "60s", "nostalgic", "home", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "E", "A"],
+      "chorus": ["D", "E", "A", "D", "A"]
+    },
+    "fullProgression": ["A", "D", "A", "E", "A", "D", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_038",
+    "title": "Mexico",
+    "artist": "James Taylor",
+    "year": 1975,
+    "genre": "folk",
+    "subgenre": "soft rock folk",
+    "difficulty": "beginner",
+    "tags": ["james taylor", "70s", "relaxed", "travel", "sunny"],
+    "capo": 2,
+    "key": "D",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "Bm", "G", "A", "D"],
+      "chorus": ["G", "A", "D", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "Bm", "G", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_039",
+    "title": "How Sweet It Is (To Be Loved by You)",
+    "artist": "James Taylor",
+    "year": 1975,
+    "genre": "folk",
+    "subgenre": "soft rock folk",
+    "difficulty": "beginner",
+    "tags": ["james taylor", "70s", "upbeat", "love song", "cover"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "Bm", "E", "A"],
+      "chorus": ["D", "A", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "Bm", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "folk_02_040",
+    "title": "Shower the People",
+    "artist": "James Taylor",
+    "year": 1976,
+    "genre": "folk",
+    "subgenre": "soft rock folk",
+    "difficulty": "beginner",
+    "tags": ["james taylor", "70s", "uplifting", "love", "classic"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Eb", "Bb", "F"],
+      "chorus": ["Eb", "F", "Bb", "Gm", "Eb", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Eb", "Bb", "F", "Gm", "Eb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_041",
+    "title": "Your Smiling Face",
+    "artist": "James Taylor",
+    "year": 1977,
+    "genre": "folk",
+    "subgenre": "soft rock folk",
+    "difficulty": "intermediate",
+    "tags": ["james taylor", "70s", "joyful", "upbeat", "love song"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D"],
+      "chorus": ["G", "A", "D", "Bm", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "A", "D", "Bm", "G", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "folk_02_042",
+    "title": "Don't Let Me Be Lonely Tonight",
+    "artist": "James Taylor",
+    "year": 1972,
+    "genre": "folk",
+    "subgenre": "soft rock folk",
+    "difficulty": "intermediate",
+    "tags": ["james taylor", "70s", "heartfelt", "late night", "mellow"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Em", "Am7", "D7", "G"],
+      "chorus": ["Cmaj7", "Bm7", "Am7", "D7", "G"]
+    },
+    "fullProgression": ["G", "Em", "Am7", "D7", "G", "Cmaj7", "Bm7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_043",
+    "title": "Walking Man",
+    "artist": "James Taylor",
+    "year": 1974,
+    "genre": "folk",
+    "subgenre": "soft rock folk",
+    "difficulty": "intermediate",
+    "tags": ["james taylor", "70s", "wanderer", "introspective", "mellow"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A", "D"],
+      "chorus": ["G", "A", "Bm", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "D", "A", "G", "Bm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_044",
+    "title": "Copperline",
+    "artist": "James Taylor",
+    "year": 1991,
+    "genre": "folk",
+    "subgenre": "soft rock folk",
+    "difficulty": "intermediate",
+    "tags": ["james taylor", "90s", "childhood", "nostalgic", "southern"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "E", "A"],
+      "chorus": ["D", "A", "E", "D", "A"]
+    },
+    "fullProgression": ["A", "D", "A", "E", "D", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_045",
+    "title": "Both Sides Now",
+    "artist": "Joni Mitchell",
+    "year": 1969,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": ["joni mitchell", "60s", "reflective", "iconic", "classic"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Eb", "Ab", "Eb", "Bb", "Eb"],
+      "chorus": ["Ab", "Eb", "Bb", "Eb"]
+    },
+    "fullProgression": ["Eb", "Ab", "Eb", "Bb", "Ab", "Eb"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_046",
+    "title": "Big Yellow Taxi",
+    "artist": "Joni Mitchell",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": ["joni mitchell", "70s", "environment", "upbeat", "classic"],
+    "capo": 2,
+    "key": "A",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "E", "A"],
+      "chorus": ["A", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_047",
+    "title": "A Case of You",
+    "artist": "Joni Mitchell",
+    "year": 1971,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "advanced",
+    "tags": ["joni mitchell", "70s", "open tuning", "emotional", "iconic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "Dsus4", "D", "G", "D", "A"],
+      "chorus": ["G", "D", "A", "G"]
+    },
+    "fullProgression": ["D", "Dsus4", "D", "G", "D", "A", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_048",
+    "title": "River",
+    "artist": "Joni Mitchell",
+    "year": 1971,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "intermediate",
+    "tags": ["joni mitchell", "70s", "christmas", "heartbreak", "melancholic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "Esus2", "E", "A", "E"],
+      "chorus": ["A", "E", "B7", "E"]
+    },
+    "fullProgression": ["E", "Esus2", "A", "E", "B7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_049",
+    "title": "Free Man in Paris",
+    "artist": "Joni Mitchell",
+    "year": 1974,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": ["joni mitchell", "70s", "jazz influenced", "liberation", "breezy"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "G", "D", "A"],
+      "chorus": ["E", "D", "A", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "G", "D", "A", "E", "D", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_050",
+    "title": "Help Me",
+    "artist": "Joni Mitchell",
+    "year": 1974,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": ["joni mitchell", "70s", "love song", "upbeat", "court and spark"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 124,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "Am7", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "Am7", "D", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_051",
+    "title": "The Circle Game",
+    "artist": "Joni Mitchell",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "beginner",
+    "tags": ["joni mitchell", "70s", "nostalgic", "seasons", "strumming"],
+    "capo": 3,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D", "G"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_052",
+    "title": "Carey",
+    "artist": "Joni Mitchell",
+    "year": 1971,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "intermediate",
+    "tags": ["joni mitchell", "70s", "greece", "upbeat", "blue album"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "E", "A"],
+      "chorus": ["D", "A", "E", "A", "D", "A"]
+    },
+    "fullProgression": ["A", "D", "A", "E", "D", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_053",
+    "title": "California",
+    "artist": "Joni Mitchell",
+    "year": 1971,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "intermediate",
+    "tags": ["joni mitchell", "70s", "longing", "travel", "blue album"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "Dsus2", "G", "D", "A"],
+      "chorus": ["G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "Dsus2", "G", "D", "A", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_054",
+    "title": "Woodstock",
+    "artist": "Joni Mitchell",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": ["joni mitchell", "70s", "festival", "anthem", "generational"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "D", "Am", "D"],
+      "chorus": ["Am", "G", "Am", "G"]
+    },
+    "fullProgression": ["Am", "D", "Am", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_055",
+    "title": "Blue",
+    "artist": "Joni Mitchell",
+    "year": 1971,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "advanced",
+    "tags": ["joni mitchell", "70s", "open tuning", "emotional", "album title track"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D", "Em", "C"],
+      "chorus": ["D", "G", "Em", "C", "D"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "Em", "C", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_056",
+    "title": "The Stable Song",
+    "artist": "Gregory Alan Isakov",
+    "year": 2007,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": ["gregory alan isakov", "2000s", "fingerpicking", "quiet", "introspective"],
+    "capo": 4,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Em", "Cadd9", "G"],
+      "chorus": ["Cadd9", "G", "Em", "D"]
+    },
+    "fullProgression": ["G", "Em", "Cadd9", "G", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_057",
+    "title": "That Sea, the Gambler",
+    "artist": "Gregory Alan Isakov",
+    "year": 2009,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": ["gregory alan isakov", "2000s", "atmospheric", "fingerpicking", "melancholic"],
+    "capo": 2,
+    "key": "D",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "Bm", "G", "D"],
+      "chorus": ["G", "D", "A", "Bm"]
+    },
+    "fullProgression": ["D", "Bm", "G", "D", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_058",
+    "title": "The River and the Road",
+    "artist": "The Head and the Heart",
+    "year": 2011,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": ["the head and the heart", "2010s", "harmonies", "strumming", "uplifting"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_059",
+    "title": "Lost in My Mind",
+    "artist": "The Head and the Heart",
+    "year": 2011,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": ["the head and the heart", "2010s", "upbeat", "harmonies", "anthemic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "A", "Bm", "G"],
+      "chorus": ["G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "A", "Bm", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "folk_02_060",
+    "title": "Flower and Garden",
+    "artist": "Caamp",
+    "year": 2018,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": ["caamp", "2010s", "fingerpicking", "gentle", "ohio folk"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_061",
+    "title": "Peach Fuzz",
+    "artist": "Caamp",
+    "year": 2020,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": ["caamp", "2020s", "heartfelt", "simple", "love song"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Em", "C", "D"],
+      "chorus": ["C", "G", "D", "Em"]
+    },
+    "fullProgression": ["G", "Em", "C", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_062",
+    "title": "Silver Lining",
+    "artist": "Mt. Joy",
+    "year": 2018,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": ["mt joy", "2010s", "upbeat", "hopeful", "indie"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["C", "G", "Em", "D"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "folk_02_063",
+    "title": "Cardinal",
+    "artist": "Mt. Joy",
+    "year": 2018,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": ["mt joy", "2010s", "dreamy", "indie folk", "hazy"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "E", "B"],
+      "chorus": ["A", "E", "B", "A"]
+    },
+    "fullProgression": ["E", "A", "E", "B", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_064",
+    "title": "Alone",
+    "artist": "Trampled by Turtles",
+    "year": 2010,
+    "genre": "folk",
+    "subgenre": "bluegrass folk",
+    "difficulty": "intermediate",
+    "tags": ["trampled by turtles", "2010s", "bluegrass", "fast", "string band"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 160,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D", "G"],
+      "chorus": ["D", "C", "G", "D"]
+    },
+    "fullProgression": ["G", "C", "G", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_065",
+    "title": "Wait So Long",
+    "artist": "Trampled by Turtles",
+    "year": 2010,
+    "genre": "folk",
+    "subgenre": "bluegrass folk",
+    "difficulty": "intermediate",
+    "tags": ["trampled by turtles", "2010s", "driving", "energetic", "banjo-driven"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 172,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "F", "C", "G"],
+      "chorus": ["D", "C", "G", "D"]
+    },
+    "fullProgression": ["G", "F", "C", "G", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_066",
+    "title": "Roll",
+    "artist": "Trampled by Turtles",
+    "year": 2008,
+    "genre": "folk",
+    "subgenre": "bluegrass folk",
+    "difficulty": "intermediate",
+    "tags": ["trampled by turtles", "2000s", "uplifting", "acoustic", "string band"],
+    "capo": 2,
+    "key": "D",
+    "bpm": 144,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A"],
+      "chorus": ["G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "D", "A", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_067",
+    "title": "Dearly Departed",
+    "artist": "Shakey Graves",
+    "year": 2014,
+    "genre": "folk",
+    "subgenre": "americana folk",
+    "difficulty": "intermediate",
+    "tags": ["shakey graves", "2010s", "americana", "foot stomp", "one man band"],
+    "capo": 3,
+    "key": "E",
+    "bpm": 136,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "E", "B7"],
+      "chorus": ["A", "E", "B7", "E"]
+    },
+    "fullProgression": ["E", "A", "E", "B7", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_068",
+    "title": "Roll the Bones",
+    "artist": "Shakey Graves",
+    "year": 2014,
+    "genre": "folk",
+    "subgenre": "americana folk",
+    "difficulty": "intermediate",
+    "tags": ["shakey graves", "2010s", "delta blues", "raw", "stomp"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A7", "E", "B7", "E"],
+      "chorus": ["A7", "E", "B7", "E"]
+    },
+    "fullProgression": ["E", "A7", "E", "B7", "A7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_069",
+    "title": "The Perfect Parts",
+    "artist": "Langhorne Slim",
+    "year": 2012,
+    "genre": "folk",
+    "subgenre": "americana folk",
+    "difficulty": "beginner",
+    "tags": ["langhorne slim", "2010s", "americana", "raw", "heartfelt"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_070",
+    "title": "Be Set Free",
+    "artist": "Langhorne Slim",
+    "year": 2009,
+    "genre": "folk",
+    "subgenre": "americana folk",
+    "difficulty": "beginner",
+    "tags": ["langhorne slim", "2000s", "uplifting", "singalong", "strumming"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A"],
+      "chorus": ["G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "D", "A", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_071",
+    "title": "Tethered",
+    "artist": "Watchhouse",
+    "year": 2020,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": ["watchhouse", "mandolin orange", "2020s", "fingerpicking", "intimate"],
+    "capo": 4,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Em", "C", "D"],
+      "chorus": ["C", "G", "Em", "D"]
+    },
+    "fullProgression": ["G", "Em", "C", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_072",
+    "title": "Golden Embers",
+    "artist": "Watchhouse",
+    "year": 2016,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": ["watchhouse", "mandolin orange", "2010s", "duo", "beautiful"],
+    "capo": 2,
+    "key": "D",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "A", "Bm", "G"],
+      "chorus": ["G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "A", "Bm", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_073",
+    "title": "Sleeping on the Blacktop",
+    "artist": "Colter Wall",
+    "year": 2017,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": ["colter wall", "2010s", "baritone", "country", "dark"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "E", "B7"],
+      "chorus": ["A", "E", "B7", "E"]
+    },
+    "fullProgression": ["E", "A", "E", "B7", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_074",
+    "title": "Bald Butte",
+    "artist": "Colter Wall",
+    "year": 2017,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": ["colter wall", "2010s", "western", "sparse", "narrative"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse"]
+  },
+  {
+    "id": "folk_02_075",
+    "title": "Mellow Yellow",
+    "artist": "Donovan",
+    "year": 1966,
+    "genre": "folk",
+    "subgenre": "psychedelic folk",
+    "difficulty": "beginner",
+    "tags": ["donovan", "60s", "psychedelic", "quirky", "british"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D"],
+      "chorus": ["G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_076",
+    "title": "Catch the Wind",
+    "artist": "Donovan",
+    "year": 1965,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "beginner",
+    "tags": ["donovan", "60s", "gentle", "romantic", "british folk"],
+    "capo": 3,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D", "G"],
+      "chorus": ["C", "G", "Am", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_077",
+    "title": "Sunshine Superman",
+    "artist": "Donovan",
+    "year": 1966,
+    "genre": "folk",
+    "subgenre": "psychedelic folk",
+    "difficulty": "beginner",
+    "tags": ["donovan", "60s", "psychedelic", "droning", "british"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "D", "E"],
+      "chorus": ["A", "E", "D", "E"]
+    },
+    "fullProgression": ["E", "D", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_078",
+    "title": "Pink Moon",
+    "artist": "Nick Drake",
+    "year": 1972,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "advanced",
+    "tags": ["nick drake", "70s", "open tuning", "sparse", "haunting"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "C", "G", "A"]
+    },
+    "fullProgression": ["A", "C", "G", "A"],
+    "songStructure": ["verse", "verse", "verse"]
+  },
+  {
+    "id": "folk_02_079",
+    "title": "Hazey Jane I",
+    "artist": "Nick Drake",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "advanced",
+    "tags": ["nick drake", "70s", "introspective", "orchestrated", "open tuning"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "Dsus2", "G", "D", "A"],
+      "chorus": ["G", "D", "A", "G", "D"]
+    },
+    "fullProgression": ["D", "Dsus2", "G", "D", "A", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse"]
+  },
+  {
+    "id": "folk_02_080",
+    "title": "One of These Things First",
+    "artist": "Nick Drake",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "advanced",
+    "tags": ["nick drake", "70s", "introspective", "rare tuning", "bryter layter"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "Esus4", "Am", "D", "E"],
+      "chorus": ["Am", "D", "E", "Am", "B7"]
+    },
+    "fullProgression": ["E", "Esus4", "Am", "D", "E", "B7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_081",
+    "title": "Northern Sky",
+    "artist": "Nick Drake",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "advanced",
+    "tags": ["nick drake", "70s", "ethereal", "love song", "keyboard"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "Bm", "A", "D"],
+      "chorus": ["G", "D", "A", "G", "D"]
+    },
+    "fullProgression": ["D", "G", "Bm", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_082",
+    "title": "Angie",
+    "artist": "Bert Jansch",
+    "year": 1965,
+    "genre": "folk",
+    "subgenre": "british folk",
+    "difficulty": "advanced",
+    "tags": ["bert jansch", "60s", "fingerpicking", "folk blues", "instrumental"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "intro": ["Am", "G", "F", "E"],
+      "verse": ["Am", "G", "F", "E", "Am"]
+    },
+    "fullProgression": ["Am", "G", "F", "E", "Am"],
+    "songStructure": ["intro", "verse", "verse", "verse", "verse"]
+  },
+  {
+    "id": "folk_02_083",
+    "title": "Needle of Death",
+    "artist": "Bert Jansch",
+    "year": 1965,
+    "genre": "folk",
+    "subgenre": "british folk",
+    "difficulty": "advanced",
+    "tags": ["bert jansch", "60s", "dark", "fingerpicking", "folk blues"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "D", "C", "B7", "Em"]
+    },
+    "fullProgression": ["Em", "D", "C", "B7", "Em"],
+    "songStructure": ["verse", "verse", "verse", "verse"]
+  },
+  {
+    "id": "folk_02_084",
+    "title": "Who Knows Where the Time Goes",
+    "artist": "Fairport Convention",
+    "year": 1969,
+    "genre": "folk",
+    "subgenre": "british folk rock",
+    "difficulty": "intermediate",
+    "tags": ["fairport convention", "60s", "sandy denny", "elegiac", "british"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D", "G", "Bm", "A"],
+      "chorus": ["D", "G", "A", "Bm", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "A", "Bm", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_085",
+    "title": "Streets of London",
+    "artist": "Ralph McTell",
+    "year": 1969,
+    "genre": "folk",
+    "subgenre": "british folk",
+    "difficulty": "intermediate",
+    "tags": ["ralph mctell", "60s", "social commentary", "fingerpicking", "british"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C", "G", "D", "G"],
+      "chorus": ["G", "D", "G", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "Em", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_086",
+    "title": "Fare Thee Well",
+    "artist": "Colter Wall",
+    "year": 2019,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": ["colter wall", "2010s", "farewell", "western", "sparse"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A"],
+      "chorus": ["G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "D", "A", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse"]
+  },
+  {
+    "id": "folk_02_087",
+    "title": "Matthew and the Atlas",
+    "artist": "Gregory Alan Isakov",
+    "year": 2013,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": ["gregory alan isakov", "2010s", "atmospheric", "layered", "poetic"],
+    "capo": 4,
+    "key": "C",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["F", "C", "G", "Am"]
+    },
+    "fullProgression": ["C", "G", "Am", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_088",
+    "title": "Big Black Car",
+    "artist": "Gregory Alan Isakov",
+    "year": 2009,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": ["gregory alan isakov", "2000s", "atmospheric", "late night", "sad"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["C", "G", "D", "Em"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_089",
+    "title": "Rivers and Roads",
+    "artist": "The Head and the Heart",
+    "year": 2011,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": ["the head and the heart", "2010s", "emotional", "distance", "heartfelt"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "Em", "D"],
+      "chorus": ["C", "G", "D", "Em"]
+    },
+    "fullProgression": ["G", "C", "Em", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_090",
+    "title": "Honey, Come Home",
+    "artist": "The Head and the Heart",
+    "year": 2016,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": ["the head and the heart", "2010s", "longing", "harmonies", "strumming"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D"],
+      "chorus": ["G", "D", "A", "Bm", "G"]
+    },
+    "fullProgression": ["D", "G", "A", "Bm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "folk_02_091",
+    "title": "Every Morning",
+    "artist": "Caamp",
+    "year": 2016,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": ["caamp", "2010s", "fingerpicking", "love", "tender"],
+    "capo": 4,
+    "key": "G",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Cadd9", "Em", "D"],
+      "chorus": ["Cadd9", "G", "D", "Em"]
+    },
+    "fullProgression": ["G", "Cadd9", "Em", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_092",
+    "title": "By and By",
+    "artist": "Caamp",
+    "year": 2019,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": ["caamp", "2010s", "introspective", "quiet", "album track"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "Em", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_093",
+    "title": "Younger Days",
+    "artist": "Mt. Joy",
+    "year": 2017,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": ["mt joy", "2010s", "nostalgic", "gentle", "indie folk"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Em", "C", "D"],
+      "chorus": ["C", "G", "D", "Em"]
+    },
+    "fullProgression": ["G", "Em", "C", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "folk_02_094",
+    "title": "Jenny (867-5309)",
+    "artist": "Langhorne Slim",
+    "year": 2008,
+    "genre": "folk",
+    "subgenre": "americana folk",
+    "difficulty": "beginner",
+    "tags": ["langhorne slim", "2000s", "upbeat", "fun", "americana"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "E", "B7"],
+      "chorus": ["A", "E", "B7", "E"]
+    },
+    "fullProgression": ["E", "A", "E", "B7", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_095",
+    "title": "Quit the Parlor",
+    "artist": "Shakey Graves",
+    "year": 2011,
+    "genre": "folk",
+    "subgenre": "americana folk",
+    "difficulty": "intermediate",
+    "tags": ["shakey graves", "2010s", "guitar stomp", "raw", "solo"],
+    "capo": 2,
+    "key": "E",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "E", "B7", "E"],
+      "chorus": ["A", "E", "B7", "E"]
+    },
+    "fullProgression": ["E", "A", "E", "B7", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_096",
+    "title": "Late July",
+    "artist": "Watchhouse",
+    "year": 2018,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": ["watchhouse", "mandolin orange", "2010s", "summer", "breezy"],
+    "capo": 4,
+    "key": "G",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "Em", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "Em", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_097",
+    "title": "7 Bridges",
+    "artist": "Caamp",
+    "year": 2020,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": ["caamp", "2020s", "heartfelt", "gentle", "acoustic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "Bm", "A"],
+      "chorus": ["G", "D", "A", "Bm"]
+    },
+    "fullProgression": ["D", "G", "Bm", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_098",
+    "title": "Buffalo",
+    "artist": "Caamp",
+    "year": 2016,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": ["caamp", "2010s", "fingerpicking", "open spaces", "midwestern"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["Em", "C", "G", "D"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "Em"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "folk_02_099",
+    "title": "Bright Side",
+    "artist": "Mt. Joy",
+    "year": 2020,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": ["mt joy", "2020s", "hopeful", "strumming", "uplifting"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "Bm", "E"],
+      "chorus": ["D", "A", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "Bm", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "folk_02_100",
+    "title": "Wind and Rain",
+    "artist": "Colter Wall",
+    "year": 2019,
+    "genre": "folk",
+    "subgenre": "traditional folk",
+    "difficulty": "beginner",
+    "tags": ["colter wall", "2010s", "traditional", "dark", "murder ballad"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "F", "E"],
+      "chorus": ["Dm", "Am", "E", "Am"]
+    },
+    "fullProgression": ["Am", "G", "F", "E", "Dm", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  }
+]

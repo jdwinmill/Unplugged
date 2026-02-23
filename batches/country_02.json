@@ -1,0 +1,1189 @@
+[
+  {
+    "id": "country-luke-combs-beautiful-crazy",
+    "title": "Beautiful Crazy",
+    "artist": "Luke Combs",
+    "year": 2018,
+    "genre": "country",
+    "subgenre": "modern country",
+    "difficulty": "beginner",
+    "tags": ["love song", "acoustic", "ballad", "romantic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "D", "Em", "C"] },
+      { "name": "Chorus", "chords": ["G", "D", "C", "G", "D", "Em", "C"] },
+      { "name": "Bridge", "chords": ["Em", "C", "G", "D"] }
+    ],
+    "fullProgression": ["G", "D", "Em", "C", "G", "D", "C", "G", "D", "Em", "C"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-luke-combs-when-it-rains-it-pours",
+    "title": "When It Rains It Pours",
+    "artist": "Luke Combs",
+    "year": 2017,
+    "genre": "country",
+    "subgenre": "modern country",
+    "difficulty": "beginner",
+    "tags": ["uptempo", "breakup", "fun", "acoustic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "C", "G", "D"] },
+      { "name": "Chorus", "chords": ["G", "C", "D", "G"] }
+    ],
+    "fullProgression": ["G", "C", "G", "D", "G", "C", "D", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Chorus"]
+  },
+  {
+    "id": "country-luke-combs-beer-never-broke-my-heart",
+    "title": "Beer Never Broke My Heart",
+    "artist": "Luke Combs",
+    "year": 2019,
+    "genre": "country",
+    "subgenre": "modern country",
+    "difficulty": "beginner",
+    "tags": ["drinking", "uptempo", "fun", "acoustic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["A", "D", "A", "E"] },
+      { "name": "Chorus", "chords": ["A", "D", "E", "A"] }
+    ],
+    "fullProgression": ["A", "D", "A", "E", "A", "D", "E", "A"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Chorus"]
+  },
+  {
+    "id": "country-luke-combs-hurricane",
+    "title": "Hurricane",
+    "artist": "Luke Combs",
+    "year": 2016,
+    "genre": "country",
+    "subgenre": "modern country",
+    "difficulty": "beginner",
+    "tags": ["love song", "debut", "acoustic", "ballad"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "Em", "C", "D"] },
+      { "name": "Chorus", "chords": ["G", "D", "Em", "C"] }
+    ],
+    "fullProgression": ["G", "Em", "C", "D", "G", "D", "Em", "C"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-luke-combs-she-got-the-best-of-me",
+    "title": "She Got the Best of Me",
+    "artist": "Luke Combs",
+    "year": 2019,
+    "genre": "country",
+    "subgenre": "modern country",
+    "difficulty": "beginner",
+    "tags": ["heartbreak", "love", "acoustic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["D", "A", "Bm", "G"] },
+      { "name": "Chorus", "chords": ["D", "G", "A", "D"] }
+    ],
+    "fullProgression": ["D", "A", "Bm", "G", "D", "G", "A", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-luke-combs-forever-after-all",
+    "title": "Forever After All",
+    "artist": "Luke Combs",
+    "year": 2020,
+    "genre": "country",
+    "subgenre": "modern country",
+    "difficulty": "beginner",
+    "tags": ["love song", "wedding", "ballad", "romantic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "D", "Em", "C"] },
+      { "name": "Chorus", "chords": ["C", "G", "D", "Em", "C", "G", "D"] }
+    ],
+    "fullProgression": ["G", "D", "Em", "C", "C", "G", "D", "Em", "C", "G", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-luke-combs-doin-this",
+    "title": "Doin' This",
+    "artist": "Luke Combs",
+    "year": 2022,
+    "genre": "country",
+    "subgenre": "modern country",
+    "difficulty": "beginner",
+    "tags": ["introspective", "acoustic", "career", "ballad"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "C", "G", "D"] },
+      { "name": "Chorus", "chords": ["G", "D", "C", "G"] },
+      { "name": "Bridge", "chords": ["Em", "C", "G", "D"] }
+    ],
+    "fullProgression": ["G", "C", "G", "D", "G", "D", "C", "G", "Em", "C", "G", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-luke-combs-fast-car",
+    "title": "Fast Car",
+    "artist": "Luke Combs",
+    "year": 2023,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["cover", "tracy chapman", "acoustic", "storytelling"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Intro", "chords": ["C", "G", "Am", "F"] },
+      { "name": "Verse", "chords": ["C", "G", "Am", "F"] },
+      { "name": "Chorus", "chords": ["C", "G", "Am", "F"] }
+    ],
+    "fullProgression": ["C", "G", "Am", "F", "C", "G", "Am", "F"],
+    "songStructure": ["Intro", "Verse", "Chorus", "Verse", "Chorus", "Chorus"]
+  },
+  {
+    "id": "country-morgan-wallen-whiskey-glasses",
+    "title": "Whiskey Glasses",
+    "artist": "Morgan Wallen",
+    "year": 2018,
+    "genre": "country",
+    "subgenre": "modern country",
+    "difficulty": "beginner",
+    "tags": ["drinking", "heartbreak", "breakup", "uptempo"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 94,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["D", "A", "G", "D"] },
+      { "name": "Chorus", "chords": ["D", "G", "A", "D"] }
+    ],
+    "fullProgression": ["D", "A", "G", "D", "D", "G", "A", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-morgan-wallen-chasin-you",
+    "title": "Chasin' You",
+    "artist": "Morgan Wallen",
+    "year": 2020,
+    "genre": "country",
+    "subgenre": "modern country",
+    "difficulty": "beginner",
+    "tags": ["love song", "ballad", "romantic", "acoustic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "D", "Em", "C"] },
+      { "name": "Chorus", "chords": ["G", "D", "C", "G"] }
+    ],
+    "fullProgression": ["G", "D", "Em", "C", "G", "D", "C", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-morgan-wallen-wasted-on-you",
+    "title": "Wasted on You",
+    "artist": "Morgan Wallen",
+    "year": 2021,
+    "genre": "country",
+    "subgenre": "modern country",
+    "difficulty": "beginner",
+    "tags": ["heartbreak", "ballad", "drinking", "emotional"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["A", "E", "F#m", "D"] },
+      { "name": "Chorus", "chords": ["A", "D", "E", "A"] }
+    ],
+    "fullProgression": ["A", "E", "F#m", "D", "A", "D", "E", "A"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-morgan-wallen-last-night",
+    "title": "Last Night",
+    "artist": "Morgan Wallen",
+    "year": 2023,
+    "genre": "country",
+    "subgenre": "modern country",
+    "difficulty": "beginner",
+    "tags": ["pop-country", "breakup", "uptempo", "danceable"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "D", "Em", "C"] },
+      { "name": "Chorus", "chords": ["G", "Em", "C", "D"] }
+    ],
+    "fullProgression": ["G", "D", "Em", "C", "G", "Em", "C", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-morgan-wallen-you-proof",
+    "title": "You Proof",
+    "artist": "Morgan Wallen",
+    "year": 2022,
+    "genre": "country",
+    "subgenre": "modern country",
+    "difficulty": "beginner",
+    "tags": ["drinking", "heartbreak", "uptempo", "acoustic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["E", "A", "B", "E"] },
+      { "name": "Chorus", "chords": ["E", "B", "A", "E"] }
+    ],
+    "fullProgression": ["E", "A", "B", "E", "E", "B", "A", "E"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-morgan-wallen-thought-you-should-know",
+    "title": "Thought You Should Know",
+    "artist": "Morgan Wallen",
+    "year": 2023,
+    "genre": "country",
+    "subgenre": "modern country",
+    "difficulty": "beginner",
+    "tags": ["ballad", "heartfelt", "emotional", "acoustic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "Em", "C", "D"] },
+      { "name": "Chorus", "chords": ["G", "D", "Em", "C"] }
+    ],
+    "fullProgression": ["G", "Em", "C", "D", "G", "D", "Em", "C"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-zach-bryan-something-in-the-orange",
+    "title": "Something in the Orange",
+    "artist": "Zach Bryan",
+    "year": 2022,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "intermediate",
+    "tags": ["heartbreak", "folk", "emotional", "acoustic"],
+    "capo": 4,
+    "key": "E",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "D", "Em", "C"] },
+      { "name": "Chorus", "chords": ["G", "Em", "C", "D"] },
+      { "name": "Bridge", "chords": ["Em", "D", "C", "G"] }
+    ],
+    "fullProgression": ["G", "D", "Em", "C", "G", "Em", "C", "D", "Em", "D", "C", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-zach-bryan-heading-south",
+    "title": "Heading South",
+    "artist": "Zach Bryan",
+    "year": 2019,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "beginner",
+    "tags": ["road trip", "folk", "acoustic", "storytelling"],
+    "capo": 2,
+    "key": "A",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "C", "G", "D"] },
+      { "name": "Chorus", "chords": ["G", "D", "C", "G"] }
+    ],
+    "fullProgression": ["G", "C", "G", "D", "G", "D", "C", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Chorus"]
+  },
+  {
+    "id": "country-zach-bryan-sun-to-me",
+    "title": "Sun to Me",
+    "artist": "Zach Bryan",
+    "year": 2023,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "beginner",
+    "tags": ["love song", "romantic", "acoustic", "folk"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "D", "C", "G"] },
+      { "name": "Chorus", "chords": ["G", "Em", "C", "D"] }
+    ],
+    "fullProgression": ["G", "D", "C", "G", "G", "Em", "C", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-zach-bryan-spotless",
+    "title": "Spotless",
+    "artist": "Zach Bryan",
+    "year": 2023,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "intermediate",
+    "tags": ["emotional", "introspective", "acoustic", "folk"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 75,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["D", "A", "Bm", "G"] },
+      { "name": "Chorus", "chords": ["D", "G", "A", "Bm", "G"] }
+    ],
+    "fullProgression": ["D", "A", "Bm", "G", "D", "G", "A", "Bm", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-zach-bryan-pink-skies",
+    "title": "Pink Skies",
+    "artist": "Zach Bryan",
+    "year": 2021,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "beginner",
+    "tags": ["love song", "acoustic", "folk", "romantic"],
+    "capo": 2,
+    "key": "A",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "D", "Em", "C"] },
+      { "name": "Chorus", "chords": ["C", "G", "D", "Em"] }
+    ],
+    "fullProgression": ["G", "D", "Em", "C", "C", "G", "D", "Em"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Chorus"]
+  },
+  {
+    "id": "country-zach-bryan-oklahoma-smokeshow",
+    "title": "Oklahoma Smokeshow",
+    "artist": "Zach Bryan",
+    "year": 2021,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "beginner",
+    "tags": ["uptempo", "acoustic", "folk", "fun"],
+    "capo": 2,
+    "key": "A",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "C", "D", "G"] },
+      { "name": "Chorus", "chords": ["G", "D", "C", "G"] }
+    ],
+    "fullProgression": ["G", "C", "D", "G", "G", "D", "C", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Chorus"]
+  },
+  {
+    "id": "country-tyler-childers-feathered-indians",
+    "title": "Feathered Indians",
+    "artist": "Tyler Childers",
+    "year": 2017,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "intermediate",
+    "tags": ["folk", "acoustic", "storytelling", "heartfelt"],
+    "capo": 2,
+    "key": "A",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "C", "G", "D"] },
+      { "name": "Chorus", "chords": ["C", "G", "D", "G"] }
+    ],
+    "fullProgression": ["G", "C", "G", "D", "C", "G", "D", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "country-tyler-childers-whitehouse-road",
+    "title": "Whitehouse Road",
+    "artist": "Tyler Childers",
+    "year": 2017,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "intermediate",
+    "tags": ["folk", "storytelling", "acoustic", "gritty"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 140,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["E", "A", "E", "B"] },
+      { "name": "Chorus", "chords": ["A", "E", "B", "E"] }
+    ],
+    "fullProgression": ["E", "A", "E", "B", "A", "E", "B", "E"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "country-tyler-childers-lady-may",
+    "title": "Lady May",
+    "artist": "Tyler Childers",
+    "year": 2017,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "intermediate",
+    "tags": ["ballad", "acoustic", "folk", "romantic"],
+    "capo": 2,
+    "key": "A",
+    "bpm": 65,
+    "timeSignature": "3/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "C", "G", "D"] },
+      { "name": "Chorus", "chords": ["C", "G", "D", "G"] }
+    ],
+    "fullProgression": ["G", "C", "G", "D", "C", "G", "D", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "country-tyler-childers-follow-you-to-virgie",
+    "title": "Follow You to Virgie",
+    "artist": "Tyler Childers",
+    "year": 2017,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "intermediate",
+    "tags": ["folk", "storytelling", "acoustic", "heartfelt"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "D", "C", "G"] },
+      { "name": "Chorus", "chords": ["G", "Em", "C", "D"] }
+    ],
+    "fullProgression": ["G", "D", "C", "G", "G", "Em", "C", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "country-chris-stapleton-tennessee-whiskey",
+    "title": "Tennessee Whiskey",
+    "artist": "Chris Stapleton",
+    "year": 2015,
+    "genre": "country",
+    "subgenre": "country soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "love song", "classic", "smooth"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 64,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["A", "Bm", "A", "Bm"] },
+      { "name": "Chorus", "chords": ["A", "D", "A", "Bm"] }
+    ],
+    "fullProgression": ["A", "Bm", "A", "Bm", "A", "D", "A", "Bm"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Chorus"]
+  },
+  {
+    "id": "country-chris-stapleton-broken-halos",
+    "title": "Broken Halos",
+    "artist": "Chris Stapleton",
+    "year": 2017,
+    "genre": "country",
+    "subgenre": "country soul",
+    "difficulty": "beginner",
+    "tags": ["spiritual", "ballad", "grief", "acoustic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "D", "Em", "C"] },
+      { "name": "Chorus", "chords": ["G", "D", "C", "G"] }
+    ],
+    "fullProgression": ["G", "D", "Em", "C", "G", "D", "C", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-chris-stapleton-fire-away",
+    "title": "Fire Away",
+    "artist": "Chris Stapleton",
+    "year": 2015,
+    "genre": "country",
+    "subgenre": "country soul",
+    "difficulty": "intermediate",
+    "tags": ["emotional", "ballad", "powerful", "love"],
+    "capo": 0,
+    "key": "Db",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["Db", "Ab", "Bbm", "Gb"] },
+      { "name": "Chorus", "chords": ["Db", "Gb", "Ab", "Db"] }
+    ],
+    "fullProgression": ["Db", "Ab", "Bbm", "Gb", "Db", "Gb", "Ab", "Db"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-chris-stapleton-parachute",
+    "title": "Parachute",
+    "artist": "Chris Stapleton",
+    "year": 2020,
+    "genre": "country",
+    "subgenre": "country soul",
+    "difficulty": "intermediate",
+    "tags": ["love song", "soulful", "ballad", "acoustic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["D", "A", "Bm", "G"] },
+      { "name": "Chorus", "chords": ["D", "G", "A", "D"] }
+    ],
+    "fullProgression": ["D", "A", "Bm", "G", "D", "G", "A", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-chris-stapleton-starting-over",
+    "title": "Starting Over",
+    "artist": "Chris Stapleton",
+    "year": 2020,
+    "genre": "country",
+    "subgenre": "country soul",
+    "difficulty": "beginner",
+    "tags": ["hope", "love", "acoustic", "folk"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["D", "Dsus4", "D", "G"] },
+      { "name": "Chorus", "chords": ["D", "A", "G", "D"] }
+    ],
+    "fullProgression": ["D", "Dsus4", "D", "G", "D", "A", "G", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-chris-stapleton-millionaire",
+    "title": "Millionaire",
+    "artist": "Chris Stapleton",
+    "year": 2017,
+    "genre": "country",
+    "subgenre": "country soul",
+    "difficulty": "beginner",
+    "tags": ["love song", "romantic", "ballad", "heartfelt"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "C", "G", "D"] },
+      { "name": "Chorus", "chords": ["G", "D", "C", "G"] }
+    ],
+    "fullProgression": ["G", "C", "G", "D", "G", "D", "C", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-chris-stapleton-you-should-probably-leave",
+    "title": "You Should Probably Leave",
+    "artist": "Chris Stapleton",
+    "year": 2021,
+    "genre": "country",
+    "subgenre": "country soul",
+    "difficulty": "intermediate",
+    "tags": ["blues", "temptation", "uptempo", "gritty"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["E", "A", "E", "B"] },
+      { "name": "Chorus", "chords": ["A", "E", "B", "E"] }
+    ],
+    "fullProgression": ["E", "A", "E", "B", "A", "E", "B", "E"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-chris-stapleton-joy-of-my-life",
+    "title": "Joy of My Life",
+    "artist": "Chris Stapleton",
+    "year": 2017,
+    "genre": "country",
+    "subgenre": "country soul",
+    "difficulty": "beginner",
+    "tags": ["love song", "family", "ballad", "romantic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 66,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "Em", "C", "D"] },
+      { "name": "Chorus", "chords": ["G", "D", "Em", "C"] }
+    ],
+    "fullProgression": ["G", "Em", "C", "D", "G", "D", "Em", "C"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-toby-keith-should-have-been-a-cowboy",
+    "title": "Should've Been a Cowboy",
+    "artist": "Toby Keith",
+    "year": 1993,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["classic", "90s", "uptempo", "western"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "D", "C", "G"] },
+      { "name": "Chorus", "chords": ["G", "C", "D", "G"] }
+    ],
+    "fullProgression": ["G", "D", "C", "G", "G", "C", "D", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-toby-keith-whiskey-girl",
+    "title": "Whiskey Girl",
+    "artist": "Toby Keith",
+    "year": 2004,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["drinking", "uptempo", "fun", "party"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["E", "A", "B", "E"] },
+      { "name": "Chorus", "chords": ["E", "B", "A", "E"] }
+    ],
+    "fullProgression": ["E", "A", "B", "E", "E", "B", "A", "E"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Chorus"]
+  },
+  {
+    "id": "country-reba-mcEntire-fancy",
+    "title": "Fancy",
+    "artist": "Reba McEntire",
+    "year": 1991,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "intermediate",
+    "tags": ["storytelling", "classic", "empowerment", "narrative"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["D", "G", "A", "D"] },
+      { "name": "Chorus", "chords": ["D", "A", "G", "D"] }
+    ],
+    "fullProgression": ["D", "G", "A", "D", "D", "A", "G", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-reba-mcentire-the-greatest-man-i-never-knew",
+    "title": "The Greatest Man I Never Knew",
+    "artist": "Reba McEntire",
+    "year": 1992,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["ballad", "emotional", "family", "classic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["D", "A", "G", "D"] },
+      { "name": "Chorus", "chords": ["G", "D", "A", "D"] }
+    ],
+    "fullProgression": ["D", "A", "G", "D", "G", "D", "A", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-dwight-yoakam-guitars-cadillacs",
+    "title": "Guitars, Cadillacs",
+    "artist": "Dwight Yoakam",
+    "year": 1986,
+    "genre": "country",
+    "subgenre": "honky-tonk",
+    "difficulty": "intermediate",
+    "tags": ["honky-tonk", "classic", "uptempo", "rockabilly"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["E", "A", "E", "B7"] },
+      { "name": "Chorus", "chords": ["A", "E", "B7", "E"] }
+    ],
+    "fullProgression": ["E", "A", "E", "B7", "A", "E", "B7", "E"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Solo", "Chorus"]
+  },
+  {
+    "id": "country-dwight-yoakam-a-thousand-miles-from-nowhere",
+    "title": "A Thousand Miles from Nowhere",
+    "artist": "Dwight Yoakam",
+    "year": 1993,
+    "genre": "country",
+    "subgenre": "honky-tonk",
+    "difficulty": "intermediate",
+    "tags": ["honky-tonk", "sad", "classic", "acoustic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["E", "A", "E", "B"] },
+      { "name": "Chorus", "chords": ["A", "E", "B", "E"] }
+    ],
+    "fullProgression": ["E", "A", "E", "B", "A", "E", "B", "E"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Solo", "Chorus"]
+  },
+  {
+    "id": "country-travis-tritt-heres-a-quarter",
+    "title": "Here's a Quarter (Call Someone Who Cares)",
+    "artist": "Travis Tritt",
+    "year": 1991,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["breakup", "classic", "90s", "uptempo"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "C", "G", "D"] },
+      { "name": "Chorus", "chords": ["G", "D", "C", "G"] }
+    ],
+    "fullProgression": ["G", "C", "G", "D", "G", "D", "C", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-lonestar-amazed",
+    "title": "Amazed",
+    "artist": "Lonestar",
+    "year": 1999,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["love song", "ballad", "wedding", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["A", "E", "F#m", "D"] },
+      { "name": "Chorus", "chords": ["A", "E", "D", "A"] },
+      { "name": "Bridge", "chords": ["F#m", "D", "A", "E"] }
+    ],
+    "fullProgression": ["A", "E", "F#m", "D", "A", "E", "D", "A", "F#m", "D", "A", "E"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-diamond-rio-meet-in-the-middle",
+    "title": "Meet in the Middle",
+    "artist": "Diamond Rio",
+    "year": 1991,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["love song", "classic", "90s", "acoustic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["D", "G", "D", "A"] },
+      { "name": "Chorus", "chords": ["D", "A", "G", "D"] }
+    ],
+    "fullProgression": ["D", "G", "D", "A", "D", "A", "G", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-rascal-flatts-bless-the-broken-road",
+    "title": "Bless the Broken Road",
+    "artist": "Rascal Flatts",
+    "year": 2004,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["love song", "ballad", "inspirational", "wedding"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["C", "G", "Am", "F"] },
+      { "name": "Chorus", "chords": ["C", "F", "G", "Am", "F", "C", "G"] },
+      { "name": "Bridge", "chords": ["Am", "F", "C", "G"] }
+    ],
+    "fullProgression": ["C", "G", "Am", "F", "C", "F", "G", "Am", "F", "C", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-rascal-flatts-my-wish",
+    "title": "My Wish",
+    "artist": "Rascal Flatts",
+    "year": 2006,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["inspirational", "graduation", "heartfelt", "ballad"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "D", "Em", "C"] },
+      { "name": "Chorus", "chords": ["G", "Em", "C", "D"] }
+    ],
+    "fullProgression": ["G", "D", "Em", "C", "G", "Em", "C", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-lady-a-need-you-now",
+    "title": "Need You Now",
+    "artist": "Lady A",
+    "year": 2009,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["love", "late night", "ballad", "classic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["E", "B", "C#m", "A"] },
+      { "name": "Chorus", "chords": ["E", "A", "B", "E"] }
+    ],
+    "fullProgression": ["E", "B", "C#m", "A", "E", "A", "B", "E"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-lady-a-american-honey",
+    "title": "American Honey",
+    "artist": "Lady A",
+    "year": 2010,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["nostalgia", "summer", "acoustic", "feel-good"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "D", "Em", "C"] },
+      { "name": "Chorus", "chords": ["G", "Em", "C", "D"] }
+    ],
+    "fullProgression": ["G", "D", "Em", "C", "G", "Em", "C", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-little-big-town-pontoon",
+    "title": "Pontoon",
+    "artist": "Little Big Town",
+    "year": 2012,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["summer", "fun", "lake", "uptempo"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "C", "G", "D"] },
+      { "name": "Chorus", "chords": ["G", "D", "C", "G"] }
+    ],
+    "fullProgression": ["G", "C", "G", "D", "G", "D", "C", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-little-big-town-girl-crush",
+    "title": "Girl Crush",
+    "artist": "Little Big Town",
+    "year": 2015,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "intermediate",
+    "tags": ["ballad", "jealousy", "emotional", "storytelling"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 66,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["D", "A", "Bm", "G"] },
+      { "name": "Chorus", "chords": ["G", "D", "A", "Bm", "G"] }
+    ],
+    "fullProgression": ["D", "A", "Bm", "G", "G", "D", "A", "Bm", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-sugarland-stuck-like-glue",
+    "title": "Stuck Like Glue",
+    "artist": "Sugarland",
+    "year": 2010,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["fun", "uptempo", "love", "quirky"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["E", "A", "E", "B"] },
+      { "name": "Chorus", "chords": ["E", "B", "A", "E"] }
+    ],
+    "fullProgression": ["E", "A", "E", "B", "E", "B", "A", "E"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-miranda-lambert-the-house-that-built-me",
+    "title": "The House That Built Me",
+    "artist": "Miranda Lambert",
+    "year": 2009,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["storytelling", "nostalgia", "ballad", "heartfelt"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "D", "C", "G"] },
+      { "name": "Chorus", "chords": ["G", "Em", "C", "D"] }
+    ],
+    "fullProgression": ["G", "D", "C", "G", "G", "Em", "C", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-miranda-lambert-bluebird",
+    "title": "Bluebird",
+    "artist": "Miranda Lambert",
+    "year": 2019,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["hopeful", "acoustic", "uplifting", "feel-good"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "D", "C", "G"] },
+      { "name": "Chorus", "chords": ["G", "C", "D", "G"] }
+    ],
+    "fullProgression": ["G", "D", "C", "G", "G", "C", "D", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-eric-church-drink-in-my-hand",
+    "title": "Drink in My Hand",
+    "artist": "Eric Church",
+    "year": 2012,
+    "genre": "country",
+    "subgenre": "outlaw country",
+    "difficulty": "beginner",
+    "tags": ["drinking", "party", "fun", "uptempo"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["E", "A", "E", "B"] },
+      { "name": "Chorus", "chords": ["A", "E", "B", "E"] }
+    ],
+    "fullProgression": ["E", "A", "E", "B", "A", "E", "B", "E"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-eric-church-springsteen",
+    "title": "Springsteen",
+    "artist": "Eric Church",
+    "year": 2011,
+    "genre": "country",
+    "subgenre": "outlaw country",
+    "difficulty": "intermediate",
+    "tags": ["nostalgia", "storytelling", "rock", "summer"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["D", "A", "G", "D"] },
+      { "name": "Chorus", "chords": ["D", "G", "A", "D"] },
+      { "name": "Bridge", "chords": ["Bm", "G", "D", "A"] }
+    ],
+    "fullProgression": ["D", "A", "G", "D", "D", "G", "A", "D", "Bm", "G", "D", "A"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-jason-aldean-dirt-road-anthem",
+    "title": "Dirt Road Anthem",
+    "artist": "Jason Aldean",
+    "year": 2010,
+    "genre": "country",
+    "subgenre": "country rap",
+    "difficulty": "beginner",
+    "tags": ["party", "summer", "rap", "southern"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "C", "G", "D"] },
+      { "name": "Chorus", "chords": ["G", "D", "C", "G"] }
+    ],
+    "fullProgression": ["G", "C", "G", "D", "G", "D", "C", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-thomas-rhett-die-a-happy-man",
+    "title": "Die a Happy Man",
+    "artist": "Thomas Rhett",
+    "year": 2015,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["love song", "ballad", "wedding", "romantic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "D", "Em", "C"] },
+      { "name": "Chorus", "chords": ["G", "D", "C", "G"] }
+    ],
+    "fullProgression": ["G", "D", "Em", "C", "G", "D", "C", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-thomas-rhett-marry-me",
+    "title": "Marry Me",
+    "artist": "Thomas Rhett",
+    "year": 2017,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["love song", "proposal", "romantic", "ballad"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["A", "E", "F#m", "D"] },
+      { "name": "Chorus", "chords": ["A", "D", "E", "A"] }
+    ],
+    "fullProgression": ["A", "E", "F#m", "D", "A", "D", "E", "A"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-sam-hunt-body-like-a-back-road",
+    "title": "Body Like a Back Road",
+    "artist": "Sam Hunt",
+    "year": 2017,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["pop-country", "summer", "fun", "catchy"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["D", "G", "A", "D"] },
+      { "name": "Chorus", "chords": ["D", "A", "G", "D"] }
+    ],
+    "fullProgression": ["D", "G", "A", "D", "D", "A", "G", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-kacey-musgraves-merry-go-round",
+    "title": "Merry Go 'Round",
+    "artist": "Kacey Musgraves",
+    "year": 2012,
+    "genre": "country",
+    "subgenre": "indie country",
+    "difficulty": "intermediate",
+    "tags": ["storytelling", "social commentary", "folk", "acoustic"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 80,
+    "timeSignature": "3/4",
+    "sections": [
+      { "name": "Verse", "chords": ["F", "Bb", "C", "F"] },
+      { "name": "Chorus", "chords": ["F", "C", "Bb", "F"] }
+    ],
+    "fullProgression": ["F", "Bb", "C", "F", "F", "C", "Bb", "F"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-kacey-musgraves-rainbow",
+    "title": "Rainbow",
+    "artist": "Kacey Musgraves",
+    "year": 2018,
+    "genre": "country",
+    "subgenre": "indie country",
+    "difficulty": "beginner",
+    "tags": ["hopeful", "uplifting", "ballad", "acoustic"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["Bb", "F", "Gm", "Eb"] },
+      { "name": "Chorus", "chords": ["Bb", "Eb", "F", "Bb"] }
+    ],
+    "fullProgression": ["Bb", "F", "Gm", "Eb", "Bb", "Eb", "F", "Bb"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "country-kacey-musgraves-slow-burn",
+    "title": "Slow Burn",
+    "artist": "Kacey Musgraves",
+    "year": 2018,
+    "genre": "country",
+    "subgenre": "indie country",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "chill", "folk", "introspective"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      { "name": "Verse", "chords": ["G", "D", "Em", "C"] },
+      { "name": "Chorus", "chords": ["G", "C", "D", "G"] }
+    ],
+    "fullProgression": ["G", "D", "Em", "C", "G", "C", "D", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Bridge", "Chorus"]
+  }
+]

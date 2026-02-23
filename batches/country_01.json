@@ -1,0 +1,5207 @@
+[
+  {
+    "id": "ring-of-fire-johnny-cash",
+    "title": "Ring of Fire",
+    "artist": "Johnny Cash",
+    "year": 1963,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "johnny cash",
+      "iconic",
+      "mariachi"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "intro": [
+        "G",
+        "C",
+        "G"
+      ],
+      "verse": [
+        "G",
+        "C",
+        "G",
+        "D",
+        "G"
+      ],
+      "chorus": [
+        "G",
+        "C",
+        "G",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "outro"
+    ]
+  },
+  {
+    "id": "folsom-prison-blues-johnny-cash",
+    "title": "Folsom Prison Blues",
+    "artist": "Johnny Cash",
+    "year": 1955,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "johnny cash",
+      "train song",
+      "prison"
+    ],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": {
+      "intro": [
+        "Bb"
+      ],
+      "verse": [
+        "Bb",
+        "Bb",
+        "Bb",
+        "Bb",
+        "Eb",
+        "Eb",
+        "Bb",
+        "Bb",
+        "F",
+        "F",
+        "Bb",
+        "Bb"
+      ],
+      "chorus": [
+        "Bb",
+        "Eb",
+        "Bb",
+        "F",
+        "Bb"
+      ]
+    },
+    "fullProgression": [
+      "Bb",
+      "Bb",
+      "Bb",
+      "Bb",
+      "Eb",
+      "Eb",
+      "Bb",
+      "Bb",
+      "F",
+      "F",
+      "Bb",
+      "Bb"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "i-walk-the-line-johnny-cash",
+    "title": "I Walk the Line",
+    "artist": "Johnny Cash",
+    "year": 1956,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "johnny cash",
+      "rockabilly"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 122,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "E",
+        "A",
+        "E",
+        "B7",
+        "E"
+      ]
+    },
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "B7",
+      "E"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "man-in-black-johnny-cash",
+    "title": "Man in Black",
+    "artist": "Johnny Cash",
+    "year": 1971,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "johnny cash",
+      "protest"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "E",
+        "A",
+        "E",
+        "B7",
+        "E"
+      ],
+      "chorus": [
+        "E",
+        "A",
+        "E",
+        "B7",
+        "E"
+      ]
+    },
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "B7",
+      "E"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "hey-good-lookin-hank-williams",
+    "title": "Hey Good Lookin'",
+    "artist": "Hank Williams",
+    "year": 1951,
+    "genre": "country",
+    "subgenre": "honky-tonk",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "hank williams",
+      "honky tonk"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 152,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "C",
+        "C",
+        "G7",
+        "G7",
+        "C",
+        "C",
+        "C",
+        "C"
+      ],
+      "chorus": [
+        "F",
+        "F",
+        "C",
+        "C",
+        "G7",
+        "G7",
+        "C",
+        "C"
+      ]
+    },
+    "fullProgression": [
+      "C",
+      "C",
+      "G7",
+      "G7",
+      "C",
+      "C",
+      "F",
+      "F",
+      "C",
+      "C",
+      "G7",
+      "G7",
+      "C",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "your-cheatin-heart-hank-williams",
+    "title": "Your Cheatin' Heart",
+    "artist": "Hank Williams",
+    "year": 1953,
+    "genre": "country",
+    "subgenre": "honky-tonk",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "hank williams",
+      "cheating"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "C",
+        "C",
+        "G7",
+        "G7",
+        "C",
+        "C7",
+        "F",
+        "F",
+        "G7",
+        "G7",
+        "C",
+        "C"
+      ]
+    },
+    "fullProgression": [
+      "C",
+      "C",
+      "G7",
+      "G7",
+      "C",
+      "C7",
+      "F",
+      "F",
+      "G7",
+      "G7",
+      "C",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "jambalaya-hank-williams",
+    "title": "Jambalaya (On the Bayou)",
+    "artist": "Hank Williams",
+    "year": 1952,
+    "genre": "country",
+    "subgenre": "honky-tonk",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "hank williams",
+      "cajun"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "C",
+        "G7",
+        "G7",
+        "C"
+      ],
+      "chorus": [
+        "C",
+        "G7",
+        "G7",
+        "C"
+      ]
+    },
+    "fullProgression": [
+      "C",
+      "G7",
+      "G7",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "crazy-patsy-cline",
+    "title": "Crazy",
+    "artist": "Patsy Cline",
+    "year": 1961,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic",
+      "patsy cline",
+      "ballad",
+      "willie nelson"
+    ],
+    "capo": 0,
+    "key": "F",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "F",
+        "Dm",
+        "Gm",
+        "C7",
+        "F",
+        "C7"
+      ],
+      "chorus": [
+        "F7",
+        "Bb",
+        "Bdim",
+        "F",
+        "D7",
+        "Gm",
+        "C7",
+        "F"
+      ]
+    },
+    "fullProgression": [
+      "F",
+      "Dm",
+      "Gm",
+      "C7",
+      "F",
+      "C7",
+      "F7",
+      "Bb",
+      "Bdim",
+      "F",
+      "D7",
+      "Gm",
+      "C7",
+      "F"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "i-fall-to-pieces-patsy-cline",
+    "title": "I Fall to Pieces",
+    "artist": "Patsy Cline",
+    "year": 1961,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic",
+      "patsy cline",
+      "heartbreak"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "C",
+        "G",
+        "D7",
+        "G"
+      ],
+      "chorus": [
+        "C",
+        "G",
+        "D7",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D7",
+      "G",
+      "C",
+      "G",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "outro"
+    ]
+  },
+  {
+    "id": "walkin-after-midnight-patsy-cline",
+    "title": "Walkin' After Midnight",
+    "artist": "Patsy Cline",
+    "year": 1957,
+    "genre": "country",
+    "subgenre": "honky-tonk",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "patsy cline",
+      "walking"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "C",
+        "C7",
+        "F",
+        "C",
+        "G7",
+        "C"
+      ],
+      "chorus": [
+        "F",
+        "C",
+        "G7",
+        "C"
+      ]
+    },
+    "fullProgression": [
+      "C",
+      "C7",
+      "F",
+      "C",
+      "G7",
+      "C",
+      "F",
+      "C",
+      "G7",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "mama-tried-merle-haggard",
+    "title": "Mama Tried",
+    "artist": "Merle Haggard",
+    "year": 1968,
+    "genre": "country",
+    "subgenre": "honky-tonk",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "merle haggard",
+      "prison"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 136,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "G",
+        "C",
+        "G",
+        "D7",
+        "G"
+      ],
+      "chorus": [
+        "G",
+        "C",
+        "G",
+        "D7",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "G",
+      "C",
+      "G",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "okie-from-muskogee-merle-haggard",
+    "title": "Okie from Muskogee",
+    "artist": "Merle Haggard",
+    "year": 1969,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "merle haggard",
+      "patriotic"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "E",
+        "A",
+        "E",
+        "B7",
+        "E"
+      ],
+      "chorus": [
+        "E",
+        "A",
+        "E",
+        "B7",
+        "E"
+      ]
+    },
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "B7",
+      "E"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "on-the-road-again-willie-nelson",
+    "title": "On the Road Again",
+    "artist": "Willie Nelson",
+    "year": 1980,
+    "genre": "country",
+    "subgenre": "outlaw country",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "willie nelson",
+      "road trip"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "E",
+        "B7",
+        "E"
+      ],
+      "chorus": [
+        "A",
+        "E",
+        "B7",
+        "E"
+      ]
+    },
+    "fullProgression": [
+      "E",
+      "B7",
+      "E",
+      "A",
+      "E",
+      "B7",
+      "E"
+    ],
+    "songStructure": [
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "always-on-my-mind-willie-nelson",
+    "title": "Always on My Mind",
+    "artist": "Willie Nelson",
+    "year": 1982,
+    "genre": "country",
+    "subgenre": "outlaw country",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic",
+      "willie nelson",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "D/F#",
+        "Em",
+        "G",
+        "C",
+        "D"
+      ],
+      "chorus": [
+        "C",
+        "D",
+        "G",
+        "Em",
+        "C",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "D/F#",
+      "Em",
+      "G",
+      "C",
+      "D",
+      "C",
+      "D",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "blue-eyes-crying-in-the-rain-willie-nelson",
+    "title": "Blue Eyes Crying in the Rain",
+    "artist": "Willie Nelson",
+    "year": 1975,
+    "genre": "country",
+    "subgenre": "outlaw country",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "willie nelson",
+      "rain"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "G",
+        "C",
+        "G",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "waylon-jennings-mammas-dont-let-your-babies",
+    "title": "Mammas Don't Let Your Babies Grow Up to Be Cowboys",
+    "artist": "Waylon Jennings",
+    "year": 1978,
+    "genre": "country",
+    "subgenre": "outlaw country",
+    "difficulty": "beginner",
+    "tags": [
+      "outlaw",
+      "waylon jennings",
+      "willie nelson",
+      "cowboys"
+    ],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "Eb",
+        "Bb",
+        "Eb"
+      ],
+      "chorus": [
+        "Eb",
+        "Ab",
+        "Eb",
+        "Bb",
+        "Eb"
+      ]
+    },
+    "fullProgression": [
+      "Eb",
+      "Bb",
+      "Eb",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Eb"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "good-hearted-woman-waylon-jennings",
+    "title": "Good Hearted Woman",
+    "artist": "Waylon Jennings",
+    "year": 1972,
+    "genre": "country",
+    "subgenre": "outlaw country",
+    "difficulty": "beginner",
+    "tags": [
+      "outlaw",
+      "waylon jennings",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "C",
+        "G",
+        "D",
+        "G"
+      ],
+      "chorus": [
+        "G",
+        "C",
+        "G",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "me-and-bobby-mcgee-kris-kristofferson",
+    "title": "Me and Bobby McGee",
+    "artist": "Kris Kristofferson",
+    "year": 1971,
+    "genre": "country",
+    "subgenre": "outlaw country",
+    "difficulty": "beginner",
+    "tags": [
+      "outlaw",
+      "kris kristofferson",
+      "freedom"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "G",
+        "G",
+        "G",
+        "C",
+        "C",
+        "G",
+        "G",
+        "D",
+        "D",
+        "G",
+        "G"
+      ],
+      "chorus": [
+        "G",
+        "C",
+        "G",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "G",
+      "G",
+      "G",
+      "C",
+      "C",
+      "G",
+      "G",
+      "D",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "help-me-make-it-through-the-night-kris-kristofferson",
+    "title": "Help Me Make It Through the Night",
+    "artist": "Kris Kristofferson",
+    "year": 1970,
+    "genre": "country",
+    "subgenre": "outlaw country",
+    "difficulty": "beginner",
+    "tags": [
+      "outlaw",
+      "kris kristofferson",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "C",
+        "G",
+        "D7",
+        "G"
+      ],
+      "chorus": [
+        "C",
+        "G",
+        "D7",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D7",
+      "G",
+      "C",
+      "G",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "friends-in-low-places-garth-brooks",
+    "title": "Friends in Low Places",
+    "artist": "Garth Brooks",
+    "year": 1990,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": [
+      "90s",
+      "garth brooks",
+      "party",
+      "drinking"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 106,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "A",
+        "Bm",
+        "E",
+        "A"
+      ],
+      "chorus": [
+        "A",
+        "Bm",
+        "E7",
+        "A"
+      ]
+    },
+    "fullProgression": [
+      "A",
+      "Bm",
+      "E",
+      "A",
+      "Bm",
+      "E7",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "the-dance-garth-brooks",
+    "title": "The Dance",
+    "artist": "Garth Brooks",
+    "year": 1990,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "garth brooks",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "D",
+        "C",
+        "G",
+        "D"
+      ],
+      "chorus": [
+        "G",
+        "D",
+        "C",
+        "G",
+        "Am",
+        "D"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "D",
+      "C",
+      "G",
+      "D",
+      "G",
+      "D",
+      "C",
+      "G",
+      "Am",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "shameless-garth-brooks",
+    "title": "Shameless",
+    "artist": "Garth Brooks",
+    "year": 1991,
+    "genre": "country",
+    "subgenre": "country rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "garth brooks",
+      "rock"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 124,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "E",
+        "A",
+        "E",
+        "B",
+        "E"
+      ],
+      "chorus": [
+        "A",
+        "E",
+        "B",
+        "A",
+        "E"
+      ]
+    },
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "B",
+      "A",
+      "E"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "amarillo-by-morning-george-strait",
+    "title": "Amarillo by Morning",
+    "artist": "George Strait",
+    "year": 1983,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": [
+      "90s",
+      "george strait",
+      "rodeo"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "C",
+        "G",
+        "D",
+        "G"
+      ],
+      "chorus": [
+        "G",
+        "C",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "check-yes-or-no-george-strait",
+    "title": "Check Yes or No",
+    "artist": "George Strait",
+    "year": 1995,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": [
+      "90s",
+      "george strait",
+      "love"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "D",
+        "A",
+        "Bm",
+        "G"
+      ],
+      "chorus": [
+        "D",
+        "G",
+        "A",
+        "D"
+      ]
+    },
+    "fullProgression": [
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "carry-on-wayward-son-alan-jackson-thats-actually",
+    "title": "Chattahoochee",
+    "artist": "Alan Jackson",
+    "year": 1993,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": [
+      "90s",
+      "alan jackson",
+      "summer"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "E",
+        "A",
+        "E",
+        "B7",
+        "E"
+      ],
+      "chorus": [
+        "E",
+        "A",
+        "E",
+        "B7",
+        "E"
+      ]
+    },
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "B7",
+      "E"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "remember-when-alan-jackson",
+    "title": "Remember When",
+    "artist": "Alan Jackson",
+    "year": 2003,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "alan jackson",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "D",
+        "Em",
+        "C",
+        "G",
+        "D"
+      ],
+      "chorus": [
+        "C",
+        "G",
+        "D",
+        "Em",
+        "C",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "dont-take-the-girl-tim-mcgraw",
+    "title": "Don't Take the Girl",
+    "artist": "Tim McGraw",
+    "year": 1994,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "tim mcgraw",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "D",
+        "G",
+        "A",
+        "D"
+      ],
+      "chorus": [
+        "G",
+        "A",
+        "D",
+        "Bm",
+        "G",
+        "A",
+        "D"
+      ]
+    },
+    "fullProgression": [
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "Bm",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "live-like-you-were-dying-tim-mcgraw",
+    "title": "Live Like You Were Dying",
+    "artist": "Tim McGraw",
+    "year": 2004,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "tim mcgraw",
+      "inspirational"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "C",
+        "Em",
+        "D"
+      ],
+      "chorus": [
+        "G",
+        "D",
+        "Em",
+        "C",
+        "G",
+        "D",
+        "C"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "C",
+      "Em",
+      "D",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "boot-scootin-boogie-brooks-and-dunn",
+    "title": "Boot Scootin' Boogie",
+    "artist": "Brooks & Dunn",
+    "year": 1992,
+    "genre": "country",
+    "subgenre": "honky-tonk",
+    "difficulty": "beginner",
+    "tags": [
+      "90s",
+      "brooks and dunn",
+      "dance",
+      "honky tonk"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 140,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "E",
+        "A",
+        "E",
+        "B",
+        "E"
+      ],
+      "chorus": [
+        "E",
+        "A",
+        "B",
+        "E"
+      ]
+    },
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "B",
+      "E"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "solo",
+      "chorus"
+    ]
+  },
+  {
+    "id": "lost-and-found-brooks-and-dunn",
+    "title": "Neon Moon",
+    "artist": "Brooks & Dunn",
+    "year": 1992,
+    "genre": "country",
+    "subgenre": "honky-tonk",
+    "difficulty": "beginner",
+    "tags": [
+      "90s",
+      "brooks and dunn",
+      "honky tonk",
+      "neon"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "C",
+        "G",
+        "D",
+        "G"
+      ],
+      "chorus": [
+        "G",
+        "C",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "somebody-like-you-keith-urban",
+    "title": "Somebody Like You",
+    "artist": "Keith Urban",
+    "year": 2002,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "keith urban",
+      "love"
+    ],
+    "capo": 2,
+    "key": "D",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "D",
+        "A",
+        "Bm",
+        "G"
+      ],
+      "chorus": [
+        "D",
+        "A",
+        "Bm",
+        "G",
+        "D"
+      ]
+    },
+    "fullProgression": [
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "blue-ain't-your-color-keith-urban",
+    "title": "Blue Ain't Your Color",
+    "artist": "Keith Urban",
+    "year": 2016,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "modern",
+      "keith urban",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "Eb",
+        "Bb",
+        "Cm",
+        "Ab"
+      ],
+      "chorus": [
+        "Eb",
+        "Bb",
+        "Cm",
+        "Ab",
+        "Eb"
+      ]
+    },
+    "fullProgression": [
+      "Eb",
+      "Bb",
+      "Cm",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Cm",
+      "Ab",
+      "Eb"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "the-good-stuff-kenny-chesney",
+    "title": "The Good Stuff",
+    "artist": "Kenny Chesney",
+    "year": 2002,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "kenny chesney",
+      "life"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "C",
+        "G",
+        "D"
+      ],
+      "chorus": [
+        "G",
+        "C",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "no-shoes-no-shirt-kenny-chesney",
+    "title": "No Shoes, No Shirt, No Problems",
+    "artist": "Kenny Chesney",
+    "year": 2002,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "kenny chesney",
+      "beach",
+      "island"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "D",
+        "Em",
+        "C"
+      ],
+      "chorus": [
+        "G",
+        "C",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "mud-on-the-tires-brad-paisley",
+    "title": "Mud on the Tires",
+    "artist": "Brad Paisley",
+    "year": 2003,
+    "genre": "country",
+    "subgenre": "country rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "brad paisley",
+      "trucks"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "E",
+        "A",
+        "E",
+        "B",
+        "E"
+      ],
+      "chorus": [
+        "A",
+        "E",
+        "B",
+        "A",
+        "E"
+      ]
+    },
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "B",
+      "A",
+      "E"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "solo",
+      "chorus"
+    ]
+  },
+  {
+    "id": "whiskey-lullaby-brad-paisley",
+    "title": "Whiskey Lullaby",
+    "artist": "Brad Paisley",
+    "year": 2004,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "brad paisley",
+      "ballad",
+      "alison krauss"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "D",
+        "Em",
+        "C"
+      ],
+      "chorus": [
+        "G",
+        "C",
+        "G",
+        "D",
+        "Em",
+        "C",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "chicken-fried-zac-brown-band",
+    "title": "Chicken Fried",
+    "artist": "Zac Brown Band",
+    "year": 2008,
+    "genre": "country",
+    "subgenre": "country rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "zac brown band",
+      "southern",
+      "americana"
+    ],
+    "capo": 2,
+    "key": "G",
+    "bpm": 94,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "D",
+        "C",
+        "G"
+      ],
+      "chorus": [
+        "G",
+        "D",
+        "C",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "D",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "colder-weather-zac-brown-band",
+    "title": "Colder Weather",
+    "artist": "Zac Brown Band",
+    "year": 2010,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "zac brown band",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "Cadd9",
+        "G",
+        "D"
+      ],
+      "chorus": [
+        "Em",
+        "C",
+        "G",
+        "D",
+        "Em",
+        "C",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "Cadd9",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "am-i-the-only-one-dierks-bentley",
+    "title": "Am I the Only One",
+    "artist": "Dierks Bentley",
+    "year": 2021,
+    "genre": "country",
+    "subgenre": "country rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "modern",
+      "dierks bentley",
+      "rock"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "D",
+        "Em",
+        "C"
+      ],
+      "chorus": [
+        "G",
+        "D",
+        "Em",
+        "C",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "drunk-on-a-plane-dierks-bentley",
+    "title": "Drunk on a Plane",
+    "artist": "Dierks Bentley",
+    "year": 2014,
+    "genre": "country",
+    "subgenre": "bro-country",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "dierks bentley",
+      "funny"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "C",
+        "G",
+        "D"
+      ],
+      "chorus": [
+        "G",
+        "C",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "hurricane-luke-combs",
+    "title": "Hurricane",
+    "artist": "Luke Combs",
+    "year": 2016,
+    "genre": "country",
+    "subgenre": "country rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "modern",
+      "luke combs",
+      "debut"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 124,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "D",
+        "Em",
+        "C"
+      ],
+      "chorus": [
+        "G",
+        "D",
+        "Em",
+        "C",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "beer-never-broke-my-heart-luke-combs",
+    "title": "Beer Never Broke My Heart",
+    "artist": "Luke Combs",
+    "year": 2019,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": [
+      "modern",
+      "luke combs",
+      "beer"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "A",
+        "D",
+        "E",
+        "A"
+      ],
+      "chorus": [
+        "A",
+        "D",
+        "A",
+        "E",
+        "A"
+      ]
+    },
+    "fullProgression": [
+      "A",
+      "D",
+      "E",
+      "A",
+      "D",
+      "A",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "fast-car-luke-combs",
+    "title": "Fast Car",
+    "artist": "Luke Combs",
+    "year": 2023,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "modern",
+      "luke combs",
+      "cover",
+      "tracy chapman"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "chorus": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ]
+    },
+    "fullProgression": [
+      "C",
+      "G",
+      "Am",
+      "F"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "tennessee-whiskey-chris-stapleton",
+    "title": "Tennessee Whiskey",
+    "artist": "Chris Stapleton",
+    "year": 2015,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "intermediate",
+    "tags": [
+      "modern",
+      "chris stapleton",
+      "soul",
+      "whiskey"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "A",
+        "Bm",
+        "A"
+      ],
+      "chorus": [
+        "A",
+        "D",
+        "Bm",
+        "A"
+      ]
+    },
+    "fullProgression": [
+      "A",
+      "Bm",
+      "A",
+      "D",
+      "Bm",
+      "A"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "solo",
+      "chorus"
+    ]
+  },
+  {
+    "id": "broken-halos-chris-stapleton",
+    "title": "Broken Halos",
+    "artist": "Chris Stapleton",
+    "year": 2017,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "intermediate",
+    "tags": [
+      "modern",
+      "chris stapleton",
+      "spiritual"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "C",
+        "G",
+        "D"
+      ],
+      "chorus": [
+        "G",
+        "Em",
+        "C",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "whiskey-and-you-chris-stapleton",
+    "title": "Whiskey and You",
+    "artist": "Chris Stapleton",
+    "year": 2015,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "intermediate",
+    "tags": [
+      "modern",
+      "chris stapleton",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 66,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "D",
+        "Em",
+        "C"
+      ],
+      "chorus": [
+        "G",
+        "D",
+        "C",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "whiskey-glasses-morgan-wallen",
+    "title": "Whiskey Glasses",
+    "artist": "Morgan Wallen",
+    "year": 2018,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": [
+      "modern",
+      "morgan wallen",
+      "breakup"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "Em",
+        "C",
+        "D"
+      ],
+      "chorus": [
+        "G",
+        "D",
+        "Em",
+        "C",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "wasted-on-you-morgan-wallen",
+    "title": "Wasted on You",
+    "artist": "Morgan Wallen",
+    "year": 2021,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": [
+      "modern",
+      "morgan wallen",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "chorus": [
+        "C",
+        "G",
+        "Am",
+        "F",
+        "C"
+      ]
+    },
+    "fullProgression": [
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "7-summers-morgan-wallen",
+    "title": "7 Summers",
+    "artist": "Morgan Wallen",
+    "year": 2020,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": [
+      "modern",
+      "morgan wallen",
+      "summer"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "D",
+        "A",
+        "Bm",
+        "G"
+      ],
+      "chorus": [
+        "D",
+        "A",
+        "Bm",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "D",
+      "A",
+      "Bm",
+      "G"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "i-remember-everything-zach-bryan",
+    "title": "I Remember Everything",
+    "artist": "Zach Bryan",
+    "year": 2023,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "intermediate",
+    "tags": [
+      "modern",
+      "zach bryan",
+      "kacey musgraves",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ],
+      "chorus": [
+        "C",
+        "F",
+        "Am",
+        "G",
+        "C"
+      ]
+    },
+    "fullProgression": [
+      "C",
+      "Am",
+      "F",
+      "G",
+      "C",
+      "F",
+      "Am",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "something-in-the-orange-zach-bryan",
+    "title": "Something in the Orange",
+    "artist": "Zach Bryan",
+    "year": 2022,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "intermediate",
+    "tags": [
+      "modern",
+      "zach bryan",
+      "breakup"
+    ],
+    "capo": 4,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "Cadd9",
+        "G",
+        "D"
+      ],
+      "chorus": [
+        "G",
+        "D",
+        "Cadd9",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "Cadd9",
+      "G",
+      "D",
+      "G",
+      "D",
+      "Cadd9",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "heading-south-zach-bryan",
+    "title": "Heading South",
+    "artist": "Zach Bryan",
+    "year": 2019,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "intermediate",
+    "tags": [
+      "modern",
+      "zach bryan",
+      "road trip"
+    ],
+    "capo": 2,
+    "key": "G",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "D",
+        "C",
+        "G"
+      ],
+      "chorus": [
+        "G",
+        "C",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "D",
+      "C",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "white-house-road-tyler-childers",
+    "title": "White House Road",
+    "artist": "Tyler Childers",
+    "year": 2017,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "intermediate",
+    "tags": [
+      "modern",
+      "tyler childers",
+      "appalachian"
+    ],
+    "capo": 2,
+    "key": "G",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "C",
+        "G",
+        "D",
+        "G"
+      ],
+      "chorus": [
+        "G",
+        "C",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "feathered-indians-tyler-childers",
+    "title": "Feathered Indians",
+    "artist": "Tyler Childers",
+    "year": 2017,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "intermediate",
+    "tags": [
+      "modern",
+      "tyler childers",
+      "love"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "D",
+        "C",
+        "G"
+      ],
+      "chorus": [
+        "G",
+        "Em",
+        "C",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "D",
+      "C",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "man-of-constant-sorrow-soggy-bottom-boys",
+    "title": "Man of Constant Sorrow",
+    "artist": "Soggy Bottom Boys",
+    "year": 2000,
+    "genre": "country",
+    "subgenre": "bluegrass",
+    "difficulty": "intermediate",
+    "tags": [
+      "bluegrass",
+      "o brother where art thou",
+      "traditional"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "A",
+        "A",
+        "E",
+        "A",
+        "D",
+        "A",
+        "E",
+        "A"
+      ]
+    },
+    "fullProgression": [
+      "A",
+      "A",
+      "E",
+      "A",
+      "D",
+      "A",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "that-dont-impress-me-much-shania-twain",
+    "title": "That Don't Impress Me Much",
+    "artist": "Shania Twain",
+    "year": 1999,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": [
+      "90s",
+      "shania twain",
+      "pop country"
+    ],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "Bb",
+        "Eb",
+        "Bb",
+        "F"
+      ],
+      "chorus": [
+        "Bb",
+        "Eb",
+        "F",
+        "Bb"
+      ]
+    },
+    "fullProgression": [
+      "Bb",
+      "Eb",
+      "Bb",
+      "F",
+      "Bb",
+      "Eb",
+      "F",
+      "Bb"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "man-i-feel-like-a-woman-shania-twain",
+    "title": "Man! I Feel Like a Woman!",
+    "artist": "Shania Twain",
+    "year": 1999,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": [
+      "90s",
+      "shania twain",
+      "pop country",
+      "anthem"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 134,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "A",
+        "D",
+        "A",
+        "E"
+      ],
+      "chorus": [
+        "A",
+        "D",
+        "E",
+        "A"
+      ]
+    },
+    "fullProgression": [
+      "A",
+      "D",
+      "A",
+      "E",
+      "A",
+      "D",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "jesus-take-the-wheel-carrie-underwood",
+    "title": "Jesus, Take the Wheel",
+    "artist": "Carrie Underwood",
+    "year": 2005,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "carrie underwood",
+      "spiritual",
+      "inspirational"
+    ],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "Ab",
+        "Eb",
+        "Fm",
+        "Db"
+      ],
+      "chorus": [
+        "Ab",
+        "Eb",
+        "Fm",
+        "Db",
+        "Ab"
+      ]
+    },
+    "fullProgression": [
+      "Ab",
+      "Eb",
+      "Fm",
+      "Db",
+      "Ab"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "before-he-cheats-carrie-underwood",
+    "title": "Before He Cheats",
+    "artist": "Carrie Underwood",
+    "year": 2005,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "carrie underwood",
+      "revenge"
+    ],
+    "capo": 0,
+    "key": "B",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "B",
+        "F#",
+        "G#m",
+        "E"
+      ],
+      "chorus": [
+        "B",
+        "F#",
+        "G#m",
+        "E",
+        "B"
+      ]
+    },
+    "fullProgression": [
+      "B",
+      "F#",
+      "G#m",
+      "E",
+      "B"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "our-song-taylor-swift",
+    "title": "Our Song",
+    "artist": "Taylor Swift",
+    "year": 2006,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "taylor swift",
+      "love"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 160,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "D",
+        "G",
+        "A",
+        "D"
+      ],
+      "chorus": [
+        "D",
+        "G",
+        "A",
+        "D"
+      ]
+    },
+    "fullProgression": [
+      "D",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "love-story-taylor-swift",
+    "title": "Love Story",
+    "artist": "Taylor Swift",
+    "year": 2008,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "taylor swift",
+      "romeo juliet"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "D",
+        "G",
+        "Bm",
+        "A"
+      ],
+      "chorus": [
+        "D",
+        "A",
+        "Bm",
+        "G",
+        "D",
+        "A",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "D",
+      "G",
+      "Bm",
+      "A",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "G"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "you-belong-with-me-taylor-swift",
+    "title": "You Belong With Me",
+    "artist": "Taylor Swift",
+    "year": 2009,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "taylor swift",
+      "pop country"
+    ],
+    "capo": 4,
+    "key": "G",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "D",
+        "Am",
+        "C"
+      ],
+      "chorus": [
+        "G",
+        "D",
+        "Am",
+        "C"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "D",
+      "Am",
+      "C"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "life-is-a-highway-tom-cochrane",
+    "title": "Life Is a Highway",
+    "artist": "Tom Cochrane",
+    "year": 1991,
+    "genre": "country",
+    "subgenre": "country rock",
+    "difficulty": "beginner",
+    "tags": [
+      "road trip",
+      "rascal flatts cover",
+      "rock"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "D",
+        "A",
+        "G",
+        "D"
+      ],
+      "chorus": [
+        "D",
+        "A",
+        "G",
+        "D"
+      ]
+    },
+    "fullProgression": [
+      "D",
+      "A",
+      "G",
+      "D"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "strawberry-wine-deana-carter",
+    "title": "Strawberry Wine",
+    "artist": "Deana Carter",
+    "year": 1996,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "deana carter",
+      "nostalgia"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "D",
+        "Em",
+        "C"
+      ],
+      "chorus": [
+        "G",
+        "D",
+        "C",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "independence-day-martina-mcbride",
+    "title": "Independence Day",
+    "artist": "Martina McBride",
+    "year": 1994,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "martina mcbride",
+      "powerful"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "D",
+        "G",
+        "A",
+        "D"
+      ],
+      "chorus": [
+        "D",
+        "A",
+        "G",
+        "D"
+      ]
+    },
+    "fullProgression": [
+      "D",
+      "G",
+      "A",
+      "D",
+      "A",
+      "G",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "something-to-talk-about-bonnie-raitt",
+    "title": "Wide Open Spaces",
+    "artist": "Dixie Chicks",
+    "year": 1998,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "dixie chicks",
+      "freedom",
+      "coming of age"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "D",
+        "G",
+        "A",
+        "D"
+      ],
+      "chorus": [
+        "D",
+        "A",
+        "G",
+        "D"
+      ]
+    },
+    "fullProgression": [
+      "D",
+      "G",
+      "A",
+      "D",
+      "A",
+      "G",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "cowboy-take-me-away-dixie-chicks",
+    "title": "Cowboy Take Me Away",
+    "artist": "Dixie Chicks",
+    "year": 1999,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "dixie chicks",
+      "love",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "D",
+        "Em",
+        "C"
+      ],
+      "chorus": [
+        "G",
+        "D",
+        "C",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "nine-to-five-dolly-parton",
+    "title": "9 to 5",
+    "artist": "Dolly Parton",
+    "year": 1980,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "dolly parton",
+      "work",
+      "pop country"
+    ],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 186,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "Bb",
+        "Eb",
+        "Bb",
+        "F",
+        "Bb"
+      ],
+      "chorus": [
+        "Bb",
+        "Eb",
+        "Bb",
+        "F",
+        "Bb"
+      ]
+    },
+    "fullProgression": [
+      "Bb",
+      "Eb",
+      "Bb",
+      "F",
+      "Bb"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "jolene-dolly-parton",
+    "title": "Jolene",
+    "artist": "Dolly Parton",
+    "year": 1974,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "dolly parton",
+      "iconic"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "Am",
+        "C",
+        "G",
+        "Am"
+      ],
+      "chorus": [
+        "Am",
+        "C",
+        "G",
+        "Am"
+      ]
+    },
+    "fullProgression": [
+      "Am",
+      "C",
+      "G",
+      "Am"
+    ],
+    "songStructure": [
+      "intro",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "i-will-always-love-you-dolly-parton",
+    "title": "I Will Always Love You",
+    "artist": "Dolly Parton",
+    "year": 1974,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "dolly parton",
+      "love",
+      "farewell"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 72,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": [
+        "A",
+        "D",
+        "A",
+        "E",
+        "A"
+      ],
+      "chorus": [
+        "A",
+        "D",
+        "A",
+        "E",
+        "A"
+      ]
+    },
+    "fullProgression": [
+      "A",
+      "D",
+      "A",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "pancho-and-lefty-townes-van-zandt",
+    "title": "Pancho and Lefty",
+    "artist": "Townes Van Zandt",
+    "year": 1972,
+    "genre": "country",
+    "subgenre": "alt-country",
+    "difficulty": "intermediate",
+    "tags": [
+      "americana",
+      "townes van zandt",
+      "outlaw",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "C",
+        "G",
+        "D",
+        "G"
+      ],
+      "chorus": [
+        "G",
+        "C",
+        "G",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "chorus",
+      "verse",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "if-i-needed-you-townes-van-zandt",
+    "title": "If I Needed You",
+    "artist": "Townes Van Zandt",
+    "year": 1972,
+    "genre": "country",
+    "subgenre": "alt-country",
+    "difficulty": "beginner",
+    "tags": [
+      "americana",
+      "townes van zandt",
+      "love"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "D",
+        "G",
+        "A",
+        "D"
+      ],
+      "chorus": [
+        "G",
+        "D",
+        "A",
+        "D"
+      ]
+    },
+    "fullProgression": [
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "D",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "cover-me-up-jason-isbell",
+    "title": "Cover Me Up",
+    "artist": "Jason Isbell",
+    "year": 2013,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "intermediate",
+    "tags": [
+      "americana",
+      "jason isbell",
+      "love",
+      "recovery"
+    ],
+    "capo": 4,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "D",
+        "C",
+        "G"
+      ],
+      "chorus": [
+        "G",
+        "D",
+        "C",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "D",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "flagship-jason-isbell",
+    "title": "If We Were Vampires",
+    "artist": "Jason Isbell",
+    "year": 2017,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "intermediate",
+    "tags": [
+      "americana",
+      "jason isbell",
+      "love",
+      "mortality"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "D",
+        "C",
+        "G"
+      ],
+      "chorus": [
+        "Em",
+        "C",
+        "G",
+        "D"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "D",
+      "C",
+      "G",
+      "Em",
+      "C",
+      "G",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "turtles-all-the-way-down-sturgill-simpson",
+    "title": "Turtles All the Way Down",
+    "artist": "Sturgill Simpson",
+    "year": 2014,
+    "genre": "country",
+    "subgenre": "alt-country",
+    "difficulty": "intermediate",
+    "tags": [
+      "americana",
+      "sturgill simpson",
+      "psychedelic"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 94,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "A",
+        "D",
+        "A",
+        "E",
+        "A"
+      ],
+      "chorus": [
+        "D",
+        "A",
+        "E",
+        "A"
+      ]
+    },
+    "fullProgression": [
+      "A",
+      "D",
+      "A",
+      "E",
+      "A",
+      "D",
+      "A",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "sailors-guide-sturgill-simpson",
+    "title": "Call to Arms",
+    "artist": "Sturgill Simpson",
+    "year": 2016,
+    "genre": "country",
+    "subgenre": "alt-country",
+    "difficulty": "intermediate",
+    "tags": [
+      "americana",
+      "sturgill simpson",
+      "rock"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "E",
+        "A",
+        "E",
+        "B",
+        "E"
+      ],
+      "chorus": [
+        "A",
+        "E",
+        "B",
+        "A",
+        "E"
+      ]
+    },
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "B",
+      "A",
+      "E"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "solo",
+      "chorus"
+    ]
+  },
+  {
+    "id": "islands-in-the-stream-kenny-rogers",
+    "title": "Islands in the Stream",
+    "artist": "Kenny Rogers",
+    "year": 1983,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": [
+      "80s",
+      "kenny rogers",
+      "dolly parton",
+      "duet"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "C",
+        "F",
+        "C",
+        "G",
+        "C"
+      ],
+      "chorus": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    },
+    "fullProgression": [
+      "C",
+      "F",
+      "C",
+      "G",
+      "C",
+      "F",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "the-gambler-kenny-rogers",
+    "title": "The Gambler",
+    "artist": "Kenny Rogers",
+    "year": 1978,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "kenny rogers",
+      "storytelling"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "D",
+        "A",
+        "G",
+        "D"
+      ],
+      "chorus": [
+        "D",
+        "G",
+        "D",
+        "A",
+        "D"
+      ]
+    },
+    "fullProgression": [
+      "D",
+      "A",
+      "G",
+      "D",
+      "G",
+      "D",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "take-me-home-country-roads-john-denver",
+    "title": "Take Me Home, Country Roads",
+    "artist": "John Denver",
+    "year": 1971,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "john denver",
+      "west virginia",
+      "iconic"
+    ],
+    "capo": 2,
+    "key": "A",
+    "bpm": 106,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "A",
+        "F#m",
+        "E",
+        "A",
+        "D",
+        "A"
+      ],
+      "chorus": [
+        "A",
+        "E",
+        "D",
+        "A"
+      ]
+    },
+    "fullProgression": [
+      "A",
+      "F#m",
+      "E",
+      "A",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "rocky-top-tennessee-ernie-ford",
+    "title": "Rocky Top",
+    "artist": "Osborne Brothers",
+    "year": 1967,
+    "genre": "country",
+    "subgenre": "bluegrass",
+    "difficulty": "intermediate",
+    "tags": [
+      "bluegrass",
+      "tennessee",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 156,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "F",
+        "G",
+        "C",
+        "G"
+      ],
+      "chorus": [
+        "D",
+        "C",
+        "G",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "F",
+      "G",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "wagon-wheel-old-crow-medicine-show",
+    "title": "Wagon Wheel",
+    "artist": "Old Crow Medicine Show",
+    "year": 2004,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "beginner",
+    "tags": [
+      "americana",
+      "folk",
+      "campfire",
+      "bob dylan"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 124,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "A",
+        "E",
+        "F#m",
+        "D"
+      ],
+      "chorus": [
+        "A",
+        "E",
+        "F#m",
+        "D",
+        "A"
+      ]
+    },
+    "fullProgression": [
+      "A",
+      "E",
+      "F#m",
+      "D",
+      "A"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "a-little-less-conversation-elvis-presley",
+    "title": "Kentucky Rain",
+    "artist": "Elvis Presley",
+    "year": 1970,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "elvis presley",
+      "country pop"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 98,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "C",
+        "G",
+        "D",
+        "G"
+      ],
+      "chorus": [
+        "G",
+        "C",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "all-my-exes-live-in-texas-george-strait",
+    "title": "All My Ex's Live in Texas",
+    "artist": "George Strait",
+    "year": 1987,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "george strait",
+      "humorous"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "C",
+        "G",
+        "D7",
+        "G"
+      ],
+      "chorus": [
+        "G",
+        "C",
+        "D7",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D7",
+      "G",
+      "C",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "she-dont-know-shes-beautiful-sammy-kershaw",
+    "title": "Sold (The Grundy County Auction Incident)",
+    "artist": "John Michael Montgomery",
+    "year": 1995,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": [
+      "90s",
+      "john michael montgomery",
+      "humorous"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 168,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "A",
+        "D",
+        "A",
+        "E",
+        "A"
+      ],
+      "chorus": [
+        "A",
+        "D",
+        "E",
+        "A"
+      ]
+    },
+    "fullProgression": [
+      "A",
+      "D",
+      "A",
+      "E",
+      "A",
+      "D",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "go-rest-high-on-that-mountain-vince-gill",
+    "title": "Go Rest High on That Mountain",
+    "artist": "Vince Gill",
+    "year": 1995,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "vince gill",
+      "gospel",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "C",
+        "G",
+        "D",
+        "G"
+      ],
+      "chorus": [
+        "G",
+        "C",
+        "G",
+        "D",
+        "Em",
+        "C",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "desperado-eagles",
+    "title": "Desperado",
+    "artist": "Eagles",
+    "year": 1973,
+    "genre": "country",
+    "subgenre": "country rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic",
+      "eagles",
+      "outlaw",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 62,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "G7",
+        "C",
+        "Cm",
+        "G",
+        "Em",
+        "A7",
+        "D7"
+      ],
+      "chorus": [
+        "G",
+        "D",
+        "Em",
+        "Bm",
+        "C",
+        "G",
+        "D7",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "G7",
+      "C",
+      "Cm",
+      "G",
+      "Em",
+      "A7",
+      "D7",
+      "G",
+      "D",
+      "Em",
+      "Bm",
+      "C",
+      "G",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "take-it-easy-eagles",
+    "title": "Take It Easy",
+    "artist": "Eagles",
+    "year": 1972,
+    "genre": "country",
+    "subgenre": "country rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic",
+      "eagles",
+      "road trip",
+      "california"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 136,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "D",
+        "C",
+        "G"
+      ],
+      "chorus": [
+        "Em",
+        "D",
+        "G",
+        "C",
+        "Em",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "D",
+      "C",
+      "G",
+      "Em",
+      "D",
+      "G",
+      "C",
+      "Em",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "southern-cross-csny",
+    "title": "Country Roads",
+    "artist": "Dan Seals",
+    "year": 1985,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": [
+      "80s",
+      "dan seals",
+      "love"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "D",
+        "Em",
+        "C"
+      ],
+      "chorus": [
+        "G",
+        "C",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "ace-in-the-hole-george-strait",
+    "title": "Ace in the Hole",
+    "artist": "George Strait",
+    "year": 1989,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": [
+      "80s",
+      "george strait",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "C",
+        "G",
+        "D",
+        "G"
+      ],
+      "chorus": [
+        "G",
+        "C",
+        "D",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "bless-the-broken-road-rascal-flatts",
+    "title": "Bless the Broken Road",
+    "artist": "Rascal Flatts",
+    "year": 2004,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "rascal flatts",
+      "love",
+      "inspirational"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "D/F#",
+        "Em7",
+        "Dsus4",
+        "D",
+        "C",
+        "G/B",
+        "Am7",
+        "C",
+        "D"
+      ],
+      "chorus": [
+        "G",
+        "D/F#",
+        "Em7",
+        "C",
+        "G",
+        "D",
+        "C",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "D/F#",
+      "Em7",
+      "Dsus4",
+      "D",
+      "C",
+      "G/B",
+      "Am7",
+      "C",
+      "D",
+      "G",
+      "D/F#",
+      "Em7",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "my-wish-rascal-flatts",
+    "title": "My Wish",
+    "artist": "Rascal Flatts",
+    "year": 2006,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "rascal flatts",
+      "inspirational"
+    ],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "Bb",
+        "F",
+        "Gm",
+        "Eb"
+      ],
+      "chorus": [
+        "Bb",
+        "F",
+        "Gm",
+        "Eb",
+        "Bb"
+      ]
+    },
+    "fullProgression": [
+      "Bb",
+      "F",
+      "Gm",
+      "Eb",
+      "Bb"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "i-cant-help-falling-in-love-with-you-elvis",
+    "title": "Coal Miner's Daughter",
+    "artist": "Loretta Lynn",
+    "year": 1971,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": [
+      "classic",
+      "loretta lynn",
+      "autobiography"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "C",
+        "F",
+        "C",
+        "G7",
+        "C"
+      ],
+      "chorus": [
+        "F",
+        "C",
+        "G7",
+        "C"
+      ]
+    },
+    "fullProgression": [
+      "C",
+      "F",
+      "C",
+      "G7",
+      "C",
+      "F",
+      "C",
+      "G7",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "country-girl-shake-it-luke-bryan",
+    "title": "Country Girl (Shake It for Me)",
+    "artist": "Luke Bryan",
+    "year": 2011,
+    "genre": "country",
+    "subgenre": "bro-country",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "luke bryan",
+      "party",
+      "bro country"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "chorus": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ]
+    },
+    "fullProgression": [
+      "C",
+      "G",
+      "Am",
+      "F"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "crash-my-party-luke-bryan",
+    "title": "Crash My Party",
+    "artist": "Luke Bryan",
+    "year": 2013,
+    "genre": "country",
+    "subgenre": "bro-country",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "luke bryan",
+      "love"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "A",
+        "D",
+        "Bm",
+        "E"
+      ],
+      "chorus": [
+        "A",
+        "D",
+        "E",
+        "A"
+      ]
+    },
+    "fullProgression": [
+      "A",
+      "D",
+      "Bm",
+      "E",
+      "A",
+      "D",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "cruise-florida-georgia-line",
+    "title": "Cruise",
+    "artist": "Florida Georgia Line",
+    "year": 2012,
+    "genre": "country",
+    "subgenre": "bro-country",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "florida georgia line",
+      "summer",
+      "bro country"
+    ],
+    "capo": 0,
+    "key": "Db",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "Db",
+        "Ab",
+        "Bbm",
+        "Gb"
+      ],
+      "chorus": [
+        "Db",
+        "Ab",
+        "Bbm",
+        "Gb"
+      ]
+    },
+    "fullProgression": [
+      "Db",
+      "Ab",
+      "Bbm",
+      "Gb"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "die-a-happy-man-thomas-rhett",
+    "title": "Die a Happy Man",
+    "artist": "Thomas Rhett",
+    "year": 2015,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "modern",
+      "thomas rhett",
+      "love",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "Em",
+        "C",
+        "D"
+      ],
+      "chorus": [
+        "G",
+        "D",
+        "Em",
+        "C",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "meant-to-be-bebe-rexha-florida-georgia-line",
+    "title": "Meant to Be",
+    "artist": "Bebe Rexha",
+    "year": 2017,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": [
+      "modern",
+      "bebe rexha",
+      "florida georgia line",
+      "crossover"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "G",
+        "D",
+        "Em",
+        "C"
+      ],
+      "chorus": [
+        "G",
+        "D",
+        "Em",
+        "C"
+      ]
+    },
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "stay-rihanna-country",
+    "title": "Body Like a Back Road",
+    "artist": "Sam Hunt",
+    "year": 2017,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": [
+      "modern",
+      "sam hunt",
+      "pop country"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": [
+        "A",
+        "D",
+        "A",
+        "E"
+      ],
+      "chorus": [
+        "A",
+        "D",
+        "E",
+        "A"
+      ]
+    },
+    "fullProgression": [
+      "A",
+      "D",
+      "A",
+      "E",
+      "A",
+      "D",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "simple-man-lynyrd-skynyrd",
+    "title": "Simple Man",
+    "artist": "Lynyrd Skynyrd",
+    "year": 1973,
+    "genre": "country",
+    "subgenre": "country rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic",
+      "lynyrd skynyrd",
+      "southern rock",
+      "iconic"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 52,
+    "timeSignature": "4/4",
+    "sections": {
+      "intro": [
+        "Am",
+        "G",
+        "F"
+      ],
+      "verse": [
+        "Am",
+        "G",
+        "F",
+        "Am",
+        "G",
+        "F"
+      ],
+      "chorus": [
+        "Am",
+        "G",
+        "F",
+        "C"
+      ]
+    },
+    "fullProgression": [
+      "Am",
+      "G",
+      "F",
+      "Am",
+      "G",
+      "F",
+      "Am",
+      "G",
+      "F",
+      "C"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "solo",
+      "chorus"
+    ]
+  },
+  {
+    "id": "sweet-home-alabama-lynyrd-skynyrd",
+    "title": "Sweet Home Alabama",
+    "artist": "Lynyrd Skynyrd",
+    "year": 1974,
+    "genre": "country",
+    "subgenre": "country rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic",
+      "lynyrd skynyrd",
+      "southern rock",
+      "iconic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 98,
+    "timeSignature": "4/4",
+    "sections": {
+      "intro": [
+        "D",
+        "C",
+        "G"
+      ],
+      "verse": [
+        "D",
+        "C",
+        "G",
+        "D",
+        "C",
+        "G"
+      ],
+      "chorus": [
+        "D",
+        "C",
+        "G"
+      ]
+    },
+    "fullProgression": [
+      "D",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "solo",
+      "chorus"
+    ]
+  }
+]

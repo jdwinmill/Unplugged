@@ -1,0 +1,2003 @@
+[
+  {
+    "id": "rock_10_001",
+    "title": "With or Without You",
+    "artist": "U2",
+    "year": 1987,
+    "genre": "rock",
+    "subgenre": "post-punk",
+    "difficulty": "beginner",
+    "tags": ["anthemic", "emotional", "iconic", "stadium rock"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "A", "Bm", "G"],
+      "chorus": ["D", "A", "Bm", "G"]
+    },
+    "fullProgression": ["D", "A", "Bm", "G"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_002",
+    "title": "One",
+    "artist": "U2",
+    "year": 1991,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": ["emotional", "ballad", "iconic", "acoustic"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "Dsus2", "Fmaj7", "G"],
+      "chorus": ["Am", "Dsus2", "Fmaj7", "G"]
+    },
+    "fullProgression": ["Am", "Dsus2", "Fmaj7", "G"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_003",
+    "title": "Beautiful Day",
+    "artist": "U2",
+    "year": 2000,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": ["uplifting", "anthemic", "arena rock", "optimistic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 136,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "Bm", "D", "A"],
+      "chorus": ["D", "A", "E", "D"]
+    },
+    "fullProgression": ["A", "Bm", "D", "A", "D", "A", "E", "D"],
+    "songStructure": ["verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_004",
+    "title": "Where the Streets Have No Name",
+    "artist": "U2",
+    "year": 1987,
+    "genre": "rock",
+    "subgenre": "post-punk",
+    "difficulty": "intermediate",
+    "tags": ["anthemic", "stadium rock", "iconic", "uplifting"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "G"],
+      "chorus": ["D", "Bm", "G", "A"]
+    },
+    "fullProgression": ["D", "G", "D", "G", "D", "Bm", "G", "A"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_005",
+    "title": "Sunday Bloody Sunday",
+    "artist": "U2",
+    "year": 1983,
+    "genre": "rock",
+    "subgenre": "post-punk",
+    "difficulty": "intermediate",
+    "tags": ["political", "urgent", "driving", "protest"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 156,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bm", "D", "G", "Bm"],
+      "chorus": ["G", "D", "Bm", "G"]
+    },
+    "fullProgression": ["Bm", "D", "G", "Bm", "G", "D", "Bm", "G"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_006",
+    "title": "Pride (In the Name of Love)",
+    "artist": "U2",
+    "year": 1984,
+    "genre": "rock",
+    "subgenre": "post-punk",
+    "difficulty": "beginner",
+    "tags": ["anthemic", "political", "inspiring", "MLK"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 105,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "Bm", "G"],
+      "chorus": ["A", "D", "Bm", "G"]
+    },
+    "fullProgression": ["A", "D", "Bm", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_007",
+    "title": "I Still Haven't Found What I'm Looking For",
+    "artist": "U2",
+    "year": 1987,
+    "genre": "rock",
+    "subgenre": "gospel rock",
+    "difficulty": "beginner",
+    "tags": ["anthemic", "spiritual", "gospel", "iconic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 101,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A"],
+      "chorus": ["A", "D", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "A", "D", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_008",
+    "title": "New Year's Day",
+    "artist": "U2",
+    "year": 1983,
+    "genre": "rock",
+    "subgenre": "post-punk",
+    "difficulty": "intermediate",
+    "tags": ["new wave", "synth", "political", "cold"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 144,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "F", "G", "Am"]
+    },
+    "fullProgression": ["Am", "F", "C", "G", "Am", "F", "G", "Am"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_009",
+    "title": "Bad",
+    "artist": "U2",
+    "year": 1984,
+    "genre": "rock",
+    "subgenre": "post-punk",
+    "difficulty": "intermediate",
+    "tags": ["epic", "emotional", "live favorite", "extended"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 122,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "Dsus2", "A", "Esus4"],
+      "chorus": ["A", "D", "A", "E"]
+    },
+    "fullProgression": ["A", "Dsus2", "A", "Esus4", "A", "D", "A", "E"],
+    "songStructure": ["intro", "verse", "verse", "chorus", "verse", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_010",
+    "title": "All I Want Is You",
+    "artist": "U2",
+    "year": 1988,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": ["romantic", "ballad", "orchestral", "emotional"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 65,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "G"],
+      "chorus": ["D", "A", "G", "D"]
+    },
+    "fullProgression": ["D", "G", "D", "G", "D", "A", "G", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_011",
+    "title": "Mysterious Ways",
+    "artist": "U2",
+    "year": 1991,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": ["funky", "groove", "danceable", "Middle Eastern"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 98,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "A", "Em", "A"],
+      "chorus": ["Em", "G", "D", "Em"]
+    },
+    "fullProgression": ["Em", "A", "Em", "A", "Em", "G", "D", "Em"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_012",
+    "title": "Even Better Than the Real Thing",
+    "artist": "U2",
+    "year": 1991,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": ["upbeat", "glam", "energetic", "catchy"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 134,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "E", "D", "A"],
+      "chorus": ["A", "D", "E", "A"]
+    },
+    "fullProgression": ["A", "E", "D", "A", "D", "E", "A"],
+    "songStructure": ["verse", "pre-chorus", "chorus", "verse", "pre-chorus", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_013",
+    "title": "Don't Stand So Close to Me",
+    "artist": "The Police",
+    "year": 1980,
+    "genre": "rock",
+    "subgenre": "new wave",
+    "difficulty": "intermediate",
+    "tags": ["new wave", "reggae", "catchy", "controversial"],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Ab", "Bb", "Cm", "Bb"],
+      "chorus": ["Ab", "Bb", "Fm", "Eb"]
+    },
+    "fullProgression": ["Ab", "Bb", "Cm", "Bb", "Ab", "Bb", "Fm", "Eb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_014",
+    "title": "Walking on the Moon",
+    "artist": "The Police",
+    "year": 1979,
+    "genre": "rock",
+    "subgenre": "reggae rock",
+    "difficulty": "intermediate",
+    "tags": ["reggae", "sparse", "atmospheric", "classic"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Bb", "Dm", "Bb"],
+      "chorus": ["Dm", "C", "Bb", "Dm"]
+    },
+    "fullProgression": ["Dm", "Bb", "Dm", "Bb", "Dm", "C", "Bb", "Dm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_015",
+    "title": "So Lonely",
+    "artist": "The Police",
+    "year": 1978,
+    "genre": "rock",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": ["reggae", "punk", "energetic", "debut"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Am", "C"],
+      "chorus": ["G", "D", "Am", "C"]
+    },
+    "fullProgression": ["G", "D", "Am", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_016",
+    "title": "Can't Stand Losing You",
+    "artist": "The Police",
+    "year": 1978,
+    "genre": "rock",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": ["reggae", "breakup", "sardonic", "classic"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Bb", "C", "Dm"],
+      "chorus": ["Dm", "Bb", "C", "A"]
+    },
+    "fullProgression": ["Dm", "Bb", "C", "Dm", "Bb", "C", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_017",
+    "title": "King of Pain",
+    "artist": "The Police",
+    "year": 1983,
+    "genre": "rock",
+    "subgenre": "new wave",
+    "difficulty": "intermediate",
+    "tags": ["new wave", "melancholy", "introspective", "synth"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 114,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "Bm", "D", "A"],
+      "chorus": ["A", "G", "D", "A"]
+    },
+    "fullProgression": ["A", "Bm", "D", "A", "G", "D", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_018",
+    "title": "Wrapped Around Your Finger",
+    "artist": "The Police",
+    "year": 1983,
+    "genre": "rock",
+    "subgenre": "new wave",
+    "difficulty": "intermediate",
+    "tags": ["new wave", "synth", "arpeggio", "poetic"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "Dm", "Am", "Dm"],
+      "chorus": ["Am", "G", "F", "G"]
+    },
+    "fullProgression": ["Am", "Dm", "Am", "Dm", "Am", "G", "F", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_019",
+    "title": "Synchronicity II",
+    "artist": "The Police",
+    "year": 1983,
+    "genre": "rock",
+    "subgenre": "new wave",
+    "difficulty": "intermediate",
+    "tags": ["new wave", "urgent", "dark", "suburban"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 150,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "C", "G", "D"],
+      "chorus": ["D", "Bm", "G", "A"]
+    },
+    "fullProgression": ["D", "C", "G", "D", "Bm", "G", "A"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_020",
+    "title": "De Do Do Do, De Da Da Da",
+    "artist": "The Police",
+    "year": 1980,
+    "genre": "rock",
+    "subgenre": "new wave",
+    "difficulty": "beginner",
+    "tags": ["catchy", "new wave", "playful", "pop"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 122,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "E", "Bm", "D"],
+      "chorus": ["A", "E", "Bm", "D"]
+    },
+    "fullProgression": ["A", "E", "Bm", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_021",
+    "title": "Invisible Sun",
+    "artist": "The Police",
+    "year": 1981,
+    "genre": "rock",
+    "subgenre": "new wave",
+    "difficulty": "intermediate",
+    "tags": ["political", "Northern Ireland", "dark", "atmospheric"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "C", "Bb", "Dm"],
+      "chorus": ["Dm", "Bb", "C", "Am"]
+    },
+    "fullProgression": ["Dm", "C", "Bb", "Dm", "Bb", "C", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_022",
+    "title": "Yellow Ledbetter",
+    "artist": "Pearl Jam",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": ["emotional", "B-side", "guitar", "classic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "B", "A"],
+      "chorus": ["E", "B", "A", "E"]
+    },
+    "fullProgression": ["E", "B", "A"],
+    "songStructure": ["intro", "verse", "verse", "chorus", "verse", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_023",
+    "title": "Better Man",
+    "artist": "Pearl Jam",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "emotional", "storytelling", "relationship"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "Bb", "C", "F"],
+      "chorus": ["F", "Bb", "C", "F"]
+    },
+    "fullProgression": ["F", "Bb", "C", "F"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_024",
+    "title": "Daughter",
+    "artist": "Pearl Jam",
+    "year": 1993,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": ["emotional", "acoustic", "family", "dark"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D/F#", "Em", "G"],
+      "chorus": ["C", "G", "D", "C"]
+    },
+    "fullProgression": ["G", "D/F#", "Em", "G", "C", "G", "D", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_025",
+    "title": "Elderly Woman Behind the Counter in a Small Town",
+    "artist": "Pearl Jam",
+    "year": 1993,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "storytelling", "nostalgic", "folk rock"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Cadd9", "G", "Cadd9"],
+      "chorus": ["G", "D", "Cadd9", "G"]
+    },
+    "fullProgression": ["G", "Cadd9", "G", "D", "Cadd9"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_026",
+    "title": "Rearviewmirror",
+    "artist": "Pearl Jam",
+    "year": 1993,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "intermediate",
+    "tags": ["driving", "cathartic", "freedom", "grunge"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E5", "D5", "A5", "E5"],
+      "chorus": ["E5", "D5", "A5", "B5"]
+    },
+    "fullProgression": ["E5", "D5", "A5", "E5", "B5"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_027",
+    "title": "Release",
+    "artist": "Pearl Jam",
+    "year": 1991,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": ["epic", "father", "emotional", "slow build"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "E", "A"],
+      "chorus": ["E", "B", "A", "E"]
+    },
+    "fullProgression": ["E", "A", "E", "B", "A"],
+    "songStructure": ["intro", "verse", "verse", "chorus", "verse", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_028",
+    "title": "Last Kiss",
+    "artist": "Pearl Jam",
+    "year": 1999,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": ["cover", "tragedy", "ballad", "emotional"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 106,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Em", "C", "D"],
+      "chorus": ["G", "Em", "C", "D"]
+    },
+    "fullProgression": ["G", "Em", "C", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_029",
+    "title": "Wishlist",
+    "artist": "Pearl Jam",
+    "year": 1998,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "heartfelt", "mellow", "introspective"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 94,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "E", "D", "A"],
+      "chorus": ["A", "E", "D", "A"]
+    },
+    "fullProgression": ["A", "E", "D", "A"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_030",
+    "title": "Just Breathe",
+    "artist": "Pearl Jam",
+    "year": 2009,
+    "genre": "rock",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "ballad", "intimate", "mortality"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G/B", "Am", "G"],
+      "chorus": ["F", "C", "G", "Am"]
+    },
+    "fullProgression": ["C", "G/B", "Am", "G", "F", "C", "G", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_031",
+    "title": "Nothingman",
+    "artist": "Pearl Jam",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": ["emotional", "ballad", "regret", "introspective"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "E", "F#m", "D"],
+      "chorus": ["A", "E", "F#m", "D"]
+    },
+    "fullProgression": ["A", "E", "F#m", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_032",
+    "title": "Given to Fly",
+    "artist": "Pearl Jam",
+    "year": 1998,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": ["anthemic", "soaring", "inspirational", "spiritual"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "A", "G", "D"],
+      "chorus": ["D", "A", "G", "Bm"]
+    },
+    "fullProgression": ["D", "A", "G", "D", "Bm"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_033",
+    "title": "State of Love and Trust",
+    "artist": "Pearl Jam",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["grunge", "aggressive", "energetic", "Singles soundtrack"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 152,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E5", "A5", "D5", "E5"],
+      "chorus": ["E5", "A5", "C5", "B5"]
+    },
+    "fullProgression": ["E5", "A5", "D5", "E5", "C5", "B5"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_034",
+    "title": "Where Did You Sleep Last Night",
+    "artist": "Nirvana",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "unplugged",
+    "difficulty": "beginner",
+    "tags": ["unplugged", "folk", "traditional", "haunting"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "E", "Am", "E"],
+      "chorus": ["Am", "G", "E", "Am"]
+    },
+    "fullProgression": ["Am", "E", "Am", "G", "E"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus", "verse", "outro"]
+  },
+  {
+    "id": "rock_10_035",
+    "title": "About a Girl",
+    "artist": "Nirvana",
+    "year": 1989,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": ["pop", "melodic", "debut", "catchy"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 107,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "G", "Em", "G"],
+      "chorus": ["C", "C#", "G", "Em"]
+    },
+    "fullProgression": ["Em", "G", "Em", "G", "C", "C#", "G", "Em"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_036",
+    "title": "The Man Who Sold the World",
+    "artist": "Nirvana",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "unplugged",
+    "difficulty": "intermediate",
+    "tags": ["unplugged", "Bowie cover", "haunting", "MTV"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 96,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["Dm", "F", "C", "G"],
+      "chorus": ["Dm", "Bb", "F", "C"]
+    },
+    "fullProgression": ["Dm", "F", "C", "G", "Bb", "F"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_037",
+    "title": "Lake of Fire",
+    "artist": "Nirvana",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "unplugged",
+    "difficulty": "beginner",
+    "tags": ["unplugged", "Meat Puppets cover", "dark", "MTV"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "G", "D"],
+      "chorus": ["A", "G", "D", "A"]
+    },
+    "fullProgression": ["A", "D", "G", "D", "G", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_038",
+    "title": "Jesus Doesn't Want Me for a Sunbeam",
+    "artist": "Nirvana",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "unplugged",
+    "difficulty": "beginner",
+    "tags": ["unplugged", "Vaselines cover", "MTV", "ethereal"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "F", "C"],
+      "chorus": ["G", "D", "F", "C"]
+    },
+    "fullProgression": ["G", "D", "F", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "outro"]
+  },
+  {
+    "id": "rock_10_039",
+    "title": "All Apologies",
+    "artist": "Nirvana",
+    "year": 1993,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "beginner",
+    "tags": ["melancholy", "introspective", "final album", "acoustic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "G"],
+      "chorus": ["A", "G", "D", "A"]
+    },
+    "fullProgression": ["D", "G", "A", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "outro"]
+  },
+  {
+    "id": "rock_10_040",
+    "title": "Pennyroyal Tea",
+    "artist": "Nirvana",
+    "year": 1993,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "beginner",
+    "tags": ["dark", "acoustic", "intimate", "confessional"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "Am", "F"],
+      "chorus": ["C", "G", "Am", "F"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_041",
+    "title": "Polly",
+    "artist": "Nirvana",
+    "year": 1991,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "dark", "storytelling", "minimal"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "G", "D", "C"],
+      "chorus": ["Em", "G", "D", "C"]
+    },
+    "fullProgression": ["Em", "G", "D", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_042",
+    "title": "Drain You",
+    "artist": "Nirvana",
+    "year": 1991,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["grunge", "love song", "frenetic", "Nevermind"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 152,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "C", "D", "E"],
+      "chorus": ["A", "E", "D", "C"]
+    },
+    "fullProgression": ["A", "C", "D", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_043",
+    "title": "Rape Me",
+    "artist": "Nirvana",
+    "year": 1993,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "beginner",
+    "tags": ["protest", "feminist", "raw", "In Utero"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "C", "G", "F"],
+      "chorus": ["Am", "C", "G", "F"]
+    },
+    "fullProgression": ["Am", "C", "G", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_044",
+    "title": "Breed",
+    "artist": "Nirvana",
+    "year": 1991,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["grunge", "fast", "aggressive", "Nevermind"],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 168,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Ab5", "Eb5", "Db5", "Ab5"],
+      "chorus": ["Ab5", "Eb5", "Gb5", "Db5"]
+    },
+    "fullProgression": ["Ab5", "Eb5", "Db5", "Gb5"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_045",
+    "title": "Aneurysm",
+    "artist": "Nirvana",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["grunge", "frenzied", "B-side", "Incesticide"],
+    "capo": 0,
+    "key": "F#",
+    "bpm": 146,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F#5", "A5", "C#5", "E5"],
+      "chorus": ["F#5", "A5", "E5", "F#5"]
+    },
+    "fullProgression": ["F#5", "A5", "C#5", "E5"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_046",
+    "title": "Would?",
+    "artist": "Alice in Chains",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["grunge", "tribute", "heavy", "Singles soundtrack"],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F#m", "A", "E", "F#m"],
+      "chorus": ["D", "A", "E", "F#m"]
+    },
+    "fullProgression": ["F#m", "A", "E", "F#m", "D", "A", "E"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_047",
+    "title": "Rooster",
+    "artist": "Alice in Chains",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["Vietnam War", "dark", "emotional", "Dirt"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "D", "G", "Em"],
+      "chorus": ["Em", "G", "D", "C"]
+    },
+    "fullProgression": ["Em", "D", "G", "Em", "C"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_048",
+    "title": "Down in a Hole",
+    "artist": "Alice in Chains",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["dark", "ballad", "Dirt", "melancholy"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "A", "D", "C"],
+      "chorus": ["Em", "G", "D", "A"]
+    },
+    "fullProgression": ["Em", "A", "D", "C", "G"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_049",
+    "title": "No Excuses",
+    "artist": "Alice in Chains",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["acoustic", "harmonies", "Jar of Flies", "mellow"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Am", "G"],
+      "chorus": ["G", "Cadd9", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "Am", "Cadd9"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_050",
+    "title": "Nutshell",
+    "artist": "Alice in Chains",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "acoustic rock",
+    "difficulty": "intermediate",
+    "tags": ["acoustic", "emotional", "Jar of Flies", "introspective"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 69,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "G", "D", "C"],
+      "chorus": ["Em", "C", "G", "D"]
+    },
+    "fullProgression": ["Em", "G", "D", "C"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_051",
+    "title": "Them Bones",
+    "artist": "Alice in Chains",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "advanced",
+    "tags": ["heavy", "odd time", "aggressive", "Dirt"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 212,
+    "timeSignature": "7/8",
+    "sections": {
+      "verse": ["E5", "D5", "A5"],
+      "chorus": ["E5", "D5", "G5", "A5"]
+    },
+    "fullProgression": ["E5", "D5", "A5", "G5"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_052",
+    "title": "Again",
+    "artist": "Alice in Chains",
+    "year": 1995,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["heavy", "Self-Titled", "grinding", "dark"],
+    "capo": 0,
+    "key": "Ebm",
+    "bpm": 106,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Ebm", "B", "Gb", "Ebm"],
+      "chorus": ["Ebm", "B", "Ab", "Gb"]
+    },
+    "fullProgression": ["Ebm", "B", "Gb", "Ab"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_053",
+    "title": "Heaven Beside You",
+    "artist": "Alice in Chains",
+    "year": 1995,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": ["acoustic", "melodic", "Self-Titled", "dual guitar"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "C", "G", "F"],
+      "chorus": ["Am", "F", "C", "G"]
+    },
+    "fullProgression": ["Am", "C", "G", "F"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_054",
+    "title": "Rain When I Die",
+    "artist": "Alice in Chains",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["heavy", "dark", "Dirt", "slow build"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "G", "D", "Em"],
+      "chorus": ["Em", "A", "D", "G"]
+    },
+    "fullProgression": ["Em", "G", "D", "A"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_055",
+    "title": "Dam That River",
+    "artist": "Alice in Chains",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["heavy", "aggressive", "Dirt", "driving"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 144,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E5", "D5", "A5", "E5"],
+      "chorus": ["E5", "D5", "G5", "A5"]
+    },
+    "fullProgression": ["E5", "D5", "A5", "G5"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_056",
+    "title": "Got Me Wrong",
+    "artist": "Alice in Chains",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "acoustic rock",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "Jar of Flies", "melodic", "catchy"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "Bm", "G", "A"],
+      "chorus": ["D", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "Bm", "G", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_057",
+    "title": "Brother",
+    "artist": "Alice in Chains",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "acoustic rock",
+    "difficulty": "intermediate",
+    "tags": ["acoustic", "emotional", "Jar of Flies", "haunting"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "G", "F", "E"]
+    },
+    "fullProgression": ["Am", "F", "C", "G", "E"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_058",
+    "title": "Fell on Black Days",
+    "artist": "Soundgarden",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["dark", "depression", "Superunknown", "introspective"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 94,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "Bb", "D"],
+      "chorus": ["D", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "Bb", "A"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_059",
+    "title": "Outshined",
+    "artist": "Soundgarden",
+    "year": 1991,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["grunge", "heavy", "Badmotorfinger", "Chris Cornell"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 105,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "D", "G", "Em"],
+      "chorus": ["G", "D", "Em", "C"]
+    },
+    "fullProgression": ["Em", "D", "G", "C"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_060",
+    "title": "Burden in My Hand",
+    "artist": "Soundgarden",
+    "year": 1996,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["dark narrative", "Down on the Upside", "melancholy", "guitar"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A"],
+      "chorus": ["G", "D", "A", "Bm"]
+    },
+    "fullProgression": ["D", "G", "A", "Bm"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_061",
+    "title": "The Day I Tried to Live",
+    "artist": "Soundgarden",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["Superunknown", "alienation", "heavy", "melodic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "Bb", "C", "D"],
+      "chorus": ["G", "D", "A", "C"]
+    },
+    "fullProgression": ["D", "Bb", "C", "G", "A"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_062",
+    "title": "Spoonman",
+    "artist": "Soundgarden",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "advanced",
+    "tags": ["Superunknown", "odd time", "percussive", "spoons"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 136,
+    "timeSignature": "7/4",
+    "sections": {
+      "verse": ["D5", "C5", "G5", "D5"],
+      "chorus": ["D5", "C5", "A5", "G5"]
+    },
+    "fullProgression": ["D5", "C5", "G5", "A5"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_063",
+    "title": "Jesus Christ Pose",
+    "artist": "Soundgarden",
+    "year": 1991,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "advanced",
+    "tags": ["heavy", "provocative", "Badmotorfinger", "aggressive"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 168,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E5", "D5", "A5", "E5"],
+      "chorus": ["E5", "C5", "D5", "E5"]
+    },
+    "fullProgression": ["E5", "D5", "A5", "C5"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_064",
+    "title": "Rusty Cage",
+    "artist": "Soundgarden",
+    "year": 1991,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "advanced",
+    "tags": ["heavy", "fast", "Badmotorfinger", "frenetic"],
+    "capo": 0,
+    "key": "B",
+    "bpm": 198,
+    "timeSignature": "5/8",
+    "sections": {
+      "verse": ["B5", "A5", "G5", "B5"],
+      "chorus": ["B5", "D5", "E5", "A5"]
+    },
+    "fullProgression": ["B5", "A5", "G5", "D5", "E5"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_065",
+    "title": "My Wave",
+    "artist": "Soundgarden",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["Superunknown", "groove", "heavy", "individualism"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E5", "D5", "A5", "E5"],
+      "chorus": ["E5", "G5", "D5", "A5"]
+    },
+    "fullProgression": ["E5", "D5", "A5", "G5"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_066",
+    "title": "Pretty Noose",
+    "artist": "Soundgarden",
+    "year": 1996,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["Down on the Upside", "dark", "melodic", "catchy"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "F", "Am"],
+      "chorus": ["Am", "G", "F", "C"]
+    },
+    "fullProgression": ["Am", "G", "F", "C"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_067",
+    "title": "Like Suicide",
+    "artist": "Soundgarden",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["Superunknown", "epic", "closing track", "emotional"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "C", "G", "Em"]
+    },
+    "fullProgression": ["Am", "F", "C", "G", "Em"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_068",
+    "title": "Hunger Strike",
+    "artist": "Temple of the Dog",
+    "year": 1991,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["grunge supergroup", "vocal harmonies", "tribute", "Seattle"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "D", "E"],
+      "chorus": ["E", "D", "A", "E"]
+    },
+    "fullProgression": ["E", "A", "D", "E"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_069",
+    "title": "Say Hello 2 Heaven",
+    "artist": "Temple of the Dog",
+    "year": 1991,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["tribute", "Andrew Wood", "emotional", "Seattle"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "F", "C"],
+      "chorus": ["Am", "G", "Em", "F"]
+    },
+    "fullProgression": ["Am", "G", "F", "C", "Em"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_070",
+    "title": "Reach Down",
+    "artist": "Temple of the Dog",
+    "year": 1991,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "advanced",
+    "tags": ["epic", "lengthy", "Seattle", "album track"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "D", "A", "E"],
+      "chorus": ["E", "G", "D", "A"]
+    },
+    "fullProgression": ["E", "D", "A", "G"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_071",
+    "title": "Like a Stone",
+    "artist": "Audioslave",
+    "year": 2002,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "intermediate",
+    "tags": ["Chris Cornell", "emotional", "guitar solo", "mortality"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "Dm", "F"],
+      "chorus": ["Am", "G", "F", "C"]
+    },
+    "fullProgression": ["Am", "G", "Dm", "F", "C"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "solo", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_072",
+    "title": "Show Me How to Live",
+    "artist": "Audioslave",
+    "year": 2002,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "intermediate",
+    "tags": ["Chris Cornell", "heavy", "debut album", "riff"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 136,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E5", "D5", "A5", "E5"],
+      "chorus": ["E", "D", "A", "G"]
+    },
+    "fullProgression": ["E5", "D5", "A5", "G", "E"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_073",
+    "title": "Cochise",
+    "artist": "Audioslave",
+    "year": 2002,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "advanced",
+    "tags": ["riff", "Tom Morello", "opener", "intense"],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 160,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F#m", "E", "D", "F#m"],
+      "chorus": ["F#m", "A", "E", "D"]
+    },
+    "fullProgression": ["F#m", "E", "D", "A"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_074",
+    "title": "Be Yourself",
+    "artist": "Audioslave",
+    "year": 2005,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": ["motivational", "Revelations", "melodic", "uplifting"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Cadd9", "Dsus4", "G"],
+      "chorus": ["G", "Cadd9", "D", "Em"]
+    },
+    "fullProgression": ["G", "Cadd9", "Dsus4", "Em"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_075",
+    "title": "I Am the Highway",
+    "artist": "Audioslave",
+    "year": 2002,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": ["closing track", "spiritual", "epic", "Chris Cornell"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "A", "G", "D"],
+      "chorus": ["D", "G", "A", "Bm"]
+    },
+    "fullProgression": ["D", "A", "G", "Bm"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_076",
+    "title": "Getaway Car",
+    "artist": "Audioslave",
+    "year": 2005,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "intermediate",
+    "tags": ["Revelations", "funky", "groove", "Tom Morello"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm", "Bb", "F", "Eb"],
+      "chorus": ["Gm", "Eb", "Bb", "F"]
+    },
+    "fullProgression": ["Gm", "Bb", "F", "Eb"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_077",
+    "title": "The Promise",
+    "artist": "Chris Cornell",
+    "year": 2017,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": ["Armenian genocide", "soundtrack", "orchestral", "emotional"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "G", "F", "C"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_078",
+    "title": "You Know My Name",
+    "artist": "Chris Cornell",
+    "year": 2006,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "intermediate",
+    "tags": ["Bond theme", "Casino Royale", "powerful", "cinematic"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "C", "D", "Em"],
+      "chorus": ["Em", "G", "C", "D"]
+    },
+    "fullProgression": ["Em", "C", "D", "G"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_079",
+    "title": "Creep",
+    "artist": "Stone Temple Pilots",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["dark", "Purple", "slow burn", "haunting"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "F", "E"],
+      "chorus": ["Am", "G", "F", "E"]
+    },
+    "fullProgression": ["Am", "G", "F", "E"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_080",
+    "title": "Tumble in the Rough",
+    "artist": "Stone Temple Pilots",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["Purple", "groove", "heavy", "driving"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E5", "D5", "A5", "E5"],
+      "chorus": ["E5", "D5", "G5", "A5"]
+    },
+    "fullProgression": ["E5", "D5", "A5", "G5"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_081",
+    "title": "Still Remains",
+    "artist": "Stone Temple Pilots",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": ["Purple", "ballad", "acoustic", "melodic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Am", "C"],
+      "chorus": ["G", "Cadd9", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "Am", "Cadd9"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_082",
+    "title": "Pretty Penny",
+    "artist": "Stone Temple Pilots",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": ["Purple", "acoustic", "gentle", "ballad"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A"],
+      "chorus": ["G", "D", "A", "G"]
+    },
+    "fullProgression": ["D", "G", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_083",
+    "title": "Silvergun Superman",
+    "artist": "Stone Temple Pilots",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "intermediate",
+    "tags": ["Purple", "heavy", "riff", "psychedelic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 122,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A5", "G5", "E5", "A5"],
+      "chorus": ["A5", "D5", "G5", "E5"]
+    },
+    "fullProgression": ["A5", "G5", "E5", "D5"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_084",
+    "title": "Wake Up",
+    "artist": "Mad Season",
+    "year": 1995,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["Layne Staley", "supergroup", "Seattle", "Above"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "F", "Am"],
+      "chorus": ["Am", "C", "G", "F"]
+    },
+    "fullProgression": ["Am", "G", "F", "C"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_085",
+    "title": "River of Deceit",
+    "artist": "Mad Season",
+    "year": 1995,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": ["Layne Staley", "acoustic", "spiritual", "Above"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A"],
+      "chorus": ["G", "D", "A", "Bm"]
+    },
+    "fullProgression": ["D", "G", "A", "Bm"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_086",
+    "title": "I'm Above",
+    "artist": "Mad Season",
+    "year": 1995,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["Above", "Seattle supergroup", "heavy", "Mike McCready"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "D", "A", "Em"],
+      "chorus": ["Em", "G", "D", "C"]
+    },
+    "fullProgression": ["Em", "D", "A", "G", "C"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_087",
+    "title": "Nearly Lost You",
+    "artist": "Screaming Trees",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["grunge", "Mark Lanegan", "Singles soundtrack", "driving"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 142,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E5", "D5", "A5", "E5"],
+      "chorus": ["E5", "G5", "D5", "A5"]
+    },
+    "fullProgression": ["E5", "D5", "A5", "G5"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_088",
+    "title": "Dollar Bill",
+    "artist": "Screaming Trees",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": ["psychedelic", "Sweet Oblivion", "Mark Lanegan", "garage"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "G", "D", "A"],
+      "chorus": ["D", "A", "G", "E"]
+    },
+    "fullProgression": ["A", "G", "D", "E"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_089",
+    "title": "Shadow of the Season",
+    "artist": "Screaming Trees",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": ["Sweet Oblivion", "psychedelic", "melodic", "atmospheric"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 94,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Am", "G"],
+      "chorus": ["G", "Cadd9", "D", "Em"]
+    },
+    "fullProgression": ["G", "D", "Am", "Cadd9", "Em"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_090",
+    "title": "Touch Me I'm Sick",
+    "artist": "Mudhoney",
+    "year": 1988,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "beginner",
+    "tags": ["proto-grunge", "Seattle", "raw", "catchy"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 140,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A5", "G5", "E5", "A5"],
+      "chorus": ["A5", "G5", "E5", "A5"]
+    },
+    "fullProgression": ["A5", "G5", "E5"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_091",
+    "title": "When Tomorrow Hits",
+    "artist": "Mudhoney",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["grunge", "Mark Arm", "Every Good Boy", "raw"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D"],
+      "chorus": ["G", "D", "A", "G"]
+    },
+    "fullProgression": ["D", "G", "A"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_092",
+    "title": "Suck You Dry",
+    "artist": "Mudhoney",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "beginner",
+    "tags": ["grunge", "Every Good Boy", "driving", "raw"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 134,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E5", "D5", "A5", "E5"],
+      "chorus": ["E5", "G5", "D5", "A5"]
+    },
+    "fullProgression": ["E5", "D5", "A5", "G5"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_093",
+    "title": "Plush (acoustic)",
+    "artist": "Stone Temple Pilots",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "acoustic rock",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "MTV Unplugged", "Core", "ballad"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D/F#", "Cadd9", "G"],
+      "chorus": ["G", "D", "Cadd9", "Em"]
+    },
+    "fullProgression": ["G", "D/F#", "Cadd9", "Em"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_094",
+    "title": "Lounge Fly",
+    "artist": "Stone Temple Pilots",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["Purple", "heavy", "groove", "album cut"],
+    "capo": 0,
+    "key": "B",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bm", "G", "D", "A"],
+      "chorus": ["Bm", "A", "G", "E"]
+    },
+    "fullProgression": ["Bm", "G", "D", "A", "E"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_095",
+    "title": "Unsung",
+    "artist": "Helmet",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "alternative metal",
+    "difficulty": "advanced",
+    "tags": ["Meantime", "math rock", "heavy", "Page Hamilton"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 156,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E5", "D5", "C5", "E5"],
+      "chorus": ["E5", "C5", "D5", "G5"]
+    },
+    "fullProgression": ["E5", "D5", "C5", "G5"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_096",
+    "title": "Vasoline",
+    "artist": "Stone Temple Pilots",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["Purple", "groove", "riff", "blues-influenced"],
+    "capo": 0,
+    "key": "F#",
+    "bpm": 102,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F#5", "E5", "A5", "F#5"],
+      "chorus": ["F#5", "D5", "A5", "E5"]
+    },
+    "fullProgression": ["F#5", "E5", "A5", "D5"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_097",
+    "title": "Interstate Love Song",
+    "artist": "Stone Temple Pilots",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "intermediate",
+    "tags": ["Purple", "classic", "catchy", "hard rock"],
+    "capo": 0,
+    "key": "B",
+    "bpm": 98,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["B", "A", "E", "B"],
+      "chorus": ["B", "G#m", "E", "F#"]
+    },
+    "fullProgression": ["B", "A", "E", "G#m", "F#"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_098",
+    "title": "Big Empty",
+    "artist": "Stone Temple Pilots",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": ["The Crow soundtrack", "melancholy", "atmospheric", "ballad"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 86,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "Bm", "A"],
+      "chorus": ["G", "D", "A", "Bm"]
+    },
+    "fullProgression": ["D", "G", "Bm", "A"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "rock_10_099",
+    "title": "Blind",
+    "artist": "Korn",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "nu-metal",
+    "difficulty": "advanced",
+    "tags": ["nu-metal", "debut album", "heavy", "opener"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A5", "G5", "F5", "A5"],
+      "chorus": ["A5", "F5", "G5", "Eb5"]
+    },
+    "fullProgression": ["A5", "G5", "F5", "Eb5"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_10_100",
+    "title": "Fell on Black Days",
+    "artist": "Soundgarden",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": ["Superunknown", "depression", "guitar riff", "acoustic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "Bb"],
+      "chorus": ["D", "G", "A", "D"],
+      "bridge": ["Bm", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "Bb", "A", "Bm"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+  }
+]

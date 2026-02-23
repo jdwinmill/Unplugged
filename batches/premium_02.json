@@ -1,0 +1,9236 @@
+[
+  {
+    "id": "about-a-girl-nirvana-unplugged",
+    "title": "About a Girl (MTV Unplugged)",
+    "artist": "Nirvana",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "unplugged",
+      "acoustic",
+      "nirvana",
+      "mtv unplugged",
+      "90s",
+      "grunge"
+    ],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Em",
+          "G",
+          "Em",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Em",
+          "G",
+          "Em",
+          "G",
+          "Em",
+          "G",
+          "Em",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "C#",
+          "G",
+          "A",
+          "C",
+          "C#",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Em",
+      "G",
+      "Em",
+      "G",
+      "Em",
+      "G",
+      "Em",
+      "G",
+      "Em",
+      "G",
+      "Em",
+      "G",
+      "C",
+      "C#",
+      "G",
+      "A",
+      "C",
+      "C#",
+      "G",
+      "Em",
+      "G",
+      "Em",
+      "G",
+      "Em",
+      "G",
+      "Em",
+      "G",
+      "C",
+      "C#",
+      "G",
+      "A",
+      "C",
+      "C#",
+      "G",
+      "Em",
+      "G",
+      "Em",
+      "G",
+      "C",
+      "C#",
+      "G",
+      "A",
+      "C",
+      "C#",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Intro",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "come-as-you-are-nirvana-unplugged",
+    "title": "Come As You Are (MTV Unplugged)",
+    "artist": "Nirvana",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "unplugged",
+      "acoustic",
+      "nirvana",
+      "mtv unplugged",
+      "90s",
+      "grunge"
+    ],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Em",
+          "Em",
+          "Em",
+          "Em"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Em",
+          "Am",
+          "Em",
+          "Am"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "Am",
+          "D",
+          "Am",
+          "Em"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Em",
+      "Em",
+      "Em",
+      "Em",
+      "Em",
+      "Am",
+      "Em",
+      "Am",
+      "Em",
+      "Am",
+      "Em",
+      "Am",
+      "D",
+      "Am",
+      "D",
+      "Am",
+      "Em",
+      "Em",
+      "Am",
+      "Em",
+      "Am",
+      "Em",
+      "Am",
+      "Em",
+      "Am",
+      "D",
+      "Am",
+      "D",
+      "Am",
+      "Em",
+      "Em",
+      "Em",
+      "Em",
+      "Em"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "polly-nirvana-unplugged",
+    "title": "Polly (MTV Unplugged)",
+    "artist": "Nirvana",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "unplugged",
+      "acoustic",
+      "nirvana",
+      "mtv unplugged",
+      "90s",
+      "grunge"
+    ],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Em",
+          "G",
+          "D",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Em",
+          "G",
+          "D",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Em",
+      "G",
+      "D",
+      "C",
+      "Em",
+      "G",
+      "D",
+      "C",
+      "Em",
+      "G",
+      "D",
+      "C",
+      "Em",
+      "G",
+      "D",
+      "C",
+      "Em",
+      "G",
+      "D",
+      "C",
+      "Em",
+      "G",
+      "D",
+      "C",
+      "Em",
+      "G",
+      "D",
+      "C"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "pennyroyal-tea-nirvana-unplugged",
+    "title": "Pennyroyal Tea (MTV Unplugged)",
+    "artist": "Nirvana",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "unplugged",
+      "acoustic",
+      "nirvana",
+      "mtv unplugged",
+      "90s",
+      "grunge"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 105,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "G",
+          "F",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "G",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "G",
+      "F",
+      "G",
+      "Am",
+      "G",
+      "F",
+      "G",
+      "D",
+      "G",
+      "D",
+      "G",
+      "Am",
+      "Am",
+      "G",
+      "F",
+      "G",
+      "Am",
+      "G",
+      "F",
+      "G",
+      "D",
+      "G",
+      "D",
+      "G",
+      "Am"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "dumb-nirvana-unplugged",
+    "title": "Dumb (MTV Unplugged)",
+    "artist": "Nirvana",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "unplugged",
+      "acoustic",
+      "nirvana",
+      "mtv unplugged",
+      "90s",
+      "grunge"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "F",
+          "Bb",
+          "Ab"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "Bb",
+          "G",
+          "F",
+          "Bb",
+          "Ab"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "F",
+      "Bb",
+      "Ab",
+      "G",
+      "F",
+      "Bb",
+      "Ab",
+      "F",
+      "Bb",
+      "G",
+      "F",
+      "Bb",
+      "Ab",
+      "G",
+      "F",
+      "Bb",
+      "Ab",
+      "G",
+      "F",
+      "Bb",
+      "Ab",
+      "F",
+      "Bb",
+      "G",
+      "F",
+      "Bb",
+      "Ab"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "all-apologies-nirvana-unplugged",
+    "title": "All Apologies (MTV Unplugged)",
+    "artist": "Nirvana",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "unplugged",
+      "acoustic",
+      "nirvana",
+      "mtv unplugged",
+      "90s",
+      "grunge"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "D",
+          "D",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "D",
+          "G",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "G",
+      "D",
+      "G",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "G",
+      "D",
+      "G",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "jesus-dont-want-me-nirvana-unplugged",
+    "title": "Jesus Doesn't Want Me for a Sunbeam (MTV Unplugged)",
+    "artist": "Nirvana",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "unplugged",
+      "acoustic",
+      "nirvana",
+      "mtv unplugged",
+      "90s",
+      "cover"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 72,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "B",
+          "A",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "E",
+          "B",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "B",
+      "A",
+      "E",
+      "E",
+      "B",
+      "A",
+      "E",
+      "A",
+      "E",
+      "B",
+      "E",
+      "E",
+      "B",
+      "A",
+      "E",
+      "E",
+      "B",
+      "A",
+      "E",
+      "A",
+      "E",
+      "B",
+      "E"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "the-man-who-sold-the-world-nirvana-unplugged",
+    "title": "The Man Who Sold the World (MTV Unplugged)",
+    "artist": "Nirvana",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "unplugged",
+      "acoustic",
+      "nirvana",
+      "mtv unplugged",
+      "90s",
+      "bowie cover"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Am",
+          "Am",
+          "Am",
+          "Am"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "F",
+          "G",
+          "Am"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Dm",
+          "Am",
+          "F",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "Am",
+      "Am",
+      "Am",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "Dm",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "Dm",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "Am",
+      "Am",
+      "Am"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "where-did-you-sleep-nirvana-unplugged",
+    "title": "Where Did You Sleep Last Night (MTV Unplugged)",
+    "artist": "Nirvana",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "unplugged",
+      "acoustic",
+      "nirvana",
+      "mtv unplugged",
+      "90s",
+      "blues folk"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "Am",
+          "G",
+          "G",
+          "Am",
+          "Am",
+          "E",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Am",
+          "Am",
+          "G",
+          "G",
+          "Am",
+          "E",
+          "Am",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "Am",
+      "G",
+      "G",
+      "Am",
+      "Am",
+      "E",
+      "E",
+      "Am",
+      "Am",
+      "G",
+      "G",
+      "Am",
+      "E",
+      "Am",
+      "Am",
+      "Am",
+      "Am",
+      "G",
+      "G",
+      "Am",
+      "Am",
+      "E",
+      "E",
+      "Am",
+      "Am",
+      "G",
+      "G",
+      "Am",
+      "E",
+      "Am",
+      "Am"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "nutshell-alice-in-chains-unplugged",
+    "title": "Nutshell (MTV Unplugged)",
+    "artist": "Alice in Chains",
+    "year": 1996,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "unplugged",
+      "acoustic",
+      "alice in chains",
+      "mtv unplugged",
+      "90s",
+      "grunge",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Em",
+          "D",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Em",
+          "D",
+          "G",
+          "A",
+          "Em",
+          "D",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "Em"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Em",
+      "D",
+      "G",
+      "A",
+      "Em",
+      "D",
+      "G",
+      "A",
+      "Em",
+      "D",
+      "G",
+      "A",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "Em",
+      "D",
+      "G",
+      "A",
+      "Em",
+      "D",
+      "G",
+      "A",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "Em",
+      "D",
+      "G",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "down-in-a-hole-alice-in-chains-unplugged",
+    "title": "Down in a Hole (MTV Unplugged)",
+    "artist": "Alice in Chains",
+    "year": 1996,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "unplugged",
+      "acoustic",
+      "alice in chains",
+      "mtv unplugged",
+      "90s",
+      "grunge"
+    ],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 66,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Em",
+          "G",
+          "D",
+          "Em"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Em",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "Em"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Am",
+          "C",
+          "G",
+          "D",
+          "Em"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Em",
+      "G",
+      "D",
+      "Em",
+      "Em",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "Am",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "Em",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "Am",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "Em",
+      "G",
+      "D",
+      "Em"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "rooster-alice-in-chains-unplugged",
+    "title": "Rooster (MTV Unplugged)",
+    "artist": "Alice in Chains",
+    "year": 1996,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "unplugged",
+      "acoustic",
+      "alice in chains",
+      "mtv unplugged",
+      "90s",
+      "grunge"
+    ],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Em",
+          "Em",
+          "Em",
+          "Em"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Em",
+          "D",
+          "Em",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "Em"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Em",
+      "Em",
+      "Em",
+      "Em",
+      "Em",
+      "D",
+      "Em",
+      "D",
+      "Em",
+      "D",
+      "Em",
+      "D",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "Em",
+      "D",
+      "Em",
+      "D",
+      "Em",
+      "D",
+      "Em",
+      "D",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "Em",
+      "Em",
+      "Em",
+      "Em"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "black-pearl-jam-acoustic",
+    "title": "Black (Acoustic)",
+    "artist": "Pearl Jam",
+    "year": 1991,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "pearl jam",
+      "90s",
+      "grunge",
+      "ballad",
+      "fingerpicking"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E",
+          "Esus4",
+          "E",
+          "Esus4"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "Esus4",
+          "E",
+          "Esus4",
+          "A",
+          "Asus4",
+          "A",
+          "Asus4"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "A",
+          "B",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "Esus4",
+      "E",
+      "Esus4",
+      "E",
+      "Esus4",
+      "E",
+      "Esus4",
+      "A",
+      "Asus4",
+      "A",
+      "Asus4",
+      "E",
+      "A",
+      "E",
+      "A",
+      "B",
+      "A",
+      "E",
+      "Esus4",
+      "E",
+      "Esus4",
+      "A",
+      "Asus4",
+      "A",
+      "Asus4",
+      "E",
+      "A",
+      "E",
+      "A",
+      "B",
+      "A",
+      "E",
+      "Esus4",
+      "E",
+      "Esus4"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "just-breathe-pearl-jam",
+    "title": "Just Breathe",
+    "artist": "Pearl Jam",
+    "year": 2009,
+    "genre": "rock",
+    "subgenre": "acoustic rock",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "pearl jam",
+      "2000s",
+      "ballad",
+      "fingerpicking",
+      "wedding"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "C",
+      "G",
+      "Am",
+      "F"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "elderly-woman-pearl-jam",
+    "title": "Elderly Woman Behind the Counter in a Small Town",
+    "artist": "Pearl Jam",
+    "year": 1993,
+    "genre": "rock",
+    "subgenre": "acoustic rock",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "pearl jam",
+      "90s",
+      "grunge",
+      "campfire"
+    ],
+    "capo": 4,
+    "key": "G",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "C",
+          "G",
+          "C",
+          "G",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "C",
+          "G",
+          "D",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "D",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G",
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "D",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G",
+      "G",
+      "C",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "layla-acoustic-clapton",
+    "title": "Layla (Unplugged)",
+    "artist": "Eric Clapton",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "unplugged",
+      "acoustic",
+      "eric clapton",
+      "mtv unplugged",
+      "90s",
+      "blues",
+      "classic rock"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Dm",
+          "Bb",
+          "C",
+          "Dm"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Dm",
+          "Bb",
+          "C",
+          "Dm",
+          "Dm",
+          "Bb",
+          "C",
+          "Dm"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Outro",
+        "chords": [
+          "D",
+          "G",
+          "Bm",
+          "G",
+          "D",
+          "A",
+          "G",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "Bb",
+      "C",
+      "Dm",
+      "Dm",
+      "Bb",
+      "C",
+      "Dm",
+      "Dm",
+      "Bb",
+      "C",
+      "Dm",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G",
+      "Dm",
+      "Bb",
+      "C",
+      "Dm",
+      "Dm",
+      "Bb",
+      "C",
+      "Dm",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G",
+      "D",
+      "G",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "G",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "lonely-stranger-clapton-unplugged",
+    "title": "Lonely Stranger (Unplugged)",
+    "artist": "Eric Clapton",
+    "year": 1992,
+    "genre": "blues",
+    "subgenre": "acoustic blues",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "unplugged",
+      "acoustic",
+      "eric clapton",
+      "mtv unplugged",
+      "90s",
+      "blues"
+    ],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Em",
+          "Em",
+          "Am",
+          "Em"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Em",
+          "Em",
+          "Am",
+          "Em",
+          "Em",
+          "B7",
+          "Em",
+          "Em"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Am",
+          "Em",
+          "B7",
+          "Em"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Em",
+      "Em",
+      "Am",
+      "Em",
+      "Em",
+      "Em",
+      "Am",
+      "Em",
+      "Em",
+      "B7",
+      "Em",
+      "Em",
+      "Am",
+      "Em",
+      "B7",
+      "Em",
+      "Em",
+      "Em",
+      "Am",
+      "Em",
+      "Em",
+      "B7",
+      "Em",
+      "Em",
+      "Am",
+      "Em",
+      "B7",
+      "Em"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "nobody-knows-you-clapton-unplugged",
+    "title": "Nobody Knows You When You're Down and Out (Unplugged)",
+    "artist": "Eric Clapton",
+    "year": 1992,
+    "genre": "blues",
+    "subgenre": "acoustic blues",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "unplugged",
+      "acoustic",
+      "eric clapton",
+      "mtv unplugged",
+      "90s",
+      "blues",
+      "jazz"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "E7",
+          "A7",
+          "A7",
+          "Dm",
+          "Dm",
+          "D7",
+          "D7",
+          "C",
+          "A7",
+          "D7",
+          "G7",
+          "C",
+          "G7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "E7",
+      "A7",
+      "A7",
+      "Dm",
+      "Dm",
+      "D7",
+      "D7",
+      "C",
+      "A7",
+      "D7",
+      "G7",
+      "C",
+      "G7",
+      "C",
+      "E7",
+      "A7",
+      "A7",
+      "Dm",
+      "Dm",
+      "D7",
+      "D7",
+      "C",
+      "A7",
+      "D7",
+      "G7",
+      "C",
+      "G7",
+      "C",
+      "E7",
+      "A7",
+      "A7",
+      "Dm",
+      "Dm",
+      "D7",
+      "D7",
+      "C",
+      "A7",
+      "D7",
+      "G7",
+      "C",
+      "G7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Verse",
+      "Outro"
+    ]
+  },
+  {
+    "id": "old-love-clapton-unplugged",
+    "title": "Old Love (Unplugged)",
+    "artist": "Eric Clapton",
+    "year": 1992,
+    "genre": "blues",
+    "subgenre": "acoustic blues",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "unplugged",
+      "acoustic",
+      "eric clapton",
+      "mtv unplugged",
+      "90s",
+      "blues"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 62,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "Dm",
+          "Am",
+          "Dm",
+          "Am",
+          "E7",
+          "Am",
+          "Am"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "G",
+          "Am",
+          "F",
+          "E7",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "Dm",
+      "Am",
+      "Dm",
+      "Am",
+      "E7",
+      "Am",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "E7",
+      "Am",
+      "Am",
+      "Dm",
+      "Am",
+      "Dm",
+      "Am",
+      "E7",
+      "Am",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "E7",
+      "Am"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "tears-in-heaven-clapton-unplugged",
+    "title": "Tears in Heaven (Unplugged)",
+    "artist": "Eric Clapton",
+    "year": 1992,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "unplugged",
+      "acoustic",
+      "eric clapton",
+      "mtv unplugged",
+      "90s",
+      "ballad",
+      "fingerpicking"
+    ],
+    "capo": 2,
+    "key": "A",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "A",
+          "E/G#",
+          "F#m",
+          "A/E",
+          "D/F#",
+          "A/E",
+          "E"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "E/G#",
+          "F#m",
+          "A/E",
+          "D/F#",
+          "A/E",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "E/G#",
+          "F#m",
+          "C#m",
+          "D",
+          "E",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "E/G#",
+      "F#m",
+      "A/E",
+      "D/F#",
+      "A/E",
+      "E",
+      "A",
+      "E/G#",
+      "F#m",
+      "A/E",
+      "D/F#",
+      "A/E",
+      "E",
+      "A",
+      "E/G#",
+      "F#m",
+      "C#m",
+      "D",
+      "E",
+      "A",
+      "A",
+      "E/G#",
+      "F#m",
+      "A/E",
+      "D/F#",
+      "A/E",
+      "E",
+      "A",
+      "E/G#",
+      "F#m",
+      "C#m",
+      "D",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "hurt-johnny-cash",
+    "title": "Hurt",
+    "artist": "Johnny Cash",
+    "year": 2002,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "johnny cash",
+      "cover",
+      "nine inch nails",
+      "2000s",
+      "iconic",
+      "fingerpicking"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Am",
+          "C",
+          "D",
+          "Am"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "C",
+          "D",
+          "Am",
+          "Am",
+          "C",
+          "D",
+          "Am"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "C",
+      "D",
+      "Am",
+      "Am",
+      "C",
+      "D",
+      "Am",
+      "Am",
+      "C",
+      "D",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "G",
+      "Am",
+      "C",
+      "D",
+      "Am",
+      "Am",
+      "C",
+      "D",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "G",
+      "Am",
+      "C",
+      "D",
+      "Am"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "hallelujah-jeff-buckley",
+    "title": "Hallelujah",
+    "artist": "Jeff Buckley",
+    "year": 1994,
+    "genre": "folk",
+    "subgenre": "acoustic folk",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "jeff buckley",
+      "cover",
+      "leonard cohen",
+      "90s",
+      "iconic",
+      "ballad",
+      "wedding"
+    ],
+    "capo": 5,
+    "key": "C",
+    "bpm": 63,
+    "timeSignature": "6/8",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "Am",
+          "C",
+          "Am"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "G",
+          "Am",
+          "F",
+          "G",
+          "E7",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "Am",
+      "C",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "E7",
+      "Am",
+      "C",
+      "Am",
+      "C",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "E7",
+      "Am",
+      "C",
+      "Am",
+      "C",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "E7",
+      "Am"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "sound-of-silence-disturbed",
+    "title": "The Sound of Silence",
+    "artist": "Disturbed",
+    "year": 2015,
+    "genre": "rock",
+    "subgenre": "acoustic rock",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "disturbed",
+      "cover",
+      "simon and garfunkel",
+      "2010s",
+      "viral",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 60,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Dm",
+          "Dm",
+          "C",
+          "Dm"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Dm",
+          "C",
+          "Bb",
+          "F",
+          "C",
+          "Dm"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Bb",
+          "F",
+          "C",
+          "Dm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "Dm",
+      "C",
+      "Dm",
+      "Dm",
+      "C",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "Dm",
+      "C",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "Dm",
+      "Dm",
+      "C",
+      "Dm"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "plush-acoustic-stp",
+    "title": "Plush (Acoustic)",
+    "artist": "Stone Temple Pilots",
+    "year": 1993,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "stone temple pilots",
+      "90s",
+      "grunge",
+      "unplugged"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "G",
+          "G",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "Bb",
+          "C",
+          "G",
+          "G",
+          "Bb",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Am",
+          "C",
+          "G",
+          "Am",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "Bb",
+      "C",
+      "G",
+      "G",
+      "Bb",
+      "C",
+      "G",
+      "Am",
+      "C",
+      "G",
+      "Am",
+      "C",
+      "D",
+      "G",
+      "G",
+      "Bb",
+      "C",
+      "G",
+      "G",
+      "Bb",
+      "C",
+      "G",
+      "Am",
+      "C",
+      "G",
+      "Am",
+      "C",
+      "D",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "outside-staind-acoustic",
+    "title": "Outside (Acoustic)",
+    "artist": "Staind",
+    "year": 2001,
+    "genre": "rock",
+    "subgenre": "acoustic rock",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "staind",
+      "2000s",
+      "ballad",
+      "fingerpicking",
+      "unplugged"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "D",
+          "A",
+          "Bm",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "D",
+          "A",
+          "Bm",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "D",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "D",
+      "A",
+      "Bm",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "its-been-awhile-staind",
+    "title": "It's Been a While",
+    "artist": "Staind",
+    "year": 2001,
+    "genre": "rock",
+    "subgenre": "acoustic rock",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "staind",
+      "2000s",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "Dsus4",
+          "Am7",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "Dsus4",
+          "Am7",
+          "C",
+          "G",
+          "Dsus4",
+          "Am7",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Em",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Dsus4",
+      "Am7",
+      "C",
+      "G",
+      "Dsus4",
+      "Am7",
+      "C",
+      "G",
+      "Dsus4",
+      "Am7",
+      "C",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "G",
+      "Dsus4",
+      "Am7",
+      "C",
+      "G",
+      "Dsus4",
+      "Am7",
+      "C",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "G",
+      "Dsus4",
+      "Am7",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "twinkle-twinkle-little-star",
+    "title": "Twinkle Twinkle Little Star",
+    "artist": "Traditional",
+    "year": 1806,
+    "genre": "children",
+    "subgenre": "lullaby",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "lullaby",
+      "children",
+      "traditional",
+      "fingerpicking",
+      "baby songs",
+      "beginner"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "F",
+          "C",
+          "G",
+          "C",
+          "G",
+          "C",
+          "G",
+          "C",
+          "G",
+          "C",
+          "F",
+          "C",
+          "G",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "F",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "F",
+      "C",
+      "G",
+      "C",
+      "C",
+      "F",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "F",
+      "C",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse"
+    ]
+  },
+  {
+    "id": "you-are-my-sunshine",
+    "title": "You Are My Sunshine",
+    "artist": "Traditional",
+    "year": 1940,
+    "genre": "folk",
+    "subgenre": "american folk",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "lullaby",
+      "children",
+      "traditional",
+      "fingerpicking",
+      "baby songs",
+      "campfire",
+      "beginner"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "G",
+          "C",
+          "G",
+          "G",
+          "G",
+          "D7",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "G",
+          "C",
+          "G",
+          "G",
+          "D7",
+          "G",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "G",
+      "C",
+      "G",
+      "G",
+      "G",
+      "D7",
+      "G",
+      "G",
+      "G",
+      "C",
+      "G",
+      "G",
+      "D7",
+      "G",
+      "G",
+      "G",
+      "G",
+      "C",
+      "G",
+      "G",
+      "G",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "somewhere-over-the-rainbow-israel",
+    "title": "Somewhere Over the Rainbow",
+    "artist": "Israel Kamakawiwo'ole",
+    "year": 1993,
+    "genre": "folk",
+    "subgenre": "hawaiian folk",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "ukulele",
+      "hawaiian",
+      "cover",
+      "lullaby",
+      "wedding",
+      "fingerpicking",
+      "children",
+      "campfire"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 75,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "C",
+          "Em",
+          "F",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "Em",
+          "F",
+          "C",
+          "Am",
+          "F",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "Em",
+      "F",
+      "C",
+      "C",
+      "Em",
+      "F",
+      "C",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "C",
+      "Em",
+      "F",
+      "C",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "beautiful-boy-john-lennon",
+    "title": "Beautiful Boy (Darling Boy)",
+    "artist": "John Lennon",
+    "year": 1980,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "john lennon",
+      "80s",
+      "lullaby",
+      "baby songs",
+      "fingerpicking"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 75,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G",
+          "C",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "blackbird-beatles",
+    "title": "Blackbird",
+    "artist": "The Beatles",
+    "year": 1968,
+    "genre": "folk",
+    "subgenre": "acoustic folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "beatles",
+      "60s",
+      "fingerpicking",
+      "lullaby",
+      "baby songs",
+      "wedding",
+      "iconic",
+      "campfire"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "Am7",
+          "G/B",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "Am7",
+          "G/B",
+          "G",
+          "C",
+          "G/B",
+          "A7",
+          "D7"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "F",
+          "C/E",
+          "Dm",
+          "C",
+          "Bb",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Am7",
+      "G/B",
+      "G",
+      "G",
+      "Am7",
+      "G/B",
+      "G",
+      "C",
+      "G/B",
+      "A7",
+      "D7",
+      "G",
+      "Am7",
+      "G/B",
+      "G",
+      "C",
+      "G/B",
+      "A7",
+      "D7",
+      "F",
+      "C/E",
+      "Dm",
+      "C",
+      "Bb",
+      "C",
+      "G",
+      "Am7",
+      "G/B",
+      "G",
+      "C",
+      "G/B",
+      "A7",
+      "D7",
+      "G",
+      "Am7",
+      "G/B",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Verse",
+      "Bridge",
+      "Verse",
+      "Outro"
+    ]
+  },
+  {
+    "id": "isnt-she-lovely-stevie-wonder",
+    "title": "Isn't She Lovely",
+    "artist": "Stevie Wonder",
+    "year": 1976,
+    "genre": "soul",
+    "subgenre": "acoustic soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "stevie wonder",
+      "70s",
+      "lullaby",
+      "baby songs",
+      "fingerpicking",
+      "soul",
+      "r&b"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Chorus",
+        "chords": [
+          "E",
+          "Bm7",
+          "E7",
+          "A",
+          "Am",
+          "E",
+          "B7",
+          "E"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "Bm7",
+          "E7",
+          "A",
+          "Am",
+          "E",
+          "B7",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "Bm7",
+      "E7",
+      "A",
+      "Am",
+      "E",
+      "B7",
+      "E",
+      "E",
+      "Bm7",
+      "E7",
+      "A",
+      "Am",
+      "E",
+      "B7",
+      "E",
+      "E",
+      "Bm7",
+      "E7",
+      "A",
+      "Am",
+      "E",
+      "B7",
+      "E",
+      "E",
+      "Bm7",
+      "E7",
+      "A",
+      "Am",
+      "E",
+      "B7",
+      "E"
+    ],
+    "songStructure": [
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Verse"
+    ]
+  },
+  {
+    "id": "take-me-home-country-roads",
+    "title": "Take Me Home, Country Roads",
+    "artist": "John Denver",
+    "year": 1971,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "john denver",
+      "70s",
+      "campfire",
+      "sing along",
+      "classic",
+      "easy chords"
+    ],
+    "capo": 2,
+    "key": "G",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "G",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "G",
+      "G",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "G",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "G",
+      "G",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Verse"
+    ]
+  },
+  {
+    "id": "wagon-wheel-old-crow",
+    "title": "Wagon Wheel",
+    "artist": "Old Crow Medicine Show",
+    "year": 2004,
+    "genre": "country",
+    "subgenre": "americana",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "old crow medicine show",
+      "2000s",
+      "campfire",
+      "sing along",
+      "easy chords",
+      "darius rucker"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "C",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "C",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "C",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "C"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "riptide-vance-joy",
+    "title": "Riptide",
+    "artist": "Vance Joy",
+    "year": 2013,
+    "genre": "indie",
+    "subgenre": "indie pop",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "vance joy",
+      "2010s",
+      "campfire",
+      "easy chords",
+      "ukulele",
+      "indie"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Am",
+          "G",
+          "C",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "G",
+          "C",
+          "C",
+          "Am",
+          "G",
+          "C",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "G",
+      "C",
+      "C",
+      "Am",
+      "G",
+      "C",
+      "C",
+      "Am",
+      "G",
+      "C",
+      "C",
+      "C",
+      "G",
+      "Am",
+      "C",
+      "G",
+      "Am",
+      "G",
+      "C",
+      "C",
+      "Am",
+      "G",
+      "C",
+      "C",
+      "C",
+      "G",
+      "Am",
+      "C",
+      "G",
+      "Am",
+      "G",
+      "C",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "three-little-birds-bob-marley",
+    "title": "Three Little Birds",
+    "artist": "Bob Marley",
+    "year": 1977,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "bob marley",
+      "70s",
+      "campfire",
+      "easy chords",
+      "reggae",
+      "sing along"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "D",
+          "A",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "D",
+          "A",
+          "E",
+          "D",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "D",
+      "A",
+      "D",
+      "A",
+      "A",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A",
+      "A",
+      "D",
+      "A",
+      "D",
+      "A",
+      "A",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A",
+      "A",
+      "D",
+      "A",
+      "D",
+      "A"
+    ],
+    "songStructure": [
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "horse-with-no-name-america",
+    "title": "A Horse With No Name",
+    "artist": "America",
+    "year": 1971,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "america",
+      "70s",
+      "campfire",
+      "easy chords",
+      "two chords"
+    ],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 106,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Em",
+          "D6",
+          "Em",
+          "D6"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Em",
+          "Bm",
+          "D",
+          "G",
+          "Em",
+          "Bm",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Em",
+      "D6",
+      "Em",
+      "D6",
+      "Em",
+      "D6",
+      "Em",
+      "D6",
+      "Em",
+      "Bm",
+      "D",
+      "G",
+      "Em",
+      "Bm",
+      "D",
+      "G",
+      "Em",
+      "D6",
+      "Em",
+      "D6",
+      "Em",
+      "D6",
+      "Em",
+      "D6",
+      "Em",
+      "Bm",
+      "D",
+      "G",
+      "Em",
+      "Bm",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "leaving-on-a-jet-plane-john-denver",
+    "title": "Leaving on a Jet Plane",
+    "artist": "John Denver",
+    "year": 1969,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "john denver",
+      "60s",
+      "campfire",
+      "easy chords",
+      "sing along"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "C",
+          "G",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "D",
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "D",
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "puff-the-magic-dragon",
+    "title": "Puff the Magic Dragon",
+    "artist": "Peter, Paul and Mary",
+    "year": 1963,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "peter paul and mary",
+      "60s",
+      "campfire",
+      "easy chords",
+      "children",
+      "sing along"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "Gmaj7",
+          "C",
+          "G",
+          "C",
+          "G",
+          "Em",
+          "A7",
+          "D7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "Gmaj7",
+          "C",
+          "G",
+          "C",
+          "G",
+          "D7",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Gmaj7",
+      "C",
+      "G",
+      "C",
+      "G",
+      "Em",
+      "A7",
+      "D7",
+      "G",
+      "Gmaj7",
+      "C",
+      "G",
+      "C",
+      "G",
+      "D7",
+      "G",
+      "G",
+      "Gmaj7",
+      "C",
+      "G",
+      "C",
+      "G",
+      "Em",
+      "A7",
+      "D7",
+      "G",
+      "Gmaj7",
+      "C",
+      "G",
+      "C",
+      "G",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "ring-of-fire-johnny-cash",
+    "title": "Ring of Fire",
+    "artist": "Johnny Cash",
+    "year": 1963,
+    "genre": "country",
+    "subgenre": "classic country",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "johnny cash",
+      "60s",
+      "campfire",
+      "easy chords",
+      "country",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 136,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "this-land-is-your-land",
+    "title": "This Land Is Your Land",
+    "artist": "Woody Guthrie",
+    "year": 1945,
+    "genre": "folk",
+    "subgenre": "american folk",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "woody guthrie",
+      "40s",
+      "campfire",
+      "easy chords",
+      "traditional",
+      "patriotic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "G",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "G",
+          "C",
+          "G",
+          "D7",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D7",
+      "G",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "wonderful-tonight-clapton",
+    "title": "Wonderful Tonight",
+    "artist": "Eric Clapton",
+    "year": 1977,
+    "genre": "rock",
+    "subgenre": "classic rock",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "eric clapton",
+      "70s",
+      "wedding",
+      "ballad",
+      "easy chords",
+      "romantic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "D",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "D",
+          "C",
+          "D",
+          "G",
+          "D",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "D",
+          "G",
+          "Em",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "C",
+      "D",
+      "G",
+      "D",
+      "C",
+      "D",
+      "G",
+      "D",
+      "C",
+      "D",
+      "C",
+      "D",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G",
+      "G",
+      "D",
+      "C",
+      "D",
+      "G",
+      "D",
+      "C",
+      "D",
+      "C",
+      "D",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G",
+      "G",
+      "D",
+      "C",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "can-t-help-falling-in-love-elvis",
+    "title": "Can't Help Falling in Love",
+    "artist": "Elvis Presley",
+    "year": 1961,
+    "genre": "pop",
+    "subgenre": "classic pop",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "elvis",
+      "60s",
+      "wedding",
+      "ballad",
+      "easy chords",
+      "romantic",
+      "first dance"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "C",
+          "Em",
+          "Am",
+          "F",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "Em",
+          "Am",
+          "F",
+          "C",
+          "G",
+          "Am",
+          "Em",
+          "F",
+          "G",
+          "C"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "F",
+          "G",
+          "Am",
+          "Em",
+          "F",
+          "G",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "Em",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "C",
+      "Em",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "Em",
+      "F",
+      "G",
+      "C",
+      "F",
+      "G",
+      "Am",
+      "Em",
+      "F",
+      "G",
+      "C",
+      "C",
+      "Em",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "Em",
+      "F",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Bridge",
+      "Verse"
+    ]
+  },
+  {
+    "id": "thinking-out-loud-ed-sheeran-wedding",
+    "title": "Thinking Out Loud",
+    "artist": "Ed Sheeran",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "ed sheeran",
+      "2010s",
+      "wedding",
+      "ballad",
+      "first dance",
+      "romantic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 79,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "A",
+          "D",
+          "G",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "Pre-Chorus",
+        "chords": [
+          "Em7",
+          "A7",
+          "Em7",
+          "A7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "Dmaj7",
+          "G",
+          "A",
+          "D",
+          "Dmaj7",
+          "G",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "D",
+      "A",
+      "D",
+      "G",
+      "D",
+      "A",
+      "Em7",
+      "A7",
+      "Em7",
+      "A7",
+      "D",
+      "Dmaj7",
+      "G",
+      "A",
+      "D",
+      "Dmaj7",
+      "G",
+      "A",
+      "D",
+      "G",
+      "D",
+      "A",
+      "D",
+      "G",
+      "D",
+      "A",
+      "Em7",
+      "A7",
+      "Em7",
+      "A7",
+      "D",
+      "Dmaj7",
+      "G",
+      "A",
+      "D",
+      "Dmaj7",
+      "G",
+      "A"
+    ],
+    "songStructure": [
+      "Verse",
+      "Pre-Chorus",
+      "Chorus",
+      "Verse",
+      "Pre-Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "all-of-me-john-legend-wedding",
+    "title": "All of Me",
+    "artist": "John Legend",
+    "year": 2013,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "john legend",
+      "2010s",
+      "wedding",
+      "ballad",
+      "first dance",
+      "romantic"
+    ],
+    "capo": 0,
+    "key": "F",
+    "bpm": 63,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "F",
+          "Am",
+          "Bb",
+          "F"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "F",
+          "Am",
+          "Bb",
+          "F",
+          "F",
+          "Am",
+          "Bb",
+          "F"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Bb",
+          "F",
+          "Gm",
+          "Dm",
+          "Bb",
+          "F",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F",
+      "Am",
+      "Bb",
+      "F",
+      "F",
+      "Am",
+      "Bb",
+      "F",
+      "F",
+      "Am",
+      "Bb",
+      "F",
+      "Bb",
+      "F",
+      "Gm",
+      "Dm",
+      "Bb",
+      "F",
+      "C",
+      "F",
+      "Am",
+      "Bb",
+      "F",
+      "F",
+      "Am",
+      "Bb",
+      "F",
+      "Bb",
+      "F",
+      "Gm",
+      "Dm",
+      "Bb",
+      "F",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "make-you-feel-my-love-dylan-adele",
+    "title": "Make You Feel My Love",
+    "artist": "Adele",
+    "year": 2008,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "adele",
+      "bob dylan",
+      "cover",
+      "2000s",
+      "wedding",
+      "ballad",
+      "first dance",
+      "romantic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "D/F#",
+          "F",
+          "C",
+          "Cm",
+          "G",
+          "D7",
+          "G"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "Bb",
+          "F/A",
+          "Gm",
+          "D",
+          "Am",
+          "D7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D/F#",
+      "F",
+      "C",
+      "Cm",
+      "G",
+      "D7",
+      "G",
+      "G",
+      "D/F#",
+      "F",
+      "C",
+      "Cm",
+      "G",
+      "D7",
+      "G",
+      "Bb",
+      "F/A",
+      "Gm",
+      "D",
+      "Am",
+      "D7",
+      "G",
+      "D/F#",
+      "F",
+      "C",
+      "Cm",
+      "G",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Bridge",
+      "Verse"
+    ]
+  },
+  {
+    "id": "thousand-years-christina-perri-wedding",
+    "title": "A Thousand Years",
+    "artist": "Christina Perri",
+    "year": 2011,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "christina perri",
+      "2010s",
+      "wedding",
+      "ballad",
+      "first dance",
+      "romantic",
+      "twilight"
+    ],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Bb",
+          "F/A",
+          "Gm",
+          "Eb"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Bb",
+          "F/A",
+          "Gm",
+          "Eb",
+          "Bb",
+          "F/A",
+          "Gm",
+          "Eb"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Gm",
+          "F",
+          "Eb",
+          "Bb",
+          "F",
+          "Gm",
+          "F",
+          "Eb",
+          "Bb",
+          "F"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bb",
+      "F/A",
+      "Gm",
+      "Eb",
+      "Bb",
+      "F/A",
+      "Gm",
+      "Eb",
+      "Bb",
+      "F/A",
+      "Gm",
+      "Eb",
+      "Gm",
+      "F",
+      "Eb",
+      "Bb",
+      "F",
+      "Gm",
+      "F",
+      "Eb",
+      "Bb",
+      "F",
+      "Bb",
+      "F/A",
+      "Gm",
+      "Eb",
+      "Bb",
+      "F/A",
+      "Gm",
+      "Eb",
+      "Gm",
+      "F",
+      "Eb",
+      "Bb",
+      "F",
+      "Gm",
+      "F",
+      "Eb",
+      "Bb",
+      "F"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "better-together-jack-johnson",
+    "title": "Better Together",
+    "artist": "Jack Johnson",
+    "year": 2005,
+    "genre": "folk",
+    "subgenre": "acoustic pop",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "jack johnson",
+      "2000s",
+      "wedding",
+      "beach",
+      "summer",
+      "easy chords"
+    ],
+    "capo": 2,
+    "key": "F",
+    "bpm": 106,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "F",
+          "Am",
+          "Dm",
+          "Bb"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "F",
+          "Am",
+          "Dm",
+          "Bb",
+          "F",
+          "Am",
+          "Dm",
+          "Bb"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Bb",
+          "C",
+          "F",
+          "Am",
+          "Bb",
+          "C",
+          "F"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F",
+      "Am",
+      "Dm",
+      "Bb",
+      "F",
+      "Am",
+      "Dm",
+      "Bb",
+      "F",
+      "Am",
+      "Dm",
+      "Bb",
+      "Bb",
+      "C",
+      "F",
+      "Am",
+      "Bb",
+      "C",
+      "F",
+      "F",
+      "Am",
+      "Dm",
+      "Bb",
+      "F",
+      "Am",
+      "Dm",
+      "Bb",
+      "Bb",
+      "C",
+      "F",
+      "Am",
+      "Bb",
+      "C",
+      "F"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "banana-pancakes-jack-johnson",
+    "title": "Banana Pancakes",
+    "artist": "Jack Johnson",
+    "year": 2005,
+    "genre": "folk",
+    "subgenre": "acoustic pop",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "jack johnson",
+      "2000s",
+      "beach",
+      "summer",
+      "easy chords",
+      "campfire"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 86,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "C",
+          "G",
+          "C",
+          "Am7",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "C",
+          "Am7",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "Am7",
+      "D",
+      "G",
+      "C",
+      "G",
+      "C",
+      "Am7",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "Am7",
+      "D",
+      "G",
+      "C",
+      "G",
+      "C",
+      "Am7",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "upside-down-jack-johnson",
+    "title": "Upside Down",
+    "artist": "Jack Johnson",
+    "year": 2006,
+    "genre": "folk",
+    "subgenre": "acoustic pop",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "jack johnson",
+      "2000s",
+      "beach",
+      "summer",
+      "easy chords",
+      "children",
+      "curious george"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 98,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "D",
+          "Am",
+          "C",
+          "G",
+          "D",
+          "Am",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "D",
+          "G",
+          "Am",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "Am",
+      "C",
+      "G",
+      "D",
+      "Am",
+      "C",
+      "C",
+      "D",
+      "G",
+      "Am",
+      "C",
+      "D",
+      "G",
+      "G",
+      "D",
+      "Am",
+      "C",
+      "G",
+      "D",
+      "Am",
+      "C",
+      "C",
+      "D",
+      "G",
+      "Am",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "good-riddance-green-day-acoustic",
+    "title": "Good Riddance (Time of Your Life)",
+    "artist": "Green Day",
+    "year": 1997,
+    "genre": "rock",
+    "subgenre": "acoustic rock",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "green day",
+      "90s",
+      "wedding",
+      "graduation",
+      "easy chords",
+      "fingerpicking"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "Cadd9",
+          "Dsus4",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "Cadd9",
+          "Dsus4",
+          "D",
+          "G",
+          "Cadd9",
+          "Dsus4",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Em",
+          "D",
+          "Cadd9",
+          "G",
+          "Em",
+          "D",
+          "Cadd9",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Cadd9",
+      "Dsus4",
+      "D",
+      "G",
+      "Cadd9",
+      "Dsus4",
+      "D",
+      "G",
+      "Cadd9",
+      "Dsus4",
+      "D",
+      "Em",
+      "D",
+      "Cadd9",
+      "G",
+      "Em",
+      "D",
+      "Cadd9",
+      "G",
+      "G",
+      "Cadd9",
+      "Dsus4",
+      "D",
+      "G",
+      "Cadd9",
+      "Dsus4",
+      "D",
+      "Em",
+      "D",
+      "Cadd9",
+      "G",
+      "Em",
+      "D",
+      "Cadd9",
+      "G",
+      "G",
+      "Cadd9",
+      "Dsus4",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "no-woman-no-cry-bob-marley",
+    "title": "No Woman No Cry",
+    "artist": "Bob Marley",
+    "year": 1974,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "bob marley",
+      "70s",
+      "campfire",
+      "beach",
+      "easy chords",
+      "reggae"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "F",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "F",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "F",
+      "C",
+      "G",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "F",
+      "C",
+      "G",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "F",
+      "C",
+      "G",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "F",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Verse"
+    ]
+  },
+  {
+    "id": "redemption-song-bob-marley",
+    "title": "Redemption Song",
+    "artist": "Bob Marley",
+    "year": 1980,
+    "genre": "reggae",
+    "subgenre": "acoustic reggae",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "bob marley",
+      "80s",
+      "campfire",
+      "beach",
+      "fingerpicking",
+      "protest song"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "Em",
+          "Am",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "Am",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "D",
+          "G",
+          "Em",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Em",
+      "Am",
+      "C",
+      "G",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "Am",
+      "G",
+      "D",
+      "C",
+      "D",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G",
+      "G",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "Am",
+      "G",
+      "D",
+      "C",
+      "D",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "kokomo-beach-boys",
+    "title": "Kokomo",
+    "artist": "The Beach Boys",
+    "year": 1988,
+    "genre": "pop",
+    "subgenre": "beach pop",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "beach boys",
+      "80s",
+      "beach",
+      "summer",
+      "easy chords",
+      "campfire"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "C",
+          "Cmaj7",
+          "F",
+          "Fm"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "Cmaj7",
+          "F",
+          "Fm",
+          "C",
+          "G7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "F",
+          "C",
+          "F",
+          "C",
+          "G7",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "Cmaj7",
+      "F",
+      "Fm",
+      "C",
+      "Cmaj7",
+      "F",
+      "Fm",
+      "C",
+      "G7",
+      "C",
+      "F",
+      "C",
+      "F",
+      "C",
+      "G7",
+      "C",
+      "C",
+      "Cmaj7",
+      "F",
+      "Fm",
+      "C",
+      "G7",
+      "C",
+      "F",
+      "C",
+      "F",
+      "C",
+      "G7",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "surfin-usa-beach-boys",
+    "title": "Surfin' USA",
+    "artist": "The Beach Boys",
+    "year": 1963,
+    "genre": "rock",
+    "subgenre": "surf rock",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "beach boys",
+      "60s",
+      "beach",
+      "summer",
+      "campfire",
+      "easy chords"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 158,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "A",
+          "A",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "A",
+          "D",
+          "A",
+          "A",
+          "D",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "A",
+          "D",
+          "A",
+          "E",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "A",
+      "D",
+      "A",
+      "A",
+      "A",
+      "D",
+      "A",
+      "A",
+      "D",
+      "E",
+      "A",
+      "D",
+      "A",
+      "D",
+      "A",
+      "E",
+      "A",
+      "A",
+      "A",
+      "D",
+      "A",
+      "A",
+      "D",
+      "E",
+      "A",
+      "D",
+      "A",
+      "D",
+      "A",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "good-vibrations-beach-boys",
+    "title": "Good Vibrations",
+    "artist": "The Beach Boys",
+    "year": 1966,
+    "genre": "rock",
+    "subgenre": "pop rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "beach boys",
+      "60s",
+      "beach",
+      "summer",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 144,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "D",
+          "A",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "G",
+          "F",
+          "Bb",
+          "G",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "D",
+      "A",
+      "E",
+      "E",
+      "D",
+      "A",
+      "E",
+      "A",
+      "G",
+      "F",
+      "Bb",
+      "G",
+      "A",
+      "E",
+      "D",
+      "A",
+      "E",
+      "E",
+      "D",
+      "A",
+      "E",
+      "A",
+      "G",
+      "F",
+      "Bb",
+      "G",
+      "A"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "california-girls-beach-boys",
+    "title": "California Girls",
+    "artist": "The Beach Boys",
+    "year": 1965,
+    "genre": "rock",
+    "subgenre": "surf rock",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "beach boys",
+      "60s",
+      "beach",
+      "summer",
+      "campfire"
+    ],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Bb",
+          "F7",
+          "Bb"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Bb",
+          "Bb",
+          "F7",
+          "Bb",
+          "Bb",
+          "F7",
+          "Bb"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Eb",
+          "Bb",
+          "Eb",
+          "Bb",
+          "F7",
+          "Bb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bb",
+      "F7",
+      "Bb",
+      "Bb",
+      "Bb",
+      "F7",
+      "Bb",
+      "Bb",
+      "F7",
+      "Bb",
+      "Eb",
+      "Bb",
+      "Eb",
+      "Bb",
+      "F7",
+      "Bb",
+      "Bb",
+      "Bb",
+      "F7",
+      "Bb",
+      "Bb",
+      "F7",
+      "Bb",
+      "Eb",
+      "Bb",
+      "Eb",
+      "Bb",
+      "F7",
+      "Bb"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "sloop-john-b-beach-boys",
+    "title": "Sloop John B",
+    "artist": "The Beach Boys",
+    "year": 1966,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "beach boys",
+      "60s",
+      "beach",
+      "summer",
+      "campfire",
+      "easy chords"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "G",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "barbara-ann-beach-boys",
+    "title": "Barbara Ann",
+    "artist": "The Beach Boys",
+    "year": 1965,
+    "genre": "rock",
+    "subgenre": "surf rock",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "beach boys",
+      "60s",
+      "beach",
+      "summer",
+      "party",
+      "easy chords"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 152,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Verse"
+    ]
+  },
+  {
+    "id": "margaritaville-jimmy-buffett",
+    "title": "Margaritaville",
+    "artist": "Jimmy Buffett",
+    "year": 1977,
+    "genre": "country",
+    "subgenre": "beach country",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "jimmy buffett",
+      "70s",
+      "beach",
+      "summer",
+      "party",
+      "campfire",
+      "easy chords"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "A",
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "cheeseburger-in-paradise-jimmy-buffett",
+    "title": "Cheeseburger in Paradise",
+    "artist": "Jimmy Buffett",
+    "year": 1978,
+    "genre": "country",
+    "subgenre": "beach country",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "jimmy buffett",
+      "70s",
+      "beach",
+      "summer",
+      "party",
+      "campfire"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "fast-car-tracy-chapman",
+    "title": "Fast Car",
+    "artist": "Tracy Chapman",
+    "year": 1988,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "tracy chapman",
+      "80s",
+      "fingerpicking",
+      "iconic",
+      "campfire"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "C",
+          "G",
+          "Em",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "G",
+          "Em",
+          "D",
+          "C",
+          "G",
+          "Em",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "Em",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "G",
+      "Em",
+      "D",
+      "C",
+      "G",
+      "Em",
+      "D",
+      "C",
+      "G",
+      "Em",
+      "D",
+      "C",
+      "G",
+      "Em",
+      "D",
+      "C",
+      "G",
+      "Em",
+      "D",
+      "C",
+      "G",
+      "Em",
+      "D",
+      "C",
+      "G",
+      "Em",
+      "D",
+      "C",
+      "G",
+      "Em",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "give-me-one-reason-tracy-chapman",
+    "title": "Give Me One Reason",
+    "artist": "Tracy Chapman",
+    "year": 1995,
+    "genre": "blues",
+    "subgenre": "acoustic blues",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "tracy chapman",
+      "90s",
+      "blues",
+      "campfire"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "A7",
+          "A7",
+          "D7",
+          "A7",
+          "E7",
+          "D7",
+          "A7",
+          "A7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A7",
+      "A7",
+      "D7",
+      "A7",
+      "E7",
+      "D7",
+      "A7",
+      "A7",
+      "A7",
+      "A7",
+      "D7",
+      "A7",
+      "E7",
+      "D7",
+      "A7",
+      "A7",
+      "A7",
+      "A7",
+      "D7",
+      "A7",
+      "E7",
+      "D7",
+      "A7",
+      "A7"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Verse"
+    ]
+  },
+  {
+    "id": "more-than-words-extreme",
+    "title": "More Than Words",
+    "artist": "Extreme",
+    "year": 1990,
+    "genre": "rock",
+    "subgenre": "acoustic rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "extreme",
+      "90s",
+      "fingerpicking",
+      "ballad",
+      "wedding",
+      "romantic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "G/B",
+          "Cadd9",
+          "G",
+          "Cadd9",
+          "Am7",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "G/B",
+          "Cadd9",
+          "Am7",
+          "C",
+          "D",
+          "G",
+          "D/F#",
+          "Em",
+          "Am7",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Cadd9",
+          "Am7",
+          "D",
+          "G",
+          "Em",
+          "Am7",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "G/B",
+      "Cadd9",
+      "G",
+      "Cadd9",
+      "Am7",
+      "D",
+      "G",
+      "G/B",
+      "Cadd9",
+      "Am7",
+      "C",
+      "D",
+      "G",
+      "D/F#",
+      "Em",
+      "Am7",
+      "D",
+      "Cadd9",
+      "Am7",
+      "D",
+      "G",
+      "Em",
+      "Am7",
+      "D",
+      "G",
+      "G/B",
+      "Cadd9",
+      "Am7",
+      "C",
+      "D",
+      "G",
+      "D/F#",
+      "Em",
+      "Am7",
+      "D",
+      "Cadd9",
+      "Am7",
+      "D",
+      "G",
+      "Em",
+      "Am7",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "the-house-of-the-rising-sun-animals",
+    "title": "The House of the Rising Sun",
+    "artist": "The Animals",
+    "year": 1964,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "the animals",
+      "60s",
+      "fingerpicking",
+      "classic",
+      "campfire",
+      "arpeggio"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 80,
+    "timeSignature": "6/8",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "C",
+          "D",
+          "F",
+          "Am",
+          "C",
+          "E",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "C",
+      "D",
+      "F",
+      "Am",
+      "C",
+      "E",
+      "E",
+      "Am",
+      "C",
+      "D",
+      "F",
+      "Am",
+      "C",
+      "E",
+      "E",
+      "Am",
+      "C",
+      "D",
+      "F",
+      "Am",
+      "C",
+      "E",
+      "E",
+      "Am",
+      "C",
+      "D",
+      "F",
+      "Am",
+      "E",
+      "Am",
+      "Am"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Verse",
+      "Outro"
+    ]
+  },
+  {
+    "id": "wish-you-were-here-pink-floyd-acoustic",
+    "title": "Wish You Were Here (Acoustic)",
+    "artist": "Pink Floyd",
+    "year": 1975,
+    "genre": "rock",
+    "subgenre": "progressive rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "pink floyd",
+      "70s",
+      "fingerpicking",
+      "iconic",
+      "campfire",
+      "classic rock"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 63,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Em7",
+          "G",
+          "Em7",
+          "G",
+          "Em7",
+          "A7",
+          "Em7",
+          "A7"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "D",
+          "Am",
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "D",
+          "Am",
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Em7",
+      "G",
+      "Em7",
+      "G",
+      "Em7",
+      "A7",
+      "Em7",
+      "A7",
+      "C",
+      "D",
+      "Am",
+      "G",
+      "C",
+      "D",
+      "G",
+      "C",
+      "D",
+      "Am",
+      "G",
+      "C",
+      "D",
+      "G",
+      "Em7",
+      "G",
+      "Em7",
+      "G",
+      "C",
+      "D",
+      "Am",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Intro",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "hotel-california-acoustic-eagles",
+    "title": "Hotel California (Acoustic)",
+    "artist": "Eagles",
+    "year": 1977,
+    "genre": "rock",
+    "subgenre": "classic rock",
+    "difficulty": "advanced",
+    "tags": [
+      "premium",
+      "acoustic",
+      "eagles",
+      "70s",
+      "fingerpicking",
+      "iconic",
+      "campfire",
+      "classic rock"
+    ],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Bm",
+          "F#",
+          "A",
+          "E",
+          "G",
+          "D",
+          "Em",
+          "F#"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Bm",
+          "F#",
+          "A",
+          "E",
+          "G",
+          "D",
+          "Em",
+          "F#"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "D",
+          "F#m",
+          "Bm",
+          "G",
+          "D",
+          "Em",
+          "F#"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bm",
+      "F#",
+      "A",
+      "E",
+      "G",
+      "D",
+      "Em",
+      "F#",
+      "Bm",
+      "F#",
+      "A",
+      "E",
+      "G",
+      "D",
+      "Em",
+      "F#",
+      "G",
+      "D",
+      "F#m",
+      "Bm",
+      "G",
+      "D",
+      "Em",
+      "F#",
+      "Bm",
+      "F#",
+      "A",
+      "E",
+      "G",
+      "D",
+      "Em",
+      "F#",
+      "G",
+      "D",
+      "F#m",
+      "Bm",
+      "G",
+      "D",
+      "Em",
+      "F#"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "desperado-acoustic-eagles",
+    "title": "Desperado (Acoustic)",
+    "artist": "Eagles",
+    "year": 1973,
+    "genre": "rock",
+    "subgenre": "classic rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "eagles",
+      "70s",
+      "ballad",
+      "classic rock",
+      "fingerpicking",
+      "campfire"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "G7",
+          "C",
+          "Cm",
+          "G",
+          "Em7",
+          "A7",
+          "D7"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "G7",
+          "C",
+          "Cm",
+          "G",
+          "Em",
+          "Am7",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "D",
+          "G",
+          "Em",
+          "Am",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "G7",
+      "C",
+      "Cm",
+      "G",
+      "Em7",
+      "A7",
+      "D7",
+      "G",
+      "G7",
+      "C",
+      "Cm",
+      "G",
+      "Em",
+      "Am7",
+      "D",
+      "C",
+      "G",
+      "Am",
+      "D",
+      "G",
+      "Em",
+      "Am",
+      "D",
+      "G",
+      "G",
+      "G7",
+      "C",
+      "Cm",
+      "G",
+      "Em",
+      "Am7",
+      "D",
+      "C",
+      "G",
+      "Am",
+      "D",
+      "G",
+      "Em",
+      "Am",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "landslide-fleetwood-mac-acoustic",
+    "title": "Landslide (Acoustic)",
+    "artist": "Fleetwood Mac",
+    "year": 1975,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "fleetwood mac",
+      "70s",
+      "fingerpicking",
+      "ballad",
+      "wedding",
+      "stevie nicks"
+    ],
+    "capo": 3,
+    "key": "C",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "C",
+          "G/B",
+          "Am7",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "G/B",
+          "Am7",
+          "G",
+          "C",
+          "G/B",
+          "Am7",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Dm7",
+          "G7",
+          "C",
+          "Em",
+          "F",
+          "G",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "G/B",
+      "Am7",
+      "G",
+      "C",
+      "G/B",
+      "Am7",
+      "G",
+      "C",
+      "G/B",
+      "Am7",
+      "G",
+      "Dm7",
+      "G7",
+      "C",
+      "Em",
+      "F",
+      "G",
+      "C",
+      "C",
+      "G/B",
+      "Am7",
+      "G",
+      "C",
+      "G/B",
+      "Am7",
+      "G",
+      "Dm7",
+      "G7",
+      "C",
+      "Em",
+      "F",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "the-scientist-coldplay-acoustic",
+    "title": "The Scientist (Acoustic)",
+    "artist": "Coldplay",
+    "year": 2002,
+    "genre": "rock",
+    "subgenre": "acoustic rock",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "coldplay",
+      "2000s",
+      "ballad",
+      "fingerpicking",
+      "piano song on guitar"
+    ],
+    "capo": 0,
+    "key": "F",
+    "bpm": 75,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Dm7",
+          "Bb",
+          "F",
+          "Fsus2"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Dm7",
+          "Bb",
+          "F",
+          "Fsus2",
+          "Dm7",
+          "Bb",
+          "F",
+          "Fsus2"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Bb",
+          "F",
+          "C",
+          "Dm",
+          "Bb",
+          "F",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm7",
+      "Bb",
+      "F",
+      "Fsus2",
+      "Dm7",
+      "Bb",
+      "F",
+      "Fsus2",
+      "Dm7",
+      "Bb",
+      "F",
+      "Fsus2",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "Bb",
+      "F",
+      "C",
+      "Dm7",
+      "Bb",
+      "F",
+      "Fsus2",
+      "Dm7",
+      "Bb",
+      "F",
+      "Fsus2",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "Bb",
+      "F",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "yellow-coldplay-acoustic",
+    "title": "Yellow (Acoustic)",
+    "artist": "Coldplay",
+    "year": 2000,
+    "genre": "rock",
+    "subgenre": "acoustic rock",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "coldplay",
+      "2000s",
+      "ballad",
+      "easy chords",
+      "campfire"
+    ],
+    "capo": 0,
+    "key": "B",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "B",
+          "Bsus4",
+          "B",
+          "Bsus4"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "B",
+          "Bsus4",
+          "B",
+          "F#",
+          "Emaj7",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "E",
+          "B",
+          "F#",
+          "Emaj7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "B",
+      "Bsus4",
+      "B",
+      "Bsus4",
+      "B",
+      "Bsus4",
+      "B",
+      "F#",
+      "Emaj7",
+      "E",
+      "E",
+      "B",
+      "F#",
+      "Emaj7",
+      "B",
+      "Bsus4",
+      "B",
+      "F#",
+      "Emaj7",
+      "E",
+      "E",
+      "B",
+      "F#",
+      "Emaj7",
+      "B",
+      "Bsus4",
+      "B",
+      "Bsus4"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "fix-you-coldplay-acoustic",
+    "title": "Fix You (Acoustic)",
+    "artist": "Coldplay",
+    "year": 2005,
+    "genre": "rock",
+    "subgenre": "acoustic rock",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "coldplay",
+      "2000s",
+      "ballad",
+      "easy chords",
+      "emotional",
+      "wedding"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "Em",
+          "Am",
+          "F",
+          "C",
+          "Em",
+          "Am",
+          "F"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "Am",
+          "F",
+          "C",
+          "F",
+          "Am",
+          "G",
+          "F"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "Em",
+      "Am",
+      "F",
+      "C",
+      "Em",
+      "Am",
+      "F",
+      "F",
+      "Am",
+      "F",
+      "C",
+      "F",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Em",
+      "Am",
+      "F",
+      "C",
+      "Em",
+      "Am",
+      "F",
+      "F",
+      "Am",
+      "F",
+      "C",
+      "F",
+      "Am",
+      "G",
+      "F",
+      "F",
+      "Am",
+      "F",
+      "C"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "ave-maria-wedding-acoustic",
+    "title": "Ave Maria",
+    "artist": "Traditional / Schubert",
+    "year": 1825,
+    "genre": "classical",
+    "subgenre": "classical acoustic",
+    "difficulty": "advanced",
+    "tags": [
+      "premium",
+      "acoustic",
+      "classical",
+      "wedding",
+      "ceremony",
+      "fingerpicking",
+      "traditional",
+      "bridal"
+    ],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 52,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Bb",
+          "F7",
+          "Bb",
+          "Gm",
+          "Eb",
+          "Cm",
+          "F7",
+          "Bb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bb",
+      "F7",
+      "Bb",
+      "Gm",
+      "Eb",
+      "Cm",
+      "F7",
+      "Bb",
+      "Bb",
+      "F7",
+      "Bb",
+      "Gm",
+      "Eb",
+      "Cm",
+      "F7",
+      "Bb",
+      "Bb",
+      "F7",
+      "Bb",
+      "Gm",
+      "Eb",
+      "Cm",
+      "F7",
+      "Bb"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Verse"
+    ]
+  },
+  {
+    "id": "at-last-etta-james-acoustic",
+    "title": "At Last",
+    "artist": "Etta James",
+    "year": 1960,
+    "genre": "soul",
+    "subgenre": "blues soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "etta james",
+      "60s",
+      "wedding",
+      "first dance",
+      "jazz",
+      "ballad",
+      "romantic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 64,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "Em7",
+          "Am7",
+          "D7",
+          "G",
+          "Em7",
+          "Am7",
+          "D7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Cmaj7",
+          "Bm7",
+          "Am7",
+          "D7",
+          "G",
+          "Em7",
+          "Am7",
+          "D7",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Em7",
+      "Am7",
+      "D7",
+      "G",
+      "Em7",
+      "Am7",
+      "D7",
+      "Cmaj7",
+      "Bm7",
+      "Am7",
+      "D7",
+      "G",
+      "Em7",
+      "Am7",
+      "D7",
+      "G",
+      "G",
+      "Em7",
+      "Am7",
+      "D7",
+      "G",
+      "Em7",
+      "Am7",
+      "D7",
+      "Cmaj7",
+      "Bm7",
+      "Am7",
+      "D7",
+      "G",
+      "Em7",
+      "Am7",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "what-a-wonderful-world-louis-armstrong",
+    "title": "What a Wonderful World",
+    "artist": "Louis Armstrong",
+    "year": 1967,
+    "genre": "jazz",
+    "subgenre": "acoustic jazz",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "louis armstrong",
+      "60s",
+      "wedding",
+      "ceremony",
+      "jazz",
+      "ballad",
+      "children"
+    ],
+    "capo": 0,
+    "key": "F",
+    "bpm": 66,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "F",
+          "Am",
+          "Bb",
+          "Am",
+          "Gm7",
+          "F",
+          "F7",
+          "E7",
+          "F"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "Bb",
+          "C7",
+          "F",
+          "F7",
+          "Bb",
+          "C7",
+          "Am",
+          "Dm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F",
+      "Am",
+      "Bb",
+      "Am",
+      "Gm7",
+      "F",
+      "F7",
+      "E7",
+      "F",
+      "Bb",
+      "C7",
+      "F",
+      "F7",
+      "Bb",
+      "C7",
+      "Am",
+      "Dm",
+      "F",
+      "Am",
+      "Bb",
+      "Am",
+      "Gm7",
+      "F",
+      "F7",
+      "E7",
+      "F"
+    ],
+    "songStructure": [
+      "Verse",
+      "Bridge",
+      "Verse"
+    ]
+  },
+  {
+    "id": "the-first-time-ever-i-saw-your-face",
+    "title": "The First Time Ever I Saw Your Face",
+    "artist": "Roberta Flack",
+    "year": 1972,
+    "genre": "soul",
+    "subgenre": "acoustic soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "roberta flack",
+      "70s",
+      "wedding",
+      "ceremony",
+      "ballad",
+      "romantic",
+      "first dance"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 58,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "Em",
+          "G",
+          "C",
+          "G",
+          "Em",
+          "Am",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "Em",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Em",
+      "G",
+      "C",
+      "G",
+      "Em",
+      "Am",
+      "D",
+      "C",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G",
+      "G",
+      "Em",
+      "G",
+      "C",
+      "G",
+      "Em",
+      "Am",
+      "D",
+      "C",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "your-song-elton-john-acoustic",
+    "title": "Your Song (Acoustic)",
+    "artist": "Elton John",
+    "year": 1970,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "elton john",
+      "70s",
+      "wedding",
+      "ballad",
+      "romantic",
+      "fingerpicking"
+    ],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Eb",
+          "Ab",
+          "Bb",
+          "Eb"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Eb",
+          "Ab/Eb",
+          "Bb/Eb",
+          "Ab",
+          "Fm7",
+          "Ab",
+          "Bb",
+          "Ab"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Fm7",
+          "Bb7",
+          "Gm",
+          "Cm",
+          "Ab",
+          "Bb",
+          "Eb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Eb",
+      "Ab",
+      "Bb",
+      "Eb",
+      "Eb",
+      "Ab/Eb",
+      "Bb/Eb",
+      "Ab",
+      "Fm7",
+      "Ab",
+      "Bb",
+      "Ab",
+      "Fm7",
+      "Bb7",
+      "Gm",
+      "Cm",
+      "Ab",
+      "Bb",
+      "Eb",
+      "Eb",
+      "Ab/Eb",
+      "Bb/Eb",
+      "Ab",
+      "Fm7",
+      "Ab",
+      "Bb",
+      "Ab",
+      "Fm7",
+      "Bb7",
+      "Gm",
+      "Cm",
+      "Ab",
+      "Bb",
+      "Eb"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "tiny-dancer-elton-john-acoustic",
+    "title": "Tiny Dancer (Acoustic)",
+    "artist": "Elton John",
+    "year": 1971,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "elton john",
+      "70s",
+      "classic",
+      "ballad",
+      "campfire"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 73,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "F",
+          "C",
+          "F",
+          "C",
+          "F",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "G",
+          "Am",
+          "G",
+          "F",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "F",
+      "C",
+      "F",
+      "C",
+      "F",
+      "C",
+      "G",
+      "F",
+      "G",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "G",
+      "C",
+      "F",
+      "C",
+      "F",
+      "C",
+      "F",
+      "C",
+      "G",
+      "F",
+      "G",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "yesterday-beatles-acoustic",
+    "title": "Yesterday",
+    "artist": "The Beatles",
+    "year": 1965,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "beatles",
+      "60s",
+      "ballad",
+      "classic",
+      "wedding",
+      "fingerpicking",
+      "iconic"
+    ],
+    "capo": 2,
+    "key": "F",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "F",
+          "Em7",
+          "A7",
+          "Dm",
+          "Bb",
+          "C7",
+          "F"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "Em7",
+          "A7",
+          "Dm",
+          "C",
+          "Bb",
+          "Dm",
+          "G7",
+          "Bb",
+          "F"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F",
+      "Em7",
+      "A7",
+      "Dm",
+      "Bb",
+      "C7",
+      "F",
+      "Em7",
+      "A7",
+      "Dm",
+      "C",
+      "Bb",
+      "Dm",
+      "G7",
+      "Bb",
+      "F",
+      "F",
+      "Em7",
+      "A7",
+      "Dm",
+      "Bb",
+      "C7",
+      "F",
+      "Em7",
+      "A7",
+      "Dm",
+      "C",
+      "Bb",
+      "Dm",
+      "G7",
+      "Bb",
+      "F",
+      "F",
+      "Em7",
+      "A7",
+      "Dm",
+      "Bb",
+      "C7",
+      "F"
+    ],
+    "songStructure": [
+      "Verse",
+      "Bridge",
+      "Verse",
+      "Bridge",
+      "Verse"
+    ]
+  },
+  {
+    "id": "let-it-be-beatles-acoustic",
+    "title": "Let It Be (Acoustic)",
+    "artist": "The Beatles",
+    "year": 1970,
+    "genre": "pop",
+    "subgenre": "acoustic pop",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "beatles",
+      "70s",
+      "easy chords",
+      "classic",
+      "campfire",
+      "iconic"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G",
+          "F",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Am",
+          "G",
+          "F",
+          "C",
+          "Am",
+          "G",
+          "F",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "here-comes-the-sun-beatles-acoustic",
+    "title": "Here Comes the Sun",
+    "artist": "The Beatles",
+    "year": 1969,
+    "genre": "folk",
+    "subgenre": "acoustic folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "beatles",
+      "60s",
+      "fingerpicking",
+      "classic",
+      "campfire",
+      "iconic",
+      "wedding"
+    ],
+    "capo": 7,
+    "key": "A",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "A",
+          "Asus4",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "D",
+          "E7",
+          "A",
+          "D",
+          "E7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "D",
+          "G",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "Dm7",
+          "E7",
+          "Dm7",
+          "E7",
+          "Dm7",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "Asus4",
+      "A",
+      "A",
+      "D",
+      "E7",
+      "A",
+      "D",
+      "E7",
+      "A",
+      "D",
+      "G",
+      "D",
+      "A",
+      "A",
+      "D",
+      "E7",
+      "A",
+      "D",
+      "E7",
+      "A",
+      "D",
+      "G",
+      "D",
+      "A",
+      "Dm7",
+      "E7",
+      "Dm7",
+      "E7",
+      "Dm7",
+      "A",
+      "A",
+      "D",
+      "G",
+      "D",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Bridge",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "brown-eyed-girl-van-morrison-acoustic",
+    "title": "Brown Eyed Girl",
+    "artist": "Van Morrison",
+    "year": 1967,
+    "genre": "rock",
+    "subgenre": "classic rock",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "van morrison",
+      "60s",
+      "campfire",
+      "party",
+      "easy chords",
+      "sing along",
+      "summer"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G",
+          "C",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "D",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "D",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "D",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "cecilia-simon-garfunkel",
+    "title": "Cecilia",
+    "artist": "Simon and Garfunkel",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "simon and garfunkel",
+      "70s",
+      "campfire",
+      "party",
+      "easy chords",
+      "sing along"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "G",
+          "C",
+          "F",
+          "C",
+          "G",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "F",
+          "C",
+          "G",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "G",
+      "C",
+      "F",
+      "C",
+      "G",
+      "C",
+      "C",
+      "F",
+      "C",
+      "G",
+      "C",
+      "C",
+      "G",
+      "C",
+      "F",
+      "C",
+      "G",
+      "C",
+      "C",
+      "F",
+      "C",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "the-boxer-simon-garfunkel",
+    "title": "The Boxer",
+    "artist": "Simon and Garfunkel",
+    "year": 1969,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "simon and garfunkel",
+      "60s",
+      "fingerpicking",
+      "campfire",
+      "classic folk"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "C",
+          "C",
+          "C",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "Am",
+          "G",
+          "Am",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "C",
+          "G7",
+          "C",
+          "F",
+          "C",
+          "G",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "Am",
+      "G",
+      "Am",
+      "C",
+      "G",
+      "F",
+      "C",
+      "G7",
+      "C",
+      "F",
+      "C",
+      "G",
+      "C",
+      "C",
+      "Am",
+      "G",
+      "Am",
+      "C",
+      "G",
+      "F",
+      "C",
+      "G7",
+      "C",
+      "F",
+      "C",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "the-sound-of-silence-simon-garfunkel-original",
+    "title": "The Sound of Silence (Original)",
+    "artist": "Simon and Garfunkel",
+    "year": 1964,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "simon and garfunkel",
+      "60s",
+      "fingerpicking",
+      "campfire",
+      "iconic",
+      "folk"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "G",
+          "Am",
+          "Am"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "C",
+          "G",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "G",
+      "Am",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "Am",
+      "G",
+      "Am",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "Am",
+      "G",
+      "Am",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "scarborough-fair-simon-garfunkel",
+    "title": "Scarborough Fair",
+    "artist": "Simon and Garfunkel",
+    "year": 1966,
+    "genre": "folk",
+    "subgenre": "english folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "simon and garfunkel",
+      "60s",
+      "fingerpicking",
+      "traditional",
+      "wedding",
+      "ceremony",
+      "folk"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 76,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "G",
+          "Am",
+          "C",
+          "Am",
+          "G",
+          "E",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "G",
+      "Am",
+      "C",
+      "Am",
+      "G",
+      "E",
+      "Am",
+      "Am",
+      "G",
+      "Am",
+      "C",
+      "Am",
+      "G",
+      "E",
+      "Am",
+      "Am",
+      "G",
+      "Am",
+      "C",
+      "Am",
+      "G",
+      "E",
+      "Am"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Verse"
+    ]
+  },
+  {
+    "id": "blowin-in-the-wind-dylan",
+    "title": "Blowin' in the Wind",
+    "artist": "Bob Dylan",
+    "year": 1963,
+    "genre": "folk",
+    "subgenre": "protest folk",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "bob dylan",
+      "60s",
+      "campfire",
+      "easy chords",
+      "protest song",
+      "sing along"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "D",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "A",
+          "D",
+          "G",
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "D",
+      "D",
+      "G",
+      "A",
+      "G",
+      "A",
+      "D",
+      "G",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "G",
+      "D",
+      "D",
+      "G",
+      "A",
+      "G",
+      "A",
+      "D",
+      "G",
+      "D",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "knockin-on-heavens-door-dylan",
+    "title": "Knockin' on Heaven's Door",
+    "artist": "Bob Dylan",
+    "year": 1973,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "bob dylan",
+      "70s",
+      "campfire",
+      "easy chords",
+      "classic",
+      "4 chords"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "D",
+          "Am",
+          "G",
+          "D",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "D",
+          "Am",
+          "G",
+          "D",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "Am",
+      "G",
+      "D",
+      "C",
+      "G",
+      "D",
+      "Am",
+      "G",
+      "D",
+      "C",
+      "G",
+      "D",
+      "Am",
+      "G",
+      "D",
+      "C",
+      "G",
+      "D",
+      "Am",
+      "G",
+      "D",
+      "C"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "mr-tambourine-man-dylan",
+    "title": "Mr. Tambourine Man",
+    "artist": "Bob Dylan",
+    "year": 1965,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "bob dylan",
+      "60s",
+      "campfire",
+      "classic",
+      "folk"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "G",
+          "C",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "G",
+          "C",
+          "G",
+          "D",
+          "G",
+          "C",
+          "G",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D",
+      "D",
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D"
+    ],
+    "songStructure": [
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "tangled-up-in-blue-dylan",
+    "title": "Tangled Up in Blue",
+    "artist": "Bob Dylan",
+    "year": 1975,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "bob dylan",
+      "70s",
+      "campfire",
+      "storytelling",
+      "folk"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "G",
+          "D",
+          "A",
+          "G",
+          "D",
+          "E",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "A",
+          "D",
+          "E",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "G",
+      "D",
+      "A",
+      "G",
+      "D",
+      "E",
+      "D",
+      "A",
+      "D",
+      "A",
+      "D",
+      "E",
+      "A",
+      "A",
+      "G",
+      "D",
+      "A",
+      "G",
+      "D",
+      "E",
+      "D",
+      "A",
+      "D",
+      "A",
+      "D",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "like-a-rolling-stone-dylan",
+    "title": "Like a Rolling Stone",
+    "artist": "Bob Dylan",
+    "year": 1965,
+    "genre": "rock",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "bob dylan",
+      "60s",
+      "campfire",
+      "classic",
+      "iconic"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "F",
+          "G",
+          "C",
+          "F",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "G",
+          "C",
+          "F",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "F",
+      "G",
+      "C",
+      "F",
+      "G",
+      "F",
+      "G",
+      "C",
+      "F",
+      "G",
+      "C",
+      "F",
+      "G",
+      "C",
+      "F",
+      "G",
+      "F",
+      "G",
+      "C",
+      "F",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "fire-and-rain-james-taylor",
+    "title": "Fire and Rain",
+    "artist": "James Taylor",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "acoustic folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "james taylor",
+      "70s",
+      "fingerpicking",
+      "campfire",
+      "folk",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "E7",
+          "A",
+          "A7",
+          "D",
+          "Dm",
+          "A",
+          "E7",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "A",
+          "D",
+          "A",
+          "E7",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "E7",
+      "A",
+      "A7",
+      "D",
+      "Dm",
+      "A",
+      "E7",
+      "A",
+      "D",
+      "A",
+      "D",
+      "A",
+      "E7",
+      "A",
+      "A",
+      "E7",
+      "A",
+      "A7",
+      "D",
+      "Dm",
+      "A",
+      "E7",
+      "A",
+      "D",
+      "A",
+      "D",
+      "A",
+      "E7",
+      "A"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "carolina-in-my-mind-james-taylor",
+    "title": "Carolina in My Mind",
+    "artist": "James Taylor",
+    "year": 1968,
+    "genre": "folk",
+    "subgenre": "acoustic folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "james taylor",
+      "60s",
+      "fingerpicking",
+      "campfire",
+      "folk"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "D",
+          "A",
+          "D",
+          "A",
+          "E7",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "A",
+          "Bm7",
+          "E7",
+          "A",
+          "D",
+          "A",
+          "E7",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "D",
+      "A",
+      "D",
+      "A",
+      "E7",
+      "A",
+      "D",
+      "A",
+      "Bm7",
+      "E7",
+      "A",
+      "D",
+      "A",
+      "E7",
+      "A",
+      "A",
+      "D",
+      "A",
+      "D",
+      "A",
+      "E7",
+      "A",
+      "D",
+      "A",
+      "Bm7",
+      "E7",
+      "A",
+      "D",
+      "A",
+      "E7",
+      "A"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "sweet-baby-james-james-taylor",
+    "title": "Sweet Baby James",
+    "artist": "James Taylor",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "acoustic folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "james taylor",
+      "70s",
+      "fingerpicking",
+      "campfire",
+      "folk",
+      "lullaby"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 80,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Em",
+          "B7",
+          "Em",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "G",
+          "D",
+          "G",
+          "A7",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "A",
+          "G",
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Em",
+      "B7",
+      "Em",
+      "A",
+      "D",
+      "G",
+      "D",
+      "G",
+      "D",
+      "G",
+      "A7",
+      "D",
+      "D",
+      "A",
+      "G",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "G",
+      "D",
+      "G",
+      "D",
+      "G",
+      "A7",
+      "D",
+      "D",
+      "A",
+      "G",
+      "D",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "rocky-mountain-high-john-denver",
+    "title": "Rocky Mountain High",
+    "artist": "John Denver",
+    "year": 1972,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "john denver",
+      "70s",
+      "campfire",
+      "folk",
+      "easy chords"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 86,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "Em",
+          "G",
+          "D",
+          "Em",
+          "A",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "A",
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "Em",
+      "G",
+      "D",
+      "Em",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "Em",
+      "G",
+      "D",
+      "Em",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "sunshine-on-my-shoulders-john-denver",
+    "title": "Sunshine on My Shoulders",
+    "artist": "John Denver",
+    "year": 1971,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "john denver",
+      "70s",
+      "campfire",
+      "folk",
+      "easy chords",
+      "summer"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "C",
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "C",
+          "D",
+          "G",
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "southern-cross-csny",
+    "title": "Southern Cross",
+    "artist": "Crosby, Stills and Nash",
+    "year": 1982,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "premium",
+      "acoustic",
+      "csny",
+      "80s",
+      "campfire",
+      "folk rock",
+      "beach",
+      "summer"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "G",
+          "D",
+          "A",
+          "A",
+          "G",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "D",
+          "A",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "G",
+      "D",
+      "A",
+      "A",
+      "G",
+      "D",
+      "A",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "E",
+      "A",
+      "G",
+      "D",
+      "A",
+      "A",
+      "G",
+      "D",
+      "A",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "E"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "suite-judy-blue-eyes-csny",
+    "title": "Suite: Judy Blue Eyes",
+    "artist": "Crosby, Stills and Nash",
+    "year": 1969,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "advanced",
+    "tags": [
+      "premium",
+      "acoustic",
+      "csny",
+      "60s",
+      "campfire",
+      "folk rock",
+      "fingerpicking",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 140,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "D",
+          "A",
+          "E",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "A",
+          "C",
+          "G",
+          "D",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A",
+      "D",
+      "A",
+      "C",
+      "G",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A",
+      "D",
+      "A",
+      "C",
+      "G",
+      "D",
+      "A"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "four-strong-winds-ian-tyson",
+    "title": "Four Strong Winds",
+    "artist": "Ian and Sylvia",
+    "year": 1963,
+    "genre": "folk",
+    "subgenre": "canadian folk",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "ian tyson",
+      "60s",
+      "campfire",
+      "folk",
+      "easy chords"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "D",
+          "A7",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "A7",
+          "D",
+          "G",
+          "D",
+          "A7",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "D",
+      "D",
+      "A7",
+      "D",
+      "D",
+      "A7",
+      "D",
+      "G",
+      "D",
+      "A7",
+      "D",
+      "D",
+      "G",
+      "D",
+      "D",
+      "A7",
+      "D"
+    ],
+    "songStructure": [
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "the-weight-the-band",
+    "title": "The Weight",
+    "artist": "The Band",
+    "year": 1968,
+    "genre": "rock",
+    "subgenre": "americana",
+    "difficulty": "beginner",
+    "tags": [
+      "premium",
+      "acoustic",
+      "the band",
+      "60s",
+      "campfire",
+      "americana",
+      "classic rock",
+      "easy chords"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "C#m",
+          "D",
+          "A",
+          "C#m",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "A",
+          "D",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "C#m",
+      "D",
+      "A",
+      "C#m",
+      "D",
+      "D",
+      "A",
+      "D",
+      "A",
+      "A",
+      "C#m",
+      "D",
+      "A",
+      "C#m",
+      "D",
+      "D",
+      "A",
+      "D",
+      "A"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  }
+]

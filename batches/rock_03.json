@@ -1,0 +1,5092 @@
+[
+  {
+    "id": "go-your-own-way-fleetwood-mac",
+    "title": "Go Your Own Way",
+    "artist": "Fleetwood Mac",
+    "year": 1977,
+    "genre": "rock",
+    "subgenre": "classic rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic rock",
+      "70s",
+      "breakup",
+      "driving",
+      "Rumours"
+    ],
+    "capo": 0,
+    "key": "F",
+    "bpm": 134,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "F",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "F",
+          "C",
+          "F",
+          "C",
+          "Bb",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Bb",
+          "F",
+          "C",
+          "Bb",
+          "F",
+          "C"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "Bb",
+          "F",
+          "Bb",
+          "F",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F",
+      "C",
+      "F",
+      "C",
+      "F",
+      "C",
+      "F",
+      "C",
+      "Bb",
+      "C",
+      "Bb",
+      "F",
+      "C",
+      "Bb",
+      "F",
+      "C",
+      "F",
+      "C",
+      "F",
+      "C",
+      "Bb",
+      "C",
+      "Bb",
+      "F",
+      "C",
+      "Bb",
+      "F",
+      "C",
+      "Bb",
+      "F",
+      "Bb",
+      "F",
+      "C",
+      "Bb",
+      "F",
+      "C",
+      "Bb",
+      "F",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Bridge",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "the-chain-fleetwood-mac",
+    "title": "The Chain",
+    "artist": "Fleetwood Mac",
+    "year": 1977,
+    "genre": "rock",
+    "subgenre": "classic rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic rock",
+      "70s",
+      "Rumours",
+      "band drama",
+      "iconic"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 152,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Am",
+          "Am",
+          "Am",
+          "Am"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "G",
+          "Am",
+          "G",
+          "F",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "G",
+          "Am",
+          "F",
+          "G",
+          "Am"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "Em",
+          "Am",
+          "Em",
+          "Am"
+        ]
+      },
+      {
+        "name": "Outro",
+        "chords": [
+          "Am",
+          "G",
+          "F",
+          "Em",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "Am",
+      "Am",
+      "Am",
+      "Am",
+      "G",
+      "Am",
+      "G",
+      "F",
+      "G",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "Am",
+      "G",
+      "Am",
+      "G",
+      "F",
+      "G",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "Em",
+      "Am",
+      "Em",
+      "Am",
+      "Am",
+      "G",
+      "F",
+      "Em",
+      "Am"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Bridge",
+      "Outro"
+    ]
+  },
+  {
+    "id": "dreams-fleetwood-mac",
+    "title": "Dreams",
+    "artist": "Fleetwood Mac",
+    "year": 1977,
+    "genre": "rock",
+    "subgenre": "soft rock",
+    "difficulty": "beginner",
+    "tags": [
+      "classic rock",
+      "70s",
+      "Rumours",
+      "mellow",
+      "Stevie Nicks"
+    ],
+    "capo": 0,
+    "key": "F",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "F",
+          "G",
+          "F",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "G",
+          "F",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F",
+      "G",
+      "F",
+      "G",
+      "F",
+      "G",
+      "F",
+      "G",
+      "F",
+      "G",
+      "F",
+      "G",
+      "F",
+      "G",
+      "F",
+      "G",
+      "F",
+      "G",
+      "F",
+      "G",
+      "F",
+      "G",
+      "F",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "rhiannon-fleetwood-mac",
+    "title": "Rhiannon",
+    "artist": "Fleetwood Mac",
+    "year": 1975,
+    "genre": "rock",
+    "subgenre": "classic rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic rock",
+      "70s",
+      "Stevie Nicks",
+      "mystical",
+      "groove"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Am",
+          "F",
+          "Am",
+          "F"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "F",
+          "Am",
+          "F",
+          "C",
+          "Bb"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "C",
+          "Am",
+          "F",
+          "C",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "F",
+      "Am",
+      "F",
+      "Am",
+      "F",
+      "Am",
+      "F",
+      "C",
+      "Bb",
+      "F",
+      "C",
+      "Am",
+      "F",
+      "C",
+      "Am",
+      "Am",
+      "F",
+      "Am",
+      "F",
+      "C",
+      "Bb",
+      "F",
+      "C",
+      "Am",
+      "F",
+      "C",
+      "Am",
+      "Am",
+      "F",
+      "Am",
+      "F"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "landslide-fleetwood-mac",
+    "title": "Landslide",
+    "artist": "Fleetwood Mac",
+    "year": 1975,
+    "genre": "rock",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "acoustic",
+      "fingerpicking",
+      "emotional",
+      "70s",
+      "classic rock"
+    ],
+    "capo": 3,
+    "key": "C",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "C",
+          "G/B",
+          "Am",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "G/B",
+          "Am",
+          "G",
+          "C",
+          "G/B",
+          "Am",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Am",
+          "Em",
+          "Am",
+          "D7sus4",
+          "G",
+          "G/F#"
+        ]
+      },
+      {
+        "name": "Pre-Chorus",
+        "chords": [
+          "Dm7",
+          "G7",
+          "C",
+          "G/B"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "G/B",
+      "Am",
+      "G",
+      "C",
+      "G/B",
+      "Am",
+      "G",
+      "C",
+      "G/B",
+      "Am",
+      "G",
+      "Am",
+      "Em",
+      "Am",
+      "D7sus4",
+      "G",
+      "G/F#",
+      "Dm7",
+      "G7",
+      "C",
+      "G/B",
+      "C",
+      "G/B",
+      "Am",
+      "G",
+      "C",
+      "G/B",
+      "Am",
+      "G",
+      "Am",
+      "Em",
+      "Am",
+      "D7sus4",
+      "G",
+      "G/F#",
+      "Dm7",
+      "G7",
+      "C",
+      "G/B"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Pre-Chorus",
+      "Chorus",
+      "Verse",
+      "Pre-Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "take-it-easy-eagles",
+    "title": "Take It Easy",
+    "artist": "Eagles",
+    "year": 1972,
+    "genre": "rock",
+    "subgenre": "country rock",
+    "difficulty": "beginner",
+    "tags": [
+      "country rock",
+      "70s",
+      "classic rock",
+      "upbeat",
+      "feel-good"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "D",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "D",
+          "C",
+          "G",
+          "Em",
+          "D",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "F",
+          "C",
+          "G",
+          "F",
+          "C"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "Em",
+          "G",
+          "Em",
+          "A",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "C",
+      "G",
+      "G",
+      "D",
+      "C",
+      "G",
+      "Em",
+      "D",
+      "C",
+      "G",
+      "G",
+      "F",
+      "C",
+      "G",
+      "F",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G",
+      "Em",
+      "D",
+      "C",
+      "G",
+      "G",
+      "F",
+      "C",
+      "G",
+      "F",
+      "C",
+      "Em",
+      "G",
+      "Em",
+      "A",
+      "C",
+      "G",
+      "G",
+      "F",
+      "C",
+      "G",
+      "F",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Bridge",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "peaceful-easy-feeling-eagles",
+    "title": "Peaceful Easy Feeling",
+    "artist": "Eagles",
+    "year": 1972,
+    "genre": "rock",
+    "subgenre": "country rock",
+    "difficulty": "beginner",
+    "tags": [
+      "country rock",
+      "70s",
+      "mellow",
+      "acoustic",
+      "feel-good"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "A",
+          "B7",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "B",
+          "E",
+          "A",
+          "B",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "B7",
+      "A",
+      "A",
+      "B",
+      "E",
+      "A",
+      "B",
+      "E",
+      "E",
+      "A",
+      "E",
+      "A",
+      "B7",
+      "A",
+      "A",
+      "B",
+      "E",
+      "A",
+      "B",
+      "E",
+      "E",
+      "A",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "already-gone-eagles",
+    "title": "Already Gone",
+    "artist": "Eagles",
+    "year": 1974,
+    "genre": "rock",
+    "subgenre": "country rock",
+    "difficulty": "beginner",
+    "tags": [
+      "country rock",
+      "70s",
+      "upbeat",
+      "breakup",
+      "classic rock"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 145,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "D",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "D",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "G",
+      "D",
+      "G",
+      "D",
+      "C",
+      "G",
+      "G",
+      "D",
+      "C",
+      "G",
+      "D",
+      "G",
+      "D",
+      "C",
+      "G",
+      "G",
+      "D",
+      "C",
+      "G",
+      "G",
+      "D",
+      "C",
+      "G",
+      "D",
+      "G",
+      "D",
+      "C",
+      "G",
+      "G",
+      "D",
+      "G",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "desperado-eagles",
+    "title": "Desperado",
+    "artist": "Eagles",
+    "year": 1973,
+    "genre": "rock",
+    "subgenre": "country rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "country rock",
+      "70s",
+      "ballad",
+      "piano-driven",
+      "emotional"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 66,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "G7",
+          "C",
+          "Cm",
+          "G",
+          "D7",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "D7",
+          "Em",
+          "A7",
+          "D7",
+          "G",
+          "G7",
+          "C",
+          "Cm",
+          "G",
+          "D7",
+          "G"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "D7",
+          "G",
+          "G7",
+          "C",
+          "F#m",
+          "B7",
+          "Em",
+          "A7",
+          "D7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "G7",
+      "C",
+      "Cm",
+      "G",
+      "D7",
+      "G",
+      "G",
+      "D7",
+      "Em",
+      "A7",
+      "D7",
+      "G",
+      "G7",
+      "C",
+      "Cm",
+      "G",
+      "D7",
+      "G",
+      "G",
+      "D7",
+      "Em",
+      "A7",
+      "D7",
+      "G",
+      "G7",
+      "C",
+      "Cm",
+      "G",
+      "D7",
+      "G",
+      "C",
+      "G",
+      "Am",
+      "D7",
+      "G",
+      "G7",
+      "C",
+      "F#m",
+      "B7",
+      "Em",
+      "A7",
+      "D7",
+      "G",
+      "D7",
+      "Em",
+      "A7",
+      "D7",
+      "G",
+      "G7",
+      "C",
+      "Cm",
+      "G",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Verse",
+      "Bridge",
+      "Verse"
+    ]
+  },
+  {
+    "id": "one-of-these-nights-eagles",
+    "title": "One of These Nights",
+    "artist": "Eagles",
+    "year": 1975,
+    "genre": "rock",
+    "subgenre": "soft rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic rock",
+      "70s",
+      "groovy",
+      "R&B influence",
+      "Eagles"
+    ],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 98,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Em",
+          "Am",
+          "Em",
+          "Am"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Em",
+          "Am",
+          "Em",
+          "Am",
+          "C",
+          "B7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Am",
+          "Em",
+          "Am",
+          "B7",
+          "Em"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Em",
+      "Am",
+      "Em",
+      "Am",
+      "Em",
+      "Am",
+      "Em",
+      "Am",
+      "C",
+      "B7",
+      "Am",
+      "Em",
+      "Am",
+      "B7",
+      "Em",
+      "Em",
+      "Am",
+      "Em",
+      "Am",
+      "C",
+      "B7",
+      "Am",
+      "Em",
+      "Am",
+      "B7",
+      "Em",
+      "Em",
+      "Am",
+      "Em",
+      "Am"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "free-fallin-tom-petty",
+    "title": "Free Fallin'",
+    "artist": "Tom Petty",
+    "year": 1989,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "beginner",
+    "tags": [
+      "classic rock",
+      "80s",
+      "acoustic",
+      "feel-good",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "F",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "F",
+          "Bb",
+          "F",
+          "Bb"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "Bb",
+          "F",
+          "Bb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F",
+      "Bb",
+      "F",
+      "Bb",
+      "F",
+      "Bb",
+      "F",
+      "Bb",
+      "F",
+      "Bb",
+      "F",
+      "Bb",
+      "F",
+      "Bb",
+      "F",
+      "Bb",
+      "F",
+      "Bb",
+      "F",
+      "Bb",
+      "F",
+      "Bb",
+      "F",
+      "Bb"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "i-wont-back-down-tom-petty",
+    "title": "I Won't Back Down",
+    "artist": "Tom Petty",
+    "year": 1989,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "beginner",
+    "tags": [
+      "classic rock",
+      "80s",
+      "defiant",
+      "simple chords",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Em",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Em",
+          "D",
+          "G",
+          "Em",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Em",
+      "D",
+      "G",
+      "Em",
+      "D",
+      "G",
+      "Em",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "Em",
+      "D",
+      "G",
+      "Em",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "american-girl-tom-petty",
+    "title": "American Girl",
+    "artist": "Tom Petty",
+    "year": 1976,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic rock",
+      "70s",
+      "driving",
+      "jangly",
+      "Tom Petty"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 178,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "D",
+          "E",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "E",
+          "G",
+          "A",
+          "D",
+          "E",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "A",
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "E",
+      "G",
+      "A",
+      "D",
+      "E",
+      "G",
+      "A",
+      "D",
+      "E",
+      "G",
+      "A",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "E",
+      "G",
+      "A",
+      "D",
+      "E",
+      "G",
+      "A",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "E",
+      "G",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "runnin-down-a-dream-tom-petty",
+    "title": "Runnin' Down a Dream",
+    "artist": "Tom Petty",
+    "year": 1989,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic rock",
+      "80s",
+      "driving",
+      "riff-based",
+      "electric"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 170,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E5",
+          "D5",
+          "A5",
+          "E5"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E5",
+          "D5",
+          "A5",
+          "E5"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A5",
+          "E5",
+          "A5",
+          "B5",
+          "E5"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E5",
+      "D5",
+      "A5",
+      "E5",
+      "E5",
+      "D5",
+      "A5",
+      "E5",
+      "E5",
+      "D5",
+      "A5",
+      "E5",
+      "E5",
+      "D5",
+      "A5",
+      "E5",
+      "A5",
+      "E5",
+      "A5",
+      "B5",
+      "E5",
+      "E5",
+      "D5",
+      "A5",
+      "E5",
+      "E5",
+      "D5",
+      "A5",
+      "E5",
+      "A5",
+      "E5",
+      "A5",
+      "B5",
+      "E5",
+      "E5",
+      "D5",
+      "A5",
+      "E5"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "mary-janes-last-dance-tom-petty",
+    "title": "Mary Jane's Last Dance",
+    "artist": "Tom Petty",
+    "year": 1993,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic rock",
+      "90s",
+      "groove",
+      "minor key",
+      "harmonica"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 81,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Am",
+          "G",
+          "D",
+          "Am"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "G",
+          "D",
+          "Am",
+          "Am",
+          "G",
+          "D",
+          "Am"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "G",
+          "Am",
+          "F",
+          "G",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "G",
+      "D",
+      "Am",
+      "Am",
+      "G",
+      "D",
+      "Am",
+      "Am",
+      "G",
+      "D",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "Am",
+      "G",
+      "D",
+      "Am",
+      "Am",
+      "G",
+      "D",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "Am",
+      "G",
+      "D",
+      "Am"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "refugee-tom-petty",
+    "title": "Refugee",
+    "artist": "Tom Petty",
+    "year": 1980,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic rock",
+      "80s",
+      "driving",
+      "electric",
+      "anthem"
+    ],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "F#m",
+          "A",
+          "E",
+          "F#m"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "F#m",
+          "A",
+          "E",
+          "F#m",
+          "A",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "B",
+          "A",
+          "F#m",
+          "B",
+          "A",
+          "F#m"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F#m",
+      "A",
+      "E",
+      "F#m",
+      "F#m",
+      "A",
+      "E",
+      "F#m",
+      "A",
+      "E",
+      "B",
+      "A",
+      "F#m",
+      "B",
+      "A",
+      "F#m",
+      "F#m",
+      "A",
+      "E",
+      "F#m",
+      "A",
+      "E",
+      "B",
+      "A",
+      "F#m",
+      "B",
+      "A",
+      "F#m",
+      "F#m",
+      "A",
+      "E",
+      "F#m"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "learning-to-fly-tom-petty",
+    "title": "Learning to Fly",
+    "artist": "Tom Petty",
+    "year": 1991,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "beginner",
+    "tags": [
+      "classic rock",
+      "90s",
+      "hopeful",
+      "acoustic",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "F",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "F",
+          "C",
+          "Am",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "F",
+          "C",
+          "Am",
+          "G",
+          "F",
+          "C",
+          "Am",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "C",
+          "Am",
+          "G",
+          "F",
+          "C",
+          "Am",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "thunder-road-bruce-springsteen",
+    "title": "Thunder Road",
+    "artist": "Bruce Springsteen",
+    "year": 1975,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "heartland rock",
+      "70s",
+      "storytelling",
+      "epic",
+      "Born to Run"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "D",
+          "Dsus2",
+          "D",
+          "Dsus4",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "Dsus4",
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "A",
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "G",
+          "Bm",
+          "A",
+          "G",
+          "D",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "Dsus2",
+      "D",
+      "Dsus4",
+      "D",
+      "D",
+      "Dsus4",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "Dsus4",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "Bm",
+      "A",
+      "G",
+      "D",
+      "A",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Bridge",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "dancing-in-the-dark-bruce-springsteen",
+    "title": "Dancing in the Dark",
+    "artist": "Bruce Springsteen",
+    "year": 1984,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "beginner",
+    "tags": [
+      "80s",
+      "synth rock",
+      "danceable",
+      "MTV era",
+      "Springsteen"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "A",
+          "E",
+          "A",
+          "B",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "B",
+          "E",
+          "A",
+          "B",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "B",
+      "A",
+      "A",
+      "B",
+      "E",
+      "A",
+      "B",
+      "E",
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "B",
+      "A",
+      "A",
+      "B",
+      "E",
+      "A",
+      "B",
+      "E",
+      "E",
+      "A",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "glory-days-bruce-springsteen",
+    "title": "Glory Days",
+    "artist": "Bruce Springsteen",
+    "year": 1984,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "beginner",
+    "tags": [
+      "80s",
+      "nostalgia",
+      "upbeat",
+      "storytelling",
+      "Springsteen"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 180,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "A",
+          "D",
+          "A",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "D",
+          "A",
+          "D",
+          "E",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "A",
+          "E",
+          "D",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "D",
+      "A",
+      "D",
+      "A",
+      "D",
+      "A",
+      "D",
+      "E",
+      "D",
+      "A",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A",
+      "A",
+      "D",
+      "A",
+      "D",
+      "E",
+      "D",
+      "A",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A",
+      "A",
+      "D",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "the-river-bruce-springsteen",
+    "title": "The River",
+    "artist": "Bruce Springsteen",
+    "year": 1980,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "heartland rock",
+      "80s",
+      "storytelling",
+      "emotional",
+      "Springsteen"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "B",
+          "E",
+          "A",
+          "E",
+          "B"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "B",
+          "E",
+          "A",
+          "B",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "B",
+      "A",
+      "B",
+      "E",
+      "A",
+      "B",
+      "E",
+      "E",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "B",
+      "A",
+      "B",
+      "E",
+      "A",
+      "B",
+      "E",
+      "E",
+      "A",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "born-in-the-usa-bruce-springsteen",
+    "title": "Born in the U.S.A.",
+    "artist": "Bruce Springsteen",
+    "year": 1984,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "beginner",
+    "tags": [
+      "80s",
+      "anthem",
+      "power pop",
+      "synth rock",
+      "Springsteen"
+    ],
+    "capo": 0,
+    "key": "B",
+    "bpm": 122,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "B5",
+          "E5"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "B5",
+          "E5",
+          "B5",
+          "E5"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "B5",
+          "E5",
+          "B5",
+          "E5"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "B5",
+      "E5",
+      "B5",
+      "E5",
+      "B5",
+      "E5",
+      "B5",
+      "E5",
+      "B5",
+      "E5",
+      "B5",
+      "E5",
+      "B5",
+      "E5",
+      "B5",
+      "E5",
+      "B5",
+      "E5",
+      "B5",
+      "E5",
+      "B5",
+      "E5",
+      "B5",
+      "E5",
+      "B5",
+      "E5",
+      "B5",
+      "E5",
+      "B5",
+      "E5",
+      "B5",
+      "E5"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "im-on-fire-bruce-springsteen",
+    "title": "I'm on Fire",
+    "artist": "Bruce Springsteen",
+    "year": 1985,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "beginner",
+    "tags": [
+      "80s",
+      "ballad",
+      "atmospheric",
+      "minimal",
+      "Springsteen"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "G",
+          "A",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "D",
+      "G",
+      "D",
+      "G",
+      "D",
+      "G",
+      "A",
+      "G",
+      "G",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "G",
+      "D",
+      "G",
+      "A",
+      "G",
+      "G",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "badlands-bruce-springsteen",
+    "title": "Badlands",
+    "artist": "Bruce Springsteen",
+    "year": 1978,
+    "genre": "rock",
+    "subgenre": "heartland rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "heartland rock",
+      "70s",
+      "anthem",
+      "driving",
+      "Springsteen"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 162,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "D",
+          "A",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "A",
+          "G",
+          "D",
+          "Bm",
+          "A",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "D",
+          "A",
+          "G",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "Bm",
+          "G",
+          "A",
+          "Bm",
+          "G",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "A",
+      "G",
+      "D",
+      "D",
+      "A",
+      "G",
+      "D",
+      "Bm",
+      "A",
+      "G",
+      "D",
+      "G",
+      "D",
+      "A",
+      "G",
+      "D",
+      "A",
+      "D",
+      "A",
+      "G",
+      "D",
+      "Bm",
+      "A",
+      "G",
+      "D",
+      "G",
+      "D",
+      "A",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "A",
+      "Bm",
+      "G",
+      "A",
+      "G",
+      "D",
+      "A",
+      "G",
+      "D",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Bridge",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "brothers-in-arms-dire-straits",
+    "title": "Brothers in Arms",
+    "artist": "Dire Straits",
+    "year": 1985,
+    "genre": "rock",
+    "subgenre": "classic rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "80s",
+      "ballad",
+      "guitar melody",
+      "emotional",
+      "anti-war"
+    ],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 62,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Eb",
+          "Bb",
+          "Cm",
+          "Ab",
+          "Eb"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Eb",
+          "Bb",
+          "Cm",
+          "Ab",
+          "Eb",
+          "Bb",
+          "Cm",
+          "Bb"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Ab",
+          "Eb",
+          "Bb",
+          "Ab",
+          "Eb",
+          "Bb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Eb",
+      "Bb",
+      "Cm",
+      "Ab",
+      "Eb",
+      "Eb",
+      "Bb",
+      "Cm",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Cm",
+      "Bb",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Eb",
+      "Bb",
+      "Cm",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Cm",
+      "Bb",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Eb",
+      "Bb",
+      "Cm",
+      "Ab",
+      "Eb"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "romeo-and-juliet-dire-straits",
+    "title": "Romeo and Juliet",
+    "artist": "Dire Straits",
+    "year": 1980,
+    "genre": "rock",
+    "subgenre": "classic rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "80s",
+      "romantic",
+      "fingerpicking",
+      "storytelling",
+      "Mark Knopfler"
+    ],
+    "capo": 0,
+    "key": "F",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "F",
+          "Dm",
+          "Bb",
+          "C",
+          "F"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "F",
+          "Dm",
+          "Bb",
+          "C",
+          "F",
+          "Dm",
+          "Bb",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Bb",
+          "F",
+          "C",
+          "Bb",
+          "F",
+          "C",
+          "Dm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F",
+      "Dm",
+      "Bb",
+      "C",
+      "F",
+      "F",
+      "Dm",
+      "Bb",
+      "C",
+      "F",
+      "Dm",
+      "Bb",
+      "C",
+      "Bb",
+      "F",
+      "C",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "F",
+      "Dm",
+      "Bb",
+      "C",
+      "F",
+      "Dm",
+      "Bb",
+      "C",
+      "Bb",
+      "F",
+      "C",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "F",
+      "Dm",
+      "Bb",
+      "C",
+      "F"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "more-than-a-feeling-boston",
+    "title": "More Than a Feeling",
+    "artist": "Boston",
+    "year": 1976,
+    "genre": "rock",
+    "subgenre": "classic rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic rock",
+      "70s",
+      "guitar harmony",
+      "arena rock",
+      "iconic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 113,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "D",
+          "Dsus4",
+          "D",
+          "C",
+          "G/B",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "Dsus4",
+          "C",
+          "G",
+          "Em",
+          "D",
+          "C"
+        ]
+      },
+      {
+        "name": "Pre-Chorus",
+        "chords": [
+          "Am",
+          "D",
+          "Am",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "C",
+          "Em",
+          "D",
+          "G",
+          "C",
+          "Em",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "Dsus4",
+      "D",
+      "C",
+      "G/B",
+      "G",
+      "G",
+      "Dsus4",
+      "C",
+      "G",
+      "Em",
+      "D",
+      "C",
+      "Am",
+      "D",
+      "Am",
+      "D",
+      "G",
+      "C",
+      "Em",
+      "D",
+      "G",
+      "C",
+      "Em",
+      "D",
+      "G",
+      "Dsus4",
+      "C",
+      "G",
+      "Em",
+      "D",
+      "C",
+      "Am",
+      "D",
+      "Am",
+      "D",
+      "G",
+      "C",
+      "Em",
+      "D",
+      "G",
+      "C",
+      "Em",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Pre-Chorus",
+      "Chorus",
+      "Verse",
+      "Pre-Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "piece-of-my-heart-foreigner",
+    "title": "Feels Like the First Time",
+    "artist": "Foreigner",
+    "year": 1977,
+    "genre": "rock",
+    "subgenre": "arena rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "arena rock",
+      "70s",
+      "classic rock",
+      "driving",
+      "Foreigner"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 134,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G5",
+          "D5",
+          "A5",
+          "G5"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G5",
+          "D5",
+          "A5",
+          "G5",
+          "G5",
+          "D5",
+          "A5"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "D",
+          "A",
+          "G",
+          "D",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G5",
+      "D5",
+      "A5",
+      "G5",
+      "G5",
+      "D5",
+      "A5",
+      "G5",
+      "G5",
+      "D5",
+      "A5",
+      "G",
+      "D",
+      "A",
+      "G",
+      "D",
+      "A",
+      "G5",
+      "D5",
+      "A5",
+      "G5",
+      "G5",
+      "D5",
+      "A5",
+      "G",
+      "D",
+      "A",
+      "G",
+      "D",
+      "A",
+      "G5",
+      "D5",
+      "A5",
+      "G5"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "i-want-to-know-what-love-is-foreigner",
+    "title": "I Want to Know What Love Is",
+    "artist": "Foreigner",
+    "year": 1984,
+    "genre": "rock",
+    "subgenre": "arena rock",
+    "difficulty": "beginner",
+    "tags": [
+      "80s",
+      "power ballad",
+      "arena rock",
+      "emotional",
+      "gospel choir"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 62,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "Am",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "Am",
+          "C",
+          "G",
+          "G",
+          "Am",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "D",
+          "C",
+          "G",
+          "Am",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Am",
+      "C",
+      "G",
+      "G",
+      "Am",
+      "C",
+      "G",
+      "G",
+      "Am",
+      "C",
+      "D",
+      "C",
+      "G",
+      "Am",
+      "D",
+      "C",
+      "G",
+      "Am",
+      "D",
+      "G",
+      "Am",
+      "C",
+      "G",
+      "G",
+      "Am",
+      "C",
+      "D",
+      "C",
+      "G",
+      "Am",
+      "D",
+      "C",
+      "G",
+      "Am",
+      "D",
+      "G",
+      "Am",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "dont-stop-believin-journey",
+    "title": "Don't Stop Believin'",
+    "artist": "Journey",
+    "year": 1981,
+    "genre": "rock",
+    "subgenre": "arena rock",
+    "difficulty": "beginner",
+    "tags": [
+      "80s",
+      "arena rock",
+      "iconic",
+      "singalong",
+      "classic rock"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 119,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E",
+          "B",
+          "C#m",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "B",
+          "C#m",
+          "A",
+          "E",
+          "B",
+          "Abm",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "E",
+          "B",
+          "C#m",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "B",
+      "C#m",
+      "A",
+      "E",
+      "B",
+      "C#m",
+      "A",
+      "E",
+      "B",
+      "Abm",
+      "A",
+      "E",
+      "B",
+      "C#m",
+      "A",
+      "E",
+      "B",
+      "C#m",
+      "A",
+      "E",
+      "B",
+      "Abm",
+      "A",
+      "E",
+      "B",
+      "C#m",
+      "A",
+      "E",
+      "B",
+      "C#m",
+      "A",
+      "E",
+      "B",
+      "C#m",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "open-arms-journey",
+    "title": "Open Arms",
+    "artist": "Journey",
+    "year": 1981,
+    "genre": "rock",
+    "subgenre": "arena rock",
+    "difficulty": "beginner",
+    "tags": [
+      "80s",
+      "power ballad",
+      "arena rock",
+      "romantic",
+      "Journey"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 62,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "A/C#",
+          "Bm",
+          "G",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "A",
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "A/C#",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "D",
+      "A/C#",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "A/C#",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "crazy-on-you-heart",
+    "title": "Crazy on You",
+    "artist": "Heart",
+    "year": 1976,
+    "genre": "rock",
+    "subgenre": "classic rock",
+    "difficulty": "advanced",
+    "tags": [
+      "classic rock",
+      "70s",
+      "acoustic intro",
+      "female vocalist",
+      "guitar-driven"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Am",
+          "G",
+          "F",
+          "G",
+          "Am",
+          "G",
+          "F",
+          "E"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "G",
+          "F",
+          "G",
+          "Am",
+          "G",
+          "F",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "C",
+          "G",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "G",
+      "F",
+      "G",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "Am",
+      "G",
+      "F",
+      "G",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G",
+      "D",
+      "Am",
+      "G",
+      "F",
+      "G",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G",
+      "D",
+      "Am",
+      "G",
+      "F",
+      "E"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "alone-heart",
+    "title": "Alone",
+    "artist": "Heart",
+    "year": 1987,
+    "genre": "rock",
+    "subgenre": "arena rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "80s",
+      "power ballad",
+      "female vocalist",
+      "arena rock",
+      "emotional"
+    ],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Bm",
+          "A",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Bm",
+          "A",
+          "G",
+          "A",
+          "Bm",
+          "A",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "A",
+          "Bm",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bm",
+      "A",
+      "G",
+      "A",
+      "Bm",
+      "A",
+      "G",
+      "A",
+      "Bm",
+      "A",
+      "G",
+      "D",
+      "G",
+      "A",
+      "Bm",
+      "G",
+      "A",
+      "D",
+      "Bm",
+      "A",
+      "G",
+      "A",
+      "Bm",
+      "A",
+      "G",
+      "D",
+      "G",
+      "A",
+      "Bm",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "Bm",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "africa-toto",
+    "title": "Africa",
+    "artist": "Toto",
+    "year": 1982,
+    "genre": "rock",
+    "subgenre": "soft rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "80s",
+      "soft rock",
+      "iconic",
+      "pop rock",
+      "keyboard"
+    ],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 93,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "F#m",
+          "D",
+          "B",
+          "F#m",
+          "D",
+          "B"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "F#m",
+          "D",
+          "B",
+          "F#m",
+          "D",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Ab",
+          "Bb",
+          "Fm",
+          "Eb",
+          "Db",
+          "Ab",
+          "Eb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F#m",
+      "D",
+      "B",
+      "F#m",
+      "D",
+      "B",
+      "F#m",
+      "D",
+      "B",
+      "F#m",
+      "D",
+      "E",
+      "Ab",
+      "Bb",
+      "Fm",
+      "Eb",
+      "Db",
+      "Ab",
+      "Eb",
+      "F#m",
+      "D",
+      "B",
+      "F#m",
+      "D",
+      "E",
+      "Ab",
+      "Bb",
+      "Fm",
+      "Eb",
+      "Db",
+      "Ab",
+      "Eb",
+      "Ab",
+      "Bb",
+      "Fm",
+      "Eb",
+      "Db",
+      "Ab",
+      "Eb"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "rosanna-toto",
+    "title": "Rosanna",
+    "artist": "Toto",
+    "year": 1982,
+    "genre": "rock",
+    "subgenre": "soft rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "80s",
+      "pop rock",
+      "groove",
+      "keyboard",
+      "shuffle"
+    ],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 113,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Eb",
+          "Bb",
+          "Ab",
+          "Eb"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Eb",
+          "Bb",
+          "Ab",
+          "Cm",
+          "Bb",
+          "Ab"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Ab",
+          "Bb",
+          "Eb",
+          "Ab",
+          "Bb",
+          "Eb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Eb",
+      "Bb",
+      "Ab",
+      "Eb",
+      "Eb",
+      "Bb",
+      "Ab",
+      "Cm",
+      "Bb",
+      "Ab",
+      "Ab",
+      "Bb",
+      "Eb",
+      "Ab",
+      "Bb",
+      "Eb",
+      "Eb",
+      "Bb",
+      "Ab",
+      "Cm",
+      "Bb",
+      "Ab",
+      "Ab",
+      "Bb",
+      "Eb",
+      "Ab",
+      "Bb",
+      "Eb",
+      "Eb",
+      "Bb",
+      "Ab",
+      "Eb"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "pour-some-sugar-on-me-def-leppard",
+    "title": "Pour Some Sugar on Me",
+    "artist": "Def Leppard",
+    "year": 1987,
+    "genre": "rock",
+    "subgenre": "glam metal",
+    "difficulty": "intermediate",
+    "tags": [
+      "80s",
+      "glam metal",
+      "arena rock",
+      "anthemic",
+      "catchy"
+    ],
+    "capo": 0,
+    "key": "C#",
+    "bpm": 94,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "C5",
+          "A5",
+          "E5",
+          "B5"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "C5",
+          "A5",
+          "E5",
+          "B5",
+          "C5",
+          "A5",
+          "E5",
+          "F#5"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A5",
+          "B5",
+          "C5",
+          "A5",
+          "B5",
+          "E5"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C5",
+      "A5",
+      "E5",
+      "B5",
+      "C5",
+      "A5",
+      "E5",
+      "B5",
+      "C5",
+      "A5",
+      "E5",
+      "F#5",
+      "A5",
+      "B5",
+      "C5",
+      "A5",
+      "B5",
+      "E5",
+      "C5",
+      "A5",
+      "E5",
+      "B5",
+      "C5",
+      "A5",
+      "E5",
+      "F#5",
+      "A5",
+      "B5",
+      "C5",
+      "A5",
+      "B5",
+      "E5",
+      "A5",
+      "B5",
+      "C5",
+      "A5",
+      "B5",
+      "E5"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "love-bites-def-leppard",
+    "title": "Love Bites",
+    "artist": "Def Leppard",
+    "year": 1988,
+    "genre": "rock",
+    "subgenre": "glam metal",
+    "difficulty": "intermediate",
+    "tags": [
+      "80s",
+      "power ballad",
+      "glam metal",
+      "emotional",
+      "Def Leppard"
+    ],
+    "capo": 0,
+    "key": "B",
+    "bpm": 66,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "B",
+          "E",
+          "F#",
+          "B"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "B",
+          "E",
+          "F#",
+          "B",
+          "Abm",
+          "E",
+          "F#"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "E",
+          "F#",
+          "B",
+          "E",
+          "F#",
+          "B"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "B",
+      "E",
+      "F#",
+      "B",
+      "B",
+      "E",
+      "F#",
+      "B",
+      "Abm",
+      "E",
+      "F#",
+      "E",
+      "F#",
+      "B",
+      "E",
+      "F#",
+      "B",
+      "B",
+      "E",
+      "F#",
+      "B",
+      "Abm",
+      "E",
+      "F#",
+      "E",
+      "F#",
+      "B",
+      "E",
+      "F#",
+      "B",
+      "E",
+      "F#",
+      "B",
+      "E",
+      "F#",
+      "B"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "photograph-def-leppard",
+    "title": "Photograph",
+    "artist": "Def Leppard",
+    "year": 1983,
+    "genre": "rock",
+    "subgenre": "glam metal",
+    "difficulty": "intermediate",
+    "tags": [
+      "80s",
+      "glam metal",
+      "riff",
+      "hard rock",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 121,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E5",
+          "D5",
+          "A5",
+          "E5"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E5",
+          "D5",
+          "A5",
+          "E5",
+          "E5",
+          "A5",
+          "B5"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A5",
+          "B5",
+          "E5",
+          "A5",
+          "B5",
+          "E5"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E5",
+      "D5",
+      "A5",
+      "E5",
+      "E5",
+      "D5",
+      "A5",
+      "E5",
+      "E5",
+      "A5",
+      "B5",
+      "A5",
+      "B5",
+      "E5",
+      "A5",
+      "B5",
+      "E5",
+      "E5",
+      "D5",
+      "A5",
+      "E5",
+      "E5",
+      "A5",
+      "B5",
+      "A5",
+      "B5",
+      "E5",
+      "A5",
+      "B5",
+      "E5",
+      "E5",
+      "D5",
+      "A5",
+      "E5"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "is-this-love-whitesnake",
+    "title": "Is This Love",
+    "artist": "Whitesnake",
+    "year": 1987,
+    "genre": "rock",
+    "subgenre": "glam metal",
+    "difficulty": "beginner",
+    "tags": [
+      "80s",
+      "power ballad",
+      "glam metal",
+      "romantic",
+      "Whitesnake"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 64,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "A",
+          "D",
+          "A",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "D",
+          "E",
+          "A",
+          "D",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "E",
+          "A",
+          "D",
+          "E",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "D",
+      "A",
+      "D",
+      "A",
+      "D",
+      "E",
+      "A",
+      "D",
+      "E",
+      "D",
+      "E",
+      "A",
+      "D",
+      "E",
+      "A",
+      "A",
+      "D",
+      "E",
+      "A",
+      "D",
+      "E",
+      "D",
+      "E",
+      "A",
+      "D",
+      "E",
+      "A",
+      "D",
+      "E",
+      "A",
+      "D",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "here-i-go-again-whitesnake",
+    "title": "Here I Go Again",
+    "artist": "Whitesnake",
+    "year": 1982,
+    "genre": "rock",
+    "subgenre": "glam metal",
+    "difficulty": "intermediate",
+    "tags": [
+      "80s",
+      "arena rock",
+      "glam metal",
+      "anthem",
+      "Whitesnake"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 144,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "D",
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "C",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "C",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "still-of-the-night-whitesnake",
+    "title": "Still of the Night",
+    "artist": "Whitesnake",
+    "year": 1987,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "80s",
+      "hard rock",
+      "heavy",
+      "Led Zeppelin influenced",
+      "riff"
+    ],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Em",
+          "D",
+          "Em",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Em",
+          "D",
+          "Em",
+          "A",
+          "Em",
+          "D",
+          "C",
+          "B7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Em",
+          "G",
+          "D",
+          "A",
+          "Em",
+          "G",
+          "D",
+          "B7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Em",
+      "D",
+      "Em",
+      "D",
+      "Em",
+      "D",
+      "Em",
+      "A",
+      "Em",
+      "D",
+      "C",
+      "B7",
+      "Em",
+      "G",
+      "D",
+      "A",
+      "Em",
+      "G",
+      "D",
+      "B7",
+      "Em",
+      "D",
+      "Em",
+      "A",
+      "Em",
+      "D",
+      "C",
+      "B7",
+      "Em",
+      "G",
+      "D",
+      "A",
+      "Em",
+      "G",
+      "D",
+      "B7",
+      "Em",
+      "D",
+      "Em",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "wanted-dead-or-alive-bon-jovi",
+    "title": "Wanted Dead or Alive",
+    "artist": "Bon Jovi",
+    "year": 1986,
+    "genre": "rock",
+    "subgenre": "glam metal",
+    "difficulty": "intermediate",
+    "tags": [
+      "80s",
+      "power ballad",
+      "glam metal",
+      "western theme",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "D5",
+          "D",
+          "C",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "C",
+          "G",
+          "D",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "A",
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D5",
+      "D",
+      "C",
+      "G",
+      "D",
+      "D",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "livin-on-a-prayer-bon-jovi",
+    "title": "Livin' on a Prayer",
+    "artist": "Bon Jovi",
+    "year": 1986,
+    "genre": "rock",
+    "subgenre": "glam metal",
+    "difficulty": "intermediate",
+    "tags": [
+      "80s",
+      "arena rock",
+      "glam metal",
+      "anthem",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 123,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Em",
+          "C",
+          "D",
+          "Em"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Em",
+          "C",
+          "D",
+          "Em",
+          "Em",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "Pre-Chorus",
+        "chords": [
+          "C",
+          "D",
+          "Em",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "D",
+          "Em",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Em",
+      "C",
+      "D",
+      "Em",
+      "Em",
+      "C",
+      "D",
+      "Em",
+      "Em",
+      "C",
+      "D",
+      "C",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "C",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "Em",
+      "Em",
+      "C",
+      "D",
+      "C",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "C",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Pre-Chorus",
+      "Chorus",
+      "Verse",
+      "Pre-Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "jessies-girl-rick-springfield",
+    "title": "Jessie's Girl",
+    "artist": "Rick Springfield",
+    "year": 1981,
+    "genre": "rock",
+    "subgenre": "new wave",
+    "difficulty": "intermediate",
+    "tags": [
+      "80s",
+      "new wave",
+      "power pop",
+      "catchy",
+      "MTV era"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 135,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "D",
+          "A",
+          "Bm",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "D",
+          "A",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "A",
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "E",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "E",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "keep-on-loving-you-reo-speedwagon",
+    "title": "Keep On Loving You",
+    "artist": "REO Speedwagon",
+    "year": 1981,
+    "genre": "rock",
+    "subgenre": "arena rock",
+    "difficulty": "beginner",
+    "tags": [
+      "80s",
+      "power ballad",
+      "arena rock",
+      "romantic",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "D",
+          "A/C#",
+          "Bm",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "A/C#",
+          "Bm",
+          "G",
+          "D",
+          "A",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "A",
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "A/C#",
+      "Bm",
+      "G",
+      "D",
+      "D",
+      "A/C#",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "G",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "A/C#",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "G",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "cant-fight-this-feeling-reo-speedwagon",
+    "title": "Can't Fight This Feeling",
+    "artist": "REO Speedwagon",
+    "year": 1985,
+    "genre": "rock",
+    "subgenre": "arena rock",
+    "difficulty": "beginner",
+    "tags": [
+      "80s",
+      "power ballad",
+      "arena rock",
+      "romantic",
+      "REO"
+    ],
+    "capo": 0,
+    "key": "B",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "B",
+          "F#",
+          "E",
+          "B",
+          "Abm",
+          "F#"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "E",
+          "F#",
+          "B",
+          "E",
+          "F#",
+          "B"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "B",
+      "F#",
+      "E",
+      "B",
+      "Abm",
+      "F#",
+      "B",
+      "F#",
+      "E",
+      "B",
+      "Abm",
+      "F#",
+      "E",
+      "F#",
+      "B",
+      "E",
+      "F#",
+      "B",
+      "B",
+      "F#",
+      "E",
+      "B",
+      "Abm",
+      "F#",
+      "E",
+      "F#",
+      "B",
+      "E",
+      "F#",
+      "B",
+      "E",
+      "F#",
+      "B",
+      "E",
+      "F#",
+      "B"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "money-for-nothing-dire-straits",
+    "title": "Money for Nothing",
+    "artist": "Dire Straits",
+    "year": 1985,
+    "genre": "rock",
+    "subgenre": "classic rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "80s",
+      "guitar riff",
+      "hard rock",
+      "MTV",
+      "classic rock"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 134,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G5",
+          "Bb5",
+          "C5",
+          "G5"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G5",
+          "Bb5",
+          "C5",
+          "G5",
+          "F5",
+          "C5",
+          "G5"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C5",
+          "Bb5",
+          "G5",
+          "C5",
+          "Bb5",
+          "G5"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G5",
+      "Bb5",
+      "C5",
+      "G5",
+      "G5",
+      "Bb5",
+      "C5",
+      "G5",
+      "F5",
+      "C5",
+      "G5",
+      "C5",
+      "Bb5",
+      "G5",
+      "C5",
+      "Bb5",
+      "G5",
+      "G5",
+      "Bb5",
+      "C5",
+      "G5",
+      "F5",
+      "C5",
+      "G5",
+      "C5",
+      "Bb5",
+      "G5",
+      "C5",
+      "Bb5",
+      "G5",
+      "G5",
+      "Bb5",
+      "C5",
+      "G5"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "sultans-of-swing-dire-straits",
+    "title": "Sultans of Swing",
+    "artist": "Dire Straits",
+    "year": 1978,
+    "genre": "rock",
+    "subgenre": "classic rock",
+    "difficulty": "advanced",
+    "tags": [
+      "classic rock",
+      "70s",
+      "guitar solo",
+      "storytelling",
+      "Mark Knopfler"
+    ],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Dm",
+          "C",
+          "Bb",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Dm",
+          "C",
+          "Bb",
+          "A",
+          "Dm",
+          "C",
+          "Bb",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Bb",
+          "C",
+          "Dm",
+          "Bb",
+          "C",
+          "F"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "C",
+      "Bb",
+      "C",
+      "Dm",
+      "C",
+      "Bb",
+      "A",
+      "Dm",
+      "C",
+      "Bb",
+      "C",
+      "Bb",
+      "C",
+      "Dm",
+      "Bb",
+      "C",
+      "F",
+      "Dm",
+      "C",
+      "Bb",
+      "A",
+      "Dm",
+      "C",
+      "Bb",
+      "C",
+      "Bb",
+      "C",
+      "Dm",
+      "Bb",
+      "C",
+      "F",
+      "Dm",
+      "C",
+      "Bb",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "magic-man-heart",
+    "title": "Magic Man",
+    "artist": "Heart",
+    "year": 1976,
+    "genre": "rock",
+    "subgenre": "classic rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic rock",
+      "70s",
+      "female vocalist",
+      "hard rock",
+      "Heart"
+    ],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Em",
+          "D",
+          "Em",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Em",
+          "D",
+          "C",
+          "D",
+          "Em",
+          "D",
+          "Am",
+          "B7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "B7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Em",
+      "D",
+      "Em",
+      "D",
+      "Em",
+      "D",
+      "C",
+      "D",
+      "Em",
+      "D",
+      "Am",
+      "B7",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "B7",
+      "Em",
+      "D",
+      "C",
+      "D",
+      "Em",
+      "D",
+      "Am",
+      "B7",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "B7",
+      "Em",
+      "D",
+      "Em",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "barracuda-heart",
+    "title": "Barracuda",
+    "artist": "Heart",
+    "year": 1977,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "classic rock",
+      "70s",
+      "riff",
+      "hard rock",
+      "female vocalist"
+    ],
+    "capo": 0,
+    "key": "E5",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E5",
+          "D5",
+          "E5",
+          "D5"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E5",
+          "D5",
+          "A5",
+          "G5",
+          "E5",
+          "D5",
+          "C5"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A5",
+          "B5",
+          "E5",
+          "A5",
+          "B5",
+          "E5"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E5",
+      "D5",
+      "E5",
+      "D5",
+      "E5",
+      "D5",
+      "A5",
+      "G5",
+      "E5",
+      "D5",
+      "C5",
+      "A5",
+      "B5",
+      "E5",
+      "A5",
+      "B5",
+      "E5",
+      "E5",
+      "D5",
+      "A5",
+      "G5",
+      "E5",
+      "D5",
+      "C5",
+      "A5",
+      "B5",
+      "E5",
+      "A5",
+      "B5",
+      "E5",
+      "E5",
+      "D5",
+      "E5",
+      "D5"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  }
+]

@@ -1,0 +1,4959 @@
+[
+  {
+    "id": "crash-into-me-dave-matthews-band",
+    "title": "Crash Into Me",
+    "artist": "Dave Matthews Band",
+    "year": 1996,
+    "genre": "rock",
+    "subgenre": "jam rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "acoustic rock",
+      "romantic",
+      "DMB",
+      "fingerpicking"
+    ],
+    "capo": 2,
+    "key": "D",
+    "bpm": 93,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "G",
+          "Bm",
+          "A",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "A",
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "D",
+      "G",
+      "D",
+      "G",
+      "D",
+      "G",
+      "Bm",
+      "A",
+      "G",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "G",
+      "D",
+      "G",
+      "Bm",
+      "A",
+      "G",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "satellite-dave-matthews-band",
+    "title": "Satellite",
+    "artist": "Dave Matthews Band",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "jam rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "acoustic rock",
+      "groove",
+      "DMB",
+      "fingerpicking"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 114,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E",
+          "A",
+          "Bm",
+          "E"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "A",
+          "Bm",
+          "E",
+          "E",
+          "A",
+          "B7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "E",
+          "Bm",
+          "A",
+          "B7",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "A",
+      "Bm",
+      "E",
+      "E",
+      "A",
+      "Bm",
+      "E",
+      "E",
+      "A",
+      "B7",
+      "A",
+      "E",
+      "Bm",
+      "A",
+      "B7",
+      "E",
+      "E",
+      "A",
+      "Bm",
+      "E",
+      "E",
+      "A",
+      "B7",
+      "A",
+      "E",
+      "Bm",
+      "A",
+      "B7",
+      "E",
+      "E",
+      "A",
+      "Bm",
+      "E"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "ants-marching-dave-matthews-band",
+    "title": "Ants Marching",
+    "artist": "Dave Matthews Band",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "jam rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "jam rock",
+      "upbeat",
+      "horn-driven",
+      "DMB"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "D",
+          "A",
+          "Bm",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "D",
+          "A",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "A",
+          "Bm",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "G",
+      "G",
+      "A",
+      "Bm",
+      "G",
+      "A",
+      "D",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "G",
+      "G",
+      "A",
+      "Bm",
+      "G",
+      "A",
+      "D",
+      "D",
+      "A",
+      "Bm",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "what-i-got-sublime",
+    "title": "What I Got",
+    "artist": "Sublime",
+    "year": 1996,
+    "genre": "rock",
+    "subgenre": "ska punk",
+    "difficulty": "beginner",
+    "tags": [
+      "90s",
+      "ska punk",
+      "reggae rock",
+      "laid-back",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "G",
+          "D",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "D",
+      "G",
+      "D",
+      "G",
+      "D",
+      "G",
+      "D",
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "D",
+      "G",
+      "D",
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "santeria-sublime",
+    "title": "Santeria",
+    "artist": "Sublime",
+    "year": 1996,
+    "genre": "rock",
+    "subgenre": "ska punk",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "ska punk",
+      "reggae rock",
+      "bluesy",
+      "groovy"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 86,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E",
+          "Ab7",
+          "C#m",
+          "A",
+          "E",
+          "B"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "Ab7",
+          "C#m",
+          "A",
+          "E",
+          "B",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "E",
+          "B",
+          "A",
+          "E",
+          "B"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "Ab7",
+      "C#m",
+      "A",
+      "E",
+      "B",
+      "E",
+      "Ab7",
+      "C#m",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "B",
+      "A",
+      "E",
+      "B",
+      "E",
+      "Ab7",
+      "C#m",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "B",
+      "A",
+      "E",
+      "B",
+      "E",
+      "Ab7",
+      "C#m",
+      "A",
+      "E",
+      "B"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "badfish-sublime",
+    "title": "Badfish",
+    "artist": "Sublime",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "ska punk",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "reggae rock",
+      "ska",
+      "laid-back",
+      "Sublime"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "A",
+          "D",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "D",
+          "G",
+          "A",
+          "A",
+          "D",
+          "G",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "A",
+          "E",
+          "D",
+          "A",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "D",
+      "G",
+      "A",
+      "A",
+      "D",
+      "G",
+      "A",
+      "A",
+      "D",
+      "G",
+      "E",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A",
+      "E",
+      "A",
+      "D",
+      "G",
+      "A",
+      "A",
+      "D",
+      "G",
+      "E",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A",
+      "E",
+      "A",
+      "D",
+      "G",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "doin-time-sublime",
+    "title": "Doin' Time",
+    "artist": "Sublime",
+    "year": 1996,
+    "genre": "rock",
+    "subgenre": "ska punk",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "reggae rock",
+      "Gershwin sample",
+      "groove",
+      "Sublime"
+    ],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Gm",
+          "Cm",
+          "Gm",
+          "Cm"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Gm",
+          "Cm",
+          "Gm",
+          "D7",
+          "Gm",
+          "Cm",
+          "Gm",
+          "D7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Cm",
+          "Gm",
+          "D7",
+          "Cm",
+          "Gm",
+          "D7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Gm",
+      "Cm",
+      "Gm",
+      "Cm",
+      "Gm",
+      "Cm",
+      "Gm",
+      "D7",
+      "Gm",
+      "Cm",
+      "Gm",
+      "D7",
+      "Cm",
+      "Gm",
+      "D7",
+      "Cm",
+      "Gm",
+      "D7",
+      "Gm",
+      "Cm",
+      "Gm",
+      "D7",
+      "Gm",
+      "Cm",
+      "Gm",
+      "D7",
+      "Cm",
+      "Gm",
+      "D7",
+      "Cm",
+      "Gm",
+      "D7",
+      "Gm",
+      "Cm",
+      "Gm",
+      "Cm"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "40oz-to-freedom-sublime",
+    "title": "40oz. to Freedom",
+    "artist": "Sublime",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "ska punk",
+    "difficulty": "beginner",
+    "tags": [
+      "90s",
+      "ska punk",
+      "reggae",
+      "acoustic",
+      "Sublime"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "D",
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "drive-incubus",
+    "title": "Drive",
+    "artist": "Incubus",
+    "year": 2000,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "alternative rock",
+      "mellow",
+      "introspective",
+      "catchy"
+    ],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Em7",
+          "Am7",
+          "Em7",
+          "Am7"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Em7",
+          "Am7",
+          "Em7",
+          "Am7",
+          "Cmaj7",
+          "Gmaj7",
+          "Am7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "Am",
+          "Em",
+          "G",
+          "Am",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Em7",
+      "Am7",
+      "Em7",
+      "Am7",
+      "Em7",
+      "Am7",
+      "Em7",
+      "Am7",
+      "Cmaj7",
+      "Gmaj7",
+      "Am7",
+      "G",
+      "Am",
+      "Em",
+      "G",
+      "Am",
+      "C",
+      "Em7",
+      "Am7",
+      "Em7",
+      "Am7",
+      "Cmaj7",
+      "Gmaj7",
+      "Am7",
+      "G",
+      "Am",
+      "Em",
+      "G",
+      "Am",
+      "C",
+      "Em7",
+      "Am7",
+      "Em7",
+      "Am7"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "wish-you-were-here-incubus",
+    "title": "Wish You Were Here",
+    "artist": "Incubus",
+    "year": 2001,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "alternative rock",
+      "acoustic",
+      "romantic",
+      "Incubus"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "A",
+          "B",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "E",
+          "B",
+          "A",
+          "E",
+          "B"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "B",
+      "A",
+      "A",
+      "E",
+      "B",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "A",
+      "B",
+      "A",
+      "A",
+      "E",
+      "B",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "stellar-incubus",
+    "title": "Stellar",
+    "artist": "Incubus",
+    "year": 1999,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "alternative rock",
+      "atmospheric",
+      "romantic",
+      "Incubus"
+    ],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Bm",
+          "F#m",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Bm",
+          "F#m",
+          "G",
+          "A",
+          "Bm",
+          "F#m",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "A",
+          "Bm",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bm",
+      "F#m",
+      "G",
+      "A",
+      "Bm",
+      "F#m",
+      "G",
+      "A",
+      "Bm",
+      "F#m",
+      "G",
+      "A",
+      "G",
+      "A",
+      "Bm",
+      "G",
+      "A",
+      "D",
+      "Bm",
+      "F#m",
+      "G",
+      "A",
+      "Bm",
+      "F#m",
+      "G",
+      "A",
+      "G",
+      "A",
+      "Bm",
+      "G",
+      "A",
+      "D",
+      "Bm",
+      "F#m",
+      "G",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "friend-of-the-devil-grateful-dead",
+    "title": "Friend of the Devil",
+    "artist": "Grateful Dead",
+    "year": 1970,
+    "genre": "rock",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "70s",
+      "folk rock",
+      "Americana",
+      "acoustic",
+      "Jerry Garcia"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Am",
+          "D",
+          "G",
+          "Am",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "D",
+      "Am",
+      "D",
+      "G",
+      "Am",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "D",
+      "Am",
+      "D",
+      "G",
+      "Am",
+      "D",
+      "G",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "ripple-grateful-dead",
+    "title": "Ripple",
+    "artist": "Grateful Dead",
+    "year": 1970,
+    "genre": "rock",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": [
+      "70s",
+      "folk rock",
+      "acoustic",
+      "peaceful",
+      "philosophical"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "D",
+          "G",
+          "C",
+          "G",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "C",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "truckin-grateful-dead",
+    "title": "Truckin'",
+    "artist": "Grateful Dead",
+    "year": 1970,
+    "genre": "rock",
+    "subgenre": "rock and roll",
+    "difficulty": "intermediate",
+    "tags": [
+      "70s",
+      "rock and roll",
+      "Americana",
+      "storytelling",
+      "road song"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "B"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "B",
+          "E",
+          "A",
+          "B"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "E",
+          "B",
+          "A",
+          "E",
+          "B"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "B",
+      "A",
+      "E",
+      "B",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "B",
+      "A",
+      "E",
+      "B",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "B"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "touch-of-grey-grateful-dead",
+    "title": "Touch of Grey",
+    "artist": "Grateful Dead",
+    "year": 1987,
+    "genre": "rock",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": [
+      "80s",
+      "folk rock",
+      "optimistic",
+      "MTV hit",
+      "Grateful Dead"
+    ],
+    "capo": 2,
+    "key": "A",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "A",
+          "D",
+          "A",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "D",
+          "E",
+          "A",
+          "D",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "E",
+          "A",
+          "D",
+          "E",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "D",
+      "A",
+      "D",
+      "A",
+      "D",
+      "E",
+      "A",
+      "D",
+      "E",
+      "D",
+      "E",
+      "A",
+      "D",
+      "E",
+      "A",
+      "A",
+      "D",
+      "E",
+      "A",
+      "D",
+      "E",
+      "D",
+      "E",
+      "A",
+      "D",
+      "E",
+      "A",
+      "A",
+      "D",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "fire-on-the-mountain-grateful-dead",
+    "title": "Fire on the Mountain",
+    "artist": "Grateful Dead",
+    "year": 1978,
+    "genre": "rock",
+    "subgenre": "psychedelic rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "70s",
+      "psychedelic rock",
+      "jam",
+      "groove",
+      "Grateful Dead"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "A",
+          "G",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "G",
+          "D",
+          "A",
+          "A",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "A",
+          "G",
+          "D",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "G",
+      "D",
+      "A",
+      "A",
+      "G",
+      "D",
+      "A",
+      "A",
+      "G",
+      "D",
+      "D",
+      "A",
+      "G",
+      "D",
+      "A",
+      "A",
+      "G",
+      "D",
+      "A",
+      "A",
+      "G",
+      "D",
+      "D",
+      "A",
+      "G",
+      "D",
+      "A",
+      "A",
+      "G",
+      "D",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "casey-jones-grateful-dead",
+    "title": "Casey Jones",
+    "artist": "Grateful Dead",
+    "year": 1970,
+    "genre": "rock",
+    "subgenre": "rock and roll",
+    "difficulty": "intermediate",
+    "tags": [
+      "70s",
+      "rock and roll",
+      "train song",
+      "storytelling",
+      "Grateful Dead"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 133,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "A",
+          "D",
+          "A",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "D",
+          "A",
+          "D",
+          "E",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "A",
+          "E",
+          "D",
+          "A",
+          "E"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "D",
+          "A",
+          "G",
+          "D",
+          "A",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "D",
+      "A",
+      "D",
+      "A",
+      "D",
+      "A",
+      "D",
+      "E",
+      "D",
+      "A",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A",
+      "E",
+      "A",
+      "D",
+      "A",
+      "D",
+      "E",
+      "D",
+      "A",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A",
+      "G",
+      "D",
+      "A",
+      "G",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A",
+      "E"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Bridge",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "scarlet-begonias-grateful-dead",
+    "title": "Scarlet Begonias",
+    "artist": "Grateful Dead",
+    "year": 1974,
+    "genre": "rock",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "70s",
+      "folk rock",
+      "reggae influence",
+      "groove",
+      "Grateful Dead"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "B",
+          "A",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "E",
+          "B",
+          "A",
+          "E",
+          "B"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "B",
+      "A",
+      "E",
+      "A",
+      "E",
+      "B",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "B",
+      "A",
+      "E",
+      "A",
+      "E",
+      "B",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "sugar-magnolia-grateful-dead",
+    "title": "Sugar Magnolia",
+    "artist": "Grateful Dead",
+    "year": 1970,
+    "genre": "rock",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "70s",
+      "folk rock",
+      "upbeat",
+      "joyful",
+      "Grateful Dead"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "A",
+          "D",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "D",
+          "G",
+          "A",
+          "A",
+          "D",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "A",
+          "E",
+          "D",
+          "A",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "D",
+      "G",
+      "A",
+      "A",
+      "D",
+      "G",
+      "A",
+      "A",
+      "D",
+      "E",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A",
+      "E",
+      "A",
+      "D",
+      "G",
+      "A",
+      "A",
+      "D",
+      "E",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A",
+      "E",
+      "A",
+      "D",
+      "G",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "amber-311",
+    "title": "Amber",
+    "artist": "311",
+    "year": 2001,
+    "genre": "rock",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "reggae rock",
+      "acoustic",
+      "mellow",
+      "311"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Em",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "G",
+      "D",
+      "Em",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "down-311",
+    "title": "Down",
+    "artist": "311",
+    "year": 1996,
+    "genre": "rock",
+    "subgenre": "reggae rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "reggae rock",
+      "funk metal",
+      "upbeat",
+      "311"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 106,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E5",
+          "A5",
+          "B5",
+          "E5"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E5",
+          "A5",
+          "B5",
+          "E5",
+          "E5",
+          "A5",
+          "B5"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A5",
+          "B5",
+          "E5",
+          "A5",
+          "B5",
+          "E5"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E5",
+      "A5",
+      "B5",
+      "E5",
+      "E5",
+      "A5",
+      "B5",
+      "E5",
+      "E5",
+      "A5",
+      "B5",
+      "A5",
+      "B5",
+      "E5",
+      "A5",
+      "B5",
+      "E5",
+      "E5",
+      "A5",
+      "B5",
+      "E5",
+      "E5",
+      "A5",
+      "B5",
+      "A5",
+      "B5",
+      "E5",
+      "A5",
+      "B5",
+      "E5",
+      "E5",
+      "A5",
+      "B5",
+      "E5"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "run-around-blues-traveler",
+    "title": "Run-Around",
+    "artist": "Blues Traveler",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "jam rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "jam rock",
+      "harmonica",
+      "feel-good",
+      "radio hit"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 134,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "Am",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "Am",
+          "C",
+          "D",
+          "G",
+          "Am",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "D",
+          "G",
+          "Am",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Am",
+      "C",
+      "D",
+      "G",
+      "Am",
+      "C",
+      "D",
+      "G",
+      "Am",
+      "C",
+      "D",
+      "C",
+      "D",
+      "G",
+      "Am",
+      "C",
+      "D",
+      "G",
+      "G",
+      "Am",
+      "C",
+      "D",
+      "G",
+      "Am",
+      "C",
+      "D",
+      "C",
+      "D",
+      "G",
+      "Am",
+      "C",
+      "D",
+      "G",
+      "G",
+      "Am",
+      "C",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "hook-blues-traveler",
+    "title": "Hook",
+    "artist": "Blues Traveler",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "jam rock",
+    "difficulty": "beginner",
+    "tags": [
+      "90s",
+      "jam rock",
+      "self-referential",
+      "harmonica",
+      "pop hook"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "the-general-dispatch",
+    "title": "The General",
+    "artist": "Dispatch",
+    "year": 1996,
+    "genre": "rock",
+    "subgenre": "jam rock",
+    "difficulty": "beginner",
+    "tags": [
+      "90s",
+      "indie folk",
+      "acoustic",
+      "storytelling",
+      "anti-war"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 106,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "C",
+          "D",
+          "G",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "C",
+          "G",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "D",
+      "G",
+      "C",
+      "D",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G",
+      "C",
+      "D",
+      "C",
+      "G",
+      "D",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "two-coins-dispatch",
+    "title": "Two Coins",
+    "artist": "Dispatch",
+    "year": 2000,
+    "genre": "rock",
+    "subgenre": "jam rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "indie folk",
+      "acoustic",
+      "laid-back",
+      "Dispatch"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 94,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "A",
+          "B",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "B",
+          "E",
+          "A",
+          "B",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "B",
+      "A",
+      "A",
+      "B",
+      "E",
+      "A",
+      "B",
+      "E",
+      "E",
+      "A",
+      "E",
+      "A",
+      "B",
+      "A",
+      "A",
+      "B",
+      "E",
+      "A",
+      "B",
+      "E",
+      "E",
+      "A",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "that-was-a-crazy-game-of-poker-oar",
+    "title": "That Was a Crazy Game of Poker",
+    "artist": "O.A.R.",
+    "year": 1997,
+    "genre": "rock",
+    "subgenre": "jam rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "jam rock",
+      "acoustic",
+      "college rock",
+      "storytelling"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "D",
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "C",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "C",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "love-and-memories-oar",
+    "title": "Love and Memories",
+    "artist": "O.A.R.",
+    "year": 2005,
+    "genre": "rock",
+    "subgenre": "jam rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "jam rock",
+      "acoustic",
+      "college rock",
+      "nostalgic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "D",
+          "A",
+          "Bm",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "D",
+          "A",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "D",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "G",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "G",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "D",
+      "A",
+      "Bm",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "losing-my-religion-rem",
+    "title": "Losing My Religion",
+    "artist": "R.E.M.",
+    "year": 1991,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "alternative rock",
+      "mandolin",
+      "melancholic",
+      "jangly"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Am",
+          "Em",
+          "Am",
+          "Em"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "Em",
+          "Am",
+          "Em",
+          "F",
+          "G",
+          "Am"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "G",
+          "Am",
+          "F",
+          "G",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "Em",
+      "Am",
+      "Em",
+      "Am",
+      "Em",
+      "Am",
+      "Em",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "Am",
+      "Em",
+      "Am",
+      "Em",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "Am",
+      "Em",
+      "Am",
+      "Em"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "everybody-hurts-rem",
+    "title": "Everybody Hurts",
+    "artist": "R.E.M.",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": [
+      "90s",
+      "alternative rock",
+      "emotional",
+      "ballad",
+      "comforting"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 55,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "G",
+          "Em",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Am",
+          "D",
+          "Am",
+          "D",
+          "G",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "D",
+      "G",
+      "D",
+      "G",
+      "D",
+      "G",
+      "Em",
+      "A",
+      "Am",
+      "D",
+      "Am",
+      "D",
+      "G",
+      "D",
+      "D",
+      "G",
+      "D",
+      "G",
+      "Em",
+      "A",
+      "Am",
+      "D",
+      "Am",
+      "D",
+      "G",
+      "D",
+      "D",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "name-goo-goo-dolls",
+    "title": "Name",
+    "artist": "Goo Goo Dolls",
+    "year": 1995,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": [
+      "90s",
+      "alternative rock",
+      "acoustic",
+      "emotional",
+      "confessional"
+    ],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "F#m",
+          "A",
+          "D",
+          "F#m"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "F#m",
+          "A",
+          "D",
+          "F#m",
+          "A",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "A",
+          "F#m",
+          "D",
+          "A",
+          "F#m"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F#m",
+      "A",
+      "D",
+      "F#m",
+      "F#m",
+      "A",
+      "D",
+      "F#m",
+      "A",
+      "D",
+      "D",
+      "A",
+      "F#m",
+      "D",
+      "A",
+      "F#m",
+      "F#m",
+      "A",
+      "D",
+      "F#m",
+      "A",
+      "D",
+      "D",
+      "A",
+      "F#m",
+      "D",
+      "A",
+      "F#m",
+      "F#m",
+      "A",
+      "D",
+      "F#m"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "iris-goo-goo-dolls",
+    "title": "Iris",
+    "artist": "Goo Goo Dolls",
+    "year": 1998,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "alternative rock",
+      "open tuning",
+      "emotional",
+      "romantic"
+    ],
+    "capo": 0,
+    "key": "B",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Bm",
+          "G",
+          "Bm",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Bm",
+          "G",
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "D",
+          "A",
+          "G",
+          "D",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bm",
+      "G",
+      "Bm",
+      "G",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "G",
+      "D",
+      "A",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "G",
+      "D",
+      "A",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "Bm",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "black-hole-sun-soundgarden",
+    "title": "Black Hole Sun",
+    "artist": "Soundgarden",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "grunge",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "grunge",
+      "psychedelic",
+      "surreal",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "Bb",
+          "Ab",
+          "C",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "F#",
+          "E",
+          "Eb7",
+          "Dsus4",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Bb",
+          "Ab",
+          "G",
+          "C",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Bb",
+      "Ab",
+      "C",
+      "C",
+      "G",
+      "F#",
+      "E",
+      "Eb7",
+      "Dsus4",
+      "D",
+      "Bb",
+      "Ab",
+      "G",
+      "C",
+      "C",
+      "G",
+      "G",
+      "F#",
+      "E",
+      "Eb7",
+      "Dsus4",
+      "D",
+      "Bb",
+      "Ab",
+      "G",
+      "C",
+      "C",
+      "G",
+      "G",
+      "Bb",
+      "Ab",
+      "C",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "spoonful-cream",
+    "title": "White Room",
+    "artist": "Cream",
+    "year": 1968,
+    "genre": "rock",
+    "subgenre": "psychedelic rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "60s",
+      "psychedelic rock",
+      "blues rock",
+      "Clapton",
+      "iconic riff"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Am",
+          "G",
+          "Bb",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "G",
+          "Bb",
+          "C",
+          "Am",
+          "G",
+          "F",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "G",
+          "Am",
+          "G",
+          "F",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "G",
+      "Bb",
+      "C",
+      "Am",
+      "G",
+      "Bb",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "F",
+      "G",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "Am",
+      "G",
+      "Bb",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "F",
+      "G",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "Am",
+      "G",
+      "Bb",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "what-would-you-say-dave-matthews-band",
+    "title": "What Would You Say",
+    "artist": "Dave Matthews Band",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "jam rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "jam rock",
+      "funky",
+      "upbeat",
+      "DMB"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 142,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "D",
+          "G",
+          "C",
+          "D",
+          "Em"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "C",
+      "D",
+      "G",
+      "C",
+      "D",
+      "Em",
+      "G",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "C",
+      "D",
+      "G",
+      "C",
+      "D",
+      "Em",
+      "G",
+      "C",
+      "G",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "stay-human-michael-franti",
+    "title": "Say Hey (I Love You)",
+    "artist": "Michael Franti",
+    "year": 2008,
+    "genre": "rock",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "reggae rock",
+      "upbeat",
+      "feel-good",
+      "pop"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "standing-outside-a-broken-phone-booth-primitive-radio-gods",
+    "title": "Counting Blue Cars",
+    "artist": "Dishwalla",
+    "year": 1995,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": [
+      "90s",
+      "alternative rock",
+      "mellow",
+      "spiritual",
+      "radio hit"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 86,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "Em",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "Em",
+          "C",
+          "D",
+          "G",
+          "Em",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Em",
+          "D",
+          "C",
+          "G",
+          "Em",
+          "D",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "Em",
+      "D",
+      "C",
+      "G",
+      "Em",
+      "D",
+      "C",
+      "G",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "Em",
+      "D",
+      "C",
+      "G",
+      "Em",
+      "D",
+      "C",
+      "G",
+      "G",
+      "Em",
+      "C",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "black-sublime-lyrics",
+    "title": "Garden Grove",
+    "artist": "Sublime",
+    "year": 1996,
+    "genre": "rock",
+    "subgenre": "ska punk",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "ska punk",
+      "reggae rock",
+      "stream of consciousness",
+      "Sublime"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "B"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "B",
+          "E",
+          "A",
+          "B7"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "E",
+          "B7",
+          "A",
+          "E",
+          "B7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "B7",
+      "A",
+      "E",
+      "B7",
+      "A",
+      "E",
+      "B7",
+      "E",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "B7",
+      "A",
+      "E",
+      "B7",
+      "A",
+      "E",
+      "B7",
+      "E",
+      "A",
+      "E",
+      "B"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "all-along-the-watchtower-jimi-hendrix",
+    "title": "All Along the Watchtower",
+    "artist": "Jimi Hendrix",
+    "year": 1968,
+    "genre": "rock",
+    "subgenre": "psychedelic rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "60s",
+      "psychedelic rock",
+      "guitar solo",
+      "Dylan cover",
+      "iconic"
+    ],
+    "capo": 0,
+    "key": "C#m",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "C#m",
+          "B",
+          "A",
+          "B"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "C#m",
+          "B",
+          "A",
+          "B",
+          "C#m",
+          "B",
+          "A",
+          "B"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C#m",
+      "B",
+      "A",
+      "B",
+      "C#m",
+      "B",
+      "A",
+      "B",
+      "C#m",
+      "B",
+      "A",
+      "B",
+      "C#m",
+      "B",
+      "A",
+      "B",
+      "C#m",
+      "B",
+      "A",
+      "B",
+      "C#m",
+      "B",
+      "A",
+      "B",
+      "C#m",
+      "B",
+      "A",
+      "B",
+      "C#m",
+      "B",
+      "A",
+      "B",
+      "C#m",
+      "B",
+      "A",
+      "B",
+      "C#m",
+      "B",
+      "A",
+      "B"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Verse",
+      "Verse",
+      "Outro"
+    ]
+  },
+  {
+    "id": "peaceful-easy-feeling-dispatch",
+    "title": "Flying Horses",
+    "artist": "Dispatch",
+    "year": 2000,
+    "genre": "rock",
+    "subgenre": "jam rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "indie folk",
+      "acoustic",
+      "Dispatch",
+      "groove"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G",
+          "F"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "G",
+          "C",
+          "Am",
+          "F",
+          "G",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "F",
+      "F",
+      "G",
+      "C",
+      "Am",
+      "F",
+      "G",
+      "C",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "F",
+      "F",
+      "G",
+      "C",
+      "Am",
+      "F",
+      "G",
+      "C",
+      "C",
+      "G",
+      "Am",
+      "F"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "wherever-you-will-go-the-calling",
+    "title": "Wherever You Will Go",
+    "artist": "The Calling",
+    "year": 2001,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "alternative rock",
+      "acoustic",
+      "emotional",
+      "radio hit"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "D/F#",
+          "Am",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "D/F#",
+          "Am",
+          "C",
+          "G",
+          "D/F#",
+          "Am",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Am",
+          "C",
+          "G",
+          "D",
+          "Am",
+          "C",
+          "G",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D/F#",
+      "Am",
+      "C",
+      "G",
+      "D/F#",
+      "Am",
+      "C",
+      "G",
+      "D/F#",
+      "Am",
+      "C",
+      "Am",
+      "C",
+      "G",
+      "D",
+      "Am",
+      "C",
+      "G",
+      "D",
+      "G",
+      "D/F#",
+      "Am",
+      "C",
+      "G",
+      "D/F#",
+      "Am",
+      "C",
+      "Am",
+      "C",
+      "G",
+      "D",
+      "Am",
+      "C",
+      "G",
+      "D",
+      "G",
+      "D/F#",
+      "Am",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "long-december-counting-crows",
+    "title": "A Long December",
+    "artist": "Counting Crows",
+    "year": 1996,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": [
+      "90s",
+      "alternative rock",
+      "acoustic",
+      "introspective",
+      "nostalgic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "D",
+          "A",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "A",
+          "G",
+          "D",
+          "Bm",
+          "A",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "A",
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "A",
+      "G",
+      "D",
+      "D",
+      "A",
+      "G",
+      "D",
+      "Bm",
+      "A",
+      "G",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "A",
+      "G",
+      "D",
+      "Bm",
+      "A",
+      "G",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "A",
+      "G",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "mr-jones-counting-crows",
+    "title": "Mr. Jones",
+    "artist": "Counting Crows",
+    "year": 1993,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "alternative rock",
+      "acoustic",
+      "fame",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 135,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Am",
+          "F",
+          "G",
+          "Am"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "F",
+          "G",
+          "Am",
+          "Dm",
+          "Am",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "Am",
+          "F",
+          "G",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "Dm",
+      "Am",
+      "G",
+      "F",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "Dm",
+      "Am",
+      "G",
+      "F",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "Am",
+      "F",
+      "G",
+      "Am"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "good-riddance-time-oar",
+    "title": "City on Down",
+    "artist": "O.A.R.",
+    "year": 2001,
+    "genre": "rock",
+    "subgenre": "jam rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "jam rock",
+      "college rock",
+      "upbeat",
+      "O.A.R."
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 144,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "D",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "D",
+          "C",
+          "G",
+          "Em",
+          "D",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "D",
+          "G",
+          "Em",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "C",
+      "G",
+      "G",
+      "D",
+      "C",
+      "G",
+      "Em",
+      "D",
+      "C",
+      "C",
+      "D",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G",
+      "G",
+      "D",
+      "C",
+      "G",
+      "Em",
+      "D",
+      "C",
+      "C",
+      "D",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G",
+      "G",
+      "D",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "the-beer-oar",
+    "title": "Hey Girl",
+    "artist": "O.A.R.",
+    "year": 2003,
+    "genre": "rock",
+    "subgenre": "jam rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "jam rock",
+      "acoustic",
+      "college rock",
+      "O.A.R."
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E",
+          "A",
+          "B",
+          "E"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "A",
+          "B",
+          "E",
+          "C#m",
+          "A",
+          "B"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "B",
+          "E",
+          "A",
+          "B",
+          "C#m"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "A",
+      "B",
+      "E",
+      "E",
+      "A",
+      "B",
+      "E",
+      "C#m",
+      "A",
+      "B",
+      "A",
+      "B",
+      "E",
+      "A",
+      "B",
+      "C#m",
+      "E",
+      "A",
+      "B",
+      "E",
+      "C#m",
+      "A",
+      "B",
+      "A",
+      "B",
+      "E",
+      "A",
+      "B",
+      "C#m",
+      "E",
+      "A",
+      "B",
+      "E"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "walk-on-the-wild-side-dispatch",
+    "title": "Out Loud",
+    "artist": "Dispatch",
+    "year": 2002,
+    "genre": "rock",
+    "subgenre": "jam rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "indie folk",
+      "acoustic",
+      "college rock",
+      "Dispatch"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "A",
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "D",
+      "A",
+      "D",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "A",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "A",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "G",
+      "D",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "here-for-me-oar",
+    "title": "Shattered (Turn the Car Around)",
+    "artist": "O.A.R.",
+    "year": 2008,
+    "genre": "rock",
+    "subgenre": "jam rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "jam rock",
+      "radio hit",
+      "O.A.R.",
+      "college rock"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "A",
+          "D",
+          "A",
+          "E"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "D",
+          "A",
+          "E",
+          "A",
+          "D",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "E",
+          "A",
+          "D",
+          "E",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "D",
+      "A",
+      "E",
+      "A",
+      "D",
+      "A",
+      "E",
+      "A",
+      "D",
+      "E",
+      "D",
+      "E",
+      "A",
+      "D",
+      "E",
+      "A",
+      "A",
+      "D",
+      "A",
+      "E",
+      "A",
+      "D",
+      "E",
+      "D",
+      "E",
+      "A",
+      "D",
+      "E",
+      "A",
+      "A",
+      "D",
+      "A",
+      "E"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "what-i-got-reprise-sublime",
+    "title": "Sublime (Wrong Way)",
+    "artist": "Sublime",
+    "year": 1996,
+    "genre": "rock",
+    "subgenre": "ska punk",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "ska punk",
+      "reggae rock",
+      "controversial",
+      "Sublime"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "C",
+          "D",
+          "G",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "D",
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "C",
+      "G",
+      "C",
+      "D",
+      "G",
+      "C",
+      "D",
+      "C",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "D",
+      "G",
+      "C",
+      "D",
+      "C",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "anna-begins-counting-crows",
+    "title": "Anna Begins",
+    "artist": "Counting Crows",
+    "year": 1993,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "alternative rock",
+      "acoustic",
+      "introspective",
+      "Counting Crows"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "Cadd9",
+          "G",
+          "Cadd9"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "Cadd9",
+          "Em",
+          "D",
+          "G",
+          "Cadd9",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Em",
+          "D",
+          "Cadd9",
+          "G",
+          "Em",
+          "D",
+          "Cadd9",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Cadd9",
+      "G",
+      "Cadd9",
+      "G",
+      "Cadd9",
+      "Em",
+      "D",
+      "G",
+      "Cadd9",
+      "D",
+      "Em",
+      "D",
+      "Cadd9",
+      "G",
+      "Em",
+      "D",
+      "Cadd9",
+      "D",
+      "G",
+      "Cadd9",
+      "Em",
+      "D",
+      "G",
+      "Cadd9",
+      "D",
+      "Em",
+      "D",
+      "Cadd9",
+      "G",
+      "Em",
+      "D",
+      "Cadd9",
+      "D",
+      "G",
+      "Cadd9",
+      "G",
+      "Cadd9"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "hang-on-little-tomato-pink-martini",
+    "title": "Flake",
+    "artist": "Jack Johnson",
+    "year": 2001,
+    "genre": "rock",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "acoustic",
+      "surf rock",
+      "mellow",
+      "finger-picking"
+    ],
+    "capo": 0,
+    "key": "F",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "F",
+          "Bb",
+          "C",
+          "F"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "F",
+          "Bb",
+          "C",
+          "F",
+          "Dm",
+          "Bb",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Bb",
+          "C",
+          "F",
+          "Dm",
+          "Bb",
+          "C",
+          "F"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F",
+      "Bb",
+      "C",
+      "F",
+      "F",
+      "Bb",
+      "C",
+      "F",
+      "Dm",
+      "Bb",
+      "C",
+      "Bb",
+      "C",
+      "F",
+      "Dm",
+      "Bb",
+      "C",
+      "F",
+      "F",
+      "Bb",
+      "C",
+      "F",
+      "Dm",
+      "Bb",
+      "C",
+      "Bb",
+      "C",
+      "F",
+      "Dm",
+      "Bb",
+      "C",
+      "F",
+      "F",
+      "Bb",
+      "C",
+      "F"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "banana-pancakes-jack-johnson",
+    "title": "Banana Pancakes",
+    "artist": "Jack Johnson",
+    "year": 2005,
+    "genre": "rock",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "acoustic",
+      "laid-back",
+      "feel-good",
+      "fingerpicking"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 97,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "Am7",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "Am7",
+          "C",
+          "G",
+          "D7",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "D7",
+          "G",
+          "Am7",
+          "C",
+          "D7",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Am7",
+      "C",
+      "G",
+      "G",
+      "Am7",
+      "C",
+      "G",
+      "D7",
+      "C",
+      "G",
+      "C",
+      "D7",
+      "G",
+      "Am7",
+      "C",
+      "D7",
+      "G",
+      "G",
+      "Am7",
+      "C",
+      "G",
+      "D7",
+      "C",
+      "G",
+      "C",
+      "D7",
+      "G",
+      "Am7",
+      "C",
+      "D7",
+      "G",
+      "G",
+      "Am7",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  }
+]

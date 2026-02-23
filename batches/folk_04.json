@@ -1,0 +1,3057 @@
+[
+  {
+    "id": "heart-of-gold-neil-young",
+    "title": "Heart of Gold",
+    "artist": "Neil Young",
+    "year": 1972,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": [
+      "neil young",
+      "70s",
+      "harmonica",
+      "easy",
+      "classic",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Em",
+          "D",
+          "Em",
+          "D",
+          "Em",
+          "G",
+          "Em",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Em",
+      "D",
+      "Em",
+      "G",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "old-man-neil-young",
+    "title": "Old Man",
+    "artist": "Neil Young",
+    "year": 1972,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "neil young",
+      "70s",
+      "banjo",
+      "fingerpicking",
+      "reflective",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "Dsus2",
+          "D",
+          "Dsus4",
+          "D",
+          "Am",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "Am",
+          "G",
+          "D",
+          "Am",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "Dsus2",
+      "Dsus4",
+      "Am",
+      "G",
+      "D",
+      "Am"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "harvest-moon-neil-young",
+    "title": "Harvest Moon",
+    "artist": "Neil Young",
+    "year": 1992,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "neil young",
+      "90s",
+      "romantic",
+      "acoustic",
+      "nocturnal",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "Dsus2",
+          "D",
+          "Dsus4",
+          "D",
+          "Bm",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "A",
+          "G",
+          "D",
+          "A",
+          "G",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "Dsus2",
+      "Dsus4",
+      "Bm",
+      "A",
+      "G",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "after-the-gold-rush-neil-young",
+    "title": "After the Gold Rush",
+    "artist": "Neil Young",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "neil young",
+      "70s",
+      "environmental",
+      "visionary",
+      "piano folk",
+      "poetic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "C",
+          "D",
+          "G",
+          "D",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "C",
+      "G",
+      "D",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "ohio-neil-young",
+    "title": "Ohio",
+    "artist": "Neil Young",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "protest folk",
+    "difficulty": "beginner",
+    "tags": [
+      "neil young",
+      "70s",
+      "protest",
+      "political",
+      "historic",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Dm",
+          "C",
+          "Dm",
+          "C",
+          "F",
+          "C",
+          "Dm"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Gm",
+          "Dm",
+          "C",
+          "Bb",
+          "C",
+          "Dm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "C",
+      "F",
+      "Gm",
+      "Bb",
+      "C",
+      "Dm"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "the-needle-and-the-damage-done-neil-young",
+    "title": "The Needle and the Damage Done",
+    "artist": "Neil Young",
+    "year": 1972,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "neil young",
+      "70s",
+      "fingerpicking",
+      "dark",
+      "poetic",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "C",
+          "G",
+          "D",
+          "C",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "bridge",
+        "chords": [
+          "Bm",
+          "A",
+          "G",
+          "D",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "C",
+      "G",
+      "Bm",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "bridge",
+      "verse",
+      "bridge",
+      "verse"
+    ]
+  },
+  {
+    "id": "cinnamon-girl-neil-young",
+    "title": "Cinnamon Girl",
+    "artist": "Neil Young",
+    "year": 1969,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": [
+      "neil young",
+      "60s",
+      "riff",
+      "electric",
+      "classic",
+      "driven"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "riff",
+        "chords": [
+          "D",
+          "Dadd9"
+        ]
+      },
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "C",
+          "G",
+          "D",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Am",
+          "C",
+          "G",
+          "D",
+          "Am",
+          "C",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "C",
+      "G",
+      "Am",
+      "D"
+    ],
+    "songStructure": [
+      "riff",
+      "verse",
+      "chorus",
+      "riff",
+      "verse",
+      "chorus",
+      "riff"
+    ]
+  },
+  {
+    "id": "down-by-the-river-neil-young",
+    "title": "Down by the River",
+    "artist": "Neil Young",
+    "year": 1969,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": [
+      "neil young",
+      "60s",
+      "extended",
+      "electric folk",
+      "groove",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "E",
+          "D",
+          "A",
+          "E"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "A",
+          "E",
+          "D",
+          "A",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "D",
+      "A",
+      "E"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse"
+    ]
+  },
+  {
+    "id": "helpless-neil-young",
+    "title": "Helpless",
+    "artist": "Neil Young",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": [
+      "neil young",
+      "70s",
+      "melancholy",
+      "nostalgic",
+      "slow",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "A",
+          "D",
+          "A",
+          "G",
+          "A",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "D",
+          "A",
+          "G",
+          "D",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "D",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "hey-hey-my-my-neil-young",
+    "title": "Hey Hey, My My (Into the Black)",
+    "artist": "Neil Young",
+    "year": 1979,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": [
+      "neil young",
+      "70s",
+      "powerful",
+      "electric",
+      "rock",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "A",
+          "G",
+          "D",
+          "A",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "D",
+          "A",
+          "G",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "G",
+      "D",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "suite-judy-blue-eyes-csny",
+    "title": "Suite: Judy Blue Eyes",
+    "artist": "Crosby, Stills & Nash",
+    "year": 1969,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "advanced",
+    "tags": [
+      "csny",
+      "60s",
+      "complex",
+      "harmonies",
+      "multi-part",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse_I",
+        "chords": [
+          "E",
+          "Esus4",
+          "E",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "verse_II",
+        "chords": [
+          "E",
+          "D",
+          "A",
+          "C#m",
+          "B",
+          "A"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "A",
+          "E",
+          "D",
+          "A",
+          "B",
+          "E"
+        ]
+      },
+      {
+        "name": "coda",
+        "chords": [
+          "Dm",
+          "C",
+          "Bb",
+          "C",
+          "Dm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "Esus4",
+      "D",
+      "A",
+      "C#m",
+      "B",
+      "E"
+    ],
+    "songStructure": [
+      "verse_I",
+      "verse_II",
+      "chorus",
+      "verse_I",
+      "verse_II",
+      "chorus",
+      "coda"
+    ]
+  },
+  {
+    "id": "our-house-csny",
+    "title": "Our House",
+    "artist": "Crosby, Stills, Nash & Young",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": [
+      "csny",
+      "70s",
+      "domestic",
+      "easy",
+      "classic",
+      "nostalgic"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "A",
+          "A/E",
+          "D",
+          "Dm",
+          "A"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "D",
+          "E",
+          "A",
+          "D",
+          "E",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "A/E",
+      "D",
+      "Dm",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "teach-your-children-csny",
+    "title": "Teach Your Children",
+    "artist": "Crosby, Stills, Nash & Young",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": [
+      "csny",
+      "70s",
+      "easy",
+      "family",
+      "singalong",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "A",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "A",
+          "D",
+          "G",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "southern-cross-csny",
+    "title": "Southern Cross",
+    "artist": "Crosby, Stills & Nash",
+    "year": 1982,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "csny",
+      "80s",
+      "sailing",
+      "spiritual",
+      "acoustic",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "A",
+          "G",
+          "D",
+          "A",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "D",
+          "A",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "G",
+      "D",
+      "Bm",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "if-you-could-read-my-mind-gordon-lightfoot",
+    "title": "If You Could Read My Mind",
+    "artist": "Gordon Lightfoot",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "gordon lightfoot",
+      "70s",
+      "fingerpicking",
+      "storytelling",
+      "romantic",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "G/F#",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "D",
+          "G",
+          "Em",
+          "C",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "G/F#",
+      "Em",
+      "C",
+      "Am",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "sundown-gordon-lightfoot",
+    "title": "Sundown",
+    "artist": "Gordon Lightfoot",
+    "year": 1974,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": [
+      "gordon lightfoot",
+      "70s",
+      "driving",
+      "groove",
+      "acoustic",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "E",
+          "D",
+          "A",
+          "E"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "A",
+          "E",
+          "D",
+          "A",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "D",
+      "A",
+      "E"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "the-wreck-of-the-edmund-fitzgerald-gordon-lightfoot",
+    "title": "The Wreck of the Edmund Fitzgerald",
+    "artist": "Gordon Lightfoot",
+    "year": 1976,
+    "genre": "folk",
+    "subgenre": "narrative folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "gordon lightfoot",
+      "70s",
+      "storytelling",
+      "sea ballad",
+      "dramatic",
+      "minor"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Am",
+          "G",
+          "Am",
+          "G",
+          "F",
+          "C",
+          "G",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "take-me-home-country-roads-john-denver",
+    "title": "Take Me Home, Country Roads",
+    "artist": "John Denver",
+    "year": 1971,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": [
+      "john denver",
+      "70s",
+      "easy",
+      "singalong",
+      "americana",
+      "nostalgic"
+    ],
+    "capo": 2,
+    "key": "G",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "leaving-on-a-jet-plane-john-denver",
+    "title": "Leaving on a Jet Plane",
+    "artist": "John Denver",
+    "year": 1966,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": [
+      "john denver",
+      "60s",
+      "easy",
+      "travel",
+      "bittersweet",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "C",
+          "G",
+          "C",
+          "D7"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "C",
+          "G",
+          "D7",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "rocky-mountain-high-john-denver",
+    "title": "Rocky Mountain High",
+    "artist": "John Denver",
+    "year": 1972,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "john denver",
+      "70s",
+      "nature",
+      "acoustic",
+      "inspirational",
+      "classic"
+    ],
+    "capo": 2,
+    "key": "D",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "G",
+          "Em",
+          "A",
+          "D",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "A",
+          "D",
+          "G",
+          "D",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "Em",
+      "A",
+      "G",
+      "D",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "annies-song-john-denver",
+    "title": "Annie's Song",
+    "artist": "John Denver",
+    "year": 1974,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": [
+      "john denver",
+      "70s",
+      "romantic",
+      "easy",
+      "waltz",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 80,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "Dsus4",
+          "D",
+          "G",
+          "A",
+          "Bm",
+          "G",
+          "D",
+          "Em",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "Dsus4",
+      "G",
+      "A",
+      "Bm",
+      "Em",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "american-pie-don-mclean",
+    "title": "American Pie",
+    "artist": "Don McLean",
+    "year": 1971,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "don mclean",
+      "70s",
+      "epic",
+      "singalong",
+      "classic",
+      "narrative"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "Am",
+          "C",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "bridge",
+        "chords": [
+          "Am",
+          "C",
+          "Am",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "Am",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "vincent-don-mclean",
+    "title": "Vincent (Starry Starry Night)",
+    "artist": "Don McLean",
+    "year": 1971,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "don mclean",
+      "70s",
+      "poetic",
+      "art",
+      "fingerpicking",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "Gadd9",
+          "G",
+          "C",
+          "Am",
+          "D7",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Am",
+          "D7",
+          "G",
+          "Am",
+          "D7",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "Am",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "time-in-a-bottle-jim-croce",
+    "title": "Time in a Bottle",
+    "artist": "Jim Croce",
+    "year": 1973,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "jim croce",
+      "70s",
+      "romantic",
+      "fingerpicking",
+      "waltz",
+      "nostalgic"
+    ],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 78,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Dm",
+          "Bb",
+          "A7",
+          "Gm",
+          "A7",
+          "Dm"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "D",
+          "G/B",
+          "D",
+          "G",
+          "Bm",
+          "G",
+          "D",
+          "A7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "Bb",
+      "A7",
+      "Gm",
+      "D",
+      "G/B",
+      "G",
+      "Bm",
+      "A7"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "operator-jim-croce",
+    "title": "Operator (That's Not the Way It Feels)",
+    "artist": "Jim Croce",
+    "year": 1972,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "jim croce",
+      "70s",
+      "storytelling",
+      "acoustic",
+      "fingerpicking",
+      "reflective"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 105,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "D/F#",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D/F#",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "bad-bad-leroy-brown-jim-croce",
+    "title": "Bad, Bad Leroy Brown",
+    "artist": "Jim Croce",
+    "year": 1973,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "jim croce",
+      "70s",
+      "storytelling",
+      "upbeat",
+      "acoustic",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "C",
+          "D7",
+          "G7",
+          "C",
+          "D7",
+          "G7"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "F",
+          "G7",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "D7",
+      "G7",
+      "C",
+      "F",
+      "G7",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "ill-have-to-say-i-love-you-jim-croce",
+    "title": "I'll Have to Say I Love You in a Song",
+    "artist": "Jim Croce",
+    "year": 1973,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "jim croce",
+      "70s",
+      "romantic",
+      "acoustic",
+      "fingerpicking",
+      "heartfelt"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 102,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "A",
+          "C#m",
+          "Bm",
+          "D",
+          "E7",
+          "A"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "D",
+          "A",
+          "E7",
+          "D",
+          "A",
+          "E7",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "C#m",
+      "Bm",
+      "D",
+      "E7",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "fast-car-tracy-chapman",
+    "title": "Fast Car",
+    "artist": "Tracy Chapman",
+    "year": 1988,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": [
+      "tracy chapman",
+      "80s",
+      "classic",
+      "emotional",
+      "storytelling",
+      "easy"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G",
+          "F"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "G",
+      "Am",
+      "F"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "talkin-bout-a-revolution-tracy-chapman",
+    "title": "Talkin' 'bout a Revolution",
+    "artist": "Tracy Chapman",
+    "year": 1988,
+    "genre": "folk",
+    "subgenre": "protest folk",
+    "difficulty": "beginner",
+    "tags": [
+      "tracy chapman",
+      "80s",
+      "protest",
+      "hopeful",
+      "acoustic",
+      "political"
+    ],
+    "capo": 2,
+    "key": "G",
+    "bpm": 94,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "Em",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "G",
+          "C",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "Em",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "give-me-one-reason-tracy-chapman",
+    "title": "Give Me One Reason",
+    "artist": "Tracy Chapman",
+    "year": 1995,
+    "genre": "folk",
+    "subgenre": "blues folk",
+    "difficulty": "beginner",
+    "tags": [
+      "tracy chapman",
+      "90s",
+      "blues",
+      "groove",
+      "acoustic",
+      "straightforward"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "A7",
+          "D7",
+          "A7",
+          "E7",
+          "D7",
+          "A7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A7",
+      "D7",
+      "E7",
+      "A7"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "baby-can-i-hold-you-tracy-chapman",
+    "title": "Baby Can I Hold You",
+    "artist": "Tracy Chapman",
+    "year": 1988,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": [
+      "tracy chapman",
+      "80s",
+      "emotional",
+      "romantic",
+      "acoustic",
+      "heartfelt"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "the-joke-brandi-carlile",
+    "title": "The Joke",
+    "artist": "Brandi Carlile",
+    "year": 2018,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "brandi carlile",
+      "2010s",
+      "emotional",
+      "powerful",
+      "crescendo",
+      "compassion"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "D",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "bridge",
+        "chords": [
+          "Em",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "the-story-brandi-carlile",
+    "title": "The Story",
+    "artist": "Brandi Carlile",
+    "year": 2007,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "brandi carlile",
+      "2000s",
+      "powerful",
+      "emotional",
+      "acoustic",
+      "building"
+    ],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Bb",
+          "F",
+          "Gm",
+          "Eb",
+          "Bb",
+          "F",
+          "Eb"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Eb",
+          "Bb",
+          "F",
+          "Gm",
+          "Eb",
+          "F",
+          "Bb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bb",
+      "F",
+      "Gm",
+      "Eb",
+      "F",
+      "Bb"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "carry-on-csny",
+    "title": "Carry On",
+    "artist": "Crosby, Stills, Nash & Young",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "csny",
+      "70s",
+      "harmonies",
+      "anthemic",
+      "rock folk",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "A",
+          "G",
+          "D",
+          "A",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "D",
+          "G",
+          "A",
+          "D",
+          "G",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "G",
+      "D",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "woodstock-joni-mitchell-csny",
+    "title": "Woodstock",
+    "artist": "Crosby, Stills, Nash & Young",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "csny",
+      "70s",
+      "peace",
+      "historic",
+      "anthemic",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Am",
+          "G",
+          "Am",
+          "G",
+          "Am",
+          "D",
+          "Am"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F",
+          "G",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "G",
+      "D",
+      "F",
+      "C",
+      "G",
+      "Am"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "four-strong-winds-neil-young",
+    "title": "Four Strong Winds",
+    "artist": "Neil Young",
+    "year": 1978,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": [
+      "neil young",
+      "70s",
+      "canadian folk",
+      "nostalgic",
+      "easy",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "G",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "comes-a-time-neil-young",
+    "title": "Comes a Time",
+    "artist": "Neil Young",
+    "year": 1978,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": [
+      "neil young",
+      "70s",
+      "country",
+      "peaceful",
+      "acoustic",
+      "warm"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "A",
+          "E",
+          "D",
+          "A",
+          "E",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "D",
+          "A",
+          "E",
+          "A",
+          "D",
+          "E",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "E",
+      "D",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "rich-girl-gorden-lightfoot",
+    "title": "Carefree Highway",
+    "artist": "Gordon Lightfoot",
+    "year": 1974,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": [
+      "gordon lightfoot",
+      "70s",
+      "travel",
+      "nostalgic",
+      "acoustic",
+      "easy"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "A7",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "A7",
+          "D",
+          "G",
+          "A7",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "A7",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "early-morning-rain-gordon-lightfoot",
+    "title": "Early Mornin' Rain",
+    "artist": "Gordon Lightfoot",
+    "year": 1966,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "gordon lightfoot",
+      "60s",
+      "acoustic",
+      "longing",
+      "fingerpicking",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "sunshine-on-my-shoulders-john-denver",
+    "title": "Sunshine on My Shoulders",
+    "artist": "John Denver",
+    "year": 1971,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": [
+      "john denver",
+      "70s",
+      "cheerful",
+      "nature",
+      "easy",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "C",
+          "G",
+          "C",
+          "D7",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "D7",
+          "G",
+          "C",
+          "D7",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "calypso-john-denver",
+    "title": "Calypso",
+    "artist": "John Denver",
+    "year": 1975,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "john denver",
+      "70s",
+      "nature",
+      "ocean",
+      "uplifting",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "Bm",
+          "G",
+          "A",
+          "D",
+          "Bm",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "A",
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "Bm",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "age-of-reason-john-denver",
+    "title": "Perhaps Love",
+    "artist": "John Denver",
+    "year": 1981,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": [
+      "john denver",
+      "80s",
+      "romantic",
+      "waltz",
+      "acoustic",
+      "sincere"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 70,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "and-i-love-her-so-don-mclean",
+    "title": "And I Love Her So",
+    "artist": "Don McLean",
+    "year": 1973,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": [
+      "don mclean",
+      "70s",
+      "romantic",
+      "easy",
+      "tender",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "Em",
+          "A7",
+          "D",
+          "Em",
+          "A7",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "A7",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "Em",
+      "A7",
+      "G",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "crying-don-mclean",
+    "title": "Crying",
+    "artist": "Don McLean",
+    "year": 1971,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "don mclean",
+      "70s",
+      "emotional",
+      "cover",
+      "acoustic",
+      "heartbreak"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "G/F#",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "G",
+          "C",
+          "Am",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "G/F#",
+      "Em",
+      "C",
+      "Am",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "thats-the-way-ive-always-heard-it-should-be-carly-simon",
+    "title": "The Harder They Fall",
+    "artist": "Brandi Carlile",
+    "year": 2021,
+    "genre": "folk",
+    "subgenre": "americana",
+    "difficulty": "intermediate",
+    "tags": [
+      "brandi carlile",
+      "2020s",
+      "americana",
+      "powerful",
+      "acoustic",
+      "emotional"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "A",
+          "D",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "A",
+      "Bm",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "motorcycle-diaries-don-mclean",
+    "title": "Empty Chairs",
+    "artist": "Don McLean",
+    "year": 1971,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": [
+      "don mclean",
+      "70s",
+      "melancholy",
+      "acoustic",
+      "introspective",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Am",
+          "C",
+          "G",
+          "Em",
+          "Am",
+          "Dm",
+          "E",
+          "Am"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "F",
+          "C",
+          "Dm",
+          "E",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "C",
+      "G",
+      "Em",
+      "Dm",
+      "E",
+      "F",
+      "Am"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "you-belong-to-me-jim-croce",
+    "title": "Lover's Cross",
+    "artist": "Jim Croce",
+    "year": 1973,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": [
+      "jim croce",
+      "70s",
+      "acoustic",
+      "heartfelt",
+      "romantic",
+      "gentle"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "C",
+          "Am",
+          "F",
+          "G7",
+          "C",
+          "Am",
+          "F",
+          "G7"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "F",
+          "G7",
+          "C",
+          "Am",
+          "F",
+          "G7",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "Am",
+      "F",
+      "G7",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "running-on-empty-jackson-browne",
+    "title": "Running on Empty",
+    "artist": "Jackson Browne",
+    "year": 1977,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": [
+      "jackson browne",
+      "70s",
+      "classic rock folk",
+      "driving",
+      "acoustic",
+      "road song"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 144,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "B",
+          "E"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "A",
+          "E",
+          "B",
+          "A",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "A",
+      "B",
+      "E"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "the-pretender-jackson-browne",
+    "title": "The Pretender",
+    "artist": "Jackson Browne",
+    "year": 1976,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "jackson browne",
+      "70s",
+      "existential",
+      "piano folk",
+      "classic",
+      "anthemic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "A",
+          "G",
+          "D",
+          "A",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "A",
+      "G",
+      "Bm",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "suite-for-20g-neil-young",
+    "title": "Pocahontas",
+    "artist": "Neil Young",
+    "year": 1979,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "neil young",
+      "70s",
+      "acoustic",
+      "atmospheric",
+      "fingerpicking",
+      "native american"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "C",
+          "G",
+          "D",
+          "C",
+          "G",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "C",
+      "G",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  }
+]

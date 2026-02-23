@@ -1,0 +1,1112 @@
+[
+  {
+    "id": "isnt-she-lovely-stevie-wonder",
+    "title": "Isn't She Lovely",
+    "artist": "Stevie Wonder",
+    "year": 1976,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "70s", "celebration", "harmonica", "classic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["E", "E", "E", "E"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["E", "A", "E", "E", "A", "E", "B7", "E"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["A", "E", "A", "E", "A", "B7", "E", "E"]
+      }
+    ],
+    "fullProgression": ["E", "E", "E", "E", "E", "A", "E", "E", "A", "E", "B7", "E", "A", "E", "A", "E", "A", "B7", "E", "E", "E", "A", "E", "E", "A", "E", "B7", "E", "A", "E", "A", "E", "A", "B7", "E", "E"],
+    "songStructure": ["Intro", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "superstition-stevie-wonder",
+    "title": "Superstition",
+    "artist": "Stevie Wonder",
+    "year": 1972,
+    "genre": "r&b",
+    "subgenre": "soul funk",
+    "difficulty": "beginner",
+    "tags": ["soul funk", "70s", "groove", "classic", "riff-based"],
+    "capo": 0,
+    "key": "Ebm",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Ebm7", "Ebm7", "Ebm7", "Ebm7"]
+      },
+      {
+        "name": "Pre-Chorus",
+        "chords": ["Gb7", "Gb7", "Ebm7", "Ebm7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Ab7", "Gb7", "Ebm7", "Ebm7"]
+      }
+    ],
+    "fullProgression": ["Ebm7", "Ebm7", "Ebm7", "Ebm7", "Gb7", "Gb7", "Ebm7", "Ebm7", "Ab7", "Gb7", "Ebm7", "Ebm7", "Ebm7", "Ebm7", "Ebm7", "Ebm7", "Gb7", "Gb7", "Ebm7", "Ebm7", "Ab7", "Gb7", "Ebm7", "Ebm7"],
+    "songStructure": ["Verse", "Pre-Chorus", "Chorus", "Verse", "Pre-Chorus", "Chorus"]
+  },
+  {
+    "id": "sir-duke-stevie-wonder",
+    "title": "Sir Duke",
+    "artist": "Stevie Wonder",
+    "year": 1977,
+    "genre": "r&b",
+    "subgenre": "soul funk",
+    "difficulty": "intermediate",
+    "tags": ["soul funk", "70s", "horn section", "groove", "jazz tribute"],
+    "capo": 0,
+    "key": "B",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["B", "B", "B", "B"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["B", "G#m7", "C#m7", "F#7", "B", "G#m7", "Em7", "A7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Bm7", "Em7", "Bm7", "Em7", "G7", "F#7", "B", "B"]
+      }
+    ],
+    "fullProgression": ["B", "B", "B", "B", "B", "G#m7", "C#m7", "F#7", "B", "G#m7", "Em7", "A7", "Bm7", "Em7", "Bm7", "Em7", "G7", "F#7", "B", "B", "B", "G#m7", "C#m7", "F#7", "B", "G#m7", "Em7", "A7", "Bm7", "Em7", "Bm7", "Em7", "G7", "F#7", "B", "B"],
+    "songStructure": ["Intro", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "signed-sealed-delivered-stevie-wonder",
+    "title": "Signed, Sealed, Delivered I'm Yours",
+    "artist": "Stevie Wonder",
+    "year": 1970,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "70s", "groove", "classic", "upbeat"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 114,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["F7", "Bb7", "F7", "F7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Bb7", "Bb7", "F7", "F7", "C7", "Bb7", "F7", "F7"]
+      }
+    ],
+    "fullProgression": ["F7", "Bb7", "F7", "F7", "Bb7", "Bb7", "F7", "F7", "C7", "Bb7", "F7", "F7", "F7", "Bb7", "F7", "F7", "Bb7", "Bb7", "F7", "F7", "C7", "Bb7", "F7", "F7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "you-are-the-sunshine-stevie-wonder",
+    "title": "You Are the Sunshine of My Life",
+    "artist": "Stevie Wonder",
+    "year": 1972,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "70s", "romantic", "classic", "upbeat"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Chorus",
+        "chords": ["C", "Cmaj7", "C7", "Fmaj7", "Dm7", "G7", "C", "C"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["Gm7", "C7", "Fmaj7", "Fmaj7", "Em7", "A7", "Dm7", "G7"]
+      }
+    ],
+    "fullProgression": ["C", "Cmaj7", "C7", "Fmaj7", "Dm7", "G7", "C", "C", "Gm7", "C7", "Fmaj7", "Fmaj7", "Em7", "A7", "Dm7", "G7", "C", "Cmaj7", "C7", "Fmaj7", "Dm7", "G7", "C", "C"],
+    "songStructure": ["Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "overjoyed-stevie-wonder",
+    "title": "Overjoyed",
+    "artist": "Stevie Wonder",
+    "year": 1985,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "intermediate",
+    "tags": ["soul", "80s", "romantic", "ballad", "classic"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Bbmaj7", "Cm7", "Dm7", "Eb", "Dm7", "Cm7", "Bbmaj7", "F7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Ebmaj7", "Dm7", "Cm7", "F7", "Bbmaj7", "Bbmaj7"]
+      }
+    ],
+    "fullProgression": ["Bbmaj7", "Cm7", "Dm7", "Eb", "Dm7", "Cm7", "Bbmaj7", "F7", "Ebmaj7", "Dm7", "Cm7", "F7", "Bbmaj7", "Bbmaj7", "Bbmaj7", "Cm7", "Dm7", "Eb", "Dm7", "Cm7", "Bbmaj7", "F7", "Ebmaj7", "Dm7", "Cm7", "F7", "Bbmaj7", "Bbmaj7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "whats-going-on-marvin-gaye",
+    "title": "What's Going On",
+    "artist": "Marvin Gaye",
+    "year": 1971,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "70s", "protest song", "jazz soul", "classic"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["Ebmaj7", "Ebmaj7"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["Ebmaj7", "Ebmaj7", "Am7", "D7", "Ebmaj7", "Ebmaj7", "Am7", "D7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Bbm7", "Eb7", "Abmaj7", "Gm7", "Fm7", "Bb7"]
+      }
+    ],
+    "fullProgression": ["Ebmaj7", "Ebmaj7", "Ebmaj7", "Ebmaj7", "Am7", "D7", "Ebmaj7", "Ebmaj7", "Am7", "D7", "Bbm7", "Eb7", "Abmaj7", "Gm7", "Fm7", "Bb7", "Ebmaj7", "Ebmaj7", "Am7", "D7", "Ebmaj7", "Ebmaj7", "Am7", "D7", "Bbm7", "Eb7", "Abmaj7", "Gm7", "Fm7", "Bb7"],
+    "songStructure": ["Intro", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "lets-get-it-on-marvin-gaye",
+    "title": "Let's Get It On",
+    "artist": "Marvin Gaye",
+    "year": 1973,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "70s", "romantic", "classic", "groove"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Eb", "Gm7", "Ab", "Bb7", "Eb", "Gm7", "Ab", "Bb7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Ab", "Bb7", "Eb", "Gm7", "Ab", "Bb7", "Eb", "Eb"]
+      }
+    ],
+    "fullProgression": ["Eb", "Gm7", "Ab", "Bb7", "Eb", "Gm7", "Ab", "Bb7", "Ab", "Bb7", "Eb", "Gm7", "Ab", "Bb7", "Eb", "Eb", "Eb", "Gm7", "Ab", "Bb7", "Eb", "Gm7", "Ab", "Bb7", "Ab", "Bb7", "Eb", "Gm7", "Ab", "Bb7", "Eb", "Eb"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "sexual-healing-marvin-gaye",
+    "title": "Sexual Healing",
+    "artist": "Marvin Gaye",
+    "year": 1982,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "80s", "groove", "classic", "romantic"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Eb", "Ab", "Bb7", "Eb"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Ab", "Bb7", "Eb", "Eb"]
+      }
+    ],
+    "fullProgression": ["Eb", "Ab", "Bb7", "Eb", "Ab", "Bb7", "Eb", "Eb", "Eb", "Ab", "Bb7", "Eb", "Ab", "Bb7", "Eb", "Eb", "Eb", "Ab", "Bb7", "Eb", "Ab", "Bb7", "Eb", "Eb"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Verse"]
+  },
+  {
+    "id": "aint-no-mountain-high-enough-marvin-gaye",
+    "title": "Ain't No Mountain High Enough",
+    "artist": "Marvin Gaye & Tammi Terrell",
+    "year": 1967,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "60s", "Motown", "duet", "classic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E", "F#m7", "B7", "E", "C#m7", "F#m7", "B7", "E"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["A", "E", "F#m7", "B7", "E", "E"]
+      }
+    ],
+    "fullProgression": ["E", "F#m7", "B7", "E", "C#m7", "F#m7", "B7", "E", "A", "E", "F#m7", "B7", "E", "E", "E", "F#m7", "B7", "E", "C#m7", "F#m7", "B7", "E", "A", "E", "F#m7", "B7", "E", "E"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "lets-stay-together-al-green",
+    "title": "Let's Stay Together",
+    "artist": "Al Green",
+    "year": 1971,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "70s", "romantic", "classic", "Memphis soul"],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["Abmaj7", "Abmaj7"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["Abmaj7", "Bbm7", "Eb7", "Abmaj7", "Abmaj7", "Bbm7", "Eb7", "Abmaj7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Fm7", "Bbm7", "Eb7", "Abmaj7", "Fm7", "Bbm7", "Eb7", "Abmaj7"]
+      }
+    ],
+    "fullProgression": ["Abmaj7", "Abmaj7", "Abmaj7", "Bbm7", "Eb7", "Abmaj7", "Abmaj7", "Bbm7", "Eb7", "Abmaj7", "Fm7", "Bbm7", "Eb7", "Abmaj7", "Fm7", "Bbm7", "Eb7", "Abmaj7", "Abmaj7", "Bbm7", "Eb7", "Abmaj7", "Abmaj7", "Bbm7", "Eb7", "Abmaj7"],
+    "songStructure": ["Intro", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "tired-of-being-alone-al-green",
+    "title": "Tired of Being Alone",
+    "artist": "Al Green",
+    "year": 1971,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "70s", "melancholy", "Memphis soul", "classic"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["F7", "Bb7", "F7", "F7", "Bb7", "Bb7", "F7", "F7", "C7", "Bb7", "F7", "F7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Bb7", "F7", "C7", "F7"]
+      }
+    ],
+    "fullProgression": ["F7", "Bb7", "F7", "F7", "Bb7", "Bb7", "F7", "F7", "C7", "Bb7", "F7", "F7", "Bb7", "F7", "C7", "F7", "F7", "Bb7", "F7", "F7", "Bb7", "Bb7", "F7", "F7", "C7", "Bb7", "F7", "F7"],
+    "songStructure": ["Verse", "Chorus", "Verse"]
+  },
+  {
+    "id": "love-and-happiness-al-green",
+    "title": "Love and Happiness",
+    "artist": "Al Green",
+    "year": 1972,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "70s", "groove", "Memphis soul", "classic"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Groove",
+        "chords": ["Am7", "Am7", "Am7", "Am7"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["Am7", "Dm7", "Am7", "Am7", "Am7", "Dm7", "Am7", "Am7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Dm7", "Am7", "E7", "Am7"]
+      }
+    ],
+    "fullProgression": ["Am7", "Am7", "Am7", "Am7", "Am7", "Dm7", "Am7", "Am7", "Am7", "Dm7", "Am7", "Am7", "Dm7", "Am7", "E7", "Am7", "Am7", "Dm7", "Am7", "Am7", "Am7", "Dm7", "Am7", "Am7", "Dm7", "Am7", "E7", "Am7"],
+    "songStructure": ["Groove", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "lean-on-me-bill-withers",
+    "title": "Lean on Me",
+    "artist": "Bill Withers",
+    "year": 1972,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "70s", "uplifting", "beginner friendly", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C", "F", "C", "G7", "Am7", "G7", "F", "C"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["F", "C", "G7", "C", "F", "C", "G7", "C"]
+      }
+    ],
+    "fullProgression": ["C", "F", "C", "G7", "Am7", "G7", "F", "C", "F", "C", "G7", "C", "F", "C", "G7", "C", "C", "F", "C", "G7", "Am7", "G7", "F", "C", "F", "C", "G7", "C", "F", "C", "G7", "C"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "aint-no-sunshine-bill-withers",
+    "title": "Ain't No Sunshine",
+    "artist": "Bill Withers",
+    "year": 1971,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "70s", "melancholy", "classic", "simple chords"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am7", "Em7", "G7", "Am7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["Am7", "Am7", "Am7", "Am7"]
+      }
+    ],
+    "fullProgression": ["Am7", "Em7", "G7", "Am7", "Am7", "Am7", "Am7", "Am7", "Am7", "Em7", "G7", "Am7", "Am7", "Em7", "G7", "Am7", "Am7", "Am7", "Am7", "Am7"],
+    "songStructure": ["Verse", "Bridge", "Verse", "Bridge"]
+  },
+  {
+    "id": "use-me-bill-withers",
+    "title": "Use Me",
+    "artist": "Bill Withers",
+    "year": 1972,
+    "genre": "r&b",
+    "subgenre": "soul funk",
+    "difficulty": "beginner",
+    "tags": ["soul funk", "70s", "groove", "bass-driven", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G7", "G7", "G7", "G7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C7", "G7", "D7", "G7"]
+      }
+    ],
+    "fullProgression": ["G7", "G7", "G7", "G7", "C7", "G7", "D7", "G7", "G7", "G7", "G7", "G7", "C7", "G7", "D7", "G7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "lovely-day-bill-withers",
+    "title": "Lovely Day",
+    "artist": "Bill Withers",
+    "year": 1977,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "70s", "uplifting", "gospel influence", "classic"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 106,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Eb", "Cm7", "Ab", "Bb7", "Eb", "Cm7", "Ab", "Bb7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Ab", "Bb7", "Eb", "Cm7", "Ab", "Bb7", "Eb", "Eb"]
+      }
+    ],
+    "fullProgression": ["Eb", "Cm7", "Ab", "Bb7", "Eb", "Cm7", "Ab", "Bb7", "Ab", "Bb7", "Eb", "Cm7", "Ab", "Bb7", "Eb", "Eb", "Eb", "Cm7", "Ab", "Bb7", "Eb", "Cm7", "Ab", "Bb7", "Ab", "Bb7", "Eb", "Cm7", "Ab", "Bb7", "Eb", "Eb"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "just-the-two-of-us-bill-withers",
+    "title": "Just the Two of Us",
+    "artist": "Bill Withers",
+    "year": 1980,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "intermediate",
+    "tags": ["soul", "80s", "smooth", "romantic", "classic"],
+    "capo": 0,
+    "key": "Db",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Dbmaj7", "Gb7", "Fm7", "Bbm7", "Ebm7", "Ab7", "Dbmaj7", "Dbmaj7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Gbmaj7", "Fm7", "Ebm7", "Ab7", "Dbmaj7", "Dbmaj7"]
+      }
+    ],
+    "fullProgression": ["Dbmaj7", "Gb7", "Fm7", "Bbm7", "Ebm7", "Ab7", "Dbmaj7", "Dbmaj7", "Gbmaj7", "Fm7", "Ebm7", "Ab7", "Dbmaj7", "Dbmaj7", "Dbmaj7", "Gb7", "Fm7", "Bbm7", "Ebm7", "Ab7", "Dbmaj7", "Dbmaj7", "Gbmaj7", "Fm7", "Ebm7", "Ab7", "Dbmaj7", "Dbmaj7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "a-change-is-gonna-come-sam-cooke",
+    "title": "A Change Is Gonna Come",
+    "artist": "Sam Cooke",
+    "year": 1964,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "intermediate",
+    "tags": ["soul", "60s", "civil rights", "emotional", "classic"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 60,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Bbmaj7", "Cm7", "F7", "Bbmaj7", "Gm7", "Cm7", "F7", "Bbmaj7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["Eb7", "Eb7", "Bbmaj7", "Cm7", "F7", "Bbmaj7"]
+      }
+    ],
+    "fullProgression": ["Bbmaj7", "Cm7", "F7", "Bbmaj7", "Gm7", "Cm7", "F7", "Bbmaj7", "Eb7", "Eb7", "Bbmaj7", "Cm7", "F7", "Bbmaj7", "Bbmaj7", "Cm7", "F7", "Bbmaj7", "Gm7", "Cm7", "F7", "Bbmaj7"],
+    "songStructure": ["Verse", "Bridge", "Verse"]
+  },
+  {
+    "id": "wonderful-world-sam-cooke",
+    "title": "Wonderful World",
+    "artist": "Sam Cooke",
+    "year": 1960,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "60s", "upbeat", "innocent", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G", "Em7", "C", "D7", "G", "Em7", "C", "D7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["G", "G7", "C", "Cm7", "G", "D7", "G", "G"]
+      }
+    ],
+    "fullProgression": ["G", "Em7", "C", "D7", "G", "Em7", "C", "D7", "G", "G7", "C", "Cm7", "G", "D7", "G", "G", "G", "Em7", "C", "D7", "G", "Em7", "C", "D7", "G", "G7", "C", "Cm7", "G", "D7", "G", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "cupid-sam-cooke",
+    "title": "Cupid",
+    "artist": "Sam Cooke",
+    "year": 1961,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "60s", "romantic", "classic", "light"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C", "Am7", "F", "G7", "C", "Am7", "F", "G7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["F", "G7", "C", "Am7", "F", "G7", "C", "C"]
+      }
+    ],
+    "fullProgression": ["C", "Am7", "F", "G7", "C", "Am7", "F", "G7", "F", "G7", "C", "Am7", "F", "G7", "C", "C", "C", "Am7", "F", "G7", "C", "Am7", "F", "G7", "F", "G7", "C", "Am7", "F", "G7", "C", "C"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "you-send-me-sam-cooke",
+    "title": "You Send Me",
+    "artist": "Sam Cooke",
+    "year": 1957,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "50s", "romantic", "doo-wop influence", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G", "Em7", "Am7", "D7", "G", "Em7", "Am7", "D7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["C", "G", "Am7", "D7", "G", "G"]
+      }
+    ],
+    "fullProgression": ["G", "Em7", "Am7", "D7", "G", "Em7", "Am7", "D7", "C", "G", "Am7", "D7", "G", "G", "G", "Em7", "Am7", "D7", "G", "Em7", "Am7", "D7", "C", "G", "Am7", "D7", "G", "G"],
+    "songStructure": ["Verse", "Bridge", "Verse", "Bridge"]
+  },
+  {
+    "id": "sittin-on-the-dock-otis-redding",
+    "title": "Sittin' On the Dock of the Bay",
+    "artist": "Otis Redding",
+    "year": 1968,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "60s", "relaxed", "classic", "whistling"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G", "B7", "C", "A7", "G", "B7", "C", "A7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["G", "E7", "G", "E7", "G", "A7", "G", "G"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["G", "G", "D", "C", "G", "G", "D", "C"]
+      }
+    ],
+    "fullProgression": ["G", "B7", "C", "A7", "G", "B7", "C", "A7", "G", "E7", "G", "E7", "G", "A7", "G", "G", "G", "G", "D", "C", "G", "G", "D", "C", "G", "B7", "C", "A7", "G", "B7", "C", "A7", "G", "E7", "G", "E7", "G", "A7", "G", "G"],
+    "songStructure": ["Verse", "Chorus", "Bridge", "Verse", "Chorus"]
+  },
+  {
+    "id": "these-arms-of-mine-otis-redding",
+    "title": "These Arms of Mine",
+    "artist": "Otis Redding",
+    "year": 1962,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "60s", "slow ballad", "emotional", "classic"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 56,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Bb", "Eb", "Bb", "Bb", "Eb", "F7", "Bb", "Bb"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Eb", "Bb", "F7", "Bb"]
+      }
+    ],
+    "fullProgression": ["Bb", "Eb", "Bb", "Bb", "Eb", "F7", "Bb", "Bb", "Eb", "Bb", "F7", "Bb", "Bb", "Eb", "Bb", "Bb", "Eb", "F7", "Bb", "Bb", "Eb", "Bb", "F7", "Bb"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "try-a-little-tenderness-otis-redding",
+    "title": "Try a Little Tenderness",
+    "artist": "Otis Redding",
+    "year": 1966,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "intermediate",
+    "tags": ["soul", "60s", "slow build", "emotional", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 64,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Slow Section",
+        "chords": ["C", "Am7", "F", "G7", "C", "Am7", "F", "G7"]
+      },
+      {
+        "name": "Build",
+        "chords": ["F", "G7", "C", "Am7", "F", "G7", "C", "C"]
+      },
+      {
+        "name": "Fast Outro",
+        "chords": ["C", "F", "G7", "C"]
+      }
+    ],
+    "fullProgression": ["C", "Am7", "F", "G7", "C", "Am7", "F", "G7", "F", "G7", "C", "Am7", "F", "G7", "C", "C", "C", "F", "G7", "C", "C", "F", "G7", "C"],
+    "songStructure": ["Slow Section", "Build", "Fast Outro"]
+  },
+  {
+    "id": "respect-aretha-franklin",
+    "title": "Respect",
+    "artist": "Aretha Franklin",
+    "year": 1967,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "60s", "empowerment", "classic", "Motown"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 114,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C7", "C7", "C7", "C7", "F7", "F7", "C7", "C7", "G7", "F7", "C7", "C7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["F7", "C7", "G7", "C7"]
+      }
+    ],
+    "fullProgression": ["C7", "C7", "C7", "C7", "F7", "F7", "C7", "C7", "G7", "F7", "C7", "C7", "F7", "C7", "G7", "C7", "C7", "C7", "C7", "C7", "F7", "F7", "C7", "C7", "G7", "F7", "C7", "C7", "F7", "C7", "G7", "C7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "natural-woman-aretha-franklin",
+    "title": "(You Make Me Feel Like) A Natural Woman",
+    "artist": "Aretha Franklin",
+    "year": 1967,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "intermediate",
+    "tags": ["soul", "60s", "gospel", "emotional", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C", "F", "C", "F", "C", "Dm7", "G7", "C"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["F", "G7", "C", "Am7", "Dm7", "G7", "C", "C"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["F", "Fm7", "C", "Am7", "Dm7", "G7", "C", "G7"]
+      }
+    ],
+    "fullProgression": ["C", "F", "C", "F", "C", "Dm7", "G7", "C", "F", "G7", "C", "Am7", "Dm7", "G7", "C", "C", "F", "Fm7", "C", "Am7", "Dm7", "G7", "C", "G7", "C", "F", "C", "F", "C", "Dm7", "G7", "C", "F", "G7", "C", "Am7", "Dm7", "G7", "C", "C"],
+    "songStructure": ["Verse", "Chorus", "Bridge", "Verse", "Chorus"]
+  },
+  {
+    "id": "chain-of-fools-aretha-franklin",
+    "title": "Chain of Fools",
+    "artist": "Aretha Franklin",
+    "year": 1967,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "60s", "groove", "classic", "one-chord groove"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Cm7", "Cm7", "Cm7", "Cm7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Fm7", "Fm7", "Cm7", "Cm7", "G7", "Fm7", "Cm7", "Cm7"]
+      }
+    ],
+    "fullProgression": ["Cm7", "Cm7", "Cm7", "Cm7", "Fm7", "Fm7", "Cm7", "Cm7", "G7", "Fm7", "Cm7", "Cm7", "Cm7", "Cm7", "Cm7", "Cm7", "Fm7", "Fm7", "Cm7", "Cm7", "G7", "Fm7", "Cm7", "Cm7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "i-say-a-little-prayer-aretha-franklin",
+    "title": "I Say a Little Prayer",
+    "artist": "Aretha Franklin",
+    "year": 1968,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "intermediate",
+    "tags": ["soul", "60s", "Burt Bacharach", "classic", "bright"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E", "F#m7", "B7", "E", "E", "F#m7", "B7", "E"]
+      },
+      {
+        "name": "Pre-Chorus",
+        "chords": ["A", "Bm7", "E7", "A"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C#m7", "F#m7", "B7", "E", "C#m7", "F#m7", "B7", "E"]
+      }
+    ],
+    "fullProgression": ["E", "F#m7", "B7", "E", "E", "F#m7", "B7", "E", "A", "Bm7", "E7", "A", "C#m7", "F#m7", "B7", "E", "C#m7", "F#m7", "B7", "E", "E", "F#m7", "B7", "E", "E", "F#m7", "B7", "E", "A", "Bm7", "E7", "A", "C#m7", "F#m7", "B7", "E", "C#m7", "F#m7", "B7", "E"],
+    "songStructure": ["Verse", "Pre-Chorus", "Chorus", "Verse", "Pre-Chorus", "Chorus"]
+  },
+  {
+    "id": "i-heard-it-through-the-grapevine-marvin-gaye",
+    "title": "I Heard It Through the Grapevine",
+    "artist": "Marvin Gaye",
+    "year": 1968,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "60s", "Motown", "minor key", "classic"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["Em7", "Em7"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["Em7", "Em7", "Am7", "Em7", "Em7", "Am7", "B7", "Em7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["A7", "Em7", "B7", "Em7"]
+      }
+    ],
+    "fullProgression": ["Em7", "Em7", "Em7", "Em7", "Am7", "Em7", "Em7", "Am7", "B7", "Em7", "A7", "Em7", "B7", "Em7", "Em7", "Em7", "Am7", "Em7", "Em7", "Am7", "B7", "Em7", "A7", "Em7", "B7", "Em7"],
+    "songStructure": ["Intro", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "higher-ground-stevie-wonder",
+    "title": "Higher Ground",
+    "artist": "Stevie Wonder",
+    "year": 1973,
+    "genre": "r&b",
+    "subgenre": "soul funk",
+    "difficulty": "beginner",
+    "tags": ["soul funk", "70s", "groove", "spiritual", "riff-based"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Cm7", "Cm7", "Cm7", "Cm7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Fm7", "Cm7", "G7", "Cm7"]
+      }
+    ],
+    "fullProgression": ["Cm7", "Cm7", "Cm7", "Cm7", "Fm7", "Cm7", "G7", "Cm7", "Cm7", "Cm7", "Cm7", "Cm7", "Fm7", "Cm7", "G7", "Cm7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "living-for-the-city-stevie-wonder",
+    "title": "Living for the City",
+    "artist": "Stevie Wonder",
+    "year": 1974,
+    "genre": "r&b",
+    "subgenre": "soul funk",
+    "difficulty": "intermediate",
+    "tags": ["soul funk", "70s", "political", "groove", "classic"],
+    "capo": 0,
+    "key": "Db",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Dbmaj7", "Dbmaj7", "Gb7", "Dbmaj7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Bbm7", "Eb7", "Abmaj7", "Db7"]
+      }
+    ],
+    "fullProgression": ["Dbmaj7", "Dbmaj7", "Gb7", "Dbmaj7", "Bbm7", "Eb7", "Abmaj7", "Db7", "Dbmaj7", "Dbmaj7", "Gb7", "Dbmaj7", "Bbm7", "Eb7", "Abmaj7", "Db7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "dancing-in-the-street-martha-reeves",
+    "title": "Dancing in the Street",
+    "artist": "Martha Reeves & The Vandellas",
+    "year": 1964,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "60s", "Motown", "upbeat", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 136,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["D7", "A7", "E7", "A7"]
+      }
+    ],
+    "fullProgression": ["A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7", "D7", "A7", "E7", "A7", "A7", "A7", "A7", "A7", "D7", "D7", "A7", "A7", "E7", "D7", "A7", "E7"],
+    "songStructure": ["Verse", "Chorus", "Verse"]
+  },
+  {
+    "id": "my-girl-temptations",
+    "title": "My Girl",
+    "artist": "The Temptations",
+    "year": 1964,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "60s", "Motown", "romantic", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C", "F", "C", "F"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C", "Dm7", "Em7", "F", "G7", "C", "C"]
+      }
+    ],
+    "fullProgression": ["C", "F", "C", "F", "C", "Dm7", "Em7", "F", "G7", "C", "C", "C", "F", "C", "F", "C", "Dm7", "Em7", "F", "G7", "C", "C"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "papa-was-a-rolling-stone-temptations",
+    "title": "Papa Was a Rollin' Stone",
+    "artist": "The Temptations",
+    "year": 1972,
+    "genre": "r&b",
+    "subgenre": "soul funk",
+    "difficulty": "beginner",
+    "tags": ["soul funk", "70s", "Motown", "groove", "classic"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Main Groove",
+        "chords": ["Am7", "Am7", "Am7", "Am7"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["Am7", "Dm7", "Am7", "Am7"]
+      }
+    ],
+    "fullProgression": ["Am7", "Am7", "Am7", "Am7", "Am7", "Dm7", "Am7", "Am7", "Am7", "Am7", "Am7", "Am7", "Am7", "Dm7", "Am7", "Am7"],
+    "songStructure": ["Main Groove", "Verse", "Main Groove", "Verse"]
+  },
+  {
+    "id": "neither-one-of-us-gladys-knight",
+    "title": "Neither One of Us",
+    "artist": "Gladys Knight & The Pips",
+    "year": 1973,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "intermediate",
+    "tags": ["soul", "70s", "emotional", "ballad", "classic"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Bbmaj7", "Gm7", "Cm7", "F7", "Bbmaj7", "Gm7", "Cm7", "F7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Ebmaj7", "Dm7", "Cm7", "F7", "Bbmaj7", "Bbmaj7"]
+      }
+    ],
+    "fullProgression": ["Bbmaj7", "Gm7", "Cm7", "F7", "Bbmaj7", "Gm7", "Cm7", "F7", "Ebmaj7", "Dm7", "Cm7", "F7", "Bbmaj7", "Bbmaj7", "Bbmaj7", "Gm7", "Cm7", "F7", "Bbmaj7", "Gm7", "Cm7", "F7", "Ebmaj7", "Dm7", "Cm7", "F7", "Bbmaj7", "Bbmaj7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "inner-city-blues-marvin-gaye",
+    "title": "Inner City Blues",
+    "artist": "Marvin Gaye",
+    "year": 1971,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "70s", "political", "groove", "classic"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Eb7", "Eb7", "Ab7", "Eb7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Ab7", "Eb7", "Bb7", "Eb7"]
+      }
+    ],
+    "fullProgression": ["Eb7", "Eb7", "Ab7", "Eb7", "Ab7", "Eb7", "Bb7", "Eb7", "Eb7", "Eb7", "Ab7", "Eb7", "Ab7", "Eb7", "Bb7", "Eb7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "stop-in-the-name-of-love-supremes",
+    "title": "Stop! In the Name of Love",
+    "artist": "The Supremes",
+    "year": 1965,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "60s", "Motown", "upbeat", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G", "Em7", "C", "D7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C", "D7", "G", "Em7", "C", "D7", "G", "G"]
+      }
+    ],
+    "fullProgression": ["G", "Em7", "C", "D7", "C", "D7", "G", "Em7", "C", "D7", "G", "G", "G", "Em7", "C", "D7", "C", "D7", "G", "Em7", "C", "D7", "G", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "midnight-train-to-georgia-gladys-knight",
+    "title": "Midnight Train to Georgia",
+    "artist": "Gladys Knight & The Pips",
+    "year": 1973,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "70s", "classic", "emotional", "Motown"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["F", "Bb", "F", "Bb", "F", "Gm7", "C7", "F"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Bb", "C7", "F", "Dm7", "Bb", "C7", "F", "F"]
+      }
+    ],
+    "fullProgression": ["F", "Bb", "F", "Bb", "F", "Gm7", "C7", "F", "Bb", "C7", "F", "Dm7", "Bb", "C7", "F", "F", "F", "Bb", "F", "Bb", "F", "Gm7", "C7", "F", "Bb", "C7", "F", "Dm7", "Bb", "C7", "F", "F"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "uptight-stevie-wonder",
+    "title": "Uptight (Everything's Alright)",
+    "artist": "Stevie Wonder",
+    "year": 1965,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "beginner",
+    "tags": ["soul", "60s", "Motown", "groove", "upbeat"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 136,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G7", "G7", "G7", "G7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C7", "G7", "D7", "G7"]
+      }
+    ],
+    "fullProgression": ["G7", "G7", "G7", "G7", "C7", "G7", "D7", "G7", "G7", "G7", "G7", "G7", "C7", "G7", "D7", "G7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "for-once-in-my-life-stevie-wonder",
+    "title": "For Once in My Life",
+    "artist": "Stevie Wonder",
+    "year": 1968,
+    "genre": "r&b",
+    "subgenre": "soul",
+    "difficulty": "intermediate",
+    "tags": ["soul", "60s", "Motown", "romantic", "classic"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Bbmaj7", "Gm7", "Cm7", "F7", "Bbmaj7", "Gm7", "Cm7", "F7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["Ebmaj7", "Ab7", "Bbmaj7", "Gm7", "Cm7", "F7", "Bbmaj7"]
+      }
+    ],
+    "fullProgression": ["Bbmaj7", "Gm7", "Cm7", "F7", "Bbmaj7", "Gm7", "Cm7", "F7", "Ebmaj7", "Ab7", "Bbmaj7", "Gm7", "Cm7", "F7", "Bbmaj7", "Bbmaj7", "Gm7", "Cm7", "F7", "Bbmaj7", "Gm7", "Cm7", "F7"],
+    "songStructure": ["Verse", "Bridge", "Verse"]
+  }
+]

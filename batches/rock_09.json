@@ -1,0 +1,2000 @@
+[
+  {
+    "id": "rock_09_001",
+    "title": "Smooth",
+    "artist": "Santana ft. Rob Thomas",
+    "year": 1999,
+    "genre": "rock",
+    "subgenre": "latin rock",
+    "difficulty": "intermediate",
+    "tags": ["latin", "guitar riff", "santana", "pop rock"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 114,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "E7", "Am"],
+      "chorus": ["Am", "F", "E7", "Am", "Dm", "Am", "E7"],
+      "bridge": ["F", "E7", "Am", "Dm", "E7"]
+    },
+    "fullProgression": ["Am", "F", "E7", "Am", "Dm", "Am", "E7", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_002",
+    "title": "Black Magic Woman",
+    "artist": "Santana",
+    "year": 1970,
+    "genre": "rock",
+    "subgenre": "latin rock",
+    "difficulty": "intermediate",
+    "tags": ["latin", "blues rock", "santana", "classic rock"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Gm", "Dm", "A7"],
+      "chorus": ["Dm", "Gm", "A7", "Dm"],
+      "solo": ["Dm", "Gm", "Dm", "A7"]
+    },
+    "fullProgression": ["Dm", "Gm", "Dm", "A7", "Dm"],
+    "songStructure": ["verse", "verse", "chorus", "solo", "verse", "chorus"]
+  },
+  {
+    "id": "rock_09_003",
+    "title": "Evil Ways",
+    "artist": "Santana",
+    "year": 1969,
+    "genre": "rock",
+    "subgenre": "latin rock",
+    "difficulty": "beginner",
+    "tags": ["latin", "funk", "santana", "classic rock"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm", "C7", "Gm", "C7"],
+      "chorus": ["Gm", "C7", "Gm", "D7"]
+    },
+    "fullProgression": ["Gm", "C7", "Gm", "C7", "D7"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "rock_09_004",
+    "title": "Oye Como Va",
+    "artist": "Santana",
+    "year": 1970,
+    "genre": "rock",
+    "subgenre": "latin rock",
+    "difficulty": "beginner",
+    "tags": ["latin", "funk", "santana", "groove"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["Am7", "D9", "Am7", "D9"],
+      "chorus": ["Am7", "D9"]
+    },
+    "fullProgression": ["Am7", "D9"],
+    "songStructure": ["main", "main", "chorus", "main"]
+  },
+  {
+    "id": "rock_09_005",
+    "title": "Maria Maria",
+    "artist": "Santana ft. The Product G&B",
+    "year": 1999,
+    "genre": "rock",
+    "subgenre": "latin rock",
+    "difficulty": "beginner",
+    "tags": ["latin", "pop rock", "santana", "r&b"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "Em", "Am", "Em"],
+      "chorus": ["Am", "G", "F", "Em"]
+    },
+    "fullProgression": ["Am", "Em", "Am", "G", "F", "Em"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "rock_09_006",
+    "title": "Samba Pa Ti",
+    "artist": "Santana",
+    "year": 1970,
+    "genre": "rock",
+    "subgenre": "latin rock",
+    "difficulty": "intermediate",
+    "tags": ["latin", "instrumental", "santana", "melodic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["G", "Am", "G", "Am"],
+      "bridge": ["C", "D", "G", "Em", "C", "D"]
+    },
+    "fullProgression": ["G", "Am", "G", "Am", "C", "D", "Em"],
+    "songStructure": ["main", "main", "bridge", "main"]
+  },
+  {
+    "id": "rock_09_007",
+    "title": "Wonderful Tonight",
+    "artist": "Eric Clapton",
+    "year": 1977,
+    "genre": "rock",
+    "subgenre": "soft rock",
+    "difficulty": "beginner",
+    "tags": ["ballad", "clapton", "classic rock", "romantic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "C", "D"],
+      "chorus": ["C", "D", "G", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "C", "D", "Em"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "rock_09_008",
+    "title": "Tears in Heaven",
+    "artist": "Eric Clapton",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "soft rock",
+    "difficulty": "intermediate",
+    "tags": ["ballad", "clapton", "fingerpicking", "emotional"],
+    "capo": 2,
+    "key": "A",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "E/G#", "F#m", "A/E", "D/F#", "E7sus4", "E7"],
+      "chorus": ["A", "E/G#", "F#m", "D", "A", "E"]
+    },
+    "fullProgression": ["A", "E/G#", "F#m", "A/E", "D/F#", "E7sus4", "E7", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_009",
+    "title": "Change the World",
+    "artist": "Eric Clapton",
+    "year": 1996,
+    "genre": "rock",
+    "subgenre": "pop rock",
+    "difficulty": "intermediate",
+    "tags": ["clapton", "pop", "acoustic", "Grammy"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "E", "F#m", "D", "A"],
+      "chorus": ["F#m", "C#m", "D", "A", "E"]
+    },
+    "fullProgression": ["A", "E", "F#m", "D", "C#m", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_010",
+    "title": "I Shot the Sheriff",
+    "artist": "Eric Clapton",
+    "year": 1974,
+    "genre": "rock",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": ["reggae", "clapton", "classic rock", "cover"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 98,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm", "Cm", "Gm", "Cm"],
+      "chorus": ["Gm", "Eb", "Dm", "Gm"]
+    },
+    "fullProgression": ["Gm", "Cm", "Eb", "Dm"],
+    "songStructure": ["chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "rock_09_011",
+    "title": "Bell Bottom Blues",
+    "artist": "Derek and the Dominos",
+    "year": 1970,
+    "genre": "rock",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["clapton", "blues", "classic rock", "heartfelt"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "E7", "Am", "C7", "F", "G"],
+      "chorus": ["F", "G", "C", "Am", "F", "G", "C"]
+    },
+    "fullProgression": ["C", "E7", "Am", "C7", "F", "G", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "solo", "chorus"]
+  },
+  {
+    "id": "rock_09_012",
+    "title": "Cocaine",
+    "artist": "Eric Clapton",
+    "year": 1977,
+    "genre": "rock",
+    "subgenre": "blues rock",
+    "difficulty": "beginner",
+    "tags": ["clapton", "riff", "classic rock", "blues"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "D", "E", "D"],
+      "chorus": ["E", "D", "C", "D", "E"]
+    },
+    "fullProgression": ["E", "D", "C"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "rock_09_013",
+    "title": "Lay Down Sally",
+    "artist": "Eric Clapton",
+    "year": 1977,
+    "genre": "rock",
+    "subgenre": "country rock",
+    "difficulty": "beginner",
+    "tags": ["clapton", "country", "laid back", "groove"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "A", "A", "A"],
+      "chorus": ["D", "A", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "solo", "chorus"]
+  },
+  {
+    "id": "rock_09_014",
+    "title": "Promises",
+    "artist": "Eric Clapton & Greg Phillinganes",
+    "year": 1977,
+    "genre": "rock",
+    "subgenre": "soft rock",
+    "difficulty": "beginner",
+    "tags": ["clapton", "pop rock", "mellow", "catchy"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "D", "Em"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "rock_09_015",
+    "title": "After Midnight",
+    "artist": "Eric Clapton",
+    "year": 1970,
+    "genre": "rock",
+    "subgenre": "blues rock",
+    "difficulty": "beginner",
+    "tags": ["clapton", "boogie", "classic rock", "shuffle"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "E", "B7"],
+      "chorus": ["E", "A", "E", "B7", "E"]
+    },
+    "fullProgression": ["E", "A", "B7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "solo", "chorus"]
+  },
+  {
+    "id": "rock_09_016",
+    "title": "Nobody Knows You When You're Down and Out",
+    "artist": "Eric Clapton",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["clapton", "blues", "unplugged", "acoustic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "E7", "Am", "C7", "F", "Fdim", "C", "A7", "D7", "G7", "C"]
+    },
+    "fullProgression": ["C", "E7", "Am", "C7", "F", "Fdim", "C", "A7", "D7", "G7"],
+    "songStructure": ["verse", "verse", "verse", "solo", "verse"]
+  },
+  {
+    "id": "rock_09_017",
+    "title": "Old Love",
+    "artist": "Eric Clapton",
+    "year": 1989,
+    "genre": "rock",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": ["clapton", "blues", "slow burn", "emotional"],
+    "capo": 0,
+    "key": "Cm",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Cm", "Fm", "Cm", "Fm"],
+      "chorus": ["Ab", "Bb", "Cm", "Fm", "G7", "Cm"]
+    },
+    "fullProgression": ["Cm", "Fm", "Ab", "Bb", "G7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "solo", "chorus"]
+  },
+  {
+    "id": "rock_09_018",
+    "title": "Always With Me Always With You",
+    "artist": "Joe Satriani",
+    "year": 1987,
+    "genre": "rock",
+    "subgenre": "instrumental rock",
+    "difficulty": "intermediate",
+    "tags": ["instrumental", "satriani", "melodic", "guitar hero"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["A", "D", "Bm", "E", "A"],
+      "bridge": ["F#m", "E", "D", "E"]
+    },
+    "fullProgression": ["A", "D", "Bm", "E", "F#m"],
+    "songStructure": ["main", "main", "bridge", "main", "solo", "main"]
+  },
+  {
+    "id": "rock_09_019",
+    "title": "Surfing with the Alien",
+    "artist": "Joe Satriani",
+    "year": 1987,
+    "genre": "rock",
+    "subgenre": "instrumental rock",
+    "difficulty": "advanced",
+    "tags": ["instrumental", "satriani", "shred", "guitar hero"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 168,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["E5", "D5", "C5", "B5"],
+      "bridge": ["A5", "G5", "F#5", "E5"]
+    },
+    "fullProgression": ["E5", "D5", "C5", "B5", "A5", "G5"],
+    "songStructure": ["main", "main", "bridge", "main", "solo", "main"]
+  },
+  {
+    "id": "rock_09_020",
+    "title": "Pride and Joy",
+    "artist": "Stevie Ray Vaughan",
+    "year": 1983,
+    "genre": "rock",
+    "subgenre": "texas blues",
+    "difficulty": "intermediate",
+    "tags": ["blues", "SRV", "shuffle", "Texas"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 188,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E7", "A7", "E7", "B7", "A7", "E7"],
+      "chorus": ["A7", "E7", "B7", "A7", "E7"]
+    },
+    "fullProgression": ["E7", "A7", "B7"],
+    "songStructure": ["verse", "verse", "chorus", "solo", "verse", "chorus"]
+  },
+  {
+    "id": "rock_09_021",
+    "title": "Texas Flood",
+    "artist": "Stevie Ray Vaughan",
+    "year": 1983,
+    "genre": "rock",
+    "subgenre": "texas blues",
+    "difficulty": "intermediate",
+    "tags": ["blues", "SRV", "slow blues", "slide"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 68,
+    "timeSignature": "12/8",
+    "sections": {
+      "verse": ["G7", "C7", "G7", "D7", "C7", "G7"]
+    },
+    "fullProgression": ["G7", "C7", "D7"],
+    "songStructure": ["verse", "verse", "solo", "verse", "solo", "verse"]
+  },
+  {
+    "id": "rock_09_022",
+    "title": "Cold Shot",
+    "artist": "Stevie Ray Vaughan",
+    "year": 1983,
+    "genre": "rock",
+    "subgenre": "texas blues",
+    "difficulty": "intermediate",
+    "tags": ["blues", "SRV", "shuffle", "rhythm"],
+    "capo": 0,
+    "key": "F#",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F#7", "B7", "F#7", "C#7"],
+      "chorus": ["B7", "F#7", "C#7", "F#7"]
+    },
+    "fullProgression": ["F#7", "B7", "C#7"],
+    "songStructure": ["verse", "verse", "chorus", "solo", "verse", "chorus"]
+  },
+  {
+    "id": "rock_09_023",
+    "title": "Tightrope",
+    "artist": "Stevie Ray Vaughan",
+    "year": 1989,
+    "genre": "rock",
+    "subgenre": "texas blues",
+    "difficulty": "intermediate",
+    "tags": ["blues", "SRV", "funky", "groove"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E7", "E7", "A7", "E7"],
+      "chorus": ["A7", "E7", "B7", "A7", "E7"]
+    },
+    "fullProgression": ["E7", "A7", "B7"],
+    "songStructure": ["verse", "verse", "chorus", "solo", "verse", "chorus"]
+  },
+  {
+    "id": "rock_09_024",
+    "title": "Life by the Drop",
+    "artist": "Stevie Ray Vaughan",
+    "year": 1991,
+    "genre": "rock",
+    "subgenre": "texas blues",
+    "difficulty": "beginner",
+    "tags": ["blues", "SRV", "acoustic", "ballad"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "D", "Em"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "solo", "chorus"]
+  },
+  {
+    "id": "rock_09_025",
+    "title": "Little Wing",
+    "artist": "Stevie Ray Vaughan",
+    "year": 1983,
+    "genre": "rock",
+    "subgenre": "texas blues",
+    "difficulty": "advanced",
+    "tags": ["blues", "SRV", "Hendrix cover", "fingerstyle"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 66,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "G", "Am", "Em", "Bm", "Bb", "Am", "C", "G", "F", "C", "D"]
+    },
+    "fullProgression": ["Em", "G", "Am", "Bm", "Bb", "C", "F", "D"],
+    "songStructure": ["verse", "verse", "solo", "verse"]
+  },
+  {
+    "id": "rock_09_026",
+    "title": "Scuttle Buttin'",
+    "artist": "Stevie Ray Vaughan",
+    "year": 1984,
+    "genre": "rock",
+    "subgenre": "texas blues",
+    "difficulty": "advanced",
+    "tags": ["blues", "SRV", "fast", "instrumental"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 220,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["C7", "F7", "C7", "G7", "F7", "C7"]
+    },
+    "fullProgression": ["C7", "F7", "G7"],
+    "songStructure": ["main", "solo", "main", "solo", "main"]
+  },
+  {
+    "id": "rock_09_027",
+    "title": "Lenny",
+    "artist": "Stevie Ray Vaughan",
+    "year": 1983,
+    "genre": "rock",
+    "subgenre": "texas blues",
+    "difficulty": "intermediate",
+    "tags": ["blues", "SRV", "instrumental", "romantic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["E", "G#", "A", "F#m", "E"],
+      "bridge": ["F#m", "B7", "E"]
+    },
+    "fullProgression": ["E", "G#", "A", "F#m", "B7"],
+    "songStructure": ["main", "main", "bridge", "main", "solo", "main"]
+  },
+  {
+    "id": "rock_09_028",
+    "title": "Riviera Paradise",
+    "artist": "Stevie Ray Vaughan",
+    "year": 1989,
+    "genre": "rock",
+    "subgenre": "texas blues",
+    "difficulty": "intermediate",
+    "tags": ["blues", "SRV", "jazz influenced", "slow"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 58,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["Am", "Am7", "Dm", "G7", "Cmaj7", "Fmaj7", "Bm7", "E7"]
+    },
+    "fullProgression": ["Am", "Am7", "Dm", "G7", "Cmaj7", "Fmaj7", "Bm7", "E7"],
+    "songStructure": ["main", "main", "solo", "main", "solo"]
+  },
+  {
+    "id": "rock_09_029",
+    "title": "Never Tear Us Apart",
+    "artist": "INXS",
+    "year": 1987,
+    "genre": "rock",
+    "subgenre": "new wave rock",
+    "difficulty": "beginner",
+    "tags": ["INXS", "Australian", "new wave", "ballad"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Eb", "Bb", "Ab", "Bb"],
+      "chorus": ["Eb", "Bb", "Cm", "Ab"]
+    },
+    "fullProgression": ["Eb", "Bb", "Ab", "Cm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_030",
+    "title": "Need You Tonight",
+    "artist": "INXS",
+    "year": 1987,
+    "genre": "rock",
+    "subgenre": "new wave rock",
+    "difficulty": "beginner",
+    "tags": ["INXS", "Australian", "new wave", "pop rock"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "D"],
+      "chorus": ["A", "E", "D", "A"]
+    },
+    "fullProgression": ["A", "D", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "rock_09_031",
+    "title": "Beds Are Burning",
+    "artist": "Midnight Oil",
+    "year": 1987,
+    "genre": "rock",
+    "subgenre": "new wave rock",
+    "difficulty": "beginner",
+    "tags": ["Midnight Oil", "Australian", "political", "alternative"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 142,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D"],
+      "chorus": ["G", "D", "A", "G"]
+    },
+    "fullProgression": ["D", "G", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_032",
+    "title": "Don't Dream It's Over",
+    "artist": "Crowded House",
+    "year": 1986,
+    "genre": "rock",
+    "subgenre": "pop rock",
+    "difficulty": "beginner",
+    "tags": ["Crowded House", "Australian", "pop rock", "classic"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Eb", "Bb", "Cm", "Ab"],
+      "chorus": ["Ab", "Eb", "Bb", "Cm", "Ab", "Eb", "Bb"]
+    },
+    "fullProgression": ["Eb", "Bb", "Cm", "Ab"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_033",
+    "title": "Fall at Your Feet",
+    "artist": "Crowded House",
+    "year": 1991,
+    "genre": "rock",
+    "subgenre": "pop rock",
+    "difficulty": "beginner",
+    "tags": ["Crowded House", "Australian", "pop rock", "ballad"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Em", "C", "G"],
+      "chorus": ["C", "G", "D", "Em", "C", "D"]
+    },
+    "fullProgression": ["G", "Em", "C", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_034",
+    "title": "Thunderstruck",
+    "artist": "AC/DC",
+    "year": 1990,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "intermediate",
+    "tags": ["AC/DC", "Australian", "hard rock", "riff"],
+    "capo": 0,
+    "key": "B",
+    "bpm": 134,
+    "timeSignature": "4/4",
+    "sections": {
+      "intro": ["B5", "B5", "B5", "B5"],
+      "verse": ["B5", "A5", "E5", "B5"],
+      "chorus": ["E5", "B5", "A5", "E5", "B5"]
+    },
+    "fullProgression": ["B5", "A5", "E5"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "solo", "chorus"]
+  },
+  {
+    "id": "rock_09_035",
+    "title": "You Shook Me All Night Long",
+    "artist": "AC/DC",
+    "year": 1980,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "beginner",
+    "tags": ["AC/DC", "Australian", "hard rock", "anthem"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G5", "C5", "G5", "D5"],
+      "chorus": ["G", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "solo", "chorus"]
+  },
+  {
+    "id": "rock_09_036",
+    "title": "Dirty Deeds Done Dirt Cheap",
+    "artist": "AC/DC",
+    "year": 1976,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "beginner",
+    "tags": ["AC/DC", "Australian", "Bon Scott", "classic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E5", "A5", "E5", "B5"],
+      "chorus": ["E5", "A5", "E5", "B5", "E5"]
+    },
+    "fullProgression": ["E5", "A5", "B5"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "solo", "chorus"]
+  },
+  {
+    "id": "rock_09_037",
+    "title": "T.N.T.",
+    "artist": "AC/DC",
+    "year": 1975,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "beginner",
+    "tags": ["AC/DC", "Australian", "classic", "anthem"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A5", "G5", "D5", "A5"],
+      "chorus": ["A5", "G5", "D5", "A5"]
+    },
+    "fullProgression": ["A5", "G5", "D5"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus", "solo", "chorus"]
+  },
+  {
+    "id": "rock_09_038",
+    "title": "Highway to Hell",
+    "artist": "AC/DC",
+    "year": 1979,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "beginner",
+    "tags": ["AC/DC", "Australian", "classic", "anthem"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D/F#", "G5", "A"],
+      "chorus": ["A", "D/F#", "G", "D/F#", "A"]
+    },
+    "fullProgression": ["A", "D/F#", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "solo", "chorus"]
+  },
+  {
+    "id": "rock_09_039",
+    "title": "For Those About to Rock",
+    "artist": "AC/DC",
+    "year": 1981,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "beginner",
+    "tags": ["AC/DC", "Australian", "Brian Johnson", "anthem"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A5", "D5", "A5", "E5"],
+      "chorus": ["A", "D", "A", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "solo", "chorus"]
+  },
+  {
+    "id": "rock_09_040",
+    "title": "Shoot to Thrill",
+    "artist": "AC/DC",
+    "year": 1980,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "beginner",
+    "tags": ["AC/DC", "Australian", "hard rock", "energetic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 134,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A5", "D5", "A5", "E5"],
+      "chorus": ["A5", "G5", "D5", "A5"]
+    },
+    "fullProgression": ["A5", "G5", "D5", "E5"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "solo", "chorus"]
+  },
+  {
+    "id": "rock_09_041",
+    "title": "Hells Bells",
+    "artist": "AC/DC",
+    "year": 1980,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "beginner",
+    "tags": ["AC/DC", "Australian", "dark", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A5", "G5", "D", "A5"],
+      "chorus": ["A", "G", "D", "A"]
+    },
+    "fullProgression": ["A", "G", "D", "E"],
+    "songStructure": ["intro", "verse", "chorus", "verse", "chorus", "solo", "chorus"]
+  },
+  {
+    "id": "rock_09_042",
+    "title": "Who Made Who",
+    "artist": "AC/DC",
+    "year": 1986,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "beginner",
+    "tags": ["AC/DC", "Australian", "hard rock", "driving"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E5", "A5", "E5", "D5"],
+      "chorus": ["E5", "A5", "D5", "E5"]
+    },
+    "fullProgression": ["E5", "A5", "D5"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "solo", "chorus"]
+  },
+  {
+    "id": "rock_09_043",
+    "title": "Have a Drink on Me",
+    "artist": "AC/DC",
+    "year": 1980,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "beginner",
+    "tags": ["AC/DC", "Australian", "blues rock", "boogie"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 122,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "E"],
+      "chorus": ["A", "D", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "solo", "chorus"]
+  },
+  {
+    "id": "rock_09_044",
+    "title": "One Step Closer",
+    "artist": "Linkin Park",
+    "year": 2000,
+    "genre": "rock",
+    "subgenre": "nu-metal",
+    "difficulty": "intermediate",
+    "tags": ["Linkin Park", "nu-metal", "rap rock", "heavy"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Eb5", "Bb5", "Ab5", "Eb5"],
+      "chorus": ["Eb5", "Bb5", "Ab5", "Eb5", "C5"]
+    },
+    "fullProgression": ["Eb5", "Bb5", "Ab5", "C5"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_045",
+    "title": "Crawling",
+    "artist": "Linkin Park",
+    "year": 2000,
+    "genre": "rock",
+    "subgenre": "nu-metal",
+    "difficulty": "intermediate",
+    "tags": ["Linkin Park", "nu-metal", "emotional", "Grammy"],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F#m", "D", "A", "E"],
+      "chorus": ["F#m", "D", "A", "E", "F#m"]
+    },
+    "fullProgression": ["F#m", "D", "A", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_046",
+    "title": "Faint",
+    "artist": "Linkin Park",
+    "year": 2003,
+    "genre": "rock",
+    "subgenre": "nu-metal",
+    "difficulty": "intermediate",
+    "tags": ["Linkin Park", "nu-metal", "aggressive", "strings"],
+    "capo": 0,
+    "key": "Cm",
+    "bpm": 156,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Cm", "Ab", "Eb", "Bb"],
+      "chorus": ["Cm", "Ab", "Bb", "Cm"]
+    },
+    "fullProgression": ["Cm", "Ab", "Eb", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_047",
+    "title": "Breaking the Habit",
+    "artist": "Linkin Park",
+    "year": 2003,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": ["Linkin Park", "alternative", "emotional", "animated"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "F", "E"],
+      "chorus": ["Am", "F", "C", "G", "Am"]
+    },
+    "fullProgression": ["Am", "G", "F", "E", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_048",
+    "title": "Somewhere I Belong",
+    "artist": "Linkin Park",
+    "year": 2003,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": ["Linkin Park", "alternative", "melodic", "rap rock"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "F", "Am"],
+      "chorus": ["Am", "G", "F", "C", "G"]
+    },
+    "fullProgression": ["Am", "G", "F", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_049",
+    "title": "What I've Done",
+    "artist": "Linkin Park",
+    "year": 2007,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": ["Linkin Park", "alternative", "anthemic", "Transformers"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "C", "Bb", "F"],
+      "chorus": ["F", "C", "Dm", "Bb"]
+    },
+    "fullProgression": ["F", "C", "Dm", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_050",
+    "title": "New Divide",
+    "artist": "Linkin Park",
+    "year": 2009,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": ["Linkin Park", "alternative", "Transformers", "epic"],
+    "capo": 0,
+    "key": "Db",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Db", "Ab", "Bbm", "Gb"],
+      "chorus": ["Db", "Ab", "Bbm", "Gb", "Db"]
+    },
+    "fullProgression": ["Db", "Ab", "Bbm", "Gb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_051",
+    "title": "Shadow of the Day",
+    "artist": "Linkin Park",
+    "year": 2007,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": ["Linkin Park", "alternative", "ballad", "emotional"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "F", "Gm", "Eb"],
+      "chorus": ["Bb", "F", "Gm", "Eb", "Bb"]
+    },
+    "fullProgression": ["Bb", "F", "Gm", "Eb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_052",
+    "title": "Leave Out All the Rest",
+    "artist": "Linkin Park",
+    "year": 2007,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": ["Linkin Park", "alternative", "ballad", "cinematic"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "F", "Gm", "Eb"],
+      "chorus": ["Gm", "Eb", "Bb", "F"]
+    },
+    "fullProgression": ["Bb", "F", "Gm", "Eb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_053",
+    "title": "Burn It Down",
+    "artist": "Linkin Park",
+    "year": 2012,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": ["Linkin Park", "alternative", "electronic rock", "anthem"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bm", "G", "A", "D"],
+      "chorus": ["Bm", "G", "D", "A"]
+    },
+    "fullProgression": ["Bm", "G", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_054",
+    "title": "B.Y.O.B.",
+    "artist": "System of a Down",
+    "year": 2005,
+    "genre": "rock",
+    "subgenre": "alternative metal",
+    "difficulty": "advanced",
+    "tags": ["System of a Down", "metal", "political", "frantic"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 172,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Bb", "C", "Dm"],
+      "chorus": ["Dm", "C", "Bb", "A"]
+    },
+    "fullProgression": ["Dm", "Bb", "C", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_055",
+    "title": "Hypnotize",
+    "artist": "System of a Down",
+    "year": 2005,
+    "genre": "rock",
+    "subgenre": "alternative metal",
+    "difficulty": "intermediate",
+    "tags": ["System of a Down", "metal", "intense", "heavy"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 114,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "C", "Bb", "C"],
+      "chorus": ["Dm", "Bb", "F", "C"]
+    },
+    "fullProgression": ["Dm", "C", "Bb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_056",
+    "title": "Sugar",
+    "artist": "System of a Down",
+    "year": 1998,
+    "genre": "rock",
+    "subgenre": "alternative metal",
+    "difficulty": "intermediate",
+    "tags": ["System of a Down", "metal", "heavy", "debut"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "D", "C", "D"],
+      "chorus": ["Am", "Em", "G", "D"]
+    },
+    "fullProgression": ["Em", "D", "C", "Am", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_057",
+    "title": "Question!",
+    "artist": "System of a Down",
+    "year": 2005,
+    "genre": "rock",
+    "subgenre": "alternative metal",
+    "difficulty": "intermediate",
+    "tags": ["System of a Down", "metal", "political", "melodic"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 144,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "Em"]
+    },
+    "fullProgression": ["Em", "C", "G", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_058",
+    "title": "Bounce",
+    "artist": "System of a Down",
+    "year": 2001,
+    "genre": "rock",
+    "subgenre": "alternative metal",
+    "difficulty": "intermediate",
+    "tags": ["System of a Down", "metal", "short", "quirky"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 192,
+    "timeSignature": "4/4",
+    "sections": {
+      "main": ["Am", "G", "Am", "F"],
+      "chorus": ["Am", "F", "G", "Am"]
+    },
+    "fullProgression": ["Am", "G", "F"],
+    "songStructure": ["main", "chorus", "main", "chorus"]
+  },
+  {
+    "id": "rock_09_059",
+    "title": "Spiders",
+    "artist": "System of a Down",
+    "year": 1998,
+    "genre": "rock",
+    "subgenre": "alternative metal",
+    "difficulty": "intermediate",
+    "tags": ["System of a Down", "metal", "creepy", "progressive"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 86,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Am", "Bb", "A"],
+      "chorus": ["Dm", "Bb", "C", "A"]
+    },
+    "fullProgression": ["Dm", "Am", "Bb", "C", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_060",
+    "title": "Lonely Day",
+    "artist": "System of a Down",
+    "year": 2005,
+    "genre": "rock",
+    "subgenre": "alternative metal",
+    "difficulty": "beginner",
+    "tags": ["System of a Down", "metal", "ballad", "melodic"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["F", "C", "G", "Am"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_061",
+    "title": "Radio/Video",
+    "artist": "System of a Down",
+    "year": 2005,
+    "genre": "rock",
+    "subgenre": "alternative metal",
+    "difficulty": "intermediate",
+    "tags": ["System of a Down", "metal", "catchy", "odd time"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bm", "G", "A", "Bm"],
+      "chorus": ["G", "D", "A", "Bm"]
+    },
+    "fullProgression": ["Bm", "G", "D", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_062",
+    "title": "Roulette",
+    "artist": "System of a Down",
+    "year": 2001,
+    "genre": "rock",
+    "subgenre": "alternative metal",
+    "difficulty": "intermediate",
+    "tags": ["System of a Down", "metal", "B-side", "underrated"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "C", "D", "Em"],
+      "chorus": ["C", "G", "D", "Em"]
+    },
+    "fullProgression": ["Em", "C", "G", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_063",
+    "title": "Soldier Side",
+    "artist": "System of a Down",
+    "year": 2005,
+    "genre": "rock",
+    "subgenre": "alternative metal",
+    "difficulty": "beginner",
+    "tags": ["System of a Down", "metal", "intro", "anti-war"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "E"],
+      "chorus": ["Dm", "Am", "G", "E"]
+    },
+    "fullProgression": ["Am", "F", "C", "Dm", "G", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_064",
+    "title": "The Diary of Jane",
+    "artist": "Breaking Benjamin",
+    "year": 2006,
+    "genre": "rock",
+    "subgenre": "post-grunge",
+    "difficulty": "intermediate",
+    "tags": ["Breaking Benjamin", "post-grunge", "heavy", "melodic"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "F", "G", "Am"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_065",
+    "title": "Breath",
+    "artist": "Breaking Benjamin",
+    "year": 2006,
+    "genre": "rock",
+    "subgenre": "post-grunge",
+    "difficulty": "intermediate",
+    "tags": ["Breaking Benjamin", "post-grunge", "heavy", "intense"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bm", "G", "D", "A"],
+      "chorus": ["Bm", "G", "A", "D"]
+    },
+    "fullProgression": ["Bm", "G", "D", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_066",
+    "title": "I Will Not Bow",
+    "artist": "Breaking Benjamin",
+    "year": 2009,
+    "genre": "rock",
+    "subgenre": "post-grunge",
+    "difficulty": "intermediate",
+    "tags": ["Breaking Benjamin", "post-grunge", "anthem", "heavy"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "C", "Bb", "F"],
+      "chorus": ["Dm", "Bb", "F", "C"]
+    },
+    "fullProgression": ["Dm", "C", "Bb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_067",
+    "title": "Animal I Have Become",
+    "artist": "Three Days Grace",
+    "year": 2006,
+    "genre": "rock",
+    "subgenre": "post-grunge",
+    "difficulty": "intermediate",
+    "tags": ["Three Days Grace", "post-grunge", "heavy", "anthem"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 168,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "C", "Bb", "C"],
+      "chorus": ["Dm", "Bb", "F", "C"]
+    },
+    "fullProgression": ["Dm", "C", "Bb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_068",
+    "title": "Pain",
+    "artist": "Three Days Grace",
+    "year": 2006,
+    "genre": "rock",
+    "subgenre": "post-grunge",
+    "difficulty": "intermediate",
+    "tags": ["Three Days Grace", "post-grunge", "dark", "heavy"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "D", "C", "D"],
+      "chorus": ["Em", "C", "G", "D"]
+    },
+    "fullProgression": ["Em", "D", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_069",
+    "title": "I Hate Everything About You",
+    "artist": "Three Days Grace",
+    "year": 2003,
+    "genre": "rock",
+    "subgenre": "post-grunge",
+    "difficulty": "beginner",
+    "tags": ["Three Days Grace", "post-grunge", "debut", "popular"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm", "Eb", "Bb", "F"],
+      "chorus": ["Gm", "Eb", "Bb", "F"]
+    },
+    "fullProgression": ["Gm", "Eb", "Bb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_070",
+    "title": "Fake It",
+    "artist": "Seether",
+    "year": 2007,
+    "genre": "rock",
+    "subgenre": "post-grunge",
+    "difficulty": "intermediate",
+    "tags": ["Seether", "post-grunge", "heavy", "riff"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 134,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "C", "G", "D"],
+      "chorus": ["Em", "C", "D", "Em"]
+    },
+    "fullProgression": ["Em", "C", "G", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_071",
+    "title": "Broken",
+    "artist": "Seether ft. Amy Lee",
+    "year": 2004,
+    "genre": "rock",
+    "subgenre": "post-grunge",
+    "difficulty": "beginner",
+    "tags": ["Seether", "post-grunge", "ballad", "duet"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["F", "C", "G", "Am"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_072",
+    "title": "Simple Design",
+    "artist": "Breaking Benjamin",
+    "year": 2004,
+    "genre": "rock",
+    "subgenre": "post-grunge",
+    "difficulty": "intermediate",
+    "tags": ["Breaking Benjamin", "post-grunge", "melodic", "riff"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bm", "A", "G", "A"],
+      "chorus": ["Bm", "G", "A", "D"]
+    },
+    "fullProgression": ["Bm", "A", "G", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_073",
+    "title": "Second Chance",
+    "artist": "Shinedown",
+    "year": 2008,
+    "genre": "rock",
+    "subgenre": "post-grunge",
+    "difficulty": "beginner",
+    "tags": ["Shinedown", "post-grunge", "acoustic", "inspirational"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "E"],
+      "chorus": ["F#m", "D", "A", "E"]
+    },
+    "fullProgression": ["A", "D", "E", "F#m"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_074",
+    "title": "Simple Man",
+    "artist": "Shinedown",
+    "year": 2003,
+    "genre": "rock",
+    "subgenre": "post-grunge",
+    "difficulty": "beginner",
+    "tags": ["Shinedown", "post-grunge", "cover", "Lynyrd Skynyrd"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "G"],
+      "chorus": ["C", "G", "Am", "G"]
+    },
+    "fullProgression": ["C", "G", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "solo", "chorus"]
+  },
+  {
+    "id": "rock_09_075",
+    "title": "Down with the Sickness",
+    "artist": "Disturbed",
+    "year": 2000,
+    "genre": "rock",
+    "subgenre": "nu-metal",
+    "difficulty": "intermediate",
+    "tags": ["Disturbed", "nu-metal", "heavy", "riff"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 94,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm", "Eb", "F", "Gm"],
+      "chorus": ["Gm", "Bb", "Eb", "F"]
+    },
+    "fullProgression": ["Gm", "Eb", "Bb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_076",
+    "title": "The Sound of Silence",
+    "artist": "Disturbed",
+    "year": 2015,
+    "genre": "rock",
+    "subgenre": "heavy metal",
+    "difficulty": "beginner",
+    "tags": ["Disturbed", "cover", "Simon and Garfunkel", "powerful"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "C", "Dm", "F", "C", "Dm"],
+      "chorus": ["F", "C", "F", "C", "Dm"]
+    },
+    "fullProgression": ["Dm", "C", "F", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_077",
+    "title": "Whatever",
+    "artist": "Godsmack",
+    "year": 1998,
+    "genre": "rock",
+    "subgenre": "heavy metal",
+    "difficulty": "intermediate",
+    "tags": ["Godsmack", "nu-metal", "heavy", "riff"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "D", "C", "D"],
+      "chorus": ["Em", "G", "D", "C"]
+    },
+    "fullProgression": ["Em", "D", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_078",
+    "title": "I Stand Alone",
+    "artist": "Godsmack",
+    "year": 2003,
+    "genre": "rock",
+    "subgenre": "heavy metal",
+    "difficulty": "intermediate",
+    "tags": ["Godsmack", "nu-metal", "heavy", "soundtrack"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "C", "G", "D"],
+      "chorus": ["Em", "G", "D", "Am"]
+    },
+    "fullProgression": ["Em", "C", "G", "D", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_079",
+    "title": "Last Resort",
+    "artist": "Papa Roach",
+    "year": 2000,
+    "genre": "rock",
+    "subgenre": "nu-metal",
+    "difficulty": "beginner",
+    "tags": ["Papa Roach", "nu-metal", "rap rock", "debut"],
+    "capo": 0,
+    "key": "Cm",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Cm", "Ab", "Eb", "Bb"],
+      "chorus": ["Cm", "Ab", "Eb", "Bb"]
+    },
+    "fullProgression": ["Cm", "Ab", "Eb", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_080",
+    "title": "Scars",
+    "artist": "Papa Roach",
+    "year": 2004,
+    "genre": "rock",
+    "subgenre": "post-grunge",
+    "difficulty": "beginner",
+    "tags": ["Papa Roach", "post-grunge", "ballad", "emotional"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "C", "F", "G"],
+      "chorus": ["Am", "F", "C", "G"]
+    },
+    "fullProgression": ["Am", "C", "F", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_081",
+    "title": "Face for the Radio",
+    "artist": "Chevelle",
+    "year": 2002,
+    "genre": "rock",
+    "subgenre": "alternative metal",
+    "difficulty": "intermediate",
+    "tags": ["Chevelle", "alternative metal", "heavy", "tool-like"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Bb", "C", "Dm"],
+      "chorus": ["Bb", "F", "C", "Dm"]
+    },
+    "fullProgression": ["Dm", "Bb", "C", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_082",
+    "title": "Send the Pain Below",
+    "artist": "Chevelle",
+    "year": 2002,
+    "genre": "rock",
+    "subgenre": "alternative metal",
+    "difficulty": "intermediate",
+    "tags": ["Chevelle", "alternative metal", "melodic", "emotional"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bm", "G", "A", "D"],
+      "chorus": ["Bm", "G", "D", "A"]
+    },
+    "fullProgression": ["Bm", "G", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_083",
+    "title": "Bring Me to Life",
+    "artist": "Evanescence",
+    "year": 2003,
+    "genre": "rock",
+    "subgenre": "gothic rock",
+    "difficulty": "intermediate",
+    "tags": ["Evanescence", "gothic rock", "piano rock", "debut"],
+    "capo": 0,
+    "key": "Cm",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Cm", "Ab", "Eb", "Bb"],
+      "chorus": ["Cm", "Ab", "Eb", "Bb", "Cm"]
+    },
+    "fullProgression": ["Cm", "Ab", "Eb", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_084",
+    "title": "My Immortal",
+    "artist": "Evanescence",
+    "year": 2003,
+    "genre": "rock",
+    "subgenre": "gothic rock",
+    "difficulty": "beginner",
+    "tags": ["Evanescence", "gothic rock", "ballad", "piano"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "F", "Gm", "Eb"],
+      "chorus": ["Bb", "F", "Gm", "Eb", "Bb"]
+    },
+    "fullProgression": ["Bb", "F", "Gm", "Eb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_085",
+    "title": "Going Under",
+    "artist": "Evanescence",
+    "year": 2003,
+    "genre": "rock",
+    "subgenre": "gothic rock",
+    "difficulty": "intermediate",
+    "tags": ["Evanescence", "gothic rock", "piano rock", "heavy"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Am", "Bb", "F"],
+      "chorus": ["Dm", "Bb", "C", "F"]
+    },
+    "fullProgression": ["Dm", "Am", "Bb", "F", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_086",
+    "title": "Lithium",
+    "artist": "Evanescence",
+    "year": 2006,
+    "genre": "rock",
+    "subgenre": "gothic rock",
+    "difficulty": "beginner",
+    "tags": ["Evanescence", "gothic rock", "ballad", "emotional"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Em", "C", "G"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_087",
+    "title": "Tourniquet",
+    "artist": "Evanescence",
+    "year": 2003,
+    "genre": "rock",
+    "subgenre": "gothic rock",
+    "difficulty": "intermediate",
+    "tags": ["Evanescence", "gothic rock", "heavy", "dramatic"],
+    "capo": 0,
+    "key": "Cm",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Cm", "Fm", "Ab", "Bb"],
+      "chorus": ["Cm", "Ab", "Eb", "Bb"]
+    },
+    "fullProgression": ["Cm", "Fm", "Ab", "Eb", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_088",
+    "title": "Crawl",
+    "artist": "Breaking Benjamin",
+    "year": 2009,
+    "genre": "rock",
+    "subgenre": "post-grunge",
+    "difficulty": "intermediate",
+    "tags": ["Breaking Benjamin", "post-grunge", "melodic", "intense"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "F", "G", "C"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_089",
+    "title": "Psychosocial",
+    "artist": "Slipknot",
+    "year": 2008,
+    "genre": "rock",
+    "subgenre": "heavy metal",
+    "difficulty": "advanced",
+    "tags": ["Slipknot", "heavy metal", "intense", "groove metal"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Bb", "C", "Dm"],
+      "chorus": ["Dm", "C", "Bb", "F"]
+    },
+    "fullProgression": ["Dm", "Bb", "C", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_090",
+    "title": "Before I Forget",
+    "artist": "Slipknot",
+    "year": 2004,
+    "genre": "rock",
+    "subgenre": "heavy metal",
+    "difficulty": "advanced",
+    "tags": ["Slipknot", "heavy metal", "Grammy", "intense"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "D", "C", "B5"],
+      "chorus": ["Em", "C", "G", "D"]
+    },
+    "fullProgression": ["Em", "D", "C", "G", "B5"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_091",
+    "title": "Vermilion",
+    "artist": "Slipknot",
+    "year": 2004,
+    "genre": "rock",
+    "subgenre": "heavy metal",
+    "difficulty": "intermediate",
+    "tags": ["Slipknot", "heavy metal", "melodic", "dark"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "G", "F", "Am"]
+    },
+    "fullProgression": ["Am", "G", "F", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_092",
+    "title": "Stricken",
+    "artist": "Disturbed",
+    "year": 2005,
+    "genre": "rock",
+    "subgenre": "heavy metal",
+    "difficulty": "intermediate",
+    "tags": ["Disturbed", "heavy metal", "riff", "driving"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 114,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm", "Eb", "Bb", "F"],
+      "chorus": ["Gm", "Bb", "F", "Eb"]
+    },
+    "fullProgression": ["Gm", "Eb", "Bb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_093",
+    "title": "Inside the Fire",
+    "artist": "Disturbed",
+    "year": 2008,
+    "genre": "rock",
+    "subgenre": "heavy metal",
+    "difficulty": "intermediate",
+    "tags": ["Disturbed", "heavy metal", "dark", "heavy"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 146,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "C", "Bb", "A"],
+      "chorus": ["Dm", "Bb", "F", "C"]
+    },
+    "fullProgression": ["Dm", "C", "Bb", "F", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_094",
+    "title": "Seize the Day",
+    "artist": "Avenged Sevenfold",
+    "year": 2005,
+    "genre": "rock",
+    "subgenre": "heavy metal",
+    "difficulty": "intermediate",
+    "tags": ["Avenged Sevenfold", "heavy metal", "ballad", "melodic"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 86,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["F", "C", "G", "Am"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "solo", "chorus"]
+  },
+  {
+    "id": "rock_09_095",
+    "title": "So Far Away",
+    "artist": "Avenged Sevenfold",
+    "year": 2010,
+    "genre": "rock",
+    "subgenre": "heavy metal",
+    "difficulty": "intermediate",
+    "tags": ["Avenged Sevenfold", "heavy metal", "tribute", "ballad"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "F", "Gm", "Eb"],
+      "chorus": ["Bb", "Gm", "Eb", "F"]
+    },
+    "fullProgression": ["Bb", "F", "Gm", "Eb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "solo", "chorus"]
+  },
+  {
+    "id": "rock_09_096",
+    "title": "Wake Me Up When September Ends",
+    "artist": "Green Day",
+    "year": 2004,
+    "genre": "rock",
+    "subgenre": "pop punk",
+    "difficulty": "beginner",
+    "tags": ["Green Day", "pop punk", "ballad", "acoustic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "G/F#", "Em", "G", "C", "Cm", "G"],
+      "chorus": ["D", "C", "G", "D", "C", "Cm", "G"]
+    },
+    "fullProgression": ["G", "G/F#", "Em", "C", "Cm", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_097",
+    "title": "Holiday",
+    "artist": "Green Day",
+    "year": 2004,
+    "genre": "rock",
+    "subgenre": "pop punk",
+    "difficulty": "beginner",
+    "tags": ["Green Day", "pop punk", "political", "anthem"],
+    "capo": 0,
+    "key": "Fm",
+    "bpm": 164,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Fm", "Db", "Ab", "Eb"],
+      "chorus": ["Fm", "Db", "Ab", "Eb"]
+    },
+    "fullProgression": ["Fm", "Db", "Ab", "Eb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_098",
+    "title": "Chasing Cars",
+    "artist": "Snow Patrol",
+    "year": 2006,
+    "genre": "rock",
+    "subgenre": "indie rock",
+    "difficulty": "beginner",
+    "tags": ["Snow Patrol", "indie rock", "popular", "simple"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "E/G#", "D", "A"],
+      "chorus": ["A", "E/G#", "D", "A"]
+    },
+    "fullProgression": ["A", "E/G#", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_099",
+    "title": "Run",
+    "artist": "Snow Patrol",
+    "year": 2003,
+    "genre": "rock",
+    "subgenre": "indie rock",
+    "difficulty": "beginner",
+    "tags": ["Snow Patrol", "indie rock", "emotional", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 144,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "E", "F#m", "D"],
+      "chorus": ["A", "E", "F#m", "D", "A"]
+    },
+    "fullProgression": ["A", "E", "F#m", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "rock_09_100",
+    "title": "Mr. Brightside",
+    "artist": "The Killers",
+    "year": 2003,
+    "genre": "rock",
+    "subgenre": "indie rock",
+    "difficulty": "beginner",
+    "tags": ["The Killers", "indie rock", "new wave", "iconic"],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Ab", "Eb", "Bbm", "Db"],
+      "chorus": ["Ab", "Eb", "Bbm", "Db", "Ab"]
+    },
+    "fullProgression": ["Ab", "Eb", "Bbm", "Db"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  }
+]

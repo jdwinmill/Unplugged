@@ -1,0 +1,1980 @@
+[
+  {
+    "id": "country_03_001",
+    "title": "Amarillo by Morning",
+    "artist": "George Strait",
+    "year": 1982,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["classic", "rodeo", "heartbreak", "George Strait"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D", "G", "C", "G", "D", "G"],
+      "chorus": ["C", "G", "D", "G", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "G", "C", "G", "D", "G", "C", "G", "D", "G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_002",
+    "title": "Check Yes or No",
+    "artist": "George Strait",
+    "year": 1995,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["love", "nostalgic", "George Strait"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "G", "C", "G", "D", "C", "G", "D", "G"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_003",
+    "title": "The Chair",
+    "artist": "George Strait",
+    "year": 1985,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["romance", "clever", "George Strait"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "C", "G"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "C", "G", "G", "D", "C", "G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_004",
+    "title": "Carrying Your Love with Me",
+    "artist": "George Strait",
+    "year": 1997,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["love", "road", "George Strait"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "E"],
+      "chorus": ["D", "A", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "A", "E", "A", "D", "A", "E", "D", "A", "E", "A"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_005",
+    "title": "I Cross My Heart",
+    "artist": "George Strait",
+    "year": 1992,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["love", "wedding", "vow", "George Strait"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "Am", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "G", "C", "G", "D", "C", "G", "Am", "D", "G"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_006",
+    "title": "Ocean Front Property",
+    "artist": "George Strait",
+    "year": 1987,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["heartbreak", "humor", "George Strait"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A"],
+      "chorus": ["G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "D", "A", "D", "G", "D", "A", "G", "D", "A", "D"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_007",
+    "title": "Love Without End, Amen",
+    "artist": "George Strait",
+    "year": 1990,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["father", "family", "love", "George Strait"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "G", "C", "G", "D", "C", "G", "D", "G", "C", "D", "G"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_008",
+    "title": "Easy Come Easy Go",
+    "artist": "George Strait",
+    "year": 1993,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["breakup", "resigned", "George Strait"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A"],
+      "chorus": ["G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "D", "A", "G", "D", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_009",
+    "title": "Baby Blue",
+    "artist": "George Strait",
+    "year": 1988,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["heartbreak", "loss", "George Strait"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "C", "G"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "C", "G", "G", "D", "C", "G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_010",
+    "title": "Run",
+    "artist": "George Strait",
+    "year": 2001,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["love", "chase", "George Strait"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "E"],
+      "chorus": ["D", "A", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "A", "E", "D", "A", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_011",
+    "title": "Write This Down",
+    "artist": "George Strait",
+    "year": 1999,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["love", "message", "George Strait"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_012",
+    "title": "Troubadour",
+    "artist": "George Strait",
+    "year": 2008,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "intermediate",
+    "tags": ["reflective", "career", "aging", "George Strait"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "C", "G", "Em", "C", "D", "G"],
+      "chorus": ["C", "G", "D", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "C", "G", "Em", "C", "D", "G", "C", "G", "D", "Em", "C", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "country_03_013",
+    "title": "I Can Still Make Cheyenne",
+    "artist": "George Strait",
+    "year": 1996,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["rodeo", "choice", "George Strait"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A"],
+      "chorus": ["G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "D", "A", "G", "D", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_014",
+    "title": "Does Fort Worth Ever Cross Your Mind",
+    "artist": "George Strait",
+    "year": 1984,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["Texas", "nostalgia", "George Strait"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_015",
+    "title": "The Dance",
+    "artist": "Garth Brooks",
+    "year": 1989,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "intermediate",
+    "tags": ["reflective", "life", "loss", "Garth Brooks"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D", "Em", "C", "D", "G"],
+      "chorus": ["C", "G", "D", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "Em", "C", "D", "G", "C", "G", "D", "Em", "C", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_016",
+    "title": "If Tomorrow Never Comes",
+    "artist": "Garth Brooks",
+    "year": 1989,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["love", "regret", "heartfelt", "Garth Brooks"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "C", "G"],
+      "chorus": ["C", "G", "D", "G", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "C", "G", "G", "D", "C", "G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_017",
+    "title": "Unanswered Prayers",
+    "artist": "Garth Brooks",
+    "year": 1990,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["faith", "gratitude", "reflection", "Garth Brooks"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D"],
+      "chorus": ["G", "D", "A", "Bm", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "A", "D", "D", "G", "A", "D", "G", "D", "A", "Bm", "G", "A", "D"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_018",
+    "title": "Shameless",
+    "artist": "Garth Brooks",
+    "year": 1991,
+    "genre": "country",
+    "subgenre": "country rock",
+    "difficulty": "intermediate",
+    "tags": ["love", "passion", "bold", "Garth Brooks"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "E", "B"],
+      "chorus": ["A", "E", "B", "E", "A", "B", "E"]
+    },
+    "fullProgression": ["E", "A", "E", "B", "E", "A", "E", "B", "A", "E", "B", "E"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_019",
+    "title": "The Thunder Rolls",
+    "artist": "Garth Brooks",
+    "year": 1990,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "intermediate",
+    "tags": ["storm", "cheating", "drama", "Garth Brooks"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "Am"],
+      "chorus": ["F", "C", "G", "Am", "F", "C", "G", "Am"]
+    },
+    "fullProgression": ["Am", "F", "C", "Am", "Am", "F", "C", "Am", "F", "C", "G", "Am"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_020",
+    "title": "Much Too Young (To Feel This Damn Old)",
+    "artist": "Garth Brooks",
+    "year": 1989,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["rodeo", "road", "Garth Brooks"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A"],
+      "chorus": ["G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "D", "A", "G", "D", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_021",
+    "title": "Ain't Goin' Down (Till the Sun Comes Up)",
+    "artist": "Garth Brooks",
+    "year": 1993,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "intermediate",
+    "tags": ["fast", "fun", "youth", "Garth Brooks"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 168,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_022",
+    "title": "Rodeo",
+    "artist": "Garth Brooks",
+    "year": 1991,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "intermediate",
+    "tags": ["rodeo", "lifestyle", "Garth Brooks"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D"],
+      "chorus": ["G", "D", "A", "D", "G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "A", "D", "D", "G", "A", "D", "G", "D", "A", "D"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_023",
+    "title": "Standing Outside the Fire",
+    "artist": "Garth Brooks",
+    "year": 1993,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "intermediate",
+    "tags": ["inspirational", "risk", "Garth Brooks"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "Em", "D"],
+      "chorus": ["C", "G", "D", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "Em", "D", "G", "C", "Em", "D", "C", "G", "D", "Em", "C", "D", "G"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_024",
+    "title": "Papa Loved Mama",
+    "artist": "Garth Brooks",
+    "year": 1992,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "intermediate",
+    "tags": ["dark", "murder", "story", "Garth Brooks"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "E", "B7"],
+      "chorus": ["A", "E", "B7", "E"]
+    },
+    "fullProgression": ["E", "A", "E", "B7", "A", "E", "B7", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_025",
+    "title": "Chattahoochee",
+    "artist": "Alan Jackson",
+    "year": 1992,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["summer", "youth", "river", "Alan Jackson"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 124,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_026",
+    "title": "Drive (For Daddy Gene)",
+    "artist": "Alan Jackson",
+    "year": 2002,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["father", "memory", "Alan Jackson"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "C", "G"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "C", "G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_027",
+    "title": "Where Were You (When the World Stopped Turning)",
+    "artist": "Alan Jackson",
+    "year": 2001,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["9/11", "patriotic", "reflective", "Alan Jackson"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "G", "C", "G", "D", "C", "G", "D", "G", "Em", "C", "D", "G"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_028",
+    "title": "Here in the Real World",
+    "artist": "Alan Jackson",
+    "year": 1989,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["real life", "heartbreak", "Alan Jackson"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A"],
+      "chorus": ["G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "D", "A", "G", "D", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_029",
+    "title": "Remember When",
+    "artist": "Alan Jackson",
+    "year": 2003,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["nostalgic", "love", "marriage", "Alan Jackson"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A", "Bm", "G", "A", "D"],
+      "chorus": ["G", "D", "A", "Bm", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "D", "A", "Bm", "G", "A", "D", "G", "D", "A", "Bm", "G", "A", "D"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_030",
+    "title": "Livin' on Love",
+    "artist": "Alan Jackson",
+    "year": 1994,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["love", "simple life", "Alan Jackson"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_031",
+    "title": "Gone Country",
+    "artist": "Alan Jackson",
+    "year": 1994,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["humor", "Nashville", "crossover", "Alan Jackson"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "E"],
+      "chorus": ["D", "A", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "A", "E", "D", "A", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_032",
+    "title": "Don't Rock the Jukebox",
+    "artist": "Alan Jackson",
+    "year": 1991,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["honky tonk", "heartbreak", "Alan Jackson"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_033",
+    "title": "Ring of Fire",
+    "artist": "Johnny Cash",
+    "year": 1963,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["classic", "love", "Johnny Cash"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D", "G"],
+      "chorus": ["G", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "G", "G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_034",
+    "title": "Folsom Prison Blues",
+    "artist": "Johnny Cash",
+    "year": 1955,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["classic", "prison", "blues", "Johnny Cash"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Bb", "Bb", "Bb", "Eb", "Eb", "Bb", "Bb", "F7", "F7", "Bb", "Bb"]
+    },
+    "fullProgression": ["Bb", "Bb", "Bb", "Bb", "Eb", "Eb", "Bb", "Bb", "F7", "F7", "Bb", "Bb"],
+    "songStructure": ["verse", "verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_035",
+    "title": "I Walk the Line",
+    "artist": "Johnny Cash",
+    "year": 1956,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["classic", "faithful", "Johnny Cash"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D7", "G", "G", "C", "G", "D7", "G"]
+    },
+    "fullProgression": ["G", "D7", "G", "G", "C", "G", "D7", "G"],
+    "songStructure": ["verse", "verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_036",
+    "title": "Man in Black",
+    "artist": "Johnny Cash",
+    "year": 1971,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["protest", "statement", "iconic", "Johnny Cash"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "F", "C", "G"],
+      "chorus": ["F", "C", "G", "C"]
+    },
+    "fullProgression": ["C", "F", "C", "G", "F", "C", "G", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_037",
+    "title": "Hurt",
+    "artist": "Johnny Cash",
+    "year": 2002,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "intermediate",
+    "tags": ["dark", "regret", "cover", "Johnny Cash"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 63,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "C", "D", "Am"],
+      "chorus": ["F", "C", "G", "Am", "F", "C", "G", "Am"]
+    },
+    "fullProgression": ["Am", "C", "D", "Am", "Am", "C", "D", "Am", "F", "C", "G", "Am"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_038",
+    "title": "A Boy Named Sue",
+    "artist": "Johnny Cash",
+    "year": 1969,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["humor", "story", "live", "Johnny Cash"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "E7", "A"]
+    },
+    "fullProgression": ["A", "D", "A", "E7", "A"],
+    "songStructure": ["verse", "verse", "verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_039",
+    "title": "Get Rhythm",
+    "artist": "Johnny Cash",
+    "year": 1956,
+    "genre": "country",
+    "subgenre": "rockabilly",
+    "difficulty": "beginner",
+    "tags": ["upbeat", "classic", "rockabilly", "Johnny Cash"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "G", "C", "G", "D7", "G"]
+    },
+    "fullProgression": ["G", "G", "C", "G", "D7", "G"],
+    "songStructure": ["verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_040",
+    "title": "Jackson",
+    "artist": "Johnny Cash",
+    "year": 1967,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["duet", "humor", "classic", "Johnny Cash"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 124,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "E7"],
+      "chorus": ["A", "D", "A", "E7", "A"]
+    },
+    "fullProgression": ["A", "D", "A", "E7", "A", "D", "A", "E7", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_041",
+    "title": "Big River",
+    "artist": "Johnny Cash",
+    "year": 1958,
+    "genre": "country",
+    "subgenre": "rockabilly",
+    "difficulty": "beginner",
+    "tags": ["river", "blues", "classic", "Johnny Cash"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 136,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Eb", "Bb", "F7", "Bb"]
+    },
+    "fullProgression": ["Bb", "Eb", "Bb", "F7", "Bb"],
+    "songStructure": ["verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_042",
+    "title": "Sunday Mornin' Comin' Down",
+    "artist": "Johnny Cash",
+    "year": 1970,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["loneliness", "hangover", "Kris Kristofferson", "Johnny Cash"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D7", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D7", "G"],
+    "songStructure": ["verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_043",
+    "title": "Cocaine Blues",
+    "artist": "Johnny Cash",
+    "year": 1968,
+    "genre": "country",
+    "subgenre": "country blues",
+    "difficulty": "beginner",
+    "tags": ["blues", "dark", "live", "Johnny Cash"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 140,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "E", "B7", "E"]
+    },
+    "fullProgression": ["E", "A", "E", "B7", "E"],
+    "songStructure": ["verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_044",
+    "title": "Ghost Riders in the Sky",
+    "artist": "Johnny Cash",
+    "year": 1979,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "intermediate",
+    "tags": ["dark", "western", "ghostly", "Johnny Cash"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "C", "Am", "G", "Am"],
+      "chorus": ["F", "C", "G", "Am"]
+    },
+    "fullProgression": ["Am", "C", "Am", "G", "Am", "Am", "C", "Am", "G", "Am", "F", "C", "G", "Am"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_045",
+    "title": "On the Road Again",
+    "artist": "Willie Nelson",
+    "year": 1980,
+    "genre": "country",
+    "subgenre": "outlaw country",
+    "difficulty": "beginner",
+    "tags": ["road", "freedom", "classic", "Willie Nelson"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G7", "C"],
+      "chorus": ["F", "C", "G7", "C"]
+    },
+    "fullProgression": ["C", "G7", "C", "F", "C", "G7", "C"],
+    "songStructure": ["chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_046",
+    "title": "Blue Eyes Crying in the Rain",
+    "artist": "Willie Nelson",
+    "year": 1975,
+    "genre": "country",
+    "subgenre": "outlaw country",
+    "difficulty": "beginner",
+    "tags": ["heartbreak", "classic", "Willie Nelson"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D7", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D7", "G"],
+    "songStructure": ["verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_047",
+    "title": "Always on My Mind",
+    "artist": "Willie Nelson",
+    "year": 1982,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["regret", "love", "classic", "Willie Nelson"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C", "D", "G"],
+      "chorus": ["C", "D", "G", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "Em", "C", "D", "G", "G", "D", "Em", "C", "D", "G", "C", "D", "G", "Em", "C", "D", "G"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_048",
+    "title": "Georgia on My Mind",
+    "artist": "Willie Nelson",
+    "year": 1978,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "advanced",
+    "tags": ["jazz", "blues", "Georgia", "Willie Nelson"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 66,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "B7", "Em", "G7", "C", "C#dim", "G", "E7", "Am", "D7", "G"],
+      "chorus": ["Em", "B7", "Em", "A7", "Em", "B7", "Em", "D7", "G"]
+    },
+    "fullProgression": ["G", "B7", "Em", "G7", "C", "C#dim", "G", "E7", "Am", "D7", "G", "Em", "B7", "Em", "A7", "Em", "B7", "Em", "D7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_049",
+    "title": "Whiskey River",
+    "artist": "Willie Nelson",
+    "year": 1972,
+    "genre": "country",
+    "subgenre": "outlaw country",
+    "difficulty": "beginner",
+    "tags": ["drinking", "heartbreak", "outlaw", "Willie Nelson"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_050",
+    "title": "Blue Skies",
+    "artist": "Willie Nelson",
+    "year": 1978,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "intermediate",
+    "tags": ["jazz standard", "optimistic", "Willie Nelson"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "F#m", "B7", "E"],
+      "chorus": ["A", "E", "B7", "E"]
+    },
+    "fullProgression": ["E", "F#m", "B7", "E", "A", "E", "B7", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_051",
+    "title": "Funny How Time Slips Away",
+    "artist": "Willie Nelson",
+    "year": 1961,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["time", "loss", "classic", "Willie Nelson"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D7", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D7", "G"],
+    "songStructure": ["verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_052",
+    "title": "Night Life",
+    "artist": "Willie Nelson",
+    "year": 1960,
+    "genre": "country",
+    "subgenre": "country blues",
+    "difficulty": "intermediate",
+    "tags": ["blues", "drinking", "night", "Willie Nelson"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E7", "A7", "E7", "B7", "A7", "E7"]
+    },
+    "fullProgression": ["E7", "A7", "E7", "B7", "A7", "E7"],
+    "songStructure": ["verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_053",
+    "title": "Angel Flying Too Close to the Ground",
+    "artist": "Willie Nelson",
+    "year": 1981,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["love", "heartbreak", "Willie Nelson"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "C", "G"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "C", "G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_054",
+    "title": "Seven Spanish Angels",
+    "artist": "Willie Nelson",
+    "year": 1985,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["duet", "western", "romance", "Willie Nelson"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A"],
+      "chorus": ["G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "D", "A", "G", "D", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_055",
+    "title": "Jolene",
+    "artist": "Dolly Parton",
+    "year": 1973,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["classic", "jealousy", "heartbreak", "Dolly Parton"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "C", "G", "Am"],
+      "chorus": ["Am", "C", "G", "Am", "Am", "G", "Am"]
+    },
+    "fullProgression": ["Am", "C", "G", "Am", "Am", "C", "G", "Am", "Am", "G", "Am"],
+    "songStructure": ["chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_056",
+    "title": "9 to 5",
+    "artist": "Dolly Parton",
+    "year": 1980,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["work", "feminist", "pop", "Dolly Parton"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Eb", "Bb", "F"],
+      "chorus": ["Eb", "Bb", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Eb", "Bb", "F", "Eb", "Bb", "F", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_057",
+    "title": "I Will Always Love You",
+    "artist": "Dolly Parton",
+    "year": 1973,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["love", "farewell", "classic", "Dolly Parton"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "E", "A"],
+      "chorus": ["D", "A", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "A", "E", "A", "D", "A", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_058",
+    "title": "Coat of Many Colors",
+    "artist": "Dolly Parton",
+    "year": 1971,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["childhood", "family", "faith", "Dolly Parton"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A"],
+      "chorus": ["G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "D", "A", "G", "D", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_059",
+    "title": "Here You Come Again",
+    "artist": "Dolly Parton",
+    "year": 1977,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["pop crossover", "heartbreak", "Dolly Parton"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "Am", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C", "G", "Am", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_060",
+    "title": "Islands in the Stream",
+    "artist": "Dolly Parton",
+    "year": 1983,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["duet", "pop", "love", "Dolly Parton"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_061",
+    "title": "Two Doors Down",
+    "artist": "Dolly Parton",
+    "year": 1977,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["upbeat", "party", "Dolly Parton"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_062",
+    "title": "The Gambler",
+    "artist": "Kenny Rogers",
+    "year": 1978,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["story", "wisdom", "classic", "Kenny Rogers"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A"],
+      "chorus": ["G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "D", "A", "G", "D", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_063",
+    "title": "Lucille",
+    "artist": "Kenny Rogers",
+    "year": 1977,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["heartbreak", "story", "classic", "Kenny Rogers"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 84,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A7", "D"],
+      "chorus": ["G", "D", "A7", "D"]
+    },
+    "fullProgression": ["D", "G", "D", "A7", "D", "G", "D", "A7", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_064",
+    "title": "She Believes in Me",
+    "artist": "Kenny Rogers",
+    "year": 1979,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["love", "support", "Kenny Rogers"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "C", "G"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "C", "G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_065",
+    "title": "Coward of the County",
+    "artist": "Kenny Rogers",
+    "year": 1979,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["story", "courage", "revenge", "Kenny Rogers"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_066",
+    "title": "Tulsa Time",
+    "artist": "Don Williams",
+    "year": 1983,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["road", "Oklahoma", "Don Williams"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_067",
+    "title": "I Believe in You",
+    "artist": "Don Williams",
+    "year": 1980,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["faith", "love", "gentle", "Don Williams"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D"],
+      "chorus": ["G", "D", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "A", "D", "G", "D", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_068",
+    "title": "You're My Best Friend",
+    "artist": "Don Williams",
+    "year": 1975,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["love", "friendship", "Don Williams"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_069",
+    "title": "It's Only Make Believe",
+    "artist": "Conway Twitty",
+    "year": 1958,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["classic", "rockabilly", "love", "Conway Twitty"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Em", "C", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "Em", "C", "D", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_070",
+    "title": "Hello Darlin'",
+    "artist": "Conway Twitty",
+    "year": 1970,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["classic", "love", "Conway Twitty"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 72,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["D", "G", "D", "A7", "D"]
+    },
+    "fullProgression": ["D", "G", "D", "A7", "D"],
+    "songStructure": ["verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_071",
+    "title": "He Stopped Loving Her Today",
+    "artist": "George Jones",
+    "year": 1980,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["heartbreak", "classic", "George Jones"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "F", "C", "G7", "C"],
+      "chorus": ["F", "C", "G7", "C"]
+    },
+    "fullProgression": ["C", "F", "C", "G7", "C", "F", "C", "G7", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_072",
+    "title": "White Lightning",
+    "artist": "George Jones",
+    "year": 1959,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["moonshine", "upbeat", "George Jones"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D7", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D7", "G"],
+    "songStructure": ["verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_073",
+    "title": "The Race Is On",
+    "artist": "George Jones",
+    "year": 1964,
+    "genre": "country",
+    "subgenre": "country",
+    "difficulty": "beginner",
+    "tags": ["heartbreak", "classic", "George Jones"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D7"],
+      "chorus": ["C", "G", "D7", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D7", "C", "G", "D7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_074",
+    "title": "Stand by Your Man",
+    "artist": "Tammy Wynette",
+    "year": 1968,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["love", "loyalty", "classic", "Tammy Wynette"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "F", "C", "G7"],
+      "chorus": ["F", "C", "G7", "C"]
+    },
+    "fullProgression": ["C", "F", "C", "G7", "F", "C", "G7", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_075",
+    "title": "D-I-V-O-R-C-E",
+    "artist": "Tammy Wynette",
+    "year": 1968,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["heartbreak", "children", "Tammy Wynette"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D7"],
+      "chorus": ["C", "G", "D7", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D7", "C", "G", "D7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_076",
+    "title": "Wichita Lineman",
+    "artist": "Glen Campbell",
+    "year": 1968,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "intermediate",
+    "tags": ["loneliness", "classic", "Glen Campbell"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "Bb", "F", "C7"],
+      "chorus": ["Bb", "F", "C7", "F", "Dm", "Bb", "C7", "F"]
+    },
+    "fullProgression": ["F", "Bb", "F", "C7", "Bb", "F", "C7", "F", "Dm", "Bb", "C7", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_077",
+    "title": "Rhinestone Cowboy",
+    "artist": "Glen Campbell",
+    "year": 1975,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["dreams", "Nashville", "Glen Campbell"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C", "G", "D", "G", "Em", "C", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_078",
+    "title": "Galveston",
+    "artist": "Glen Campbell",
+    "year": 1969,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["war", "longing", "classic", "Glen Campbell"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "Am", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C", "G", "Am", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_079",
+    "title": "Take Me Home, Country Roads",
+    "artist": "John Denver",
+    "year": 1971,
+    "genre": "country",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": ["West Virginia", "home", "classic", "John Denver"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Em", "C", "D", "G"],
+      "chorus": ["G", "D", "Em", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "Em", "C", "D", "G", "G", "D", "Em", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_080",
+    "title": "Rocky Mountain High",
+    "artist": "John Denver",
+    "year": 1972,
+    "genre": "country",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": ["Colorado", "nature", "John Denver"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D"],
+      "chorus": ["G", "D", "A", "D", "Em", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "A", "D", "G", "D", "A", "D", "Em", "G", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_081",
+    "title": "Sunshine on My Shoulders",
+    "artist": "John Denver",
+    "year": 1974,
+    "genre": "country",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": ["happiness", "nature", "John Denver"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_082",
+    "title": "Leaving on a Jet Plane",
+    "artist": "John Denver",
+    "year": 1969,
+    "genre": "country",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": ["farewell", "travel", "John Denver"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "C"],
+      "chorus": ["D", "G", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "C", "D", "G", "C", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_083",
+    "title": "Calypso",
+    "artist": "John Denver",
+    "year": 1975,
+    "genre": "country",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": ["ocean", "Cousteau", "John Denver"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "F", "C", "G7"],
+      "chorus": ["F", "C", "G7", "C"]
+    },
+    "fullProgression": ["C", "F", "C", "G7", "F", "C", "G7", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_084",
+    "title": "Rocky Top",
+    "artist": "Traditional",
+    "year": 1967,
+    "genre": "country",
+    "subgenre": "bluegrass",
+    "difficulty": "beginner",
+    "tags": ["Tennessee", "bluegrass", "upbeat", "traditional"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "F", "C", "G"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "F", "C", "G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_085",
+    "title": "Man of Constant Sorrow",
+    "artist": "Traditional",
+    "year": 1913,
+    "genre": "country",
+    "subgenre": "bluegrass",
+    "difficulty": "beginner",
+    "tags": ["traditional", "bluegrass", "folk", "sorrow"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_086",
+    "title": "Blue Moon of Kentucky",
+    "artist": "Bill Monroe",
+    "year": 1946,
+    "genre": "country",
+    "subgenre": "bluegrass",
+    "difficulty": "beginner",
+    "tags": ["Kentucky", "bluegrass", "classic", "Bill Monroe"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 144,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Eb", "Bb", "F7", "Bb"]
+    },
+    "fullProgression": ["Bb", "Eb", "Bb", "F7", "Bb"],
+    "songStructure": ["verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_087",
+    "title": "Will the Circle Be Unbroken",
+    "artist": "Traditional",
+    "year": 1907,
+    "genre": "country",
+    "subgenre": "bluegrass",
+    "difficulty": "beginner",
+    "tags": ["gospel", "traditional", "family", "bluegrass"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "G", "C", "G", "D7", "G"],
+      "chorus": ["G", "G", "C", "G", "D7", "G"]
+    },
+    "fullProgression": ["G", "G", "C", "G", "D7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_088",
+    "title": "Cripple Creek",
+    "artist": "Traditional",
+    "year": 1925,
+    "genre": "country",
+    "subgenre": "bluegrass",
+    "difficulty": "beginner",
+    "tags": ["traditional", "fiddle tune", "bluegrass"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 160,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D7", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D7", "G"],
+    "songStructure": ["verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_089",
+    "title": "Foggy Mountain Breakdown",
+    "artist": "Flatt and Scruggs",
+    "year": 1949,
+    "genre": "country",
+    "subgenre": "bluegrass",
+    "difficulty": "intermediate",
+    "tags": ["instrumental", "banjo", "bluegrass", "Flatt and Scruggs"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 176,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "G", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "D", "G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_090",
+    "title": "Dueling Banjos",
+    "artist": "Arthur Smith",
+    "year": 1955,
+    "genre": "country",
+    "subgenre": "bluegrass",
+    "difficulty": "intermediate",
+    "tags": ["instrumental", "banjo", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 144,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "G", "C", "G", "D7", "G"]
+    },
+    "fullProgression": ["G", "D", "G", "C", "G", "D7", "G"],
+    "songStructure": ["verse", "verse"]
+  },
+  {
+    "id": "country_03_091",
+    "title": "Good Hearted Woman",
+    "artist": "Willie Nelson",
+    "year": 1971,
+    "genre": "country",
+    "subgenre": "outlaw country",
+    "difficulty": "beginner",
+    "tags": ["outlaw", "duet", "Willie Nelson"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D7"],
+      "chorus": ["C", "G", "D7", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D7", "C", "G", "D7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_092",
+    "title": "Pancho and Lefty",
+    "artist": "Willie Nelson",
+    "year": 1983,
+    "genre": "country",
+    "subgenre": "outlaw country",
+    "difficulty": "intermediate",
+    "tags": ["story", "outlaw", "duet", "Willie Nelson"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D", "Bm", "G", "A", "D"],
+      "chorus": ["G", "D", "A", "Bm", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "A", "D", "Bm", "G", "A", "D", "G", "D", "A", "Bm", "G", "A", "D"],
+    "songStructure": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_093",
+    "title": "Mammas Don't Let Your Babies Grow Up to Be Cowboys",
+    "artist": "Willie Nelson",
+    "year": 1978,
+    "genre": "country",
+    "subgenre": "outlaw country",
+    "difficulty": "beginner",
+    "tags": ["outlaw", "cowboys", "advice", "Willie Nelson"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 80,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["Bb", "Eb", "Bb", "F7"],
+      "chorus": ["Eb", "Bb", "F7", "Bb"]
+    },
+    "fullProgression": ["Bb", "Eb", "Bb", "F7", "Eb", "Bb", "F7", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_094",
+    "title": "Crazy",
+    "artist": "Patsy Cline",
+    "year": 1961,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "intermediate",
+    "tags": ["classic", "heartbreak", "jazz", "Patsy Cline"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 66,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "D7", "Gm7", "C7", "F", "F7"],
+      "chorus": ["Bb", "Bdim", "F", "D7", "Gm7", "C7", "F"]
+    },
+    "fullProgression": ["F", "D7", "Gm7", "C7", "F", "F7", "Bb", "Bdim", "F", "D7", "Gm7", "C7", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_095",
+    "title": "I Fall to Pieces",
+    "artist": "Patsy Cline",
+    "year": 1961,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["heartbreak", "classic", "Patsy Cline"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "F", "C", "G7"],
+      "chorus": ["F", "C", "G7", "C"]
+    },
+    "fullProgression": ["C", "F", "C", "G7", "F", "C", "G7", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "country_03_096",
+    "title": "Walkin' After Midnight",
+    "artist": "Patsy Cline",
+    "year": 1957,
+    "genre": "country",
+    "subgenre": "traditional country",
+    "difficulty": "beginner",
+    "tags": ["heartbreak", "classic", "night", "Patsy Cline"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D7", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D7", "G"],
+    "songStructure": ["verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_097",
+    "title": "Sixteen Tons",
+    "artist": "Tennessee Ernie Ford",
+    "year": 1955,
+    "genre": "country",
+    "subgenre": "country blues",
+    "difficulty": "intermediate",
+    "tags": ["coal", "labor", "classic", "Tennessee Ernie Ford"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "Am", "Am", "Am", "F", "F", "Am", "Am", "E7", "E7", "Am", "Am"]
+    },
+    "fullProgression": ["Am", "Am", "Am", "Am", "F", "F", "Am", "Am", "E7", "E7", "Am", "Am"],
+    "songStructure": ["verse", "verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_098",
+    "title": "El Paso",
+    "artist": "Marty Robbins",
+    "year": 1959,
+    "genre": "country",
+    "subgenre": "country western",
+    "difficulty": "intermediate",
+    "tags": ["western", "outlaw", "story", "Marty Robbins"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 76,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["D", "Am", "D", "G", "D", "A7", "D"]
+    },
+    "fullProgression": ["D", "Am", "D", "G", "D", "A7", "D"],
+    "songStructure": ["verse", "verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_099",
+    "title": "A White Sport Coat",
+    "artist": "Marty Robbins",
+    "year": 1957,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["teen pop", "heartbreak", "classic", "Marty Robbins"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "3/4",
+    "sections": {
+      "verse": ["G", "D7", "G", "C", "D7", "G"]
+    },
+    "fullProgression": ["G", "D7", "G", "C", "D7", "G"],
+    "songStructure": ["verse", "verse", "verse"]
+  },
+  {
+    "id": "country_03_100",
+    "title": "Green Green Grass of Home",
+    "artist": "Tom Jones",
+    "year": 1966,
+    "genre": "country",
+    "subgenre": "country pop",
+    "difficulty": "beginner",
+    "tags": ["home", "nostalgia", "classic", "Tom Jones"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D", "G"],
+      "chorus": ["C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "G", "C", "G", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  }
+]

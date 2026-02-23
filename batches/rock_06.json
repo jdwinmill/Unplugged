@@ -1,0 +1,5138 @@
+[
+  {
+    "id": "radioactive-imagine-dragons",
+    "title": "Radioactive",
+    "artist": "Imagine Dragons",
+    "year": 2012,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2010s",
+      "alternative rock",
+      "anthemic",
+      "electronic rock",
+      "heavy"
+    ],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 137,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Bm",
+          "D",
+          "A",
+          "E"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Bm",
+          "D",
+          "A",
+          "E",
+          "Bm",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Bm",
+          "D",
+          "A",
+          "E",
+          "Bm",
+          "D",
+          "A",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bm",
+      "D",
+      "A",
+      "E",
+      "Bm",
+      "D",
+      "A",
+      "E",
+      "Bm",
+      "D",
+      "A",
+      "Bm",
+      "D",
+      "A",
+      "E",
+      "Bm",
+      "D",
+      "A",
+      "E",
+      "Bm",
+      "D",
+      "A",
+      "E",
+      "Bm",
+      "D",
+      "A",
+      "Bm",
+      "D",
+      "A",
+      "E",
+      "Bm",
+      "D",
+      "A",
+      "E",
+      "Bm",
+      "D",
+      "A",
+      "E"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "demons-imagine-dragons",
+    "title": "Demons",
+    "artist": "Imagine Dragons",
+    "year": 2012,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2010s",
+      "pop rock",
+      "emotional",
+      "singalong",
+      "Imagine Dragons"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "believer-imagine-dragons",
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "year": 2017,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "2010s",
+      "alternative rock",
+      "percussive",
+      "anthemic",
+      "driven"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 125,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Am",
+          "Am",
+          "Am",
+          "Am"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "G",
+          "Am",
+          "G"
+        ]
+      },
+      {
+        "name": "Pre-Chorus",
+        "chords": [
+          "F",
+          "G",
+          "Am",
+          "F",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Am",
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "Am",
+      "Am",
+      "Am",
+      "Am",
+      "G",
+      "Am",
+      "G",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "G",
+      "Am",
+      "G",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Pre-Chorus",
+      "Chorus",
+      "Verse",
+      "Pre-Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "thunder-imagine-dragons",
+    "title": "Thunder",
+    "artist": "Imagine Dragons",
+    "year": 2017,
+    "genre": "rock",
+    "subgenre": "pop rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2010s",
+      "pop rock",
+      "electronic",
+      "upbeat",
+      "catchy"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 168,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "C",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "Pre-Chorus",
+        "chords": [
+          "Am",
+          "C",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Am",
+          "C",
+          "G",
+          "D",
+          "Am",
+          "C",
+          "G",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "C",
+      "G",
+      "D",
+      "Am",
+      "C",
+      "G",
+      "D",
+      "Am",
+      "C",
+      "G",
+      "D",
+      "Am",
+      "C",
+      "G",
+      "D",
+      "Am",
+      "C",
+      "G",
+      "D",
+      "Am",
+      "C",
+      "G",
+      "D",
+      "Am",
+      "C",
+      "G",
+      "D",
+      "Am",
+      "C",
+      "G",
+      "D"
+    ],
+    "songStructure": [
+      "Verse",
+      "Pre-Chorus",
+      "Chorus",
+      "Verse",
+      "Pre-Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "stressed-out-twenty-one-pilots",
+    "title": "Stressed Out",
+    "artist": "Twenty One Pilots",
+    "year": 2015,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2010s",
+      "alternative",
+      "nostalgic",
+      "millennial",
+      "pop rock"
+    ],
+    "capo": 0,
+    "key": "F",
+    "bpm": 170,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "F",
+          "C",
+          "Am",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "C",
+          "Am",
+          "G",
+          "F",
+          "C",
+          "Am",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "ride-twenty-one-pilots",
+    "title": "Ride",
+    "artist": "Twenty One Pilots",
+    "year": 2015,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2010s",
+      "pop rock",
+      "upbeat",
+      "ukulele",
+      "alternative"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 152,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "D",
+          "A",
+          "Bm",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "D",
+          "A",
+          "Bm",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "D",
+          "A",
+          "Bm",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "house-of-gold-twenty-one-pilots",
+    "title": "House of Gold",
+    "artist": "Twenty One Pilots",
+    "year": 2013,
+    "genre": "rock",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": [
+      "2010s",
+      "folk rock",
+      "acoustic",
+      "ukulele",
+      "upbeat"
+    ],
+    "capo": 2,
+    "key": "C",
+    "bpm": 150,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "C",
+          "F",
+          "G",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "F",
+          "G",
+          "C",
+          "C",
+          "F",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "F",
+      "G",
+      "C",
+      "C",
+      "F",
+      "G",
+      "C",
+      "C",
+      "F",
+      "G",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "C",
+      "F",
+      "G",
+      "C",
+      "C",
+      "F",
+      "G",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "sugar-were-goin-down-fall-out-boy",
+    "title": "Sugar, We're Goin Down",
+    "artist": "Fall Out Boy",
+    "year": 2005,
+    "genre": "rock",
+    "subgenre": "pop punk",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "pop punk",
+      "emo",
+      "catchy",
+      "MTV"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "A",
+          "E",
+          "F#m",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "E",
+          "F#m",
+          "D",
+          "A",
+          "E",
+          "F#m",
+          "D"
+        ]
+      },
+      {
+        "name": "Pre-Chorus",
+        "chords": [
+          "D",
+          "E",
+          "A",
+          "D",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "E",
+          "F#m",
+          "D",
+          "A",
+          "E",
+          "F#m",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "E",
+      "F#m",
+      "D",
+      "A",
+      "E",
+      "F#m",
+      "D",
+      "A",
+      "E",
+      "F#m",
+      "D",
+      "D",
+      "E",
+      "A",
+      "D",
+      "E",
+      "A",
+      "E",
+      "F#m",
+      "D",
+      "A",
+      "E",
+      "F#m",
+      "D",
+      "A",
+      "E",
+      "F#m",
+      "D",
+      "A",
+      "E",
+      "F#m",
+      "D",
+      "D",
+      "E",
+      "A",
+      "D",
+      "E",
+      "A",
+      "E",
+      "F#m",
+      "D",
+      "A",
+      "E",
+      "F#m",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Pre-Chorus",
+      "Chorus",
+      "Verse",
+      "Pre-Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "thnks-fr-th-mmrs-fall-out-boy",
+    "title": "Thnks fr th Mmrs",
+    "artist": "Fall Out Boy",
+    "year": 2007,
+    "genre": "rock",
+    "subgenre": "pop punk",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "pop punk",
+      "emo",
+      "catchy",
+      "alternative"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 136,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E5",
+          "C5",
+          "A5",
+          "B5"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E5",
+          "C5",
+          "A5",
+          "B5",
+          "E5",
+          "C5",
+          "A5",
+          "B5"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "B",
+          "C#m",
+          "A",
+          "B",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E5",
+      "C5",
+      "A5",
+      "B5",
+      "E5",
+      "C5",
+      "A5",
+      "B5",
+      "E5",
+      "C5",
+      "A5",
+      "B5",
+      "A",
+      "B",
+      "C#m",
+      "A",
+      "B",
+      "E",
+      "E5",
+      "C5",
+      "A5",
+      "B5",
+      "E5",
+      "C5",
+      "A5",
+      "B5",
+      "A",
+      "B",
+      "C#m",
+      "A",
+      "B",
+      "E",
+      "A",
+      "B",
+      "C#m",
+      "A",
+      "B",
+      "E"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "i-write-sins-not-tragedies-panic-at-the-disco",
+    "title": "I Write Sins Not Tragedies",
+    "artist": "Panic! At The Disco",
+    "year": 2005,
+    "genre": "rock",
+    "subgenre": "pop punk",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "pop punk",
+      "emo",
+      "waltz feel",
+      "theatrical"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Am",
+          "E7",
+          "Am",
+          "E7"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "E7",
+          "Am",
+          "Dm",
+          "Am",
+          "E7",
+          "Am"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "G",
+          "Am",
+          "F",
+          "G",
+          "Am"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G",
+          "E7"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "E7",
+      "Am",
+      "E7",
+      "Am",
+      "E7",
+      "Am",
+      "Dm",
+      "Am",
+      "E7",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "Am",
+      "E7",
+      "Am",
+      "Dm",
+      "Am",
+      "E7",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "E7",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "Am"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Bridge",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "somebody-else-the-1975",
+    "title": "Somebody Else",
+    "artist": "The 1975",
+    "year": 2016,
+    "genre": "rock",
+    "subgenre": "indie pop",
+    "difficulty": "beginner",
+    "tags": [
+      "2010s",
+      "indie pop",
+      "shoegaze",
+      "emotional",
+      "atmospheric"
+    ],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "F#m",
+          "A",
+          "E",
+          "D"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "F#m",
+          "A",
+          "E",
+          "D",
+          "F#m",
+          "A",
+          "E",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "E",
+          "F#m",
+          "D",
+          "A",
+          "E",
+          "F#m",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F#m",
+      "A",
+      "E",
+      "D",
+      "F#m",
+      "A",
+      "E",
+      "D",
+      "F#m",
+      "A",
+      "E",
+      "D",
+      "A",
+      "E",
+      "F#m",
+      "D",
+      "A",
+      "E",
+      "F#m",
+      "D",
+      "F#m",
+      "A",
+      "E",
+      "D",
+      "F#m",
+      "A",
+      "E",
+      "D",
+      "A",
+      "E",
+      "F#m",
+      "D",
+      "A",
+      "E",
+      "F#m",
+      "D",
+      "F#m",
+      "A",
+      "E",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "chocolate-the-1975",
+    "title": "Chocolate",
+    "artist": "The 1975",
+    "year": 2013,
+    "genre": "rock",
+    "subgenre": "indie rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "2010s",
+      "indie rock",
+      "jangly",
+      "britpop influenced",
+      "guitar-driven"
+    ],
+    "capo": 2,
+    "key": "E",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "A",
+          "B",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "E",
+          "B",
+          "A",
+          "E",
+          "B"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "B",
+      "A",
+      "A",
+      "E",
+      "B",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "A",
+      "B",
+      "A",
+      "A",
+      "E",
+      "B",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "starlight-muse",
+    "title": "Starlight",
+    "artist": "Muse",
+    "year": 2006,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "space rock",
+      "anthemic",
+      "progressive",
+      "Muse"
+    ],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "F#m",
+          "Dmaj7",
+          "A",
+          "E"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "F#m",
+          "Dmaj7",
+          "A",
+          "E",
+          "F#m",
+          "Dmaj7",
+          "A",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "A",
+          "E",
+          "F#m",
+          "D",
+          "A",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F#m",
+      "Dmaj7",
+      "A",
+      "E",
+      "F#m",
+      "Dmaj7",
+      "A",
+      "E",
+      "F#m",
+      "Dmaj7",
+      "A",
+      "E",
+      "D",
+      "A",
+      "E",
+      "F#m",
+      "D",
+      "A",
+      "E",
+      "F#m",
+      "Dmaj7",
+      "A",
+      "E",
+      "F#m",
+      "Dmaj7",
+      "A",
+      "E",
+      "D",
+      "A",
+      "E",
+      "F#m",
+      "D",
+      "A",
+      "E",
+      "F#m",
+      "Dmaj7",
+      "A",
+      "E"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "madness-muse",
+    "title": "Madness",
+    "artist": "Muse",
+    "year": 2012,
+    "genre": "rock",
+    "subgenre": "electronic rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2010s",
+      "electronic rock",
+      "atmospheric",
+      "bass-driven",
+      "Muse"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Am",
+          "Am",
+          "Am",
+          "Am"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "G",
+          "F",
+          "E",
+          "Am",
+          "G",
+          "F",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "G",
+          "Am",
+          "E",
+          "F",
+          "G",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "Am",
+      "Am",
+      "Am",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "F",
+      "G",
+      "Am",
+      "E",
+      "F",
+      "G",
+      "Am",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "F",
+      "G",
+      "Am",
+      "E",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "Am",
+      "E",
+      "F",
+      "G",
+      "Am"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "uprising-muse",
+    "title": "Uprising",
+    "artist": "Muse",
+    "year": 2009,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "new wave",
+      "anthemic",
+      "political",
+      "synth rock"
+    ],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Gm",
+          "Bb",
+          "F",
+          "Cm"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Gm",
+          "Bb",
+          "F",
+          "Cm",
+          "Gm",
+          "Bb",
+          "F",
+          "Cm"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Eb",
+          "Bb",
+          "F",
+          "Cm",
+          "Eb",
+          "Bb",
+          "F",
+          "Gm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Gm",
+      "Bb",
+      "F",
+      "Cm",
+      "Gm",
+      "Bb",
+      "F",
+      "Cm",
+      "Gm",
+      "Bb",
+      "F",
+      "Cm",
+      "Eb",
+      "Bb",
+      "F",
+      "Cm",
+      "Eb",
+      "Bb",
+      "F",
+      "Gm",
+      "Gm",
+      "Bb",
+      "F",
+      "Cm",
+      "Gm",
+      "Bb",
+      "F",
+      "Cm",
+      "Eb",
+      "Bb",
+      "F",
+      "Cm",
+      "Eb",
+      "Bb",
+      "F",
+      "Gm",
+      "Gm",
+      "Bb",
+      "F",
+      "Cm"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "aint-no-rest-for-the-wicked-cage-the-elephant",
+    "title": "Ain't No Rest for the Wicked",
+    "artist": "Cage the Elephant",
+    "year": 2008,
+    "genre": "rock",
+    "subgenre": "indie rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "indie rock",
+      "bluesy",
+      "storytelling",
+      "catchy"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 152,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E5",
+          "A5",
+          "E5",
+          "B5"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E5",
+          "A5",
+          "E5",
+          "B5",
+          "E5",
+          "A5",
+          "B5"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A5",
+          "B5",
+          "E5",
+          "A5",
+          "B5",
+          "E5"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E5",
+      "A5",
+      "E5",
+      "B5",
+      "E5",
+      "A5",
+      "E5",
+      "B5",
+      "E5",
+      "A5",
+      "B5",
+      "A5",
+      "B5",
+      "E5",
+      "A5",
+      "B5",
+      "E5",
+      "E5",
+      "A5",
+      "E5",
+      "B5",
+      "E5",
+      "A5",
+      "B5",
+      "A5",
+      "B5",
+      "E5",
+      "A5",
+      "B5",
+      "E5",
+      "E5",
+      "A5",
+      "E5",
+      "B5"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "cigarette-daydreams-cage-the-elephant",
+    "title": "Cigarette Daydreams",
+    "artist": "Cage the Elephant",
+    "year": 2013,
+    "genre": "rock",
+    "subgenre": "indie rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2010s",
+      "indie rock",
+      "acoustic",
+      "nostalgic",
+      "mellow"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Am",
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "C",
+      "G",
+      "Am",
+      "F"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "lonely-boy-the-black-keys",
+    "title": "Lonely Boy",
+    "artist": "The Black Keys",
+    "year": 2011,
+    "genre": "rock",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "2010s",
+      "blues rock",
+      "garage rock",
+      "riff",
+      "energetic"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 164,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E5",
+          "A5",
+          "B5",
+          "E5"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E5",
+          "A5",
+          "E5",
+          "B5",
+          "A5"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A5",
+          "B5",
+          "E5",
+          "A5",
+          "B5",
+          "E5"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E5",
+      "A5",
+      "B5",
+      "E5",
+      "E5",
+      "A5",
+      "E5",
+      "B5",
+      "A5",
+      "A5",
+      "B5",
+      "E5",
+      "A5",
+      "B5",
+      "E5",
+      "E5",
+      "A5",
+      "E5",
+      "B5",
+      "A5",
+      "A5",
+      "B5",
+      "E5",
+      "A5",
+      "B5",
+      "E5",
+      "E5",
+      "A5",
+      "B5",
+      "E5"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "tighten-up-the-black-keys",
+    "title": "Tighten Up",
+    "artist": "The Black Keys",
+    "year": 2010,
+    "genre": "rock",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "2010s",
+      "blues rock",
+      "garage rock",
+      "groovy",
+      "riff-driven"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 111,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "A5",
+          "D5",
+          "A5",
+          "D5"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "A5",
+          "D5",
+          "A5",
+          "E5",
+          "D5"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D5",
+          "E5",
+          "A5",
+          "D5",
+          "E5",
+          "A5"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A5",
+      "D5",
+      "A5",
+      "D5",
+      "A5",
+      "D5",
+      "A5",
+      "E5",
+      "D5",
+      "D5",
+      "E5",
+      "A5",
+      "D5",
+      "E5",
+      "A5",
+      "A5",
+      "D5",
+      "A5",
+      "E5",
+      "D5",
+      "D5",
+      "E5",
+      "A5",
+      "D5",
+      "E5",
+      "A5",
+      "A5",
+      "D5",
+      "A5",
+      "D5"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "little-black-submarines-the-black-keys",
+    "title": "Little Black Submarines",
+    "artist": "The Black Keys",
+    "year": 2011,
+    "genre": "rock",
+    "subgenre": "blues rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "2010s",
+      "blues rock",
+      "dynamic",
+      "acoustic to electric",
+      "Led Zeppelin influenced"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Am",
+          "G",
+          "D",
+          "Am"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "G",
+          "D",
+          "Am",
+          "Am",
+          "G",
+          "D",
+          "Am"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "D",
+          "Am",
+          "G",
+          "D",
+          "Am"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "E5",
+          "A5",
+          "E5",
+          "A5",
+          "D5",
+          "E5"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "G",
+      "D",
+      "Am",
+      "Am",
+      "G",
+      "D",
+      "Am",
+      "Am",
+      "G",
+      "D",
+      "Am",
+      "G",
+      "D",
+      "Am",
+      "G",
+      "D",
+      "Am",
+      "Am",
+      "G",
+      "D",
+      "Am",
+      "Am",
+      "G",
+      "D",
+      "Am",
+      "G",
+      "D",
+      "Am",
+      "G",
+      "D",
+      "Am",
+      "E5",
+      "A5",
+      "E5",
+      "A5",
+      "D5",
+      "E5"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Bridge"
+    ]
+  },
+  {
+    "id": "no-one-knows-queens-of-the-stone-age",
+    "title": "No One Knows",
+    "artist": "Queens of the Stone Age",
+    "year": 2002,
+    "genre": "rock",
+    "subgenre": "hard rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "stoner rock",
+      "heavy",
+      "driving",
+      "riff"
+    ],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 117,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Dm",
+          "Bb5",
+          "C5",
+          "Dm"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Dm",
+          "Bb5",
+          "C5",
+          "Dm",
+          "Dm",
+          "C5",
+          "Bb5"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Bb5",
+          "C5",
+          "Dm",
+          "Bb5",
+          "C5",
+          "Dm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "Bb5",
+      "C5",
+      "Dm",
+      "Dm",
+      "Bb5",
+      "C5",
+      "Dm",
+      "Dm",
+      "C5",
+      "Bb5",
+      "Bb5",
+      "C5",
+      "Dm",
+      "Bb5",
+      "C5",
+      "Dm",
+      "Dm",
+      "Bb5",
+      "C5",
+      "Dm",
+      "Dm",
+      "C5",
+      "Bb5",
+      "Bb5",
+      "C5",
+      "Dm",
+      "Bb5",
+      "C5",
+      "Dm",
+      "Dm",
+      "Bb5",
+      "C5",
+      "Dm"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "make-it-wit-chu-queens-of-the-stone-age",
+    "title": "Make It Wit Chu",
+    "artist": "Queens of the Stone Age",
+    "year": 2007,
+    "genre": "rock",
+    "subgenre": "psychedelic rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "stoner rock",
+      "mellow",
+      "seductive",
+      "QOTSA"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 86,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "D",
+          "A",
+          "Bm",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "D",
+          "A",
+          "Bm",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "A",
+          "D",
+          "G",
+          "A",
+          "Bm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "Bm",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "Bm",
+      "D",
+      "A",
+      "Bm",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "in-my-place-coldplay",
+    "title": "In My Place",
+    "artist": "Coldplay",
+    "year": 2002,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "alternative rock",
+      "jangly",
+      "emotional",
+      "Coldplay"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 140,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "A",
+          "B",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "E",
+          "B",
+          "A",
+          "E",
+          "B"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "B",
+      "A",
+      "A",
+      "E",
+      "B",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "A",
+      "B",
+      "A",
+      "A",
+      "E",
+      "B",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "the-scientist-coldplay",
+    "title": "The Scientist",
+    "artist": "Coldplay",
+    "year": 2002,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "piano rock",
+      "emotional",
+      "Coldplay",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "F",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Dm7",
+          "Bb",
+          "F",
+          "F"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Dm7",
+          "Bb",
+          "F",
+          "F",
+          "Dm7",
+          "Bb",
+          "F",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Bb",
+          "F",
+          "C",
+          "Bb",
+          "F",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm7",
+      "Bb",
+      "F",
+      "F",
+      "Dm7",
+      "Bb",
+      "F",
+      "F",
+      "Dm7",
+      "Bb",
+      "F",
+      "C",
+      "Bb",
+      "F",
+      "C",
+      "Bb",
+      "F",
+      "C",
+      "Dm7",
+      "Bb",
+      "F",
+      "F",
+      "Dm7",
+      "Bb",
+      "F",
+      "C",
+      "Bb",
+      "F",
+      "C",
+      "Bb",
+      "F",
+      "C",
+      "Dm7",
+      "Bb",
+      "F",
+      "F"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "yellow-coldplay",
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "year": 2000,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "alternative rock",
+      "jangly",
+      "romantic",
+      "Coldplay"
+    ],
+    "capo": 0,
+    "key": "B",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "B",
+          "F#",
+          "Abm",
+          "E",
+          "B",
+          "F#"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "E",
+          "B",
+          "F#",
+          "Abm",
+          "E",
+          "B",
+          "F#"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "F#",
+      "Abm",
+      "E",
+      "B",
+      "F#",
+      "E",
+      "B",
+      "F#",
+      "Abm",
+      "E",
+      "B",
+      "F#",
+      "B",
+      "F#",
+      "Abm",
+      "E",
+      "B",
+      "F#",
+      "E",
+      "B",
+      "F#",
+      "Abm",
+      "E",
+      "B",
+      "F#",
+      "B",
+      "B",
+      "B",
+      "B"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "fix-you-coldplay",
+    "title": "Fix You",
+    "artist": "Coldplay",
+    "year": 2005,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "emotional",
+      "uplifting",
+      "ballad",
+      "Coldplay"
+    ],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Eb",
+          "Bb",
+          "Cm",
+          "Ab",
+          "Eb"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Eb",
+          "Bb",
+          "Cm",
+          "Ab",
+          "Eb",
+          "Bb",
+          "Cm",
+          "Ab"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Ab",
+          "Eb",
+          "Bb",
+          "Ab",
+          "Eb",
+          "Bb"
+        ]
+      },
+      {
+        "name": "Build",
+        "chords": [
+          "Ab",
+          "Eb",
+          "Bb",
+          "Ab",
+          "Eb",
+          "Bb",
+          "Ab",
+          "Eb",
+          "Bb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Eb",
+      "Bb",
+      "Cm",
+      "Ab",
+      "Eb",
+      "Eb",
+      "Bb",
+      "Cm",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Cm",
+      "Ab",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Eb",
+      "Bb",
+      "Cm",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Cm",
+      "Ab",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Ab",
+      "Eb",
+      "Bb"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Build"
+    ]
+  },
+  {
+    "id": "mr-brightside-the-killers",
+    "title": "Mr. Brightside",
+    "artist": "The Killers",
+    "year": 2003,
+    "genre": "rock",
+    "subgenre": "indie rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "indie rock",
+      "new wave revival",
+      "anthem",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 149,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "human-the-killers",
+    "title": "Human",
+    "artist": "The Killers",
+    "year": 2008,
+    "genre": "rock",
+    "subgenre": "synth rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "synth rock",
+      "anthemic",
+      "danceable",
+      "The Killers"
+    ],
+    "capo": 0,
+    "key": "Db",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Db",
+          "Ab",
+          "Bbm",
+          "Gb"
+        ]
+      },
+      {
+        "name": "Pre-Chorus",
+        "chords": [
+          "Db",
+          "Ab",
+          "Bbm",
+          "Gb"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Gb",
+          "Ab",
+          "Db",
+          "Gb",
+          "Ab",
+          "Db"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Db",
+      "Ab",
+      "Bbm",
+      "Gb",
+      "Db",
+      "Ab",
+      "Bbm",
+      "Gb",
+      "Gb",
+      "Ab",
+      "Db",
+      "Gb",
+      "Ab",
+      "Db",
+      "Db",
+      "Ab",
+      "Bbm",
+      "Gb",
+      "Db",
+      "Ab",
+      "Bbm",
+      "Gb",
+      "Gb",
+      "Ab",
+      "Db",
+      "Gb",
+      "Ab",
+      "Db"
+    ],
+    "songStructure": [
+      "Verse",
+      "Pre-Chorus",
+      "Chorus",
+      "Verse",
+      "Pre-Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "seven-nation-army-the-white-stripes",
+    "title": "Seven Nation Army",
+    "artist": "The White Stripes",
+    "year": 2003,
+    "genre": "rock",
+    "subgenre": "garage rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "garage rock",
+      "iconic riff",
+      "bass line",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 124,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E5",
+          "G5",
+          "E5",
+          "D5",
+          "C5",
+          "B5"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E5",
+          "G5",
+          "E5",
+          "D5",
+          "C5",
+          "D5",
+          "C5",
+          "B5"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C5",
+          "Bb5",
+          "C5",
+          "Bb5",
+          "C5",
+          "Bb5",
+          "A5"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E5",
+      "G5",
+      "E5",
+      "D5",
+      "C5",
+      "B5",
+      "E5",
+      "G5",
+      "E5",
+      "D5",
+      "C5",
+      "D5",
+      "C5",
+      "B5",
+      "C5",
+      "Bb5",
+      "C5",
+      "Bb5",
+      "C5",
+      "Bb5",
+      "A5",
+      "E5",
+      "G5",
+      "E5",
+      "D5",
+      "C5",
+      "D5",
+      "C5",
+      "B5",
+      "C5",
+      "Bb5",
+      "C5",
+      "Bb5",
+      "C5",
+      "Bb5",
+      "A5",
+      "E5",
+      "G5",
+      "E5",
+      "D5",
+      "C5",
+      "B5"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "use-somebody-kings-of-leon",
+    "title": "Use Somebody",
+    "artist": "Kings of Leon",
+    "year": 2008,
+    "genre": "rock",
+    "subgenre": "indie rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "indie rock",
+      "anthemic",
+      "singalong",
+      "Kings of Leon"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 139,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "C",
+          "C",
+          "C",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "C",
+          "Am",
+          "C",
+          "Am"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "Am",
+          "C",
+          "F",
+          "Am",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "Am",
+      "C",
+      "Am",
+      "F",
+      "Am",
+      "C",
+      "F",
+      "Am",
+      "C",
+      "C",
+      "Am",
+      "C",
+      "Am",
+      "F",
+      "Am",
+      "C",
+      "F",
+      "Am",
+      "C",
+      "F",
+      "Am",
+      "C",
+      "F",
+      "Am",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "sex-on-fire-kings-of-leon",
+    "title": "Sex on Fire",
+    "artist": "Kings of Leon",
+    "year": 2008,
+    "genre": "rock",
+    "subgenre": "indie rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "indie rock",
+      "driving",
+      "bluesy",
+      "catchy"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "A",
+          "E",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "A",
+          "E",
+          "D",
+          "A",
+          "A",
+          "E",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D",
+          "E",
+          "A",
+          "D",
+          "E",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "E",
+      "D",
+      "A",
+      "A",
+      "E",
+      "D",
+      "A",
+      "A",
+      "E",
+      "D",
+      "D",
+      "E",
+      "A",
+      "D",
+      "E",
+      "A",
+      "A",
+      "E",
+      "D",
+      "A",
+      "A",
+      "E",
+      "D",
+      "D",
+      "E",
+      "A",
+      "D",
+      "E",
+      "A",
+      "A",
+      "E",
+      "D",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "float-on-modest-mouse",
+    "title": "Float On",
+    "artist": "Modest Mouse",
+    "year": 2004,
+    "genre": "rock",
+    "subgenre": "indie rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "indie rock",
+      "optimistic",
+      "jangly",
+      "carefree"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "G",
+          "G",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "G",
+          "G",
+          "G",
+          "C",
+          "C",
+          "G",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "G",
+          "C",
+          "C",
+          "G",
+          "G",
+          "D",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "C",
+      "C",
+      "G",
+      "G",
+      "G",
+      "G",
+      "C",
+      "C",
+      "G",
+      "G",
+      "D",
+      "D",
+      "G",
+      "G",
+      "G",
+      "G",
+      "C",
+      "C",
+      "G",
+      "G",
+      "G",
+      "G",
+      "C",
+      "C",
+      "G",
+      "G",
+      "D",
+      "D",
+      "G",
+      "G",
+      "G",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "here-it-goes-again-ok-go",
+    "title": "Here It Goes Again",
+    "artist": "OK Go",
+    "year": 2005,
+    "genre": "rock",
+    "subgenre": "indie rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "indie rock",
+      "power pop",
+      "treadmill video",
+      "catchy"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 175,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "D",
+          "G",
+          "Em",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "D",
+      "G",
+      "G",
+      "C",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "kids-mgmt",
+    "title": "Kids",
+    "artist": "MGMT",
+    "year": 2007,
+    "genre": "rock",
+    "subgenre": "psychedelic pop",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "psychedelic pop",
+      "synth",
+      "indie",
+      "nostalgic"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "A",
+          "B",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "E",
+          "A",
+          "B",
+          "E",
+          "A",
+          "B"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "B",
+      "A",
+      "E",
+      "A",
+      "B",
+      "E",
+      "A",
+      "B",
+      "E",
+      "A",
+      "E",
+      "A",
+      "B",
+      "A",
+      "E",
+      "A",
+      "B",
+      "E",
+      "A",
+      "B",
+      "E",
+      "A",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "electric-feel-mgmt",
+    "title": "Electric Feel",
+    "artist": "MGMT",
+    "year": 2007,
+    "genre": "rock",
+    "subgenre": "psychedelic pop",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "psychedelic pop",
+      "funk influence",
+      "groove",
+      "indie"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 105,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Am",
+          "Am",
+          "Am",
+          "Am"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "G",
+          "F",
+          "Am",
+          "Am",
+          "G",
+          "F",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Am",
+          "G",
+          "F",
+          "E",
+          "Am",
+          "G",
+          "F",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "Am",
+      "Am",
+      "Am",
+      "Am",
+      "G",
+      "F",
+      "Am",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "Am",
+      "G",
+      "F",
+      "Am",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "Am",
+      "Am",
+      "Am",
+      "Am"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "reptilia-the-strokes",
+    "title": "Reptilia",
+    "artist": "The Strokes",
+    "year": 2003,
+    "genre": "rock",
+    "subgenre": "indie rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "indie rock",
+      "garage rock revival",
+      "NYC",
+      "driving"
+    ],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Dm",
+          "Bb",
+          "F",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Dm",
+          "Bb",
+          "F",
+          "C",
+          "Dm",
+          "Bb",
+          "F",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Bb",
+          "F",
+          "C",
+          "Dm",
+          "Bb",
+          "F",
+          "C",
+          "Dm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "Bb",
+      "F",
+      "C",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "Dm",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "Bb",
+      "F",
+      "C",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "Dm",
+      "Bb",
+      "F",
+      "C"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "last-nite-the-strokes",
+    "title": "Last Nite",
+    "artist": "The Strokes",
+    "year": 2001,
+    "genre": "rock",
+    "subgenre": "indie rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "indie rock",
+      "garage rock",
+      "NYC",
+      "jangly"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 136,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "G",
+          "A",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "G",
+          "A",
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "D",
+      "G",
+      "D",
+      "G",
+      "D",
+      "G",
+      "A",
+      "G",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "G",
+      "D",
+      "G",
+      "A",
+      "G",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "D",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "helena-my-chemical-romance",
+    "title": "Helena",
+    "artist": "My Chemical Romance",
+    "year": 2004,
+    "genre": "rock",
+    "subgenre": "pop punk",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "emo",
+      "pop punk",
+      "theatrical",
+      "anthemic"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 174,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E5",
+          "D5",
+          "A5",
+          "E5"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E5",
+          "D5",
+          "A5",
+          "E5",
+          "B5",
+          "C5",
+          "A5"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "B",
+          "E",
+          "C#m",
+          "A",
+          "B",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E5",
+      "D5",
+      "A5",
+      "E5",
+      "E5",
+      "D5",
+      "A5",
+      "E5",
+      "B5",
+      "C5",
+      "A5",
+      "A",
+      "B",
+      "E",
+      "C#m",
+      "A",
+      "B",
+      "E",
+      "E5",
+      "D5",
+      "A5",
+      "E5",
+      "B5",
+      "C5",
+      "A5",
+      "A",
+      "B",
+      "E",
+      "C#m",
+      "A",
+      "B",
+      "E",
+      "A",
+      "B",
+      "E",
+      "C#m",
+      "A",
+      "B",
+      "E"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "welcome-to-the-black-parade-my-chemical-romance",
+    "title": "Welcome to the Black Parade",
+    "artist": "My Chemical Romance",
+    "year": 2006,
+    "genre": "rock",
+    "subgenre": "emo",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "emo",
+      "theatrical",
+      "epic",
+      "anthemic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "Bm",
+          "Am",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "Bm",
+          "Am",
+          "C",
+          "Em",
+          "D",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "Am",
+          "G",
+          "F",
+          "C",
+          "Am",
+          "G",
+          "F",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Bm",
+      "Am",
+      "C",
+      "G",
+      "Bm",
+      "Am",
+      "C",
+      "Em",
+      "D",
+      "C",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "G",
+      "Bm",
+      "Am",
+      "C",
+      "Em",
+      "D",
+      "C",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "Am",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "F",
+      "E",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Bridge",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "all-the-small-things-blink-182",
+    "title": "All the Small Things",
+    "artist": "Blink-182",
+    "year": 1999,
+    "genre": "rock",
+    "subgenre": "pop punk",
+    "difficulty": "beginner",
+    "tags": [
+      "90s",
+      "pop punk",
+      "catchy",
+      "simple chords",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "C",
+          "G",
+          "F",
+          "C"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "C5",
+          "G5",
+          "F5",
+          "C5"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "C5",
+          "G5",
+          "F5",
+          "C5",
+          "G5",
+          "F5"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "G",
+      "F",
+      "C",
+      "C5",
+      "G5",
+      "F5",
+      "C5",
+      "C5",
+      "G5",
+      "F5",
+      "C5",
+      "C5",
+      "G5",
+      "F5",
+      "C5",
+      "G5",
+      "F5",
+      "C5",
+      "G5",
+      "F5",
+      "C5",
+      "C5",
+      "G5",
+      "F5",
+      "C5",
+      "C5",
+      "G5",
+      "F5",
+      "C5",
+      "G5",
+      "F5",
+      "C5",
+      "G5",
+      "F5",
+      "C5",
+      "G5",
+      "F5"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "i-miss-you-blink-182",
+    "title": "I Miss You",
+    "artist": "Blink-182",
+    "year": 2003,
+    "genre": "rock",
+    "subgenre": "pop punk",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "pop punk",
+      "emo",
+      "acoustic elements",
+      "emotional"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Dm",
+          "C",
+          "Bb",
+          "F"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Dm",
+          "C",
+          "Bb",
+          "F",
+          "Dm",
+          "C",
+          "Bb",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "C",
+          "Dm",
+          "Bb",
+          "F",
+          "C",
+          "Dm",
+          "Bb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "C",
+      "Bb",
+      "F",
+      "Dm",
+      "C",
+      "Bb",
+      "F",
+      "Dm",
+      "C",
+      "Bb",
+      "C",
+      "F",
+      "C",
+      "Dm",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "Bb",
+      "Dm",
+      "C",
+      "Bb",
+      "F",
+      "Dm",
+      "C",
+      "Bb",
+      "C",
+      "F",
+      "C",
+      "Dm",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "Bb"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "basket-case-green-day",
+    "title": "Basket Case",
+    "artist": "Green Day",
+    "year": 1994,
+    "genre": "rock",
+    "subgenre": "pop punk",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "pop punk",
+      "punk rock",
+      "anxiety anthem",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 170,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": [
+          "Eb",
+          "Bb",
+          "C",
+          "G",
+          "Ab",
+          "Eb",
+          "Bb"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Ab",
+          "Bb",
+          "Eb",
+          "Ab",
+          "Bb",
+          "Eb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Eb",
+      "Bb",
+      "C",
+      "G",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Ab",
+      "Bb",
+      "Eb",
+      "Ab",
+      "Bb",
+      "Eb",
+      "Eb",
+      "Bb",
+      "C",
+      "G",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Ab",
+      "Bb",
+      "Eb",
+      "Ab",
+      "Bb",
+      "Eb",
+      "Eb",
+      "Bb",
+      "C",
+      "G",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Ab",
+      "Bb",
+      "Eb",
+      "Ab",
+      "Bb",
+      "Eb"
+    ],
+    "songStructure": [
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus"
+    ]
+  },
+  {
+    "id": "good-riddance-time-of-your-life-green-day",
+    "title": "Good Riddance (Time of Your Life)",
+    "artist": "Green Day",
+    "year": 1997,
+    "genre": "rock",
+    "subgenre": "pop punk",
+    "difficulty": "beginner",
+    "tags": [
+      "90s",
+      "acoustic",
+      "fingerpicking",
+      "farewell anthem",
+      "sentimental"
+    ],
+    "capo": 5,
+    "key": "G",
+    "bpm": 89,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "G",
+          "Cadd9",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "G",
+          "Cadd9",
+          "D",
+          "G",
+          "Cadd9",
+          "D"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Em",
+          "G",
+          "Em",
+          "G",
+          "Cadd9",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Cadd9",
+      "G",
+      "G",
+      "Cadd9",
+      "D",
+      "G",
+      "Cadd9",
+      "D",
+      "Em",
+      "G",
+      "Em",
+      "G",
+      "Cadd9",
+      "D",
+      "G",
+      "Cadd9",
+      "D",
+      "G",
+      "Cadd9",
+      "D",
+      "Em",
+      "G",
+      "Em",
+      "G",
+      "Cadd9",
+      "D",
+      "G",
+      "Cadd9",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "american-idiot-green-day",
+    "title": "American Idiot",
+    "artist": "Green Day",
+    "year": 2004,
+    "genre": "rock",
+    "subgenre": "pop punk",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "punk rock",
+      "political",
+      "fast",
+      "power chords"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 182,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "A5",
+          "D5",
+          "A5",
+          "D5"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "A5",
+          "D5",
+          "A5",
+          "D5",
+          "E5",
+          "D5"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "D5",
+          "E5",
+          "A5",
+          "D5",
+          "E5",
+          "A5"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A5",
+      "D5",
+      "A5",
+      "D5",
+      "A5",
+      "D5",
+      "A5",
+      "D5",
+      "E5",
+      "D5",
+      "D5",
+      "E5",
+      "A5",
+      "D5",
+      "E5",
+      "A5",
+      "A5",
+      "D5",
+      "A5",
+      "D5",
+      "E5",
+      "D5",
+      "D5",
+      "E5",
+      "A5",
+      "D5",
+      "E5",
+      "A5",
+      "A5",
+      "D5",
+      "A5",
+      "D5"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "vermillion-slipknot",
+    "title": "Vermilion",
+    "artist": "Slipknot",
+    "year": 2004,
+    "genre": "rock",
+    "subgenre": "alternative metal",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "heavy metal",
+      "nu-metal",
+      "aggressive",
+      "Slipknot"
+    ],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Dm",
+          "C",
+          "Bb",
+          "Dm"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Dm",
+          "C",
+          "Bb",
+          "Am",
+          "Dm",
+          "C",
+          "Bb",
+          "C"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Bb",
+          "C",
+          "Dm",
+          "Bb",
+          "C",
+          "Dm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "C",
+      "Bb",
+      "Dm",
+      "Dm",
+      "C",
+      "Bb",
+      "Am",
+      "Dm",
+      "C",
+      "Bb",
+      "C",
+      "Bb",
+      "C",
+      "Dm",
+      "Bb",
+      "C",
+      "Dm",
+      "Dm",
+      "C",
+      "Bb",
+      "Am",
+      "Dm",
+      "C",
+      "Bb",
+      "C",
+      "Bb",
+      "C",
+      "Dm",
+      "Bb",
+      "C",
+      "Dm",
+      "Dm",
+      "C",
+      "Bb",
+      "Dm"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "boulevard-of-broken-dreams-green-day",
+    "title": "Boulevard of Broken Dreams",
+    "artist": "Green Day",
+    "year": 2004,
+    "genre": "rock",
+    "subgenre": "pop punk",
+    "difficulty": "intermediate",
+    "tags": [
+      "2000s",
+      "pop punk",
+      "melancholic",
+      "anthemic",
+      "introspective"
+    ],
+    "capo": 1,
+    "key": "Fm",
+    "bpm": 86,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Fm",
+          "Ab",
+          "Eb",
+          "Bb"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Fm",
+          "Ab",
+          "Eb",
+          "Bb",
+          "Fm",
+          "Ab",
+          "Eb",
+          "Bb"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Ab",
+          "Eb",
+          "Bb",
+          "Fm",
+          "Ab",
+          "Eb",
+          "Bb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Fm",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Fm",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Fm",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Fm",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Fm",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Fm",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Fm",
+      "Ab",
+      "Eb",
+      "Bb",
+      "Fm",
+      "Ab",
+      "Eb",
+      "Bb"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "yellowcard-ocean-avenue",
+    "title": "Ocean Avenue",
+    "artist": "Yellowcard",
+    "year": 2003,
+    "genre": "rock",
+    "subgenre": "pop punk",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "pop punk",
+      "summer anthem",
+      "violin",
+      "catchy"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 158,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "A",
+          "B",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "E",
+          "B",
+          "C#m",
+          "A",
+          "E",
+          "B"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "E",
+      "A",
+      "B",
+      "A",
+      "A",
+      "E",
+      "B",
+      "C#m",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "A",
+      "B",
+      "A",
+      "A",
+      "E",
+      "B",
+      "C#m",
+      "A",
+      "E",
+      "B",
+      "E",
+      "A",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "maps-yeah-yeah-yeahs",
+    "title": "Maps",
+    "artist": "Yeah Yeah Yeahs",
+    "year": 2003,
+    "genre": "rock",
+    "subgenre": "indie rock",
+    "difficulty": "beginner",
+    "tags": [
+      "2000s",
+      "indie rock",
+      "emotional",
+      "sparse",
+      "guitar"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "E",
+          "Bm",
+          "E",
+          "Bm"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "E",
+          "Bm",
+          "A",
+          "E",
+          "Bm",
+          "A"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "A",
+          "E",
+          "A",
+          "E",
+          "Bm",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "Bm",
+      "E",
+      "Bm",
+      "E",
+      "Bm",
+      "A",
+      "E",
+      "Bm",
+      "A",
+      "A",
+      "E",
+      "A",
+      "E",
+      "Bm",
+      "A",
+      "E",
+      "Bm",
+      "A",
+      "E",
+      "Bm",
+      "A",
+      "A",
+      "E",
+      "A",
+      "E",
+      "Bm",
+      "A",
+      "E",
+      "Bm",
+      "E",
+      "Bm"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  },
+  {
+    "id": "under-the-bridge-red-hot-chili-peppers",
+    "title": "Under the Bridge",
+    "artist": "Red Hot Chili Peppers",
+    "year": 1992,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "alternative rock",
+      "introspective",
+      "funk rock",
+      "ballad"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "D",
+          "F#",
+          "G",
+          "E"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "D",
+          "F#",
+          "G",
+          "E",
+          "D",
+          "F#",
+          "G",
+          "E"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "Am",
+          "G",
+          "F",
+          "Am",
+          "G",
+          "F"
+        ]
+      },
+      {
+        "name": "Bridge",
+        "chords": [
+          "Bb",
+          "Ab",
+          "Db",
+          "Gb",
+          "Bb",
+          "Ab",
+          "Db",
+          "Gb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "F#",
+      "G",
+      "E",
+      "D",
+      "F#",
+      "G",
+      "E",
+      "D",
+      "F#",
+      "G",
+      "E",
+      "Am",
+      "G",
+      "F",
+      "Am",
+      "G",
+      "F",
+      "D",
+      "F#",
+      "G",
+      "E",
+      "D",
+      "F#",
+      "G",
+      "E",
+      "Am",
+      "G",
+      "F",
+      "Am",
+      "G",
+      "F",
+      "Bb",
+      "Ab",
+      "Db",
+      "Gb",
+      "Bb",
+      "Ab",
+      "Db",
+      "Gb"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Bridge"
+    ]
+  },
+  {
+    "id": "californication-red-hot-chili-peppers",
+    "title": "Californication",
+    "artist": "Red Hot Chili Peppers",
+    "year": 1999,
+    "genre": "rock",
+    "subgenre": "alternative rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "90s",
+      "alternative rock",
+      "melodic",
+      "atmospheric",
+      "RHCP"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": [
+          "Am",
+          "F",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Verse",
+        "chords": [
+          "Am",
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "Chorus",
+        "chords": [
+          "F",
+          "Am",
+          "F",
+          "Am",
+          "Dm",
+          "F",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "F",
+      "Am",
+      "F",
+      "Am",
+      "Dm",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "F",
+      "Am",
+      "F",
+      "Am",
+      "Dm",
+      "F",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "Intro",
+      "Verse",
+      "Chorus",
+      "Verse",
+      "Chorus",
+      "Outro"
+    ]
+  }
+]

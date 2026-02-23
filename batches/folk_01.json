@@ -1,0 +1,3016 @@
+[
+  {
+    "id": "blowin-in-the-wind-bob-dylan",
+    "title": "Blowin' in the Wind",
+    "artist": "Bob Dylan",
+    "year": 1963,
+    "genre": "folk",
+    "subgenre": "protest folk",
+    "difficulty": "beginner",
+    "tags": [
+      "bob dylan",
+      "60s",
+      "protest",
+      "easy",
+      "classic",
+      "anthemic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "D",
+          "G",
+          "A",
+          "D",
+          "G",
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "A",
+          "D",
+          "G",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "D",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "the-times-they-are-a-changin-bob-dylan",
+    "title": "The Times They Are A-Changin'",
+    "artist": "Bob Dylan",
+    "year": 1964,
+    "genre": "folk",
+    "subgenre": "protest folk",
+    "difficulty": "beginner",
+    "tags": [
+      "bob dylan",
+      "60s",
+      "protest",
+      "waltz",
+      "classic",
+      "political"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "Am",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "Am",
+      "C",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "dont-think-twice-its-alright-bob-dylan",
+    "title": "Don't Think Twice, It's All Right",
+    "artist": "Bob Dylan",
+    "year": 1963,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "bob dylan",
+      "60s",
+      "fingerpicking",
+      "classic",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 102,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "C",
+          "F",
+          "C",
+          "G",
+          "C"
+        ]
+      },
+      {
+        "name": "turnaround",
+        "chords": [
+          "C",
+          "G",
+          "F",
+          "C",
+          "G7",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "G",
+      "Am",
+      "C",
+      "F",
+      "C",
+      "G",
+      "C",
+      "G",
+      "F",
+      "C",
+      "G7",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "turnaround",
+      "verse",
+      "turnaround",
+      "verse",
+      "turnaround"
+    ]
+  },
+  {
+    "id": "mr-tambourine-man-bob-dylan",
+    "title": "Mr. Tambourine Man",
+    "artist": "Bob Dylan",
+    "year": 1965,
+    "genre": "folk",
+    "subgenre": "psychedelic folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "bob dylan",
+      "60s",
+      "psychedelic",
+      "classic",
+      "poetic"
+    ],
+    "capo": 4,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "C",
+          "G",
+          "C",
+          "G",
+          "D"
+        ]
+      },
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "D",
+          "C",
+          "G",
+          "D",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "C",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "D",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "lay-lady-lay-bob-dylan",
+    "title": "Lay Lady Lay",
+    "artist": "Bob Dylan",
+    "year": 1969,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "bob dylan",
+      "60s",
+      "country",
+      "romantic",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "A",
+          "C#m",
+          "G",
+          "Bm",
+          "A",
+          "C#m",
+          "G",
+          "Bm"
+        ]
+      },
+      {
+        "name": "bridge",
+        "chords": [
+          "E",
+          "F#m",
+          "A",
+          "E",
+          "F#m",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "C#m",
+      "G",
+      "Bm",
+      "E",
+      "F#m",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "bridge",
+      "verse",
+      "bridge",
+      "verse"
+    ]
+  },
+  {
+    "id": "knockin-on-heavens-door-bob-dylan",
+    "title": "Knockin' on Heaven's Door",
+    "artist": "Bob Dylan",
+    "year": 1973,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "beginner",
+    "tags": [
+      "bob dylan",
+      "70s",
+      "easy",
+      "classic",
+      "slow",
+      "emotional"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "D",
+          "Am",
+          "G",
+          "D",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "Am",
+      "G",
+      "D",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "the-sound-of-silence-simon-garfunkel",
+    "title": "The Sound of Silence",
+    "artist": "Simon & Garfunkel",
+    "year": 1964,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "simon garfunkel",
+      "60s",
+      "poetic",
+      "classic",
+      "dark",
+      "fingerpicking"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Am",
+          "G",
+          "Am",
+          "C",
+          "G",
+          "Am"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "F",
+          "C",
+          "Am",
+          "G",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "G",
+      "Am",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "Am"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "bridge-over-troubled-water-simon-garfunkel",
+    "title": "Bridge Over Troubled Water",
+    "artist": "Simon & Garfunkel",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "simon garfunkel",
+      "70s",
+      "emotional",
+      "classic",
+      "piano folk",
+      "comforting"
+    ],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Eb",
+          "Ab",
+          "Eb",
+          "Ab",
+          "Eb",
+          "Bb7",
+          "Eb"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Ab",
+          "Eb",
+          "Cm",
+          "Fm",
+          "Bb7",
+          "Eb"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Eb",
+      "Ab",
+      "Eb",
+      "Ab",
+      "Eb",
+      "Bb7",
+      "Eb",
+      "Ab",
+      "Eb",
+      "Cm",
+      "Fm",
+      "Bb7",
+      "Eb"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "scarborough-fair-simon-garfunkel",
+    "title": "Scarborough Fair",
+    "artist": "Simon & Garfunkel",
+    "year": 1966,
+    "genre": "folk",
+    "subgenre": "traditional folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "simon garfunkel",
+      "60s",
+      "traditional",
+      "modal",
+      "fingerpicking",
+      "british"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 76,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Am",
+          "G",
+          "Am",
+          "C",
+          "Am",
+          "G",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "G",
+      "Am",
+      "C",
+      "Am",
+      "G",
+      "Am"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "homeward-bound-simon-garfunkel",
+    "title": "Homeward Bound",
+    "artist": "Simon & Garfunkel",
+    "year": 1966,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": [
+      "simon garfunkel",
+      "60s",
+      "travel",
+      "nostalgic",
+      "classic",
+      "easy"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "C",
+          "F",
+          "C",
+          "F",
+          "G7",
+          "C"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "Cmaj7",
+          "F",
+          "G7",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "F",
+      "C",
+      "F",
+      "G7",
+      "C",
+      "Cmaj7",
+      "F",
+      "G7",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "the-boxer-simon-garfunkel",
+    "title": "The Boxer",
+    "artist": "Simon & Garfunkel",
+    "year": 1969,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "simon garfunkel",
+      "60s",
+      "narrative",
+      "classic",
+      "fingerpicking",
+      "harmonica"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 94,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "C",
+          "Am",
+          "G",
+          "C",
+          "Am",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "Am",
+          "G",
+          "F",
+          "C"
+        ]
+      },
+      {
+        "name": "bridge",
+        "chords": [
+          "Am",
+          "G",
+          "Am",
+          "F",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "Am",
+      "G",
+      "C",
+      "Am",
+      "G",
+      "C",
+      "G",
+      "Am",
+      "G",
+      "F",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "wild-world-cat-stevens",
+    "title": "Wild World",
+    "artist": "Cat Stevens",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": [
+      "cat stevens",
+      "70s",
+      "classic",
+      "easy",
+      "bittersweet",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Am",
+          "D7",
+          "G",
+          "C",
+          "F",
+          "Dm",
+          "E"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "F",
+          "G",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "D7",
+      "G",
+      "C",
+      "F",
+      "Dm",
+      "E",
+      "C",
+      "F",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "peace-train-cat-stevens",
+    "title": "Peace Train",
+    "artist": "Cat Stevens",
+    "year": 1971,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": [
+      "cat stevens",
+      "70s",
+      "hopeful",
+      "anthemic",
+      "acoustic",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "Bm",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "Bm",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "father-and-son-cat-stevens",
+    "title": "Father and Son",
+    "artist": "Cat Stevens",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "cat stevens",
+      "70s",
+      "emotional",
+      "acoustic",
+      "storytelling",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse_father",
+        "chords": [
+          "G",
+          "D",
+          "Am",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "verse_son",
+        "chords": [
+          "Em",
+          "Am",
+          "Em",
+          "Am",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "Am",
+      "C",
+      "G",
+      "D",
+      "G",
+      "Em",
+      "Am",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse_father",
+      "verse_son",
+      "verse_father",
+      "verse_son",
+      "verse_son"
+    ]
+  },
+  {
+    "id": "moonshadow-cat-stevens",
+    "title": "Moonshadow",
+    "artist": "Cat Stevens",
+    "year": 1971,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": [
+      "cat stevens",
+      "70s",
+      "cheerful",
+      "acoustic",
+      "easy",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "C",
+          "G",
+          "F",
+          "C",
+          "F",
+          "G7",
+          "C"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Am",
+          "Em",
+          "F",
+          "G",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "G",
+      "F",
+      "C",
+      "F",
+      "G7",
+      "C",
+      "Am",
+      "Em",
+      "F",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "fire-and-rain-james-taylor",
+    "title": "Fire and Rain",
+    "artist": "James Taylor",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "james taylor",
+      "70s",
+      "emotional",
+      "fingerpicking",
+      "classic",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "A",
+          "E",
+          "D",
+          "A",
+          "Bm",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "D",
+          "E",
+          "A",
+          "D",
+          "E",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "E",
+      "D",
+      "A",
+      "Bm",
+      "E",
+      "A",
+      "D",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "youve-got-a-friend-james-taylor",
+    "title": "You've Got a Friend",
+    "artist": "James Taylor",
+    "year": 1971,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "james taylor",
+      "70s",
+      "comforting",
+      "classic",
+      "fingerpicking",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "A",
+          "E7",
+          "A",
+          "E7",
+          "Bm",
+          "E7",
+          "A"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "D",
+          "Dmaj7",
+          "A",
+          "Bm",
+          "E7",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "E7",
+      "A",
+      "Bm",
+      "E7",
+      "A",
+      "D",
+      "Dmaj7",
+      "A",
+      "Bm",
+      "E7",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "sweet-baby-james-james-taylor",
+    "title": "Sweet Baby James",
+    "artist": "James Taylor",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "country folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "james taylor",
+      "70s",
+      "lullaby",
+      "fingerpicking",
+      "classic",
+      "waltz"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 80,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "D",
+          "A",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "Bm",
+          "Em",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "D",
+      "G",
+      "D",
+      "Bm",
+      "Em",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "if-i-had-a-hammer-pete-seeger",
+    "title": "If I Had a Hammer",
+    "artist": "Pete Seeger",
+    "year": 1949,
+    "genre": "folk",
+    "subgenre": "protest folk",
+    "difficulty": "beginner",
+    "tags": [
+      "pete seeger",
+      "protest",
+      "easy",
+      "singalong",
+      "classic",
+      "political"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "C",
+          "F",
+          "C",
+          "G",
+          "C",
+          "F",
+          "G",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "F",
+      "C",
+      "G",
+      "C",
+      "F",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "turn-turn-turn-pete-seeger",
+    "title": "Turn! Turn! Turn!",
+    "artist": "Pete Seeger",
+    "year": 1959,
+    "genre": "folk",
+    "subgenre": "protest folk",
+    "difficulty": "beginner",
+    "tags": [
+      "pete seeger",
+      "60s",
+      "biblical",
+      "classic",
+      "easy",
+      "hopeful"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "G",
+          "A",
+          "D",
+          "G",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "A",
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "where-have-all-the-flowers-gone-pete-seeger",
+    "title": "Where Have All the Flowers Gone",
+    "artist": "Pete Seeger",
+    "year": 1955,
+    "genre": "folk",
+    "subgenre": "protest folk",
+    "difficulty": "beginner",
+    "tags": [
+      "pete seeger",
+      "protest",
+      "antiwar",
+      "easy",
+      "waltz",
+      "nostalgic"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 78,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "C",
+          "Am",
+          "F",
+          "G",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "Am",
+      "F",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "this-land-is-your-land-woody-guthrie",
+    "title": "This Land Is Your Land",
+    "artist": "Woody Guthrie",
+    "year": 1940,
+    "genre": "folk",
+    "subgenre": "americana",
+    "difficulty": "beginner",
+    "tags": [
+      "woody guthrie",
+      "40s",
+      "americana",
+      "patriotic",
+      "easy",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "D",
+          "G",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "leaving-on-a-jet-plane-peter-paul-and-mary",
+    "title": "Leaving on a Jet Plane",
+    "artist": "Peter, Paul and Mary",
+    "year": 1967,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": [
+      "peter paul mary",
+      "60s",
+      "easy",
+      "travel",
+      "bittersweet",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "C",
+          "G",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "puff-the-magic-dragon-peter-paul-and-mary",
+    "title": "Puff the Magic Dragon",
+    "artist": "Peter, Paul and Mary",
+    "year": 1963,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": [
+      "peter paul mary",
+      "60s",
+      "easy",
+      "childhood",
+      "nostalgic",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "Bm",
+          "C",
+          "G",
+          "C",
+          "G",
+          "Am",
+          "D7",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "Bm",
+          "C",
+          "G",
+          "Em",
+          "Am",
+          "D7",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Bm",
+      "C",
+      "G",
+      "C",
+      "G",
+      "Am",
+      "D7",
+      "G",
+      "Em",
+      "Am",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "if-i-had-a-song-peter-paul-and-mary",
+    "title": "500 Miles",
+    "artist": "Peter, Paul and Mary",
+    "year": 1962,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": [
+      "peter paul mary",
+      "60s",
+      "easy",
+      "travel",
+      "singalong",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "D",
+      "A",
+      "G",
+      "D",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "blowin-in-the-wind-joan-baez",
+    "title": "Diamonds and Rust",
+    "artist": "Joan Baez",
+    "year": 1975,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "joan baez",
+      "70s",
+      "reflective",
+      "acoustic",
+      "poetic",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "Bm",
+          "Em",
+          "A",
+          "D",
+          "Bm",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Bm",
+          "Em",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "Bm",
+      "Em",
+      "A",
+      "D",
+      "Bm",
+      "G",
+      "A",
+      "Bm",
+      "Em",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "the-night-they-drove-old-dixie-down-joan-baez",
+    "title": "The Night They Drove Old Dixie Down",
+    "artist": "Joan Baez",
+    "year": 1971,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "joan baez",
+      "70s",
+      "narrative",
+      "historical",
+      "classic",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 105,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "donna-donna-joan-baez",
+    "title": "Donna Donna",
+    "artist": "Joan Baez",
+    "year": 1960,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "beginner",
+    "tags": [
+      "joan baez",
+      "60s",
+      "traditional",
+      "emotional",
+      "minor",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Dm",
+          "Gm",
+          "Dm",
+          "A",
+          "Dm",
+          "Gm",
+          "A",
+          "Dm"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "F",
+          "C",
+          "Gm",
+          "A",
+          "Dm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "Gm",
+      "Dm",
+      "A",
+      "Dm",
+      "Gm",
+      "A",
+      "Dm",
+      "F",
+      "C",
+      "Gm",
+      "A",
+      "Dm"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "amazing-grace-traditional",
+    "title": "Amazing Grace",
+    "artist": "Traditional",
+    "year": 1779,
+    "genre": "folk",
+    "subgenre": "hymn",
+    "difficulty": "beginner",
+    "tags": [
+      "traditional",
+      "hymn",
+      "spiritual",
+      "easy",
+      "singalong",
+      "waltz"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "greensleeves-traditional",
+    "title": "Greensleeves",
+    "artist": "Traditional",
+    "year": 1580,
+    "genre": "folk",
+    "subgenre": "traditional folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "traditional",
+      "english",
+      "modal",
+      "waltz",
+      "fingerpicking",
+      "minor"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 68,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Am",
+          "C",
+          "G",
+          "Em",
+          "Am",
+          "E",
+          "Am"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "Em",
+          "Am",
+          "E",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "C",
+      "G",
+      "Em",
+      "Am",
+      "E",
+      "Am",
+      "C",
+      "G",
+      "Em",
+      "Am",
+      "E",
+      "Am"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "danny-boy-traditional",
+    "title": "Danny Boy",
+    "artist": "Traditional",
+    "year": 1913,
+    "genre": "folk",
+    "subgenre": "irish folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "traditional",
+      "irish",
+      "emotional",
+      "classic",
+      "singalong",
+      "melancholy"
+    ],
+    "capo": 0,
+    "key": "F",
+    "bpm": 60,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "F",
+          "Bb",
+          "F",
+          "C7",
+          "F",
+          "Bb",
+          "F",
+          "C7",
+          "F"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Bb",
+          "F",
+          "Dm",
+          "Gm",
+          "C7",
+          "F"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F",
+      "Bb",
+      "F",
+      "C7",
+      "F",
+      "Bb",
+      "F",
+      "C7",
+      "F",
+      "Bb",
+      "Dm",
+      "Gm",
+      "C7",
+      "F"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "the-water-is-wide-traditional",
+    "title": "The Water Is Wide",
+    "artist": "Traditional",
+    "year": 1600,
+    "genre": "folk",
+    "subgenre": "traditional folk",
+    "difficulty": "beginner",
+    "tags": [
+      "traditional",
+      "british",
+      "romantic",
+      "slow",
+      "acoustic",
+      "minor"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 65,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "house-of-the-rising-sun-traditional",
+    "title": "House of the Rising Sun",
+    "artist": "Traditional",
+    "year": 1933,
+    "genre": "folk",
+    "subgenre": "traditional folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "traditional",
+      "blues folk",
+      "minor",
+      "fingerpicking",
+      "classic",
+      "dark"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 78,
+    "timeSignature": "6/8",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Am",
+          "C",
+          "D",
+          "F",
+          "Am",
+          "C",
+          "E",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "C",
+      "D",
+      "F",
+      "Am",
+      "C",
+      "E"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "barbara-allen-traditional",
+    "title": "Barbara Allen",
+    "artist": "Traditional",
+    "year": 1666,
+    "genre": "folk",
+    "subgenre": "traditional folk",
+    "difficulty": "beginner",
+    "tags": [
+      "traditional",
+      "ballad",
+      "british",
+      "melancholy",
+      "story",
+      "minor"
+    ],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 72,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Dm",
+          "C",
+          "Dm",
+          "A",
+          "Dm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "C",
+      "Dm",
+      "A",
+      "Dm"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "both-sides-now-joni-mitchell",
+    "title": "Both Sides Now",
+    "artist": "Joni Mitchell",
+    "year": 1969,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "joni mitchell",
+      "60s",
+      "reflective",
+      "poetic",
+      "classic",
+      "fingerpicking"
+    ],
+    "capo": 0,
+    "key": "F",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "F",
+          "Bb",
+          "F",
+          "Bb",
+          "F",
+          "C7",
+          "F"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Bb",
+          "F",
+          "C7",
+          "F",
+          "Bb",
+          "F"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F",
+      "Bb",
+      "F",
+      "C7",
+      "F",
+      "Bb",
+      "C7",
+      "F"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "big-yellow-taxi-joni-mitchell",
+    "title": "Big Yellow Taxi",
+    "artist": "Joni Mitchell",
+    "year": 1970,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "joni mitchell",
+      "70s",
+      "environmental",
+      "upbeat",
+      "acoustic",
+      "catchy"
+    ],
+    "capo": 3,
+    "key": "A",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "A",
+          "D",
+          "A",
+          "E"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "D",
+          "A",
+          "E",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "the-circle-game-joni-mitchell",
+    "title": "The Circle Game",
+    "artist": "Joni Mitchell",
+    "year": 1967,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": [
+      "joni mitchell",
+      "60s",
+      "nostalgic",
+      "acoustic",
+      "poetic",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "D",
+          "G",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "G",
+      "C",
+      "Am",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "the-last-thing-on-my-mind-tom-paxton",
+    "title": "The Last Thing on My Mind",
+    "artist": "Tom Paxton",
+    "year": 1964,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "beginner",
+    "tags": [
+      "tom paxton",
+      "60s",
+      "bittersweet",
+      "acoustic",
+      "classic",
+      "country folk"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 102,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "C",
+          "D",
+          "G",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "ramblin-boy-tom-paxton",
+    "title": "Ramblin' Boy",
+    "artist": "Tom Paxton",
+    "year": 1964,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "beginner",
+    "tags": [
+      "tom paxton",
+      "60s",
+      "wanderer",
+      "acoustic",
+      "singalong",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "A7",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "A7",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "D",
+      "A7",
+      "D",
+      "G",
+      "A7",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "500-miles-hedy-west",
+    "title": "Ordinary People",
+    "artist": "Phil Ochs",
+    "year": 1966,
+    "genre": "folk",
+    "subgenre": "protest folk",
+    "difficulty": "beginner",
+    "tags": [
+      "phil ochs",
+      "60s",
+      "protest",
+      "political",
+      "acoustic",
+      "earnest"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "changes-phil-ochs",
+    "title": "Changes",
+    "artist": "Phil Ochs",
+    "year": 1964,
+    "genre": "folk",
+    "subgenre": "protest folk",
+    "difficulty": "beginner",
+    "tags": [
+      "phil ochs",
+      "60s",
+      "reflective",
+      "acoustic",
+      "classic",
+      "melancholy"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 90,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "C",
+          "Am",
+          "F",
+          "G7",
+          "C",
+          "Am",
+          "F",
+          "G7",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "Am",
+      "F",
+      "G7",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "pack-up-your-sorrows-richard-farina",
+    "title": "Pack Up Your Sorrows",
+    "artist": "Richard & Mimi Farina",
+    "year": 1965,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": [
+      "60s",
+      "hopeful",
+      "comforting",
+      "acoustic",
+      "singalong",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 115,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "kumbaya-traditional",
+    "title": "Kumbaya",
+    "artist": "Traditional",
+    "year": 1927,
+    "genre": "folk",
+    "subgenre": "spiritual",
+    "difficulty": "beginner",
+    "tags": [
+      "traditional",
+      "spiritual",
+      "campfire",
+      "easy",
+      "singalong",
+      "peaceful"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D7",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "swing-low-sweet-chariot-traditional",
+    "title": "Swing Low, Sweet Chariot",
+    "artist": "Traditional",
+    "year": 1865,
+    "genre": "folk",
+    "subgenre": "spiritual",
+    "difficulty": "beginner",
+    "tags": [
+      "traditional",
+      "spiritual",
+      "gospel",
+      "easy",
+      "singalong",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "cotton-eyed-joe-traditional",
+    "title": "Cotton-Eyed Joe",
+    "artist": "Traditional",
+    "year": 1860,
+    "genre": "folk",
+    "subgenre": "americana",
+    "difficulty": "beginner",
+    "tags": [
+      "traditional",
+      "americana",
+      "dance",
+      "upbeat",
+      "easy",
+      "campfire"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 150,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "A",
+          "D",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "A",
+      "D",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "oh-susannah-stephen-foster",
+    "title": "Oh! Susanna",
+    "artist": "Stephen Foster",
+    "year": 1848,
+    "genre": "folk",
+    "subgenre": "americana",
+    "difficulty": "beginner",
+    "tags": [
+      "stephen foster",
+      "americana",
+      "19th century",
+      "easy",
+      "campfire",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "D7",
+          "G",
+          "D7",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "D7",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D7",
+      "G",
+      "C",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "clementine-traditional",
+    "title": "Oh My Darling, Clementine",
+    "artist": "Traditional",
+    "year": 1884,
+    "genre": "folk",
+    "subgenre": "americana",
+    "difficulty": "beginner",
+    "tags": [
+      "traditional",
+      "americana",
+      "waltz",
+      "campfire",
+      "easy",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 92,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "A7",
+          "D",
+          "A7",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "A7",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "banks-of-the-ohio-traditional",
+    "title": "Banks of the Ohio",
+    "artist": "Traditional",
+    "year": 1915,
+    "genre": "folk",
+    "subgenre": "americana",
+    "difficulty": "beginner",
+    "tags": [
+      "traditional",
+      "americana",
+      "dark",
+      "ballad",
+      "acoustic",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D7",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D7",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "go-down-moses-traditional",
+    "title": "Go Down, Moses",
+    "artist": "Traditional",
+    "year": 1865,
+    "genre": "folk",
+    "subgenre": "spiritual",
+    "difficulty": "beginner",
+    "tags": [
+      "traditional",
+      "spiritual",
+      "spiritual",
+      "minor",
+      "liberation",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Dm",
+          "A",
+          "Dm",
+          "A",
+          "Dm"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Gm",
+          "Dm",
+          "A7",
+          "Dm"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "A",
+      "Dm",
+      "Gm",
+      "A7",
+      "Dm"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "freight-train-elizabeth-cotten",
+    "title": "Freight Train",
+    "artist": "Elizabeth Cotten",
+    "year": 1957,
+    "genre": "folk",
+    "subgenre": "blues folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "elizabeth cotten",
+      "50s",
+      "fingerpicking",
+      "blues",
+      "acoustic",
+      "classic"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "E",
+          "B7",
+          "E",
+          "A",
+          "E",
+          "B7",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "B7",
+      "E",
+      "A",
+      "E",
+      "B7",
+      "E"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  }
+]

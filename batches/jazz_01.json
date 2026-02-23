@@ -1,0 +1,1210 @@
+[
+  {
+    "id": "autumn-leaves-jazz",
+    "title": "Autumn Leaves",
+    "artist": "Traditional Jazz Standard",
+    "year": 1945,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "beginner",
+    "tags": ["jazz standard", "beginner jazz", "ii-V-I", "minor key", "classic"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "A Section",
+        "chords": ["Cm7", "F7", "Bbmaj7", "Ebmaj7", "Am7", "D7", "Gm7", "Gm7"]
+      },
+      {
+        "name": "B Section",
+        "chords": ["Am7", "D7", "Gm7", "Gm7", "Cm7", "F7", "Bbmaj7", "Ebmaj7", "Am7", "D7", "Gm7", "Gm7"]
+      }
+    ],
+    "fullProgression": ["Cm7", "F7", "Bbmaj7", "Ebmaj7", "Am7", "D7", "Gm7", "Gm7", "Am7", "D7", "Gm7", "Gm7", "Cm7", "F7", "Bbmaj7", "Ebmaj7", "Am7", "D7", "Gm7", "Gm7", "Cm7", "F7", "Bbmaj7", "Ebmaj7", "Am7", "D7", "Gm7", "Gm7", "Am7", "D7", "Gm7", "Gm7", "Cm7", "F7", "Bbmaj7", "Ebmaj7", "Am7", "D7", "Gm7", "Gm7"],
+    "songStructure": ["A Section", "B Section", "A Section", "B Section"]
+  },
+  {
+    "id": "all-of-me-jazz",
+    "title": "All of Me",
+    "artist": "Traditional Jazz Standard",
+    "year": 1931,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "beginner",
+    "tags": ["jazz standard", "swing", "30s", "beginner jazz", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "A Section",
+        "chords": ["C", "E7", "A7", "Dm7", "E7", "Am7", "D7", "Dm7", "G7"]
+      },
+      {
+        "name": "B Section",
+        "chords": ["F", "Fm7", "C", "E7", "Am7", "D7", "Dm7", "G7", "C"]
+      }
+    ],
+    "fullProgression": ["C", "E7", "A7", "Dm7", "E7", "Am7", "D7", "Dm7", "G7", "F", "Fm7", "C", "E7", "Am7", "D7", "Dm7", "G7", "C", "C", "E7", "A7", "Dm7", "E7", "Am7", "D7", "Dm7", "G7", "F", "Fm7", "C", "E7", "Am7", "D7", "Dm7", "G7", "C"],
+    "songStructure": ["A Section", "B Section", "A Section", "B Section"]
+  },
+  {
+    "id": "fly-me-to-the-moon-jazz",
+    "title": "Fly Me to the Moon",
+    "artist": "Traditional Jazz Standard",
+    "year": 1954,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "beginner",
+    "tags": ["jazz standard", "bossa nova", "50s", "romantic", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am7", "Dm7", "G7", "Cmaj7", "Fmaj7", "Bm7", "E7", "Am7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Dm7", "G7", "Cmaj7", "Fmaj7", "Bm7", "E7", "Am7", "A7"]
+      }
+    ],
+    "fullProgression": ["Am7", "Dm7", "G7", "Cmaj7", "Fmaj7", "Bm7", "E7", "Am7", "Dm7", "G7", "Cmaj7", "Fmaj7", "Bm7", "E7", "Am7", "A7", "Am7", "Dm7", "G7", "Cmaj7", "Fmaj7", "Bm7", "E7", "Am7", "Dm7", "G7", "Cmaj7", "Fmaj7", "Bm7", "E7", "Am7", "A7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "misty-jazz",
+    "title": "Misty",
+    "artist": "Erroll Garner",
+    "year": 1954,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "intermediate",
+    "tags": ["jazz standard", "ballad", "50s", "piano jazz", "romantic"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "A Section",
+        "chords": ["Ebmaj7", "Bbm7", "Eb7", "Abmaj7", "Abm7", "Db7", "Ebmaj7", "Cm7", "Fm7", "Bb7"]
+      },
+      {
+        "name": "B Section",
+        "chords": ["Bbm7", "Eb7", "Abmaj7", "Abm7", "Db7", "Ebmaj7", "Cm7", "Fm7", "Bb7", "Ebmaj7"]
+      }
+    ],
+    "fullProgression": ["Ebmaj7", "Bbm7", "Eb7", "Abmaj7", "Abm7", "Db7", "Ebmaj7", "Cm7", "Fm7", "Bb7", "Bbm7", "Eb7", "Abmaj7", "Abm7", "Db7", "Ebmaj7", "Cm7", "Fm7", "Bb7", "Ebmaj7", "Ebmaj7", "Bbm7", "Eb7", "Abmaj7", "Abm7", "Db7", "Ebmaj7", "Cm7", "Fm7", "Bb7"],
+    "songStructure": ["A Section", "B Section", "A Section"]
+  },
+  {
+    "id": "my-funny-valentine-jazz",
+    "title": "My Funny Valentine",
+    "artist": "Richard Rodgers",
+    "year": 1937,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "intermediate",
+    "tags": ["jazz standard", "ballad", "30s", "minor key", "romantic"],
+    "capo": 0,
+    "key": "Cm",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "A Section",
+        "chords": ["Cm7", "Cm7", "Cm7", "Cm7", "Fm7", "Fm7", "Dm7", "G7"]
+      },
+      {
+        "name": "B Section",
+        "chords": ["Ebmaj7", "Ebmaj7", "Fm7", "Bb7", "Ebmaj7", "Abmaj7", "Dm7", "G7"]
+      }
+    ],
+    "fullProgression": ["Cm7", "Cm7", "Cm7", "Cm7", "Fm7", "Fm7", "Dm7", "G7", "Ebmaj7", "Ebmaj7", "Fm7", "Bb7", "Ebmaj7", "Abmaj7", "Dm7", "G7", "Cm7", "Cm7", "Cm7", "Cm7", "Fm7", "Fm7", "Dm7", "G7"],
+    "songStructure": ["A Section", "B Section", "A Section"]
+  },
+  {
+    "id": "summertime-jazz",
+    "title": "Summertime",
+    "artist": "George Gershwin",
+    "year": 1935,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "beginner",
+    "tags": ["jazz standard", "ballad", "30s", "minor key", "lullaby"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 60,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am7", "E7", "Am7", "E7", "Am7", "Am7", "E7", "Am7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C", "G7", "C", "E7", "Am7", "E7", "Am7", "Am7"]
+      }
+    ],
+    "fullProgression": ["Am7", "E7", "Am7", "E7", "Am7", "Am7", "E7", "Am7", "C", "G7", "C", "E7", "Am7", "E7", "Am7", "Am7", "Am7", "E7", "Am7", "E7", "Am7", "Am7", "E7", "Am7"],
+    "songStructure": ["Verse", "Chorus", "Verse"]
+  },
+  {
+    "id": "blue-moon-jazz",
+    "title": "Blue Moon",
+    "artist": "Richard Rodgers",
+    "year": 1934,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "beginner",
+    "tags": ["jazz standard", "swing", "30s", "I-vi-ii-V", "classic"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Chorus",
+        "chords": ["Bbmaj7", "Gm7", "Cm7", "F7", "Bbmaj7", "Gm7", "Cm7", "F7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["Eb", "Bb7", "Eb", "Bb7", "Gm7", "D7", "Gm7", "C7"]
+      }
+    ],
+    "fullProgression": ["Bbmaj7", "Gm7", "Cm7", "F7", "Bbmaj7", "Gm7", "Cm7", "F7", "Eb", "Bb7", "Eb", "Bb7", "Gm7", "D7", "Gm7", "C7", "Bbmaj7", "Gm7", "Cm7", "F7", "Bbmaj7", "Gm7", "Cm7", "F7"],
+    "songStructure": ["Chorus", "Bridge", "Chorus"]
+  },
+  {
+    "id": "girl-from-ipanema-jazz",
+    "title": "The Girl from Ipanema",
+    "artist": "Joao Gilberto / Stan Getz",
+    "year": 1962,
+    "genre": "jazz",
+    "subgenre": "bossa nova",
+    "difficulty": "beginner",
+    "tags": ["bossa nova", "60s", "Brazilian jazz", "beginner jazz", "classic"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "A Section",
+        "chords": ["Fmaj7", "Fmaj7", "G7", "G7", "Gm7", "Gm7", "Gb7", "Gb7"]
+      },
+      {
+        "name": "B Section",
+        "chords": ["Gbmaj7", "Gbmaj7", "B7", "B7", "F#m7", "F#m7", "D9", "D9", "Gm7", "Gm7", "Eb7", "Eb7", "Am7", "D7", "Gm7", "C7"]
+      }
+    ],
+    "fullProgression": ["Fmaj7", "Fmaj7", "G7", "G7", "Gm7", "Gm7", "Gb7", "Gb7", "Gbmaj7", "Gbmaj7", "B7", "B7", "F#m7", "F#m7", "D9", "D9", "Gm7", "Gm7", "Eb7", "Eb7", "Am7", "D7", "Gm7", "C7", "Fmaj7", "Fmaj7", "G7", "G7", "Gm7", "Gm7", "Gb7", "Gb7"],
+    "songStructure": ["A Section", "B Section", "A Section"]
+  },
+  {
+    "id": "what-a-wonderful-world-jazz",
+    "title": "What a Wonderful World",
+    "artist": "Louis Armstrong",
+    "year": 1967,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "beginner",
+    "tags": ["jazz standard", "ballad", "60s", "optimistic", "classic"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["F", "Am7", "Bb", "Am7", "Gm7", "F", "F", "E7", "Am7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["Bb", "C7", "F", "Bb", "C7", "F", "F7"]
+      }
+    ],
+    "fullProgression": ["F", "Am7", "Bb", "Am7", "Gm7", "F", "F", "E7", "Am7", "Bb", "C7", "F", "Bb", "C7", "F", "F7", "F", "Am7", "Bb", "Am7", "Gm7", "F", "F", "E7", "Am7"],
+    "songStructure": ["Verse", "Bridge", "Verse"]
+  },
+  {
+    "id": "feeling-good-jazz",
+    "title": "Feeling Good",
+    "artist": "Nina Simone",
+    "year": 1965,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "beginner",
+    "tags": ["jazz standard", "soul jazz", "60s", "empowerment", "classic"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am7", "Am7", "Am7", "Am7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Am7", "Dm7", "Am7", "E7", "Am7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["C", "G", "Am7", "E7"]
+      }
+    ],
+    "fullProgression": ["Am7", "Am7", "Am7", "Am7", "Am7", "Dm7", "Am7", "E7", "Am7", "C", "G", "Am7", "E7", "Am7", "Am7", "Am7", "Am7", "Am7", "Dm7", "Am7", "E7", "Am7"],
+    "songStructure": ["Verse", "Chorus", "Bridge", "Verse", "Chorus"]
+  },
+  {
+    "id": "beyond-the-sea-jazz",
+    "title": "Beyond the Sea",
+    "artist": "Bobby Darin",
+    "year": 1959,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "beginner",
+    "tags": ["jazz standard", "swing", "50s", "nautical", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G", "Em7", "Am7", "D7", "G", "Em7", "Cm7", "D7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["G", "Em7", "Am7", "D7", "G", "Em7", "Am7", "D7", "G"]
+      }
+    ],
+    "fullProgression": ["G", "Em7", "Am7", "D7", "G", "Em7", "Cm7", "D7", "G", "Em7", "Am7", "D7", "G", "Em7", "Am7", "D7", "G", "G", "Em7", "Am7", "D7", "G", "Em7", "Cm7", "D7", "G", "Em7", "Am7", "D7", "G", "Em7", "Am7", "D7", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "la-vie-en-rose-jazz",
+    "title": "La Vie en Rose",
+    "artist": "Edith Piaf",
+    "year": 1947,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "beginner",
+    "tags": ["jazz standard", "French", "40s", "romantic", "waltz"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C", "C7", "F", "Fm7", "C", "A7", "Dm7", "G7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C", "G7", "C", "C7", "F", "Fm7", "C", "G7", "C"]
+      }
+    ],
+    "fullProgression": ["C", "C7", "F", "Fm7", "C", "A7", "Dm7", "G7", "C", "G7", "C", "C7", "F", "Fm7", "C", "G7", "C", "C", "C7", "F", "Fm7", "C", "A7", "Dm7", "G7", "C", "G7", "C", "C7", "F", "Fm7", "C", "G7", "C"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "dream-a-little-dream-jazz",
+    "title": "Dream a Little Dream of Me",
+    "artist": "Doris Day / The Mamas & The Papas",
+    "year": 1931,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "beginner",
+    "tags": ["jazz standard", "swing", "30s", "romantic", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G", "Bb7", "Eb", "D7", "G", "D7", "G", "G"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Am7", "D7", "Am7", "D7", "G", "G", "Am7", "D7", "G"]
+      }
+    ],
+    "fullProgression": ["G", "Bb7", "Eb", "D7", "G", "D7", "G", "G", "Am7", "D7", "Am7", "D7", "G", "G", "Am7", "D7", "G", "G", "Bb7", "Eb", "D7", "G", "D7", "G", "G", "Am7", "D7", "Am7", "D7", "G", "G", "Am7", "D7", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "take-the-a-train-jazz",
+    "title": "Take the A Train",
+    "artist": "Duke Ellington",
+    "year": 1941,
+    "genre": "jazz",
+    "subgenre": "swing jazz",
+    "difficulty": "intermediate",
+    "tags": ["swing jazz", "40s", "big band", "Duke Ellington", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 200,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "A Section",
+        "chords": ["C", "C", "D9", "D9", "Dm7", "G7", "C", "C"]
+      },
+      {
+        "name": "B Section",
+        "chords": ["C7", "C7", "F", "F", "Dm7", "G7", "C", "C"]
+      }
+    ],
+    "fullProgression": ["C", "C", "D9", "D9", "Dm7", "G7", "C", "C", "C7", "C7", "F", "F", "Dm7", "G7", "C", "C", "C", "C", "D9", "D9", "Dm7", "G7", "C", "C", "C7", "C7", "F", "F", "Dm7", "G7", "C", "C"],
+    "songStructure": ["A Section", "B Section", "A Section", "B Section"]
+  },
+  {
+    "id": "satin-doll-jazz",
+    "title": "Satin Doll",
+    "artist": "Duke Ellington",
+    "year": 1953,
+    "genre": "jazz",
+    "subgenre": "swing jazz",
+    "difficulty": "intermediate",
+    "tags": ["swing jazz", "50s", "ii-V-I", "Duke Ellington", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 160,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "A Section",
+        "chords": ["Dm7", "G7", "Em7", "A7", "Am7", "D7", "Abm7", "Db7", "C"]
+      },
+      {
+        "name": "B Section",
+        "chords": ["Gm7", "C7", "Fmaj7", "Fmaj7", "Am7", "D7", "G7", "G7"]
+      }
+    ],
+    "fullProgression": ["Dm7", "G7", "Em7", "A7", "Am7", "D7", "Abm7", "Db7", "C", "Gm7", "C7", "Fmaj7", "Fmaj7", "Am7", "D7", "G7", "G7", "Dm7", "G7", "Em7", "A7", "Am7", "D7", "Abm7", "Db7", "C"],
+    "songStructure": ["A Section", "B Section", "A Section"]
+  },
+  {
+    "id": "so-what-simplified-miles-davis",
+    "title": "So What (Simplified)",
+    "artist": "Miles Davis",
+    "year": 1959,
+    "genre": "jazz",
+    "subgenre": "modal jazz",
+    "difficulty": "beginner",
+    "tags": ["modal jazz", "50s", "modal", "Kind of Blue", "beginner jazz"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 136,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "D Section",
+        "chords": ["Dm7", "Dm7", "Dm7", "Dm7", "Dm7", "Dm7", "Dm7", "Dm7"]
+      },
+      {
+        "name": "Eb Section",
+        "chords": ["Ebm7", "Ebm7", "Ebm7", "Ebm7"]
+      }
+    ],
+    "fullProgression": ["Dm7", "Dm7", "Dm7", "Dm7", "Dm7", "Dm7", "Dm7", "Dm7", "Ebm7", "Ebm7", "Ebm7", "Ebm7", "Dm7", "Dm7", "Dm7", "Dm7", "Dm7", "Dm7", "Dm7", "Dm7", "Ebm7", "Ebm7", "Ebm7", "Ebm7", "Dm7", "Dm7", "Dm7", "Dm7"],
+    "songStructure": ["D Section", "Eb Section", "D Section", "Eb Section", "D Section"]
+  },
+  {
+    "id": "all-the-things-you-are-jazz",
+    "title": "All the Things You Are",
+    "artist": "Jerome Kern",
+    "year": 1939,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "intermediate",
+    "tags": ["jazz standard", "30s", "ii-V-I", "complex harmony", "bebop favorite"],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "A Section",
+        "chords": ["Fm7", "Bbm7", "Eb7", "Abmaj7", "Dbmaj7", "G7", "Cmaj7", "Cmaj7"]
+      },
+      {
+        "name": "B Section",
+        "chords": ["Cm7", "Fm7", "Bb7", "Ebmaj7", "Abmaj7", "D7", "Gmaj7", "Gmaj7"]
+      },
+      {
+        "name": "C Section",
+        "chords": ["Am7", "D7", "Gmaj7", "Gmaj7", "F#m7", "B7", "Emaj7", "Emaj7"]
+      }
+    ],
+    "fullProgression": ["Fm7", "Bbm7", "Eb7", "Abmaj7", "Dbmaj7", "G7", "Cmaj7", "Cmaj7", "Cm7", "Fm7", "Bb7", "Ebmaj7", "Abmaj7", "D7", "Gmaj7", "Gmaj7", "Am7", "D7", "Gmaj7", "Gmaj7", "F#m7", "B7", "Emaj7", "Emaj7", "Fm7", "Bbm7", "Eb7", "Abmaj7", "Dbmaj7", "G7", "Cmaj7", "Cmaj7"],
+    "songStructure": ["A Section", "B Section", "C Section", "A Section"]
+  },
+  {
+    "id": "night-and-day-jazz",
+    "title": "Night and Day",
+    "artist": "Cole Porter",
+    "year": 1932,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "intermediate",
+    "tags": ["jazz standard", "30s", "Cole Porter", "romantic", "classic"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Bbm7", "Eb7", "Ebmaj7", "Ebmaj7", "Abmaj7", "Abmaj7", "Gm7", "C7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Fm7", "Bb7", "Ebmaj7", "Cm7", "Fm7", "Bb7", "Ebmaj7", "Ebmaj7"]
+      }
+    ],
+    "fullProgression": ["Bbm7", "Eb7", "Ebmaj7", "Ebmaj7", "Abmaj7", "Abmaj7", "Gm7", "C7", "Fm7", "Bb7", "Ebmaj7", "Cm7", "Fm7", "Bb7", "Ebmaj7", "Ebmaj7", "Bbm7", "Eb7", "Ebmaj7", "Ebmaj7", "Abmaj7", "Abmaj7", "Gm7", "C7", "Fm7", "Bb7", "Ebmaj7", "Cm7", "Fm7", "Bb7", "Ebmaj7", "Ebmaj7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "stella-by-starlight-jazz",
+    "title": "Stella by Starlight",
+    "artist": "Victor Young",
+    "year": 1944,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "intermediate",
+    "tags": ["jazz standard", "40s", "complex harmony", "bebop favorite", "cinematic"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "A Section",
+        "chords": ["Em7", "A7", "Cm7", "F7", "Fm7", "Bb7", "Ebmaj7", "Ebmaj7"]
+      },
+      {
+        "name": "B Section",
+        "chords": ["Bbm7", "Eb7", "Abmaj7", "Am7", "D7", "Gmaj7", "Gm7", "C7"]
+      },
+      {
+        "name": "C Section",
+        "chords": ["Fm7", "Bb7", "Ebmaj7", "Dm7", "G7", "Cm7", "Fm7", "Bb7", "Bbmaj7"]
+      }
+    ],
+    "fullProgression": ["Em7", "A7", "Cm7", "F7", "Fm7", "Bb7", "Ebmaj7", "Ebmaj7", "Bbm7", "Eb7", "Abmaj7", "Am7", "D7", "Gmaj7", "Gm7", "C7", "Fm7", "Bb7", "Ebmaj7", "Dm7", "G7", "Cm7", "Fm7", "Bb7", "Bbmaj7"],
+    "songStructure": ["A Section", "B Section", "C Section"]
+  },
+  {
+    "id": "caravan-jazz",
+    "title": "Caravan",
+    "artist": "Duke Ellington",
+    "year": 1937,
+    "genre": "jazz",
+    "subgenre": "swing jazz",
+    "difficulty": "intermediate",
+    "tags": ["swing jazz", "30s", "exotic", "Duke Ellington", "minor key"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 144,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "A Section",
+        "chords": ["Dm7", "Dm7", "Dm7", "E7", "Dm7", "Dm7", "Dm7", "Dm7"]
+      },
+      {
+        "name": "B Section",
+        "chords": ["Bbmaj7", "Bbmaj7", "Bbmaj7", "Bbmaj7", "A7", "A7", "Dm7", "Dm7"]
+      }
+    ],
+    "fullProgression": ["Dm7", "Dm7", "Dm7", "E7", "Dm7", "Dm7", "Dm7", "Dm7", "Bbmaj7", "Bbmaj7", "Bbmaj7", "Bbmaj7", "A7", "A7", "Dm7", "Dm7", "Dm7", "Dm7", "Dm7", "E7", "Dm7", "Dm7", "Dm7", "Dm7", "Bbmaj7", "Bbmaj7", "Bbmaj7", "Bbmaj7", "A7", "A7", "Dm7", "Dm7"],
+    "songStructure": ["A Section", "B Section", "A Section", "B Section"]
+  },
+  {
+    "id": "body-and-soul-jazz",
+    "title": "Body and Soul",
+    "artist": "Johnny Green",
+    "year": 1930,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "advanced",
+    "tags": ["jazz standard", "30s", "complex harmony", "bebop favorite", "ballad"],
+    "capo": 0,
+    "key": "Db",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "A Section",
+        "chords": ["Dm7", "G7", "Cmaj7", "Ebm7", "Ab7", "Dbmaj7", "Dbmaj7"]
+      },
+      {
+        "name": "B Section",
+        "chords": ["Dbmaj7", "Db7", "Gbmaj7", "Gbmaj7", "Fm7", "Bb7", "Ebmaj7", "Abmaj7"]
+      }
+    ],
+    "fullProgression": ["Dm7", "G7", "Cmaj7", "Ebm7", "Ab7", "Dbmaj7", "Dbmaj7", "Dbmaj7", "Db7", "Gbmaj7", "Gbmaj7", "Fm7", "Bb7", "Ebmaj7", "Abmaj7", "Dm7", "G7", "Cmaj7", "Ebm7", "Ab7", "Dbmaj7", "Dbmaj7"],
+    "songStructure": ["A Section", "B Section", "A Section"]
+  },
+  {
+    "id": "stardust-jazz",
+    "title": "Stardust",
+    "artist": "Hoagy Carmichael",
+    "year": 1927,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "intermediate",
+    "tags": ["jazz standard", "20s", "ballad", "classic", "romantic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C", "E7", "A7", "Dm7", "F", "Fm7", "C", "G7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C", "Dm7", "G7", "Cmaj7", "Am7", "D7", "Dm7", "G7", "C"]
+      }
+    ],
+    "fullProgression": ["C", "E7", "A7", "Dm7", "F", "Fm7", "C", "G7", "C", "Dm7", "G7", "Cmaj7", "Am7", "D7", "Dm7", "G7", "C", "C", "E7", "A7", "Dm7", "F", "Fm7", "C", "G7", "C", "Dm7", "G7", "Cmaj7", "Am7", "D7", "Dm7", "G7", "C"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "round-midnight-jazz",
+    "title": "Round Midnight",
+    "artist": "Thelonious Monk",
+    "year": 1944,
+    "genre": "jazz",
+    "subgenre": "bebop",
+    "difficulty": "advanced",
+    "tags": ["bebop", "40s", "minor key", "complex harmony", "classic"],
+    "capo": 0,
+    "key": "Ebm",
+    "bpm": 66,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "A Section",
+        "chords": ["Ebm7", "Bbm7", "Eb7", "Abmaj7", "Db7", "Gbmaj7", "Fm7", "Bb7"]
+      },
+      {
+        "name": "B Section",
+        "chords": ["Ebm7", "Ab7", "Dbmaj7", "Gm7", "C7", "Fm7", "Bb7", "Ebm7"]
+      }
+    ],
+    "fullProgression": ["Ebm7", "Bbm7", "Eb7", "Abmaj7", "Db7", "Gbmaj7", "Fm7", "Bb7", "Ebm7", "Ab7", "Dbmaj7", "Gm7", "C7", "Fm7", "Bb7", "Ebm7", "Ebm7", "Bbm7", "Eb7", "Abmaj7", "Db7", "Gbmaj7", "Fm7", "Bb7", "Ebm7"],
+    "songStructure": ["A Section", "B Section", "A Section"]
+  },
+  {
+    "id": "in-a-sentimental-mood-jazz",
+    "title": "In a Sentimental Mood",
+    "artist": "Duke Ellington",
+    "year": 1935,
+    "genre": "jazz",
+    "subgenre": "swing jazz",
+    "difficulty": "intermediate",
+    "tags": ["swing jazz", "30s", "ballad", "Duke Ellington", "romantic"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "A Section",
+        "chords": ["Dm7", "Dbdim7", "Cm7", "B7", "Bbmaj7", "A7", "Dm7", "A7"]
+      },
+      {
+        "name": "B Section",
+        "chords": ["Dbmaj7", "Dbmaj7", "Gbmaj7", "Gbmaj7", "Fm7", "Bb7", "Ebmaj7", "A7"]
+      }
+    ],
+    "fullProgression": ["Dm7", "Dbdim7", "Cm7", "B7", "Bbmaj7", "A7", "Dm7", "A7", "Dbmaj7", "Dbmaj7", "Gbmaj7", "Gbmaj7", "Fm7", "Bb7", "Ebmaj7", "A7", "Dm7", "Dbdim7", "Cm7", "B7", "Bbmaj7", "A7", "Dm7", "A7"],
+    "songStructure": ["A Section", "B Section", "A Section"]
+  },
+  {
+    "id": "moon-river-jazz",
+    "title": "Moon River",
+    "artist": "Henry Mancini / Audrey Hepburn",
+    "year": 1961,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "beginner",
+    "tags": ["jazz standard", "60s", "waltz", "film score", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 80,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C", "Am7", "Fmaj7", "C", "Fmaj7", "C", "Bm7", "E7", "Am7", "C7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["F", "Fm7", "C", "Am7", "D7", "G7", "C"]
+      }
+    ],
+    "fullProgression": ["C", "Am7", "Fmaj7", "C", "Fmaj7", "C", "Bm7", "E7", "Am7", "C7", "F", "Fm7", "C", "Am7", "D7", "G7", "C", "C", "Am7", "Fmaj7", "C", "Fmaj7", "C", "Bm7", "E7", "Am7", "C7", "F", "Fm7", "C", "Am7", "D7", "G7", "C"],
+    "songStructure": ["Verse", "Bridge", "Verse", "Bridge"]
+  },
+  {
+    "id": "cheek-to-cheek-jazz",
+    "title": "Cheek to Cheek",
+    "artist": "Fred Astaire / Irving Berlin",
+    "year": 1935,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "intermediate",
+    "tags": ["jazz standard", "30s", "swing", "romantic", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 152,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C", "Dm7", "G7", "C", "C7", "F", "Dm7", "G7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["G7", "Dm7", "G7", "C", "Am7", "D7", "Dm7", "G7"]
+      }
+    ],
+    "fullProgression": ["C", "Dm7", "G7", "C", "C7", "F", "Dm7", "G7", "G7", "Dm7", "G7", "C", "Am7", "D7", "Dm7", "G7", "C", "Dm7", "G7", "C", "C7", "F", "Dm7", "G7"],
+    "songStructure": ["Verse", "Bridge", "Verse"]
+  },
+  {
+    "id": "the-nearness-of-you-jazz",
+    "title": "The Nearness of You",
+    "artist": "Hoagy Carmichael",
+    "year": 1937,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "beginner",
+    "tags": ["jazz standard", "30s", "ballad", "romantic", "classic"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Fmaj7", "Em7", "A7", "Dm7", "Cm7", "F7", "Bbmaj7", "Bbm7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Am7", "D7", "Gm7", "C7", "Fmaj7", "Gm7", "C7", "Fmaj7"]
+      }
+    ],
+    "fullProgression": ["Fmaj7", "Em7", "A7", "Dm7", "Cm7", "F7", "Bbmaj7", "Bbm7", "Am7", "D7", "Gm7", "C7", "Fmaj7", "Gm7", "C7", "Fmaj7", "Fmaj7", "Em7", "A7", "Dm7", "Cm7", "F7", "Bbmaj7", "Bbm7", "Am7", "D7", "Gm7", "C7", "Fmaj7", "Gm7", "C7", "Fmaj7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "it-dont-mean-a-thing-jazz",
+    "title": "It Don't Mean a Thing",
+    "artist": "Duke Ellington",
+    "year": 1932,
+    "genre": "jazz",
+    "subgenre": "swing jazz",
+    "difficulty": "intermediate",
+    "tags": ["swing jazz", "30s", "uptempo", "Duke Ellington", "minor key"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 200,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "A Section",
+        "chords": ["Gm7", "Gm7", "D7", "Gm7", "Cm7", "Gm7", "Eb7", "D7"]
+      },
+      {
+        "name": "B Section",
+        "chords": ["Bb7", "Bb7", "Eb7", "Eb7", "D7", "D7", "Gm7", "Gm7"]
+      }
+    ],
+    "fullProgression": ["Gm7", "Gm7", "D7", "Gm7", "Cm7", "Gm7", "Eb7", "D7", "Bb7", "Bb7", "Eb7", "Eb7", "D7", "D7", "Gm7", "Gm7", "Gm7", "Gm7", "D7", "Gm7", "Cm7", "Gm7", "Eb7", "D7"],
+    "songStructure": ["A Section", "B Section", "A Section"]
+  },
+  {
+    "id": "georgia-on-my-mind-jazz",
+    "title": "Georgia on My Mind",
+    "artist": "Ray Charles",
+    "year": 1960,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "beginner",
+    "tags": ["jazz standard", "60s", "soul jazz", "Ray Charles", "classic"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["F", "A7", "Dm7", "F7", "Bb", "Bdim7", "F", "D7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["Gm7", "Gm7", "Bb", "F", "Gm7", "C7", "F", "F"]
+      }
+    ],
+    "fullProgression": ["F", "A7", "Dm7", "F7", "Bb", "Bdim7", "F", "D7", "Gm7", "Gm7", "Bb", "F", "Gm7", "C7", "F", "F", "F", "A7", "Dm7", "F7", "Bb", "Bdim7", "F", "D7", "Gm7", "Gm7", "Bb", "F", "Gm7", "C7", "F", "F"],
+    "songStructure": ["Verse", "Bridge", "Verse", "Bridge"]
+  },
+  {
+    "id": "come-away-with-me-norah-jones",
+    "title": "Come Away with Me",
+    "artist": "Norah Jones",
+    "year": 2002,
+    "genre": "jazz",
+    "subgenre": "contemporary jazz",
+    "difficulty": "beginner",
+    "tags": ["contemporary jazz", "2000s", "acoustic", "romantic", "singer-songwriter"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C", "Am7", "C", "Am7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["F", "C", "G7", "C", "Dm7", "G7", "C", "C"]
+      }
+    ],
+    "fullProgression": ["C", "Am7", "C", "Am7", "F", "C", "G7", "C", "Dm7", "G7", "C", "C", "C", "Am7", "C", "Am7", "F", "C", "G7", "C", "Dm7", "G7", "C", "C"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "dont-know-why-norah-jones",
+    "title": "Don't Know Why",
+    "artist": "Norah Jones",
+    "year": 2002,
+    "genre": "jazz",
+    "subgenre": "contemporary jazz",
+    "difficulty": "beginner",
+    "tags": ["contemporary jazz", "2000s", "acoustic", "melancholy", "singer-songwriter"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Bbmaj7", "Bb7", "Ebmaj7", "D7", "Gm7", "C7", "F7sus4", "F7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Gm7", "C7", "F7", "Bbmaj7", "Bb7", "Ebmaj7", "D7", "Gm7"]
+      }
+    ],
+    "fullProgression": ["Bbmaj7", "Bb7", "Ebmaj7", "D7", "Gm7", "C7", "F7sus4", "F7", "Gm7", "C7", "F7", "Bbmaj7", "Bb7", "Ebmaj7", "D7", "Gm7", "Bbmaj7", "Bb7", "Ebmaj7", "D7", "Gm7", "C7", "F7sus4", "F7", "Gm7", "C7", "F7", "Bbmaj7", "Bb7", "Ebmaj7", "D7", "Gm7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "sunrise-norah-jones",
+    "title": "Sunrise",
+    "artist": "Norah Jones",
+    "year": 2004,
+    "genre": "jazz",
+    "subgenre": "contemporary jazz",
+    "difficulty": "beginner",
+    "tags": ["contemporary jazz", "2000s", "acoustic", "uplifting", "singer-songwriter"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G", "Bm7", "Em7", "Am7", "D7", "G", "G", "D7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Cmaj7", "G", "Am7", "D7", "G", "G"]
+      }
+    ],
+    "fullProgression": ["G", "Bm7", "Em7", "Am7", "D7", "G", "G", "D7", "Cmaj7", "G", "Am7", "D7", "G", "G", "G", "Bm7", "Em7", "Am7", "D7", "G", "G", "D7", "Cmaj7", "G", "Am7", "D7", "G", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "turn-me-on-norah-jones",
+    "title": "Turn Me On",
+    "artist": "Norah Jones",
+    "year": 2002,
+    "genre": "jazz",
+    "subgenre": "contemporary jazz",
+    "difficulty": "beginner",
+    "tags": ["contemporary jazz", "2000s", "acoustic", "romantic", "singer-songwriter"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Fmaj7", "Fmaj7", "Fmaj7", "Fmaj7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Bbmaj7", "Fmaj7", "Gm7", "C7", "Fmaj7", "Fmaj7"]
+      }
+    ],
+    "fullProgression": ["Fmaj7", "Fmaj7", "Fmaj7", "Fmaj7", "Bbmaj7", "Fmaj7", "Gm7", "C7", "Fmaj7", "Fmaj7", "Fmaj7", "Fmaj7", "Fmaj7", "Fmaj7", "Bbmaj7", "Fmaj7", "Gm7", "C7", "Fmaj7", "Fmaj7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "over-the-rainbow-jazz",
+    "title": "Somewhere Over the Rainbow",
+    "artist": "Judy Garland (Jazz version)",
+    "year": 1939,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "beginner",
+    "tags": ["jazz standard", "30s", "ballad", "classic", "film score"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Bbmaj7", "Gm7", "Cm7", "F7", "Bbmaj7", "Gm7", "Cm7", "F7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["Ebmaj7", "Cm7", "Bbmaj7", "F7", "Gm7", "C7", "Cm7", "F7"]
+      }
+    ],
+    "fullProgression": ["Bbmaj7", "Gm7", "Cm7", "F7", "Bbmaj7", "Gm7", "Cm7", "F7", "Ebmaj7", "Cm7", "Bbmaj7", "F7", "Gm7", "C7", "Cm7", "F7", "Bbmaj7", "Gm7", "Cm7", "F7", "Bbmaj7", "Gm7", "Cm7", "F7"],
+    "songStructure": ["Verse", "Bridge", "Verse"]
+  },
+  {
+    "id": "the-way-you-look-tonight-jazz",
+    "title": "The Way You Look Tonight",
+    "artist": "Jerome Kern",
+    "year": 1936,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "beginner",
+    "tags": ["jazz standard", "30s", "romantic", "swing", "classic"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Ebmaj7", "Cm7", "Fm7", "Bb7", "Ebmaj7", "Cm7", "Fm7", "Bb7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["Gbmaj7", "Gbmaj7", "Fm7", "Bb7", "Ebmaj7", "Cm7", "Fm7", "Bb7", "Ebmaj7"]
+      }
+    ],
+    "fullProgression": ["Ebmaj7", "Cm7", "Fm7", "Bb7", "Ebmaj7", "Cm7", "Fm7", "Bb7", "Gbmaj7", "Gbmaj7", "Fm7", "Bb7", "Ebmaj7", "Cm7", "Fm7", "Bb7", "Ebmaj7", "Ebmaj7", "Cm7", "Fm7", "Bb7", "Ebmaj7", "Cm7", "Fm7", "Bb7"],
+    "songStructure": ["Verse", "Bridge", "Verse"]
+  },
+  {
+    "id": "have-you-met-miss-jones-jazz",
+    "title": "Have You Met Miss Jones",
+    "artist": "Richard Rodgers",
+    "year": 1937,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "intermediate",
+    "tags": ["jazz standard", "30s", "swing", "ii-V-I", "classic"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 160,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "A Section",
+        "chords": ["Fmaj7", "Dm7", "Gm7", "C7", "Am7", "D7", "Gm7", "C7"]
+      },
+      {
+        "name": "B Section",
+        "chords": ["Bbmaj7", "Ab7", "Dbmaj7", "Gb7", "Bmaj7", "E7", "Amaj7", "Gm7", "C7"]
+      }
+    ],
+    "fullProgression": ["Fmaj7", "Dm7", "Gm7", "C7", "Am7", "D7", "Gm7", "C7", "Bbmaj7", "Ab7", "Dbmaj7", "Gb7", "Bmaj7", "E7", "Amaj7", "Gm7", "C7", "Fmaj7", "Dm7", "Gm7", "C7", "Am7", "D7", "Gm7", "C7"],
+    "songStructure": ["A Section", "B Section", "A Section"]
+  },
+  {
+    "id": "there-will-never-be-another-you-jazz",
+    "title": "There Will Never Be Another You",
+    "artist": "Harry Warren",
+    "year": 1942,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "intermediate",
+    "tags": ["jazz standard", "40s", "swing", "ii-V-I", "bebop favorite"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 168,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "A Section",
+        "chords": ["Ebmaj7", "Cm7", "Fm7", "Bb7", "Fm7", "Bb7", "Ebmaj7", "Ebmaj7"]
+      },
+      {
+        "name": "B Section",
+        "chords": ["Abmaj7", "Abm7", "Db7", "Ebmaj7", "Gm7", "C7", "Fm7", "Bb7"]
+      }
+    ],
+    "fullProgression": ["Ebmaj7", "Cm7", "Fm7", "Bb7", "Fm7", "Bb7", "Ebmaj7", "Ebmaj7", "Abmaj7", "Abm7", "Db7", "Ebmaj7", "Gm7", "C7", "Fm7", "Bb7", "Ebmaj7", "Cm7", "Fm7", "Bb7", "Fm7", "Bb7", "Ebmaj7", "Ebmaj7"],
+    "songStructure": ["A Section", "B Section", "A Section"]
+  },
+  {
+    "id": "besame-mucho-jazz",
+    "title": "Besame Mucho",
+    "artist": "Consuelo Velazquez",
+    "year": 1940,
+    "genre": "jazz",
+    "subgenre": "latin jazz",
+    "difficulty": "beginner",
+    "tags": ["latin jazz", "40s", "minor key", "romantic", "bolero"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Dm7", "E7", "Am7", "Am7", "Dm7", "E7", "Am7", "Am7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["D7", "D7", "Gm7", "Gm7", "E7", "Am7", "E7", "Am7"]
+      }
+    ],
+    "fullProgression": ["Dm7", "E7", "Am7", "Am7", "Dm7", "E7", "Am7", "Am7", "D7", "D7", "Gm7", "Gm7", "E7", "Am7", "E7", "Am7", "Dm7", "E7", "Am7", "Am7", "Dm7", "E7", "Am7", "Am7"],
+    "songStructure": ["Verse", "Bridge", "Verse"]
+  },
+  {
+    "id": "just-the-two-of-us-jazz",
+    "title": "Just the Two of Us",
+    "artist": "Grover Washington Jr",
+    "year": 1981,
+    "genre": "jazz",
+    "subgenre": "smooth jazz",
+    "difficulty": "beginner",
+    "tags": ["smooth jazz", "80s", "soul jazz", "romantic", "classic"],
+    "capo": 0,
+    "key": "Db",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Dbmaj7", "Gb7", "Fm7", "Bbm7", "Ebm7", "Ab7", "Dbmaj7", "Dbmaj7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Gbmaj7", "Fm7", "Ebm7", "Ab7", "Dbmaj7", "Dbmaj7"]
+      }
+    ],
+    "fullProgression": ["Dbmaj7", "Gb7", "Fm7", "Bbm7", "Ebm7", "Ab7", "Dbmaj7", "Dbmaj7", "Gbmaj7", "Fm7", "Ebm7", "Ab7", "Dbmaj7", "Dbmaj7", "Dbmaj7", "Gb7", "Fm7", "Bbm7", "Ebm7", "Ab7", "Dbmaj7", "Dbmaj7", "Gbmaj7", "Fm7", "Ebm7", "Ab7", "Dbmaj7", "Dbmaj7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "hit-the-road-to-dreamland-jazz",
+    "title": "On the Sunny Side of the Street",
+    "artist": "Louis Armstrong",
+    "year": 1930,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "beginner",
+    "tags": ["jazz standard", "30s", "swing", "upbeat", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 156,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C", "E7", "Am7", "C7", "F", "A7", "Dm7", "G7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["F", "Em7", "A7", "Dm7", "G7", "C", "Am7", "D7", "G7"]
+      }
+    ],
+    "fullProgression": ["C", "E7", "Am7", "C7", "F", "A7", "Dm7", "G7", "F", "Em7", "A7", "Dm7", "G7", "C", "Am7", "D7", "G7", "C", "E7", "Am7", "C7", "F", "A7", "Dm7", "G7"],
+    "songStructure": ["Verse", "Bridge", "Verse"]
+  },
+  {
+    "id": "i-got-rhythm-jazz",
+    "title": "I Got Rhythm",
+    "artist": "George Gershwin",
+    "year": 1930,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "intermediate",
+    "tags": ["jazz standard", "30s", "rhythm changes", "bebop foundation", "swing"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 200,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "A Section",
+        "chords": ["Bbmaj7", "Gm7", "Cm7", "F7", "Fm7", "Bb7", "Ebmaj7", "Ab7"]
+      },
+      {
+        "name": "B Section",
+        "chords": ["D7", "D7", "G7", "G7", "C7", "C7", "F7", "F7"]
+      }
+    ],
+    "fullProgression": ["Bbmaj7", "Gm7", "Cm7", "F7", "Fm7", "Bb7", "Ebmaj7", "Ab7", "D7", "D7", "G7", "G7", "C7", "C7", "F7", "F7", "Bbmaj7", "Gm7", "Cm7", "F7", "Fm7", "Bb7", "Ebmaj7", "Ab7"],
+    "songStructure": ["A Section", "B Section", "A Section"]
+  },
+  {
+    "id": "tequila-jazz",
+    "title": "Lullaby of Birdland",
+    "artist": "George Shearing",
+    "year": 1952,
+    "genre": "jazz",
+    "subgenre": "bebop",
+    "difficulty": "intermediate",
+    "tags": ["bebop", "50s", "minor key", "swing", "classic"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 168,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "A Section",
+        "chords": ["Em7", "C7", "B7", "Em7", "Am7", "D7", "Gmaj7", "C#m7"]
+      },
+      {
+        "name": "B Section",
+        "chords": ["F#m7", "B7", "Em7", "Am7", "D7", "Gmaj7", "B7", "Em7"]
+      }
+    ],
+    "fullProgression": ["Em7", "C7", "B7", "Em7", "Am7", "D7", "Gmaj7", "C#m7", "F#m7", "B7", "Em7", "Am7", "D7", "Gmaj7", "B7", "Em7", "Em7", "C7", "B7", "Em7", "Am7", "D7", "Gmaj7", "C#m7"],
+    "songStructure": ["A Section", "B Section", "A Section"]
+  },
+  {
+    "id": "wave-jazz",
+    "title": "Wave",
+    "artist": "Tom Jobim",
+    "year": 1967,
+    "genre": "jazz",
+    "subgenre": "bossa nova",
+    "difficulty": "intermediate",
+    "tags": ["bossa nova", "60s", "Brazilian jazz", "Tom Jobim", "romantic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "A Section",
+        "chords": ["Dmaj7", "Dbm7", "C#m7", "F#7", "Bm7", "E7", "Em7", "A7"]
+      },
+      {
+        "name": "B Section",
+        "chords": ["Fm7", "Bb7", "Ebmaj7", "Eb7", "Abmaj7", "Db7", "Dm7", "A7"]
+      }
+    ],
+    "fullProgression": ["Dmaj7", "Dbm7", "C#m7", "F#7", "Bm7", "E7", "Em7", "A7", "Fm7", "Bb7", "Ebmaj7", "Eb7", "Abmaj7", "Db7", "Dm7", "A7", "Dmaj7", "Dbm7", "C#m7", "F#7", "Bm7", "E7", "Em7", "A7"],
+    "songStructure": ["A Section", "B Section", "A Section"]
+  },
+  {
+    "id": "corcovado-jazz",
+    "title": "Corcovado (Quiet Nights)",
+    "artist": "Tom Jobim",
+    "year": 1960,
+    "genre": "jazz",
+    "subgenre": "bossa nova",
+    "difficulty": "intermediate",
+    "tags": ["bossa nova", "60s", "Brazilian jazz", "Tom Jobim", "ballad"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Cmaj7", "Bm7", "E7", "Am7", "Ab7", "G7", "C7", "Fmaj7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["Dm7", "G7", "Cmaj7", "Am7", "Dm7", "G7", "Cmaj7", "Cmaj7"]
+      }
+    ],
+    "fullProgression": ["Cmaj7", "Bm7", "E7", "Am7", "Ab7", "G7", "C7", "Fmaj7", "Dm7", "G7", "Cmaj7", "Am7", "Dm7", "G7", "Cmaj7", "Cmaj7", "Cmaj7", "Bm7", "E7", "Am7", "Ab7", "G7", "C7", "Fmaj7"],
+    "songStructure": ["Verse", "Bridge", "Verse"]
+  },
+  {
+    "id": "autumn-in-new-york-jazz",
+    "title": "Autumn in New York",
+    "artist": "Vernon Duke",
+    "year": 1934,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "advanced",
+    "tags": ["jazz standard", "30s", "ballad", "complex harmony", "cinematic"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "A Section",
+        "chords": ["Gm7", "C7", "Fmaj7", "Fmaj7", "Cm7", "F7", "Bbmaj7", "Bb7"]
+      },
+      {
+        "name": "B Section",
+        "chords": ["Am7", "D7", "Gmaj7", "Gmaj7", "Gm7", "C7", "Fmaj7", "Fmaj7"]
+      }
+    ],
+    "fullProgression": ["Gm7", "C7", "Fmaj7", "Fmaj7", "Cm7", "F7", "Bbmaj7", "Bb7", "Am7", "D7", "Gmaj7", "Gmaj7", "Gm7", "C7", "Fmaj7", "Fmaj7", "Gm7", "C7", "Fmaj7", "Fmaj7", "Cm7", "F7", "Bbmaj7", "Bb7"],
+    "songStructure": ["A Section", "B Section", "A Section"]
+  },
+  {
+    "id": "tunes-for-two-someone-to-watch-over-me-jazz",
+    "title": "Someone to Watch Over Me",
+    "artist": "George Gershwin",
+    "year": 1926,
+    "genre": "jazz",
+    "subgenre": "jazz standard",
+    "difficulty": "intermediate",
+    "tags": ["jazz standard", "20s", "ballad", "Gershwin", "classic"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Ebmaj7", "Cm7", "Fm7", "Bb7", "Gm7", "C7", "Fm7", "Bb7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["Abmaj7", "Abm7", "Db7", "Ebmaj7", "Gm7", "C7", "Fm7", "Bb7", "Ebmaj7"]
+      }
+    ],
+    "fullProgression": ["Ebmaj7", "Cm7", "Fm7", "Bb7", "Gm7", "C7", "Fm7", "Bb7", "Abmaj7", "Abm7", "Db7", "Ebmaj7", "Gm7", "C7", "Fm7", "Bb7", "Ebmaj7", "Ebmaj7", "Cm7", "Fm7", "Bb7", "Gm7", "C7", "Fm7", "Bb7"],
+    "songStructure": ["Verse", "Bridge", "Verse"]
+  }
+]

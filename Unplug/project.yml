@@ -1,0 +1,34 @@
+name: Unplug
+options:
+  bundleIdPrefix: com.unplug
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "15.0"
+  generateEmptyDirectories: true
+
+packages:
+  GRDB:
+    url: https://github.com/groue/GRDB.swift
+    from: "7.0.0"
+
+targets:
+  Unplug:
+    type: application
+    platform: iOS
+    sources:
+      - Unplug
+    resources:
+      - path: Unplug/Resources
+        buildPhase: resources
+    settings:
+      base:
+        INFOPLIST_FILE: Unplug/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.unplug.app
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        SUPPORTED_INTERFACE_ORIENTATIONS: "UIInterfaceOrientationPortrait"
+        SWIFT_VERSION: "5.9"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    dependencies:
+      - package: GRDB

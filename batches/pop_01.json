@@ -1,0 +1,505 @@
+[
+  {
+    "id": "stand-by-me-ben-e-king",
+    "title": "Stand By Me",
+    "artist": "Ben E. King",
+    "year": 1961,
+    "genre": "pop",
+    "subgenre": "soul pop",
+    "difficulty": "beginner",
+    "tags": ["classic", "soul", "timeless", "fingerpicking", "singalong"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 121,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["A", "A", "F#m", "F#m", "D", "E", "A", "A"]},
+      {"name": "Chorus", "chords": ["A", "A", "F#m", "F#m", "D", "E", "A", "A"]}
+    ],
+    "fullProgression": ["A", "A", "F#m", "F#m", "D", "E", "A", "A", "A", "A", "F#m", "F#m", "D", "E", "A", "A", "A", "A", "F#m", "F#m", "D", "E", "A", "A", "A", "A", "F#m", "F#m", "D", "E", "A", "A"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "im-yours-jason-mraz",
+    "title": "I'm Yours",
+    "artist": "Jason Mraz",
+    "year": 2008,
+    "genre": "pop",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "reggae feel", "upbeat", "singalong", "campfire"],
+    "capo": 4,
+    "key": "B",
+    "bpm": 75,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "D", "Em", "C"]},
+      {"name": "Chorus", "chords": ["G", "D", "Em", "C"]}
+    ],
+    "fullProgression": ["G", "D", "Em", "C", "G", "D", "Em", "C", "G", "D", "Em", "C", "G", "D", "Em", "C", "G", "D", "Em", "C", "G", "D", "Em", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus", "Chorus"]
+  },
+  {
+    "id": "riptide-vance-joy",
+    "title": "Riptide",
+    "artist": "Vance Joy",
+    "year": 2013,
+    "genre": "pop",
+    "subgenre": "indie pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "ukulele feel", "indie", "singalong", "fingerpicking"],
+    "capo": 1,
+    "key": "Am",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "G", "C", "C"]},
+      {"name": "Chorus", "chords": ["C", "G", "Am", "F"]}
+    ],
+    "fullProgression": ["Am", "G", "C", "C", "Am", "G", "C", "C", "C", "G", "Am", "F", "C", "G", "Am", "F", "Am", "G", "C", "C", "C", "G", "Am", "F"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "wonderwall-oasis",
+    "title": "Wonderwall",
+    "artist": "Oasis",
+    "year": 1995,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "beginner",
+    "tags": ["britpop", "acoustic", "classic", "singalong", "campfire"],
+    "capo": 2,
+    "key": "F#m",
+    "bpm": 87,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Em7", "G", "Dsus4", "A7sus4"]},
+      {"name": "Pre-Chorus", "chords": ["Em7", "G", "Dsus4", "A7sus4", "Em7", "G", "Dsus4", "A7sus4"]},
+      {"name": "Chorus", "chords": ["Cadd9", "Em7", "G", "Em7", "Cadd9", "Em7", "G", "Em7"]}
+    ],
+    "fullProgression": ["Em7", "G", "Dsus4", "A7sus4", "Em7", "G", "Dsus4", "A7sus4", "Em7", "G", "Dsus4", "A7sus4", "Em7", "G", "Dsus4", "A7sus4", "Em7", "G", "Dsus4", "A7sus4", "Em7", "G", "Dsus4", "A7sus4", "Cadd9", "Em7", "G", "Em7", "Cadd9", "Em7", "G", "Em7", "Em7", "G", "Dsus4", "A7sus4", "Cadd9", "Em7", "G", "Em7", "Cadd9", "Em7", "G", "Em7"],
+    "songStructure": ["Verse", "Verse", "Pre-Chorus", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "hotel-california-eagles",
+    "title": "Hotel California",
+    "artist": "Eagles",
+    "year": 1977,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "intermediate",
+    "tags": ["classic rock", "fingerpicking", "iconic", "acoustic", "guitar solo"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 75,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Intro", "chords": ["Bm", "F#", "A", "E", "G", "D", "Em", "F#"]},
+      {"name": "Verse", "chords": ["Bm", "F#", "A", "E", "G", "D", "Em", "F#"]},
+      {"name": "Chorus", "chords": ["G", "D", "F#m", "Bm", "G", "D", "Em", "F#"]}
+    ],
+    "fullProgression": ["Bm", "F#", "A", "E", "G", "D", "Em", "F#", "Bm", "F#", "A", "E", "G", "D", "Em", "F#", "Bm", "F#", "A", "E", "G", "D", "Em", "F#", "G", "D", "F#m", "Bm", "G", "D", "Em", "F#", "Bm", "F#", "A", "E", "G", "D", "Em", "F#", "G", "D", "F#m", "Bm", "G", "D", "Em", "F#"],
+    "songStructure": ["Intro", "Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "the-scientist-coldplay",
+    "title": "The Scientist",
+    "artist": "Coldplay",
+    "year": 2002,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "emotional", "piano ballad", "fingerpicking", "sad"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Dm7", "Bb", "F", "Fsus2"]},
+      {"name": "Chorus", "chords": ["Bb", "F", "C", "Dm7"]}
+    ],
+    "fullProgression": ["Dm7", "Bb", "F", "Fsus2", "Dm7", "Bb", "F", "Fsus2", "Dm7", "Bb", "F", "Fsus2", "Bb", "F", "C", "Dm7", "Bb", "F", "C", "Dm7", "Dm7", "Bb", "F", "Fsus2", "Bb", "F", "C", "Dm7"],
+    "songStructure": ["Verse", "Verse", "Verse", "Chorus", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "yellow-coldplay",
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "year": 2000,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "iconic", "singalong", "emotional", "guitar strumming"],
+    "capo": 0,
+    "key": "B",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["B", "Badd9", "B", "Badd9"]},
+      {"name": "Chorus", "chords": ["B", "F#", "Ebm", "Db", "B"]}
+    ],
+    "fullProgression": ["B", "Badd9", "B", "Badd9", "B", "Badd9", "B", "Badd9", "B", "F#", "Ebm", "Db", "B", "B", "Badd9", "B", "Badd9", "B", "F#", "Ebm", "Db", "B"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "dont-stop-believin-journey",
+    "title": "Don't Stop Believin'",
+    "artist": "Journey",
+    "year": 1981,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "beginner",
+    "tags": ["80s", "classic", "singalong", "power chords", "anthem"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["E", "B", "C#m", "A"]},
+      {"name": "Chorus", "chords": ["E", "B", "C#m", "A"]}
+    ],
+    "fullProgression": ["E", "B", "C#m", "A", "E", "B", "C#m", "A", "E", "B", "C#m", "A", "E", "B", "C#m", "A", "E", "B", "C#m", "A", "E", "B", "C#m", "A"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "take-on-me-aha",
+    "title": "Take On Me",
+    "artist": "a-ha",
+    "year": 1985,
+    "genre": "pop",
+    "subgenre": "synth pop",
+    "difficulty": "intermediate",
+    "tags": ["80s", "synth pop", "iconic", "acoustic cover", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 168,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["F#m", "D", "A", "E"]},
+      {"name": "Chorus", "chords": ["A", "E", "D", "A", "E", "F#m", "D"]}
+    ],
+    "fullProgression": ["F#m", "D", "A", "E", "F#m", "D", "A", "E", "A", "E", "D", "A", "E", "F#m", "D", "F#m", "D", "A", "E", "A", "E", "D", "A", "E", "F#m", "D"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "thinking-out-loud-ed-sheeran",
+    "title": "Thinking Out Loud",
+    "artist": "Ed Sheeran",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "soul pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "romantic", "wedding song", "fingerpicking", "smooth"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 79,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["D", "D/F#", "G", "A"]},
+      {"name": "Chorus", "chords": ["D", "D/F#", "G", "A", "Bm", "A", "G", "A"]}
+    ],
+    "fullProgression": ["D", "D/F#", "G", "A", "D", "D/F#", "G", "A", "D", "D/F#", "G", "A", "Bm", "A", "G", "A", "D", "D/F#", "G", "A", "Bm", "A", "G", "A", "D", "D/F#", "G", "A", "D", "D/F#", "G", "A", "D", "D/F#", "G", "A", "Bm", "A", "G", "A"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Chorus", "Verse", "Verse", "Chorus"]
+  },
+  {
+    "id": "perfect-ed-sheeran",
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "year": 2017,
+    "genre": "pop",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "romantic", "wedding song", "ballad", "fingerpicking"],
+    "capo": 1,
+    "key": "Ab",
+    "bpm": 95,
+    "timeSignature": "3/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "Em", "C", "D"]},
+      {"name": "Chorus", "chords": ["Em", "C", "G", "D", "Em", "C", "G", "D"]}
+    ],
+    "fullProgression": ["G", "Em", "C", "D", "G", "Em", "C", "D", "G", "Em", "C", "D", "Em", "C", "G", "D", "Em", "C", "G", "D", "G", "Em", "C", "D", "Em", "C", "G", "D", "Em", "C", "G", "D"],
+    "songStructure": ["Verse", "Verse", "Verse", "Chorus", "Chorus", "Verse", "Chorus", "Chorus"]
+  },
+  {
+    "id": "shape-of-you-ed-sheeran",
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "year": 2017,
+    "genre": "pop",
+    "subgenre": "dance pop",
+    "difficulty": "beginner",
+    "tags": ["pop", "danceable", "acoustic cover", "singalong", "hit"],
+    "capo": 0,
+    "key": "C#m",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["C#m", "F#m", "A", "B"]},
+      {"name": "Chorus", "chords": ["A", "B", "C#m", "A", "B", "C#m"]}
+    ],
+    "fullProgression": ["C#m", "F#m", "A", "B", "C#m", "F#m", "A", "B", "A", "B", "C#m", "A", "B", "C#m", "C#m", "F#m", "A", "B", "A", "B", "C#m", "A", "B", "C#m"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "someone-like-you-adele",
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "year": 2011,
+    "genre": "pop",
+    "subgenre": "adult contemporary",
+    "difficulty": "intermediate",
+    "tags": ["ballad", "emotional", "piano pop", "acoustic cover", "powerful"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["A", "E", "F#m", "D"]},
+      {"name": "Chorus", "chords": ["A", "E", "F#m", "D", "A", "E", "F#m", "D"]}
+    ],
+    "fullProgression": ["A", "E", "F#m", "D", "A", "E", "F#m", "D", "A", "E", "F#m", "D", "A", "E", "F#m", "D", "A", "E", "F#m", "D", "A", "E", "F#m", "D", "A", "E", "F#m", "D", "A", "E", "F#m", "D"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Chorus", "Verse", "Chorus", "Chorus"]
+  },
+  {
+    "id": "rolling-in-the-deep-adele",
+    "title": "Rolling in the Deep",
+    "artist": "Adele",
+    "year": 2010,
+    "genre": "pop",
+    "subgenre": "soul pop",
+    "difficulty": "intermediate",
+    "tags": ["powerful", "acoustic", "emotional", "bluesy", "singalong"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 105,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "G", "Am", "G"]},
+      {"name": "Pre-Chorus", "chords": ["C5", "G5", "Am"]},
+      {"name": "Chorus", "chords": ["Am", "G", "Am", "G", "C", "G", "Am"]}
+    ],
+    "fullProgression": ["Am", "G", "Am", "G", "Am", "G", "Am", "G", "C5", "G5", "Am", "Am", "G", "Am", "G", "C", "G", "Am", "Am", "G", "Am", "G", "C5", "G5", "Am", "Am", "G", "Am", "G", "C", "G", "Am"],
+    "songStructure": ["Verse", "Verse", "Pre-Chorus", "Chorus", "Verse", "Pre-Chorus", "Chorus"]
+  },
+  {
+    "id": "hello-adele",
+    "title": "Hello",
+    "artist": "Adele",
+    "year": 2015,
+    "genre": "pop",
+    "subgenre": "adult contemporary",
+    "difficulty": "beginner",
+    "tags": ["ballad", "emotional", "piano pop", "acoustic cover", "powerful"],
+    "capo": 1,
+    "key": "Fm",
+    "bpm": 79,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Em", "G", "D", "C"]},
+      {"name": "Chorus", "chords": ["Am", "C", "G", "Em", "Am", "C", "G"]}
+    ],
+    "fullProgression": ["Em", "G", "D", "C", "Em", "G", "D", "C", "Am", "C", "G", "Em", "Am", "C", "G", "Em", "G", "D", "C", "Em", "G", "D", "C", "Am", "C", "G", "Em", "Am", "C", "G"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Chorus", "Verse", "Chorus", "Chorus"]
+  },
+  {
+    "id": "stay-with-me-sam-smith",
+    "title": "Stay With Me",
+    "artist": "Sam Smith",
+    "year": 2014,
+    "genre": "pop",
+    "subgenre": "soul pop",
+    "difficulty": "beginner",
+    "tags": ["ballad", "emotional", "acoustic", "singalong", "gospel feel"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Am", "F", "C", "C"]},
+      {"name": "Chorus", "chords": ["Am", "F", "C", "C"]}
+    ],
+    "fullProgression": ["Am", "F", "C", "C", "Am", "F", "C", "C", "Am", "F", "C", "C", "Am", "F", "C", "C", "Am", "F", "C", "C", "Am", "F", "C", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus", "Chorus"]
+  },
+  {
+    "id": "use-somebody-kings-of-leon",
+    "title": "Use Somebody",
+    "artist": "Kings of Leon",
+    "year": 2008,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "beginner",
+    "tags": ["rock", "anthemic", "acoustic cover", "singalong", "powerful"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["C", "G", "Am", "F"]},
+      {"name": "Chorus", "chords": ["C", "G", "Am", "F"]}
+    ],
+    "fullProgression": ["C", "G", "Am", "F", "C", "G", "Am", "F", "C", "G", "Am", "F", "C", "G", "Am", "F", "C", "G", "Am", "F", "C", "G", "Am", "F"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus", "Chorus"]
+  },
+  {
+    "id": "good-riddance-green-day",
+    "title": "Good Riddance (Time of Your Life)",
+    "artist": "Green Day",
+    "year": 1997,
+    "genre": "pop",
+    "subgenre": "pop punk",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "fingerpicking", "graduation song", "classic", "emotional"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 85,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "Cadd9", "D", "G", "Cadd9", "D"]},
+      {"name": "Chorus", "chords": ["Em", "G", "Em", "G", "Cadd9", "G", "D"]}
+    ],
+    "fullProgression": ["G", "Cadd9", "D", "G", "Cadd9", "D", "Em", "G", "Em", "G", "Cadd9", "G", "D", "G", "Cadd9", "D", "G", "Cadd9", "D", "Em", "G", "Em", "G", "Cadd9", "G", "D", "G", "Cadd9", "D", "Em", "G", "Em", "G", "Cadd9", "G", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "banana-pancakes-jack-johnson",
+    "title": "Banana Pancakes",
+    "artist": "Jack Johnson",
+    "year": 2005,
+    "genre": "pop",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "chill", "reggae feel", "fingerpicking", "laid back"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "Dm7", "C", "G7"]},
+      {"name": "Chorus", "chords": ["G7", "C", "Dm7", "G7"]}
+    ],
+    "fullProgression": ["G", "Dm7", "C", "G7", "G", "Dm7", "C", "G7", "G7", "C", "Dm7", "G7", "G", "Dm7", "C", "G7", "G7", "C", "Dm7", "G7"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "better-together-jack-johnson",
+    "title": "Better Together",
+    "artist": "Jack Johnson",
+    "year": 2005,
+    "genre": "pop",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "romantic", "chill", "fingerpicking", "hawaiian"],
+    "capo": 2,
+    "key": "D",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["F", "Am", "Bb", "C"]},
+      {"name": "Chorus", "chords": ["F", "Am", "Bb", "C", "Dm", "Am", "Bb", "C"]}
+    ],
+    "fullProgression": ["F", "Am", "Bb", "C", "F", "Am", "Bb", "C", "F", "Am", "Bb", "C", "Dm", "Am", "Bb", "C", "F", "Am", "Bb", "C", "F", "Am", "Bb", "C", "Dm", "Am", "Bb", "C"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "your-body-is-a-wonderland-john-mayer",
+    "title": "Your Body Is a Wonderland",
+    "artist": "John Mayer",
+    "year": 2001,
+    "genre": "pop",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": ["acoustic", "fingerpicking", "romantic", "blues pop", "smooth"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "Gadd9", "G", "Gadd9"]},
+      {"name": "Chorus", "chords": ["C", "G", "D", "G", "C", "G", "D", "G"]}
+    ],
+    "fullProgression": ["G", "Gadd9", "G", "Gadd9", "G", "Gadd9", "G", "Gadd9", "C", "G", "D", "G", "C", "G", "D", "G", "G", "Gadd9", "G", "Gadd9", "C", "G", "D", "G", "C", "G", "D", "G"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Chorus", "Verse", "Chorus", "Chorus"]
+  },
+  {
+    "id": "daughters-john-mayer",
+    "title": "Daughters",
+    "artist": "John Mayer",
+    "year": 2003,
+    "genre": "pop",
+    "subgenre": "folk pop",
+    "difficulty": "intermediate",
+    "tags": ["acoustic", "fingerpicking", "mellow", "introspective", "jazz pop"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 66,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["Gmaj7", "Am9", "Gmaj7", "Am9"]},
+      {"name": "Chorus", "chords": ["Cmaj7", "Bm7", "Am7", "Gmaj7", "Cmaj7", "Bm7", "Am7", "D"]}
+    ],
+    "fullProgression": ["Gmaj7", "Am9", "Gmaj7", "Am9", "Gmaj7", "Am9", "Gmaj7", "Am9", "Cmaj7", "Bm7", "Am7", "Gmaj7", "Cmaj7", "Bm7", "Am7", "D", "Gmaj7", "Am9", "Gmaj7", "Am9", "Cmaj7", "Bm7", "Am7", "Gmaj7", "Cmaj7", "Bm7", "Am7", "D"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "free-fallin-tom-petty",
+    "title": "Free Fallin'",
+    "artist": "Tom Petty",
+    "year": 1989,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "beginner",
+    "tags": ["classic", "acoustic", "americana", "singalong", "campfire"],
+    "capo": 1,
+    "key": "F",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["E", "Esus4", "E", "Esus4"]},
+      {"name": "Chorus", "chords": ["E", "Esus4", "A", "Esus4"]}
+    ],
+    "fullProgression": ["E", "Esus4", "E", "Esus4", "E", "Esus4", "E", "Esus4", "E", "Esus4", "A", "Esus4", "E", "Esus4", "E", "Esus4", "E", "Esus4", "E", "Esus4", "A", "Esus4"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus", "Chorus"]
+  },
+  {
+    "id": "every-rose-has-its-thorn-poison",
+    "title": "Every Rose Has Its Thorn",
+    "artist": "Poison",
+    "year": 1988,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "beginner",
+    "tags": ["ballad", "acoustic", "80s", "campfire", "classic rock"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 64,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "Cadd9", "G", "Cadd9"]},
+      {"name": "Chorus", "chords": ["G", "Cadd9", "D", "G", "Cadd9", "D", "G"]}
+    ],
+    "fullProgression": ["G", "Cadd9", "G", "Cadd9", "G", "Cadd9", "G", "Cadd9", "G", "Cadd9", "D", "G", "Cadd9", "D", "G", "G", "Cadd9", "G", "Cadd9", "G", "Cadd9", "D", "G", "Cadd9", "D", "G"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "more-than-words-extreme",
+    "title": "More Than Words",
+    "artist": "Extreme",
+    "year": 1990,
+    "genre": "pop",
+    "subgenre": "pop rock",
+    "difficulty": "intermediate",
+    "tags": ["acoustic", "fingerpicking", "ballad", "romantic", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 98,
+    "timeSignature": "4/4",
+    "sections": [
+      {"name": "Verse", "chords": ["G", "G/B", "Cadd9", "Am7", "C", "D", "Dsus4", "G"]},
+      {"name": "Chorus", "chords": ["Em", "Am7", "D7", "G7", "Cmaj7", "Am7", "D", "G"]}
+    ],
+    "fullProgression": ["G", "G/B", "Cadd9", "Am7", "C", "D", "Dsus4", "G", "G", "G/B", "Cadd9", "Am7", "C", "D", "Dsus4", "G", "Em", "Am7", "D7", "G7", "Cmaj7", "Am7", "D", "G", "G", "G/B", "Cadd9", "Am7", "C", "D", "Dsus4", "G", "Em", "Am7", "D7", "G7", "Cmaj7", "Am7", "D", "G"],
+    "songStructure": ["Verse", "Verse", "Chorus", "Verse", "Chorus"]
+  }
+]

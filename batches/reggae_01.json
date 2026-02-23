@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "no-woman-no-cry-bob-marley",
+    "title": "No Woman No Cry",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1974,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "acoustic", "emotional", "live"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 75,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F", "C", "F", "C", "G"],
+      "chorus": ["C", "G", "Am", "F", "C", "F", "C", "G"]
+    },
+    "fullProgression": ["C", "G", "Am", "F", "C", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "three-little-birds-bob-marley",
+    "title": "Three Little Birds",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1977,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "uplifting", "acoustic", "iconic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A"],
+      "chorus": ["A", "D", "A", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "A", "E", "A"],
+    "songStructure": ["chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "redemption-song-bob-marley",
+    "title": "Redemption Song",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1980,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "classic", "political", "fingerpicking"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Em", "C", "G", "D", "Em", "C", "D"],
+      "chorus": ["G", "C", "D", "G", "C", "D", "Em", "C", "D"]
+    },
+    "fullProgression": ["G", "Em", "C", "G", "D", "Em", "C", "D", "G", "C", "D", "Em", "C", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "stir-it-up-bob-marley",
+    "title": "Stir It Up",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1973,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "groove", "iconic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "E", "A"],
+      "chorus": ["A", "D", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "E", "A"],
+    "songStructure": ["chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "is-this-love-bob-marley",
+    "title": "Is This Love",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1978,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "romantic", "groove"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Eb", "F", "Bb"],
+      "chorus": ["Bb", "Eb", "F", "Bb", "Gm", "Eb", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Eb", "F", "Bb", "Gm", "Eb", "F", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "jamming-bob-marley",
+    "title": "Jamming",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1977,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "upbeat", "iconic"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Gm", "Eb", "F"],
+      "chorus": ["Bb", "Gm7", "Eb", "F"]
+    },
+    "fullProgression": ["Bb", "Gm", "Eb", "F", "Bb", "Gm7", "Eb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "one-love-bob-marley",
+    "title": "One Love",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1977,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "uplifting", "iconic", "peace"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "E", "A"],
+      "chorus": ["A", "D", "A", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "E", "A"],
+    "songStructure": ["chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "buffalo-soldier-bob-marley",
+    "title": "Buffalo Soldier",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1983,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "political", "history"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Em", "C"],
+      "chorus": ["G", "D", "Em", "C", "G"]
+    },
+    "fullProgression": ["G", "D", "Em", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "get-up-stand-up-bob-marley",
+    "title": "Get Up Stand Up",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1973,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "political", "protest"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "Am"],
+      "chorus": ["Am", "G", "Am"]
+    },
+    "fullProgression": ["Am", "G", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "could-you-be-loved-bob-marley",
+    "title": "Could You Be Loved",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1980,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "upbeat", "groove", "dance"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bm", "G", "Bm", "G"],
+      "chorus": ["Bm", "G", "A", "Bm"]
+    },
+    "fullProgression": ["Bm", "G", "Bm", "G", "A", "Bm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "waiting-in-vain-bob-marley",
+    "title": "Waiting in Vain",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1977,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "romantic", "mellow"],
+    "capo": 0,
+    "key": "Ab",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Ab", "Db", "Eb", "Ab"],
+      "chorus": ["Ab", "Db", "Eb", "Ab", "Fm", "Db", "Eb"]
+    },
+    "fullProgression": ["Ab", "Db", "Eb", "Ab", "Fm", "Db", "Eb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "exodus-bob-marley",
+    "title": "Exodus",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1977,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["classic", "political", "driving"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "Em", "Am", "Em"],
+      "chorus": ["Am", "G", "F", "E7"]
+    },
+    "fullProgression": ["Am", "Em", "Am", "Em", "G", "F", "E7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "zimbabwe-bob-marley",
+    "title": "Zimbabwe",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1979,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["classic", "political", "Africa"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "E"],
+      "chorus": ["A", "D", "A", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "A", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "war-bob-marley",
+    "title": "War",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1976,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["classic", "political", "speech"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "G", "Am"],
+      "chorus": ["Am", "F", "G", "E7", "Am"]
+    },
+    "fullProgression": ["Am", "F", "G", "Am", "F", "G", "E7", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "natty-dread-bob-marley",
+    "title": "Natty Dread",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1974,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["classic", "rasta", "roots"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "F", "Em"],
+      "chorus": ["Am", "G", "F", "G", "Am"]
+    },
+    "fullProgression": ["Am", "G", "F", "Em", "G", "F", "G", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "lively-up-yourself-bob-marley",
+    "title": "Lively Up Yourself",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1974,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "dance", "upbeat"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D"],
+      "chorus": ["D", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "satisfy-my-soul-bob-marley",
+    "title": "Satisfy My Soul",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1978,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "romantic", "groove"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "B", "E"],
+      "chorus": ["E", "A", "B", "E"]
+    },
+    "fullProgression": ["E", "A", "B", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "positive-vibration-bob-marley",
+    "title": "Positive Vibration",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1976,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "uplifting", "rasta"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Eb", "F", "Bb"],
+      "chorus": ["Bb", "Eb", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Eb", "F", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "concrete-jungle-bob-marley",
+    "title": "Concrete Jungle",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1973,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["classic", "dark", "urban", "early"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Am", "Bb", "Am", "Dm"],
+      "chorus": ["Dm", "Gm", "Bb", "A7", "Dm"]
+    },
+    "fullProgression": ["Dm", "Am", "Bb", "Am", "Dm", "Gm", "Bb", "A7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "catch-a-fire-bob-marley",
+    "title": "Catch a Fire",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1973,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["classic", "roots", "album"],
+    "capo": 0,
+    "key": "Cm",
+    "bpm": 85,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Cm", "Gm", "Ab", "Bb", "Cm"],
+      "chorus": ["Cm", "Ab", "Bb", "Cm"]
+    },
+    "fullProgression": ["Cm", "Gm", "Ab", "Bb", "Cm", "Ab", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "slave-driver-bob-marley",
+    "title": "Slave Driver",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1973,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["classic", "political", "roots"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm", "Cm", "Dm", "Gm"],
+      "chorus": ["Gm", "Eb", "Cm", "D7", "Gm"]
+    },
+    "fullProgression": ["Gm", "Cm", "Dm", "Gm", "Eb", "Cm", "D7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "soul-rebel-bob-marley",
+    "title": "Soul Rebel",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1970,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "early", "roots"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "D", "G"],
+      "chorus": ["G", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "sun-is-shining-bob-marley",
+    "title": "Sun Is Shining",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1971,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "mellow", "chill"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["G", "C", "G", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "coming-in-from-the-cold-bob-marley",
+    "title": "Coming in From the Cold",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1980,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["classic", "uprising", "conscious"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Gm", "Cm", "F", "Bb"],
+      "chorus": ["Bb", "Gm", "Cm", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Gm", "Cm", "F", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "forever-loving-jah-bob-marley",
+    "title": "Forever Loving Jah",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1980,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "rasta", "spiritual"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Eb", "Ab", "Bb", "Eb"],
+      "chorus": ["Eb", "Cm", "Ab", "Bb", "Eb"]
+    },
+    "fullProgression": ["Eb", "Ab", "Bb", "Eb", "Cm", "Ab", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "ride-natty-ride-bob-marley",
+    "title": "Ride Natty Ride",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1979,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "rasta", "survival"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D"],
+      "chorus": ["D", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "bad-card-bob-marley",
+    "title": "Bad Card",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1980,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["classic", "uprising", "defiant"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Eb", "F", "Bb"],
+      "chorus": ["Bb", "Gm", "Eb", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Eb", "F", "Bb", "Gm", "Eb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "the-harder-they-come-jimmy-cliff",
+    "title": "The Harder They Come",
+    "artist": "Jimmy Cliff",
+    "year": 1972,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "film", "anthem"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "C", "G", "D"],
+      "chorus": ["D", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "C", "G", "D", "G", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "many-rivers-to-cross-jimmy-cliff",
+    "title": "Many Rivers to Cross",
+    "artist": "Jimmy Cliff",
+    "year": 1969,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "emotional", "soul"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Gm", "Eb", "F"],
+      "chorus": ["Bb", "Gm", "Cm", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Gm", "Eb", "F", "Cm", "F", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "sitting-in-limbo-jimmy-cliff",
+    "title": "Sitting in Limbo",
+    "artist": "Jimmy Cliff",
+    "year": 1972,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "film", "soul"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "Am", "D"],
+      "chorus": ["G", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "Am", "D", "Em", "C", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "you-can-get-it-if-you-really-want-jimmy-cliff",
+    "title": "You Can Get It If You Really Want",
+    "artist": "Jimmy Cliff",
+    "year": 1970,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "uplifting", "motivational"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Gm", "Eb", "F"],
+      "chorus": ["Bb", "Gm", "Eb", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Gm", "Eb", "F"],
+    "songStructure": ["chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "legalize-it-peter-tosh",
+    "title": "Legalize It",
+    "artist": "Peter Tosh",
+    "year": 1976,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "political", "cannabis"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "B7", "E"],
+      "chorus": ["E", "A", "B7", "E"]
+    },
+    "fullProgression": ["E", "A", "B7", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "equal-rights-peter-tosh",
+    "title": "Equal Rights",
+    "artist": "Peter Tosh",
+    "year": 1977,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["classic", "political", "conscious"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Gm", "A7", "Dm"],
+      "chorus": ["Dm", "Bb", "C", "Dm"]
+    },
+    "fullProgression": ["Dm", "Gm", "A7", "Dm", "Bb", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "stepping-razor-peter-tosh",
+    "title": "Stepping Razor",
+    "artist": "Peter Tosh",
+    "year": 1977,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["classic", "defiant", "conscious"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 86,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Em", "Am", "B7", "Em"],
+      "chorus": ["Em", "D", "Am", "B7", "Em"]
+    },
+    "fullProgression": ["Em", "Am", "B7", "Em", "D", "Am", "B7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "red-red-wine-ub40",
+    "title": "Red Red Wine",
+    "artist": "UB40",
+    "year": 1983,
+    "genre": "reggae",
+    "subgenre": "reggae fusion",
+    "difficulty": "beginner",
+    "tags": ["classic", "pop-reggae", "cover", "1980s"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D"],
+      "chorus": ["D", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "kingston-town-ub40",
+    "title": "Kingston Town",
+    "artist": "UB40",
+    "year": 1990,
+    "genre": "reggae",
+    "subgenre": "reggae fusion",
+    "difficulty": "beginner",
+    "tags": ["classic", "pop-reggae", "nostalgic"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Gm", "Eb", "F"],
+      "chorus": ["Bb", "Gm", "Eb", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Gm", "Eb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "cant-help-falling-in-love-ub40",
+    "title": "Can't Help Falling in Love",
+    "artist": "UB40",
+    "year": 1993,
+    "genre": "reggae",
+    "subgenre": "reggae fusion",
+    "difficulty": "beginner",
+    "tags": ["cover", "pop-reggae", "romantic", "elvis"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "F", "Gm", "Dm", "Eb", "Bb"],
+      "chorus": ["Eb", "F", "Bb", "Gm", "Eb", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "F", "Gm", "Dm", "Eb", "Bb", "Eb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "pressure-drop-toots-and-the-maytals",
+    "title": "Pressure Drop",
+    "artist": "Toots & the Maytals",
+    "year": 1969,
+    "genre": "reggae",
+    "subgenre": "rocksteady",
+    "difficulty": "beginner",
+    "tags": ["classic", "rocksteady", "iconic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "E"],
+      "chorus": ["A", "D", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "A", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "54-46-was-my-number-toots-and-the-maytals",
+    "title": "54-46 Was My Number",
+    "artist": "Toots & the Maytals",
+    "year": 1968,
+    "genre": "reggae",
+    "subgenre": "rocksteady",
+    "difficulty": "intermediate",
+    "tags": ["classic", "rocksteady", "soul"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "Bb", "C", "F"],
+      "chorus": ["F", "Bb", "C7", "F"]
+    },
+    "fullProgression": ["F", "Bb", "C", "F", "C7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "monkey-man-toots-and-the-maytals",
+    "title": "Monkey Man",
+    "artist": "Toots & the Maytals",
+    "year": 1969,
+    "genre": "reggae",
+    "subgenre": "rocksteady",
+    "difficulty": "beginner",
+    "tags": ["classic", "rocksteady", "soul"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Gm", "Eb", "F"],
+      "chorus": ["Bb", "Eb", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Gm", "Eb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "a-message-to-you-rudy-the-specials",
+    "title": "A Message to You Rudy",
+    "artist": "The Specials",
+    "year": 1979,
+    "genre": "reggae",
+    "subgenre": "ska",
+    "difficulty": "beginner",
+    "tags": ["ska", "classic", "2-tone", "cover"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "E"],
+      "chorus": ["A", "D", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "A", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "ghost-town-the-specials",
+    "title": "Ghost Town",
+    "artist": "The Specials",
+    "year": 1981,
+    "genre": "reggae",
+    "subgenre": "ska",
+    "difficulty": "intermediate",
+    "tags": ["ska", "2-tone", "dark", "political"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm", "Cm", "D7", "Gm"],
+      "chorus": ["Gm", "Bb", "Cm", "D7", "Gm"]
+    },
+    "fullProgression": ["Gm", "Cm", "D7", "Gm", "Bb", "Cm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "one-step-beyond-madness",
+    "title": "One Step Beyond",
+    "artist": "Madness",
+    "year": 1979,
+    "genre": "reggae",
+    "subgenre": "ska",
+    "difficulty": "beginner",
+    "tags": ["ska", "2-tone", "party", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 168,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "E", "A"],
+      "chorus": ["A", "D", "A", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "house-of-fun-madness",
+    "title": "House of Fun",
+    "artist": "Madness",
+    "year": 1982,
+    "genre": "reggae",
+    "subgenre": "ska",
+    "difficulty": "beginner",
+    "tags": ["ska", "2-tone", "humorous"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 152,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Eb", "F", "Bb"],
+      "chorus": ["Eb", "Bb", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Eb", "F", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "what-i-got-sublime",
+    "title": "What I Got",
+    "artist": "Sublime",
+    "year": 1996,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": ["reggae-rock", "chill", "acoustic", "classic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "D", "G"],
+      "chorus": ["D", "G", "D", "G"]
+    },
+    "fullProgression": ["D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "santeria-sublime",
+    "title": "Santeria",
+    "artist": "Sublime",
+    "year": 1996,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": ["reggae-rock", "chill", "iconic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "G#m", "A", "B"],
+      "chorus": ["E", "G#m", "A", "B", "E"]
+    },
+    "fullProgression": ["E", "G#m", "A", "B"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "wrong-way-sublime",
+    "title": "Wrong Way",
+    "artist": "Sublime",
+    "year": 1996,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": ["reggae-rock", "chill"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "D", "Am", "C"],
+      "chorus": ["G", "D", "Am", "C"]
+    },
+    "fullProgression": ["G", "D", "Am", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "smoke-two-joints-sublime",
+    "title": "Smoke Two Joints",
+    "artist": "Sublime",
+    "year": 1992,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": ["reggae-rock", "cover", "party"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "B", "E"],
+      "chorus": ["E", "A", "B", "E"]
+    },
+    "fullProgression": ["E", "A", "B", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "down-311",
+    "title": "Down",
+    "artist": "311",
+    "year": 1995,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "intermediate",
+    "tags": ["reggae-rock", "1990s", "groove"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "B", "A", "B"],
+      "chorus": ["E", "B", "A", "B", "E"]
+    },
+    "fullProgression": ["E", "B", "A", "B"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "amber-311",
+    "title": "Amber",
+    "artist": "311",
+    "year": 2001,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": ["reggae-rock", "chill", "acoustic", "mellow"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "Esus4", "E", "A", "Asus2", "A"],
+      "chorus": ["E", "A", "B", "A"]
+    },
+    "fullProgression": ["E", "Esus4", "A", "Asus2", "B"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "slightly-stoopid-collie-man",
+    "title": "Collie Man",
+    "artist": "Slightly Stoopid",
+    "year": 2001,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": ["reggae-rock", "chill", "cannabis"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D"],
+      "chorus": ["D", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "feeling-alright-slightly-stoopid",
+    "title": "Feeling Alright",
+    "artist": "Slightly Stoopid",
+    "year": 2005,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": ["reggae-rock", "upbeat", "chill"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "B7", "E"],
+      "chorus": ["E", "A", "B7", "E"]
+    },
+    "fullProgression": ["E", "A", "B7", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "roots-reggae-music-rebelution",
+    "title": "Roots Reggae Music",
+    "artist": "Rebelution",
+    "year": 2009,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": ["reggae-rock", "modern", "conscious"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "D", "G"],
+      "chorus": ["G", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "D", "G", "Em", "C", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "count-me-in-rebelution",
+    "title": "Count Me In",
+    "artist": "Rebelution",
+    "year": 2009,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": ["reggae-rock", "modern", "uplifting"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Gm", "Eb", "F"],
+      "chorus": ["Bb", "Gm", "Eb", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Gm", "Eb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "i-run-soja",
+    "title": "I Run",
+    "artist": "SOJA",
+    "year": 2010,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "intermediate",
+    "tags": ["reggae-rock", "modern", "conscious"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 86,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "F", "C", "G", "Am"]
+    },
+    "fullProgression": ["Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "when-we-were-younger-soja",
+    "title": "When We Were Younger",
+    "artist": "SOJA",
+    "year": 2012,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": ["reggae-rock", "modern", "nostalgic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "Em", "C", "D"],
+      "chorus": ["G", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "Em", "C", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "smokin-love-stick-figure",
+    "title": "Smokin' Love",
+    "artist": "Stick Figure",
+    "year": 2012,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": ["reggae-rock", "modern", "chill"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D"],
+      "chorus": ["D", "Bm", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "A", "D", "Bm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "choice-is-yours-stick-figure",
+    "title": "Choice Is Yours",
+    "artist": "Stick Figure",
+    "year": 2010,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": ["reggae-rock", "modern", "conscious"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "B", "E"],
+      "chorus": ["E", "A", "B", "E"]
+    },
+    "fullProgression": ["E", "A", "B", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "here-i-am-burning-spear",
+    "title": "Here I Am",
+    "artist": "Burning Spear",
+    "year": 1975,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["classic", "roots", "rasta"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 75,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "G", "Am"],
+      "chorus": ["Am", "G", "F", "Em", "Am"]
+    },
+    "fullProgression": ["Am", "F", "G", "Am", "G", "F", "Em"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "marcus-garvey-burning-spear",
+    "title": "Marcus Garvey",
+    "artist": "Burning Spear",
+    "year": 1975,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["classic", "roots", "rasta", "political"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 72,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm", "Cm", "Dm", "Gm"],
+      "chorus": ["Gm", "Eb", "Cm", "D7", "Gm"]
+    },
+    "fullProgression": ["Gm", "Cm", "Dm", "Gm", "Eb", "Cm", "D7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "black-uhuru-what-is-life",
+    "title": "What Is Life",
+    "artist": "Black Uhuru",
+    "year": 1980,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["roots", "conscious", "classic"],
+    "capo": 0,
+    "key": "Fm",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Fm", "Cm", "Db", "Eb", "Fm"],
+      "chorus": ["Fm", "Ab", "Db", "Eb", "Fm"]
+    },
+    "fullProgression": ["Fm", "Cm", "Db", "Eb", "Fm", "Ab"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "sponji-reggae-black-uhuru",
+    "title": "Sponji Reggae",
+    "artist": "Black Uhuru",
+    "year": 1981,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["roots", "sly-robbie", "classic"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Gm", "Am", "Dm"],
+      "chorus": ["Dm", "Bb", "Gm", "A7", "Dm"]
+    },
+    "fullProgression": ["Dm", "Gm", "Am", "Dm", "Bb", "Gm", "A7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "steel-pulse-handsworth-revolution",
+    "title": "Handsworth Revolution",
+    "artist": "Steel Pulse",
+    "year": 1978,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["roots", "political", "UK-reggae"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "Em", "F", "G", "Am"],
+      "chorus": ["Am", "G", "F", "E7", "Am"]
+    },
+    "fullProgression": ["Am", "Em", "F", "G", "Am", "G", "F", "E7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "ku-klux-klan-steel-pulse",
+    "title": "Ku Klux Klan",
+    "artist": "Steel Pulse",
+    "year": 1978,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["roots", "political", "UK-reggae", "anti-racism"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm", "Dm", "Eb", "F", "Gm"],
+      "chorus": ["Gm", "Cm", "D7", "Gm"]
+    },
+    "fullProgression": ["Gm", "Dm", "Eb", "F", "Gm", "Cm", "D7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "dread-in-a-babylon-lee-perry",
+    "title": "Dread in a Babylon",
+    "artist": "Lee Scratch Perry",
+    "year": 1975,
+    "genre": "reggae",
+    "subgenre": "dub",
+    "difficulty": "intermediate",
+    "tags": ["dub", "classic", "experimental"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 74,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm", "Cm", "Dm", "Gm"],
+      "chorus": ["Gm", "Eb", "F", "Gm"]
+    },
+    "fullProgression": ["Gm", "Cm", "Dm", "Gm", "Eb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "roast-fish-collie-weed-corn-bread-lee-perry",
+    "title": "Roast Fish Collie Weed and Corn Bread",
+    "artist": "Lee Scratch Perry",
+    "year": 1978,
+    "genre": "reggae",
+    "subgenre": "dub",
+    "difficulty": "intermediate",
+    "tags": ["dub", "classic", "experimental"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "F", "E7"],
+      "chorus": ["Am", "F", "G", "Am"]
+    },
+    "fullProgression": ["Am", "G", "F", "E7", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "toots-sweet-and-dandy",
+    "title": "Sweet and Dandy",
+    "artist": "Toots & the Maytals",
+    "year": 1969,
+    "genre": "reggae",
+    "subgenre": "rocksteady",
+    "difficulty": "beginner",
+    "tags": ["rocksteady", "classic", "sweet"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "D7", "G"],
+      "chorus": ["G", "C", "D7", "G"]
+    },
+    "fullProgression": ["G", "C", "D7", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "shanty-town-desmond-dekker",
+    "title": "007 (Shanty Town)",
+    "artist": "Desmond Dekker",
+    "year": 1967,
+    "genre": "reggae",
+    "subgenre": "ska",
+    "difficulty": "beginner",
+    "tags": ["ska", "classic", "rude-boy"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "D", "G"],
+      "chorus": ["G", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "israelites-desmond-dekker",
+    "title": "The Israelites",
+    "artist": "Desmond Dekker",
+    "year": 1969,
+    "genre": "reggae",
+    "subgenre": "rocksteady",
+    "difficulty": "beginner",
+    "tags": ["classic", "rocksteady", "rasta"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "D", "G"],
+      "chorus": ["G", "C", "D7", "G"]
+    },
+    "fullProgression": ["G", "C", "D", "G", "D7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "guns-of-brixton-the-clash",
+    "title": "Guns of Brixton",
+    "artist": "The Clash",
+    "year": 1979,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["punk-reggae", "classic", "political"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Am", "Dm", "Am"],
+      "chorus": ["Dm", "Bb", "C", "Dm"]
+    },
+    "fullProgression": ["Dm", "Am", "Dm", "Am", "Bb", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "white-man-in-hammersmith-palais-the-clash",
+    "title": "White Man in Hammersmith Palais",
+    "artist": "The Clash",
+    "year": 1978,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["punk-reggae", "classic", "political"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "F", "E7"],
+      "chorus": ["Am", "G", "F", "E7", "Am"]
+    },
+    "fullProgression": ["Am", "G", "F", "E7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "informer-snow",
+    "title": "Informer",
+    "artist": "Snow",
+    "year": 1992,
+    "genre": "reggae",
+    "subgenre": "dancehall",
+    "difficulty": "beginner",
+    "tags": ["dancehall", "1990s", "pop"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "Am"],
+      "chorus": ["Am", "F", "G", "Am"]
+    },
+    "fullProgression": ["Am", "G", "F", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "murder-she-wrote-chaka-demus-pliers",
+    "title": "Murder She Wrote",
+    "artist": "Chaka Demus & Pliers",
+    "year": 1993,
+    "genre": "reggae",
+    "subgenre": "dancehall",
+    "difficulty": "beginner",
+    "tags": ["dancehall", "1990s", "lovers-rock"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Gm", "Eb", "F"],
+      "chorus": ["Bb", "Gm", "Eb", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Gm", "Eb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "pass-the-dutchie-musical-youth",
+    "title": "Pass the Dutchie",
+    "artist": "Musical Youth",
+    "year": 1982,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "pop-reggae", "1980s"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 124,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D"],
+      "chorus": ["D", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "every-little-thing-is-gonna-be-alright-bob-marley",
+    "title": "Every Little Thing Is Gonna Be Alright",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1977,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "uplifting", "three-little-birds"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "E", "A"],
+      "chorus": ["A", "D", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "E", "A"],
+    "songStructure": ["chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "chronixx-here-comes-trouble",
+    "title": "Here Comes Trouble",
+    "artist": "Chronixx",
+    "year": 2017,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["modern", "conscious", "new-roots"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm", "Cm", "Dm", "Gm"],
+      "chorus": ["Gm", "Eb", "F", "Gm"]
+    },
+    "fullProgression": ["Gm", "Cm", "Dm", "Gm", "Eb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "chronixx-smile-jamaica",
+    "title": "Smile Jamaica",
+    "artist": "Chronixx",
+    "year": 2014,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["modern", "conscious", "new-roots", "uplifting"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Gm", "Eb", "F"],
+      "chorus": ["Bb", "Gm", "Eb", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Gm", "Eb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "protoje-who-knows",
+    "title": "Who Knows",
+    "artist": "Protoje",
+    "year": 2015,
+    "genre": "reggae",
+    "subgenre": "reggae fusion",
+    "difficulty": "intermediate",
+    "tags": ["modern", "new-roots", "conscious"],
+    "capo": 0,
+    "key": "Cm",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Cm", "Ab", "Bb", "Cm"],
+      "chorus": ["Cm", "Fm", "Bb", "Cm"]
+    },
+    "fullProgression": ["Cm", "Ab", "Bb", "Cm", "Fm", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "koffee-toast",
+    "title": "Toast",
+    "artist": "Koffee",
+    "year": 2019,
+    "genre": "reggae",
+    "subgenre": "dancehall",
+    "difficulty": "beginner",
+    "tags": ["modern", "dancehall", "uplifting", "breakout"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Gm", "Eb", "F"],
+      "chorus": ["Bb", "Eb", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Gm", "Eb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "welcome-to-jamrock-damian-marley",
+    "title": "Welcome to Jamrock",
+    "artist": "Damian Marley",
+    "year": 2005,
+    "genre": "reggae",
+    "subgenre": "dancehall",
+    "difficulty": "intermediate",
+    "tags": ["modern", "dancehall", "conscious", "marley"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Am", "Bb", "C", "Dm"],
+      "chorus": ["Dm", "Gm", "Bb", "A7", "Dm"]
+    },
+    "fullProgression": ["Dm", "Am", "Bb", "C", "Dm", "Gm", "A7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "road-to-zion-damian-marley",
+    "title": "Road to Zion",
+    "artist": "Damian Marley",
+    "year": 2005,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["modern", "roots", "conscious", "marley"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "D", "G"],
+      "chorus": ["G", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "D", "G", "Em"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "iron-zion-lion-bob-marley",
+    "title": "Iron, Lion, Zion",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1992,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "posthumous", "rasta"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "E", "A"],
+      "chorus": ["A", "D", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "everything-i-need-sublime",
+    "title": "Caress Me Down",
+    "artist": "Sublime",
+    "year": 1996,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": ["reggae-rock", "chill", "1990s"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "B", "E"],
+      "chorus": ["E", "A", "B", "E"]
+    },
+    "fullProgression": ["E", "A", "B", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "badfish-sublime",
+    "title": "Badfish",
+    "artist": "Sublime",
+    "year": 1992,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": ["reggae-rock", "chill", "acoustic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "A", "D", "E"],
+      "chorus": ["A", "D", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "rivers-of-babylon-boney-m",
+    "title": "Rivers of Babylon",
+    "artist": "Boney M",
+    "year": 1978,
+    "genre": "reggae",
+    "subgenre": "reggae fusion",
+    "difficulty": "beginner",
+    "tags": ["pop-reggae", "disco", "spiritual", "classic"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 110,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D"],
+      "chorus": ["D", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "two-little-boys-reggae-bob-marley",
+    "title": "Trench Town Rock",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1971,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["classic", "early", "roots"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "Am"],
+      "chorus": ["Am", "F", "G", "Am"]
+    },
+    "fullProgression": ["Am", "G", "F", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "small-axe-bob-marley",
+    "title": "Small Axe",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1971,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "political", "early"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 86,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "D", "G"],
+      "chorus": ["G", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "i-shot-the-sheriff-bob-marley",
+    "title": "I Shot the Sheriff",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1973,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["classic", "iconic", "covered"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm", "Cm", "Gm"],
+      "chorus": ["Eb", "Dm", "Gm", "Cm", "Dm", "Gm"]
+    },
+    "fullProgression": ["Gm", "Cm", "Gm", "Eb", "Dm", "Gm"],
+    "songStructure": ["chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "johnny-was-bob-marley",
+    "title": "Johnny Was",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1976,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["classic", "storytelling", "roots"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm", "Dm", "Cm", "Gm"],
+      "chorus": ["Gm", "Eb", "F", "Gm"]
+    },
+    "fullProgression": ["Gm", "Dm", "Cm", "Gm", "Eb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "them-belly-full-bob-marley",
+    "title": "Them Belly Full (But We Hungry)",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1974,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["classic", "political", "social"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["G", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "Em"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "rat-race-bob-marley",
+    "title": "Rat Race",
+    "artist": "Bob Marley & The Wailers",
+    "year": 1976,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "political", "rastafari"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["E", "A", "B7", "E"],
+      "chorus": ["E", "A", "B7", "E"]
+    },
+    "fullProgression": ["E", "A", "B7", "E"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "night-shift-toots-and-the-maytals",
+    "title": "Night Shift",
+    "artist": "Toots & the Maytals",
+    "year": 1975,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "soul", "roots"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "D", "G"],
+      "chorus": ["G", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "D", "G", "Em"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "louie-louie-toots-and-the-maytals",
+    "title": "Louie Louie",
+    "artist": "Toots & the Maytals",
+    "year": 1966,
+    "genre": "reggae",
+    "subgenre": "ska",
+    "difficulty": "beginner",
+    "tags": ["ska", "cover", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "Em", "D"],
+      "chorus": ["A", "D", "Em", "D", "A"]
+    },
+    "fullProgression": ["A", "D", "Em", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "better-must-come-delroy-wilson",
+    "title": "Better Must Come",
+    "artist": "Delroy Wilson",
+    "year": 1971,
+    "genre": "reggae",
+    "subgenre": "rocksteady",
+    "difficulty": "beginner",
+    "tags": ["rocksteady", "classic", "political"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Eb", "F", "Bb"],
+      "chorus": ["Bb", "Gm", "Eb", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Eb", "F", "Bb", "Gm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "liquidator-harry-j-all-stars",
+    "title": "Liquidator",
+    "artist": "Harry J All Stars",
+    "year": 1969,
+    "genre": "reggae",
+    "subgenre": "rocksteady",
+    "difficulty": "beginner",
+    "tags": ["rocksteady", "instrumental", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "F", "G", "C"],
+      "chorus": ["C", "Am", "F", "G", "C"]
+    },
+    "fullProgression": ["C", "F", "G", "C", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "007-ska-millie-small",
+    "title": "My Boy Lollipop",
+    "artist": "Millie Small",
+    "year": 1964,
+    "genre": "reggae",
+    "subgenre": "ska",
+    "difficulty": "beginner",
+    "tags": ["ska", "classic", "pop", "early"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 140,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Eb", "F", "Bb"],
+      "chorus": ["Bb", "Eb", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Eb", "F", "Bb"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "no-no-no-dawn-penn",
+    "title": "No No No",
+    "artist": "Dawn Penn",
+    "year": 1994,
+    "genre": "reggae",
+    "subgenre": "lovers rock",
+    "difficulty": "beginner",
+    "tags": ["dancehall", "lovers-rock", "classic", "1990s"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 86,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "Am", "E7"],
+      "chorus": ["Am", "F", "G", "E7", "Am"]
+    },
+    "fullProgression": ["Am", "G", "E7", "Am", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "police-and-thieves-junior-murvin",
+    "title": "Police and Thieves",
+    "artist": "Junior Murvin",
+    "year": 1977,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "intermediate",
+    "tags": ["classic", "roots", "dub", "lee-perry"],
+    "capo": 0,
+    "key": "C#",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C#", "F#", "G#", "C#"],
+      "chorus": ["C#", "Bbm", "F#", "G#", "C#"]
+    },
+    "fullProgression": ["C#", "F#", "G#", "C#", "Bbm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "under-mi-sleng-teng-wayne-smith",
+    "title": "Under Mi Sleng Teng",
+    "artist": "Wayne Smith",
+    "year": 1985,
+    "genre": "reggae",
+    "subgenre": "dancehall",
+    "difficulty": "beginner",
+    "tags": ["dancehall", "digital", "classic", "pioneer"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm", "Cm", "Dm", "Gm"],
+      "chorus": ["Gm", "Eb", "F", "Gm"]
+    },
+    "fullProgression": ["Gm", "Cm", "Dm", "Gm", "Eb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "sublime-garden-grove",
+    "title": "Garden Grove",
+    "artist": "Sublime",
+    "year": 1996,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": ["reggae-rock", "chill", "acoustic", "1990s"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "G", "D"],
+      "chorus": ["G", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "G", "D", "Em"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "the-tide-is-high-blondie",
+    "title": "The Tide Is High",
+    "artist": "Blondie",
+    "year": 1980,
+    "genre": "reggae",
+    "subgenre": "reggae fusion",
+    "difficulty": "beginner",
+    "tags": ["pop-reggae", "new-wave", "cover", "classic"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "E", "A"],
+      "chorus": ["D", "A", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "don't-you-worry-bout-a-thing-stevie-wonder",
+    "title": "Don't Worry, Be Happy",
+    "artist": "Bobby McFerrin",
+    "year": 1988,
+    "genre": "reggae",
+    "subgenre": "reggae fusion",
+    "difficulty": "beginner",
+    "tags": ["pop", "uplifting", "catchy"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["F", "C", "Bb", "C", "F"],
+      "chorus": ["F", "Bb", "C", "F"]
+    },
+    "fullProgression": ["F", "C", "Bb", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "electric-avenue-eddy-grant",
+    "title": "Electric Avenue",
+    "artist": "Eddy Grant",
+    "year": 1982,
+    "genre": "reggae",
+    "subgenre": "reggae fusion",
+    "difficulty": "beginner",
+    "tags": ["pop-reggae", "1980s", "classic"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Gm", "Am", "Dm"],
+      "chorus": ["Dm", "Bb", "C", "Dm"]
+    },
+    "fullProgression": ["Dm", "Gm", "Am", "Dm", "Bb", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "gimme-hope-joanna-eddy-grant",
+    "title": "Gimme Hope Jo'anna",
+    "artist": "Eddy Grant",
+    "year": 1988,
+    "genre": "reggae",
+    "subgenre": "reggae fusion",
+    "difficulty": "beginner",
+    "tags": ["pop-reggae", "political", "anti-apartheid"],
+    "capo": 0,
+    "key": "A",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["A", "D", "E", "A"],
+      "chorus": ["A", "D", "E", "A"]
+    },
+    "fullProgression": ["A", "D", "E", "A"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "i-just-called-to-say-i-love-you-reggae",
+    "title": "Summertime",
+    "artist": "Sublime",
+    "year": 1992,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": ["reggae-rock", "summer", "chill"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "D", "G"],
+      "chorus": ["G", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "D", "G", "Em"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "acoustic-version-the-specials",
+    "title": "Too Much Too Young",
+    "artist": "The Specials",
+    "year": 1980,
+    "genre": "reggae",
+    "subgenre": "ska",
+    "difficulty": "beginner",
+    "tags": ["ska", "2-tone", "political"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 140,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["D", "G", "A", "D"],
+      "chorus": ["D", "G", "A", "D"]
+    },
+    "fullProgression": ["D", "G", "A", "D"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "johnny-b-goode-ska-the-specials",
+    "title": "Gangsters",
+    "artist": "The Specials",
+    "year": 1979,
+    "genre": "reggae",
+    "subgenre": "ska",
+    "difficulty": "intermediate",
+    "tags": ["ska", "2-tone", "debut"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "F", "E7"],
+      "chorus": ["Am", "Dm", "E7", "Am"]
+    },
+    "fullProgression": ["Am", "G", "F", "E7", "Dm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "our-house-madness",
+    "title": "Our House",
+    "artist": "Madness",
+    "year": 1982,
+    "genre": "reggae",
+    "subgenre": "ska",
+    "difficulty": "beginner",
+    "tags": ["ska", "pop", "classic", "british"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 136,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Am", "F", "G"],
+      "chorus": ["C", "Am", "F", "G", "C"]
+    },
+    "fullProgression": ["C", "Am", "F", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "it-must-be-love-madness",
+    "title": "It Must Be Love",
+    "artist": "Madness",
+    "year": 1981,
+    "genre": "reggae",
+    "subgenre": "ska",
+    "difficulty": "beginner",
+    "tags": ["ska", "romantic", "british", "cover"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 130,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Eb", "Bb", "Gm", "Cm", "F"],
+      "chorus": ["Eb", "Bb", "Ab", "Bb", "Eb"]
+    },
+    "fullProgression": ["Eb", "Bb", "Gm", "Cm", "F", "Ab"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "israelites-jimmy-cliff-version",
+    "title": "The Lion Sleeps Tonight",
+    "artist": "Jimmy Cliff",
+    "year": 1982,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "film", "acoustic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "D", "G"],
+      "chorus": ["G", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "D", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "wonderful-world-beautiful-people-jimmy-cliff",
+    "title": "Wonderful World, Beautiful People",
+    "artist": "Jimmy Cliff",
+    "year": 1969,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "uplifting", "positive"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Bb", "Gm", "Eb", "F"],
+      "chorus": ["Bb", "Eb", "F", "Bb"]
+    },
+    "fullProgression": ["Bb", "Gm", "Eb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "wild-world-jimmy-cliff",
+    "title": "Wild World",
+    "artist": "Jimmy Cliff",
+    "year": 1970,
+    "genre": "reggae",
+    "subgenre": "roots reggae",
+    "difficulty": "beginner",
+    "tags": ["classic", "cover", "cat-stevens"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "D7", "G", "C", "F"],
+      "chorus": ["Dm", "E7", "Am", "G", "F", "G"]
+    },
+    "fullProgression": ["Am", "D7", "G", "C", "F", "Dm", "E7"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "master-blaster-stevie-wonder",
+    "title": "Master Blaster (Jammin')",
+    "artist": "Stevie Wonder",
+    "year": 1980,
+    "genre": "reggae",
+    "subgenre": "reggae fusion",
+    "difficulty": "intermediate",
+    "tags": ["pop-reggae", "marley-tribute", "classic"],
+    "capo": 0,
+    "key": "Eb",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Eb", "Ab", "Bb", "Eb"],
+      "chorus": ["Eb", "Cm", "Ab", "Bb", "Eb"]
+    },
+    "fullProgression": ["Eb", "Ab", "Bb", "Eb", "Cm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "buffalo-girls-reggae",
+    "title": "Inside Out",
+    "artist": "Sublime",
+    "year": 1996,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "intermediate",
+    "tags": ["reggae-rock", "chill"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "G", "F", "E7"],
+      "chorus": ["Am", "F", "G", "Am"]
+    },
+    "fullProgression": ["Am", "G", "F", "E7", "Am"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "love-and-affection-311",
+    "title": "Love Song",
+    "artist": "311",
+    "year": 2004,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "beginner",
+    "tags": ["reggae-rock", "cover", "the-cure"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["G", "C", "D", "G"],
+      "chorus": ["G", "Em", "C", "D", "G"]
+    },
+    "fullProgression": ["G", "C", "D", "G", "Em"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "as-i-grew-older-soja",
+    "title": "Be True",
+    "artist": "SOJA",
+    "year": 2012,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "intermediate",
+    "tags": ["reggae-rock", "modern", "conscious"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "G", "Am", "F"],
+      "chorus": ["C", "G", "Am", "F", "C"]
+    },
+    "fullProgression": ["C", "G", "Am", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "what-a-wonderful-world-israel-kamakawiwoole",
+    "title": "Somewhere Over the Rainbow",
+    "artist": "Israel Kamakawiwoole",
+    "year": 1993,
+    "genre": "reggae",
+    "subgenre": "reggae fusion",
+    "difficulty": "beginner",
+    "tags": ["acoustic", "ukulele", "medley", "iconic", "cover"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["C", "Em", "Am", "F", "C"],
+      "chorus": ["C", "G", "Am", "F", "C"]
+    },
+    "fullProgression": ["C", "Em", "Am", "F", "C", "G"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "hunting-high-and-low-rebelution",
+    "title": "Fade Away",
+    "artist": "Rebelution",
+    "year": 2014,
+    "genre": "reggae",
+    "subgenre": "reggae rock",
+    "difficulty": "intermediate",
+    "tags": ["modern", "conscious", "reggae-rock"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Dm", "Am", "Bb", "C"],
+      "chorus": ["Dm", "Am", "Bb", "C", "Dm"]
+    },
+    "fullProgression": ["Dm", "Am", "Bb", "C"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "protoje-criminal",
+    "title": "Criminal",
+    "artist": "Protoje",
+    "year": 2018,
+    "genre": "reggae",
+    "subgenre": "reggae fusion",
+    "difficulty": "intermediate",
+    "tags": ["modern", "new-roots", "conscious"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 86,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Am", "F", "C", "G"],
+      "chorus": ["Am", "Dm", "F", "G", "Am"]
+    },
+    "fullProgression": ["Am", "F", "C", "G", "Dm"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "koffee-rapture",
+    "title": "Rapture",
+    "artist": "Koffee",
+    "year": 2019,
+    "genre": "reggae",
+    "subgenre": "dancehall",
+    "difficulty": "intermediate",
+    "tags": ["modern", "dancehall", "ep"],
+    "capo": 0,
+    "key": "Gm",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": {
+      "verse": ["Gm", "Eb", "Bb", "F"],
+      "chorus": ["Gm", "Eb", "Bb", "F", "Gm"]
+    },
+    "fullProgression": ["Gm", "Eb", "Bb", "F"],
+    "songStructure": ["verse", "chorus", "verse", "chorus", "chorus"]
+  }
+]

@@ -1,0 +1,3124 @@
+[
+  {
+    "id": "i-will-wait-mumford-and-sons",
+    "title": "I Will Wait",
+    "artist": "Mumford & Sons",
+    "year": 2012,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "beginner",
+    "tags": [
+      "mumford and sons",
+      "2010s",
+      "anthemic",
+      "upbeat",
+      "banjo",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "A",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "A",
+          "D",
+          "G",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "bridge",
+        "chords": [
+          "Bm",
+          "G",
+          "D",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "D",
+      "A",
+      "D",
+      "G",
+      "A",
+      "D",
+      "Bm",
+      "G",
+      "D",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus",
+      "chorus"
+    ]
+  },
+  {
+    "id": "little-lion-man-mumford-and-sons",
+    "title": "Little Lion Man",
+    "artist": "Mumford & Sons",
+    "year": 2009,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "mumford and sons",
+      "2000s",
+      "emotional",
+      "intense",
+      "banjo",
+      "fingerpicking"
+    ],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 106,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Dm",
+          "F",
+          "C",
+          "Dm",
+          "F",
+          "C"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Dm",
+          "Bb",
+          "F",
+          "C",
+          "Dm",
+          "Bb",
+          "F",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "F",
+      "C",
+      "Bb",
+      "C",
+      "Dm"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "the-cave-mumford-and-sons",
+    "title": "The Cave",
+    "artist": "Mumford & Sons",
+    "year": 2009,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "mumford and sons",
+      "2000s",
+      "powerful",
+      "building",
+      "banjo",
+      "dramatic"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 113,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "intro",
+        "chords": [
+          "Am",
+          "F",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "verse",
+        "chords": [
+          "Am",
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "F",
+      "C",
+      "G",
+      "F",
+      "C",
+      "G",
+      "Am"
+    ],
+    "songStructure": [
+      "intro",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "sigh-no-more-mumford-and-sons",
+    "title": "Sigh No More",
+    "artist": "Mumford & Sons",
+    "year": 2009,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "mumford and sons",
+      "2000s",
+      "anthemic",
+      "hopeful",
+      "acoustic",
+      "literary"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F",
+          "G",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "babel-mumford-and-sons",
+    "title": "Babel",
+    "artist": "Mumford & Sons",
+    "year": 2012,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "mumford and sons",
+      "2010s",
+      "driving",
+      "intense",
+      "acoustic",
+      "passionate"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 124,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Am",
+          "G",
+          "C",
+          "F",
+          "Am",
+          "G",
+          "F"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G",
+          "F"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "G",
+      "C",
+      "F",
+      "G",
+      "Am",
+      "C",
+      "F",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "awake-my-soul-mumford-and-sons",
+    "title": "Awake My Soul",
+    "artist": "Mumford & Sons",
+    "year": 2009,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "mumford and sons",
+      "2000s",
+      "spiritual",
+      "emotional",
+      "acoustic",
+      "reflective"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "D",
+          "A",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "A",
+          "D",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "A",
+      "Bm",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "ho-hey-the-lumineers",
+    "title": "Ho Hey",
+    "artist": "The Lumineers",
+    "year": 2012,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": [
+      "lumineers",
+      "2010s",
+      "easy",
+      "upbeat",
+      "stomping",
+      "singalong"
+    ],
+    "capo": 3,
+    "key": "C",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "C",
+          "F",
+          "C",
+          "F"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Am",
+          "G",
+          "C",
+          "F",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "F",
+      "C",
+      "Am",
+      "G",
+      "C",
+      "F",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "stubborn-love-the-lumineers",
+    "title": "Stubborn Love",
+    "artist": "The Lumineers",
+    "year": 2012,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "lumineers",
+      "2010s",
+      "emotional",
+      "acoustic",
+      "hopeful",
+      "determined"
+    ],
+    "capo": 3,
+    "key": "G",
+    "bpm": 86,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "ophelia-the-lumineers",
+    "title": "Ophelia",
+    "artist": "The Lumineers",
+    "year": 2016,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": [
+      "lumineers",
+      "2010s",
+      "upbeat",
+      "catchy",
+      "jangly",
+      "singalong"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 148,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Am",
+          "C",
+          "G",
+          "F",
+          "Am",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "F",
+          "C",
+          "Am",
+          "G",
+          "F",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "C",
+      "G",
+      "F",
+      "C",
+      "Am",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "cleopatra-the-lumineers",
+    "title": "Cleopatra",
+    "artist": "The Lumineers",
+    "year": 2016,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "lumineers",
+      "2010s",
+      "melancholy",
+      "reflective",
+      "storytelling",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "F",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "F",
+          "C",
+          "Am",
+          "F",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Am",
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F",
+      "C",
+      "Am",
+      "G",
+      "C",
+      "F"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "sleep-on-the-floor-the-lumineers",
+    "title": "Sleep on the Floor",
+    "artist": "The Lumineers",
+    "year": 2016,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": [
+      "lumineers",
+      "2010s",
+      "escape",
+      "hopeful",
+      "acoustic",
+      "driving"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 136,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "C"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Em",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "little-talks-of-monsters-and-men",
+    "title": "Little Talks",
+    "artist": "Of Monsters and Men",
+    "year": 2011,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": [
+      "of monsters and men",
+      "2010s",
+      "catchy",
+      "duet",
+      "upbeat",
+      "anthemic"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Am",
+          "F",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "F",
+          "G",
+          "Am",
+          "F",
+          "G",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "F",
+      "C",
+      "G",
+      "F",
+      "G",
+      "Am",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "dirty-paws-of-monsters-and-men",
+    "title": "Dirty Paws",
+    "artist": "Of Monsters and Men",
+    "year": 2011,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "of monsters and men",
+      "2010s",
+      "storytelling",
+      "anthemic",
+      "acoustic",
+      "dramatic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 122,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "Bm",
+          "G",
+          "A",
+          "D",
+          "Bm",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "D",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "Bm",
+      "G",
+      "A",
+      "G",
+      "D",
+      "A",
+      "Bm"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "king-of-anything-of-monsters-and-men",
+    "title": "King and Lionheart",
+    "artist": "Of Monsters and Men",
+    "year": 2011,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "of monsters and men",
+      "2010s",
+      "whimsical",
+      "powerful",
+      "acoustic",
+      "orchestral folk"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "A",
+          "G",
+          "D",
+          "A",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Bm",
+          "G",
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "A",
+      "G",
+      "Bm",
+      "A",
+      "G",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "home-edward-sharpe",
+    "title": "Home",
+    "artist": "Edward Sharpe & The Magnetic Zeros",
+    "year": 2009,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": [
+      "edward sharpe",
+      "2000s",
+      "joyful",
+      "acoustic",
+      "singalong",
+      "romantic"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 112,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "C",
+          "G",
+          "F",
+          "C",
+          "G",
+          "F"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "F",
+          "G",
+          "C",
+          "F",
+          "G",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "G",
+      "F",
+      "C",
+      "F",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "i-and-love-and-you-the-avett-brothers",
+    "title": "I and Love and You",
+    "artist": "The Avett Brothers",
+    "year": 2009,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "avett brothers",
+      "2000s",
+      "emotional",
+      "piano folk",
+      "acoustic",
+      "heartfelt"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Em",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "murder-in-the-city-the-avett-brothers",
+    "title": "Murder in the City",
+    "artist": "The Avett Brothers",
+    "year": 2009,
+    "genre": "folk",
+    "subgenre": "folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "avett brothers",
+      "2000s",
+      "emotional",
+      "acoustic",
+      "family",
+      "intimate"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "D",
+          "C",
+          "G",
+          "D",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "bridge",
+        "chords": [
+          "Em",
+          "C",
+          "G",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "C",
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "bridge",
+      "verse",
+      "bridge",
+      "verse"
+    ]
+  },
+  {
+    "id": "head-full-of-doubt-the-avett-brothers",
+    "title": "Head Full of Doubt/Road Full of Promise",
+    "artist": "The Avett Brothers",
+    "year": 2009,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "avett brothers",
+      "2000s",
+      "anthemic",
+      "banjo",
+      "passionate",
+      "driving"
+    ],
+    "capo": 0,
+    "key": "A",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "A",
+          "D",
+          "A",
+          "E",
+          "A"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "D",
+          "A",
+          "E",
+          "A",
+          "D",
+          "E",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "A",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A",
+      "E",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "white-winter-hymnal-fleet-foxes",
+    "title": "White Winter Hymnal",
+    "artist": "Fleet Foxes",
+    "year": 2008,
+    "genre": "folk",
+    "subgenre": "baroque folk",
+    "difficulty": "beginner",
+    "tags": [
+      "fleet foxes",
+      "2000s",
+      "harmonies",
+      "winter",
+      "hypnotic",
+      "choral"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 125,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "Bm",
+          "G",
+          "D",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "Bm",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "mykonos-fleet-foxes",
+    "title": "Mykonos",
+    "artist": "Fleet Foxes",
+    "year": 2008,
+    "genre": "folk",
+    "subgenre": "baroque folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "fleet foxes",
+      "2000s",
+      "harmonies",
+      "fingerpicking",
+      "lush",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Am",
+          "G",
+          "F",
+          "E",
+          "Am",
+          "G",
+          "F",
+          "E"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F",
+          "G",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "G",
+      "F",
+      "E",
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "helplessness-blues-fleet-foxes",
+    "title": "Helplessness Blues",
+    "artist": "Fleet Foxes",
+    "year": 2011,
+    "genre": "folk",
+    "subgenre": "baroque folk",
+    "difficulty": "advanced",
+    "tags": [
+      "fleet foxes",
+      "2010s",
+      "complex",
+      "fingerpicking",
+      "philosophical",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "A",
+          "G",
+          "D",
+          "Bm",
+          "G",
+          "D",
+          "A"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "A",
+          "D"
+        ]
+      },
+      {
+        "name": "bridge",
+        "chords": [
+          "Em",
+          "A",
+          "D",
+          "G",
+          "D",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "A",
+      "G",
+      "Bm",
+      "D",
+      "A",
+      "G",
+      "D",
+      "Em",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "skinny-love-bon-iver",
+    "title": "Skinny Love",
+    "artist": "Bon Iver",
+    "year": 2008,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "bon iver",
+      "2000s",
+      "emotional",
+      "fingerpicking",
+      "breakup",
+      "acoustic"
+    ],
+    "capo": 5,
+    "key": "Am",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Am",
+          "Cadd9",
+          "Am",
+          "Cadd9"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "F",
+          "C",
+          "Am",
+          "G",
+          "F",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "Cadd9",
+      "F",
+      "C",
+      "G",
+      "Am"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "holocene-bon-iver",
+    "title": "Holocene",
+    "artist": "Bon Iver",
+    "year": 2011,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "advanced",
+    "tags": [
+      "bon iver",
+      "2010s",
+      "atmospheric",
+      "fingerpicking",
+      "introspective",
+      "complex"
+    ],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "F#m",
+          "D",
+          "A",
+          "E",
+          "F#m",
+          "D",
+          "E"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "D",
+          "A",
+          "E",
+          "F#m",
+          "D",
+          "E",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "F#m",
+      "D",
+      "A",
+      "E",
+      "D",
+      "A",
+      "F#m",
+      "E"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "flume-bon-iver",
+    "title": "Flume",
+    "artist": "Bon Iver",
+    "year": 2008,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "bon iver",
+      "2000s",
+      "atmospheric",
+      "minimal",
+      "intimate",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 78,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Am",
+          "C",
+          "G",
+          "Fmaj7",
+          "Am",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "C",
+      "G",
+      "Fmaj7",
+      "Am",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "re-stacks-bon-iver",
+    "title": "Re: Stacks",
+    "artist": "Bon Iver",
+    "year": 2008,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "advanced",
+    "tags": [
+      "bon iver",
+      "2000s",
+      "fingerpicking",
+      "introspective",
+      "melancholy",
+      "complex tuning"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 64,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Dsus2",
+          "Gadd9",
+          "Dsus2",
+          "A",
+          "Dsus2"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Bm",
+          "G",
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "A"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dsus2",
+      "Gadd9",
+      "A",
+      "Bm",
+      "G",
+      "D",
+      "A"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "flightless-bird-iron-and-wine",
+    "title": "Flightless Bird, American Mouth",
+    "artist": "Iron & Wine",
+    "year": 2008,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "iron and wine",
+      "2000s",
+      "dreamy",
+      "fingerpicking",
+      "romantic",
+      "atmospheric"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 72,
+    "timeSignature": "6/8",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "D/F#",
+          "Em",
+          "Bm",
+          "G",
+          "D",
+          "C"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D/F#",
+      "Em",
+      "Bm",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "boy-with-a-coin-iron-and-wine",
+    "title": "Boy with a Coin",
+    "artist": "Iron & Wine",
+    "year": 2007,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "iron and wine",
+      "2000s",
+      "hypnotic",
+      "fingerpicking",
+      "poetic",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Am",
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "naked-as-we-came-iron-and-wine",
+    "title": "Naked as We Came",
+    "artist": "Iron & Wine",
+    "year": 2004,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": [
+      "iron and wine",
+      "2000s",
+      "intimate",
+      "quiet",
+      "fingerpicking",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 70,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "G",
+          "D",
+          "G",
+          "D",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "G",
+      "D",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "the-creek-drank-the-cradle-iron-and-wine",
+    "title": "Upward Over the Mountain",
+    "artist": "Iron & Wine",
+    "year": 2002,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "iron and wine",
+      "2000s",
+      "fingerpicking",
+      "intimate",
+      "acoustic",
+      "mother son"
+    ],
+    "capo": 2,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "G",
+          "D",
+          "G",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "G",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "the-girl-city-and-colour",
+    "title": "The Girl",
+    "artist": "City and Colour",
+    "year": 2008,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": [
+      "city and colour",
+      "2000s",
+      "romantic",
+      "acoustic",
+      "emotional",
+      "simple"
+    ],
+    "capo": 4,
+    "key": "G",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "D",
+          "C",
+          "G",
+          "D",
+          "C"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Em",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "C",
+      "Em",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "sleeping-sickness-city-and-colour",
+    "title": "Sleeping Sickness",
+    "artist": "City and Colour",
+    "year": 2008,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "city and colour",
+      "2000s",
+      "dark",
+      "intense",
+      "acoustic",
+      "emotional"
+    ],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Bm",
+          "G",
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bm",
+      "G",
+      "D",
+      "A",
+      "G",
+      "D",
+      "A",
+      "Bm"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "first-day-of-my-life-bright-eyes",
+    "title": "First Day of My Life",
+    "artist": "Bright Eyes",
+    "year": 2005,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": [
+      "bright eyes",
+      "2000s",
+      "romantic",
+      "easy",
+      "acoustic",
+      "heartfelt"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "D",
+          "Am",
+          "C",
+          "G",
+          "D",
+          "C"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "Am",
+      "C",
+      "D",
+      "Em",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "lua-bright-eyes",
+    "title": "Lua",
+    "artist": "Bright Eyes",
+    "year": 2005,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "bright eyes",
+      "2000s",
+      "melancholy",
+      "fingerpicking",
+      "confessional",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "C",
+          "Am",
+          "F",
+          "G",
+          "C",
+          "Am",
+          "F",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "Am",
+      "F",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "verse",
+      "verse",
+      "verse"
+    ]
+  },
+  {
+    "id": "white-flag-joseph",
+    "title": "Canyon",
+    "artist": "Joseph",
+    "year": 2016,
+    "genre": "folk",
+    "subgenre": "folk pop",
+    "difficulty": "beginner",
+    "tags": [
+      "joseph",
+      "2010s",
+      "harmonies",
+      "sisters",
+      "acoustic",
+      "emotional"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "C",
+          "Em",
+          "D",
+          "G",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Em",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "C",
+      "Em",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "rivers-and-roads-the-head-and-the-heart",
+    "title": "Rivers and Roads",
+    "artist": "The Head and the Heart",
+    "year": 2011,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": [
+      "head and the heart",
+      "2010s",
+      "singalong",
+      "harmonies",
+      "nostalgic",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "C",
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "F",
+          "C",
+          "G",
+          "F"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F",
+          "G",
+          "C"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "C",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "lost-in-my-mind-the-head-and-the-heart",
+    "title": "Lost in My Mind",
+    "artist": "The Head and the Heart",
+    "year": 2011,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": [
+      "head and the heart",
+      "2010s",
+      "joyful",
+      "upbeat",
+      "singalong",
+      "harmonies"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 154,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "D",
+          "C",
+          "G",
+          "D",
+          "C"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "C",
+      "G",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "the-wolves-bon-iver",
+    "title": "Wolves (Act I and II)",
+    "artist": "Bon Iver",
+    "year": 2008,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "bon iver",
+      "2000s",
+      "layered",
+      "atmospheric",
+      "intense",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Am",
+          "C",
+          "G",
+          "F",
+          "Am",
+          "C",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "F",
+          "C",
+          "Am",
+          "G",
+          "F",
+          "G",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "C",
+      "G",
+      "F",
+      "Am",
+      "F",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "thistle-and-weeds-mumford-and-sons",
+    "title": "Thistle & Weeds",
+    "artist": "Mumford & Sons",
+    "year": 2009,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "mumford and sons",
+      "2000s",
+      "dark",
+      "intense",
+      "banjo",
+      "building"
+    ],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Dm",
+          "C",
+          "Bb",
+          "F",
+          "Dm",
+          "C",
+          "F"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Bb",
+          "F",
+          "C",
+          "Dm",
+          "Bb",
+          "C",
+          "F"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Dm",
+      "C",
+      "Bb",
+      "F",
+      "C",
+      "Dm",
+      "F"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "someone-new-hozier",
+    "title": "Cherry Wine",
+    "artist": "Hozier",
+    "year": 2014,
+    "genre": "folk",
+    "subgenre": "folk soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "hozier",
+      "2010s",
+      "dark",
+      "acoustic",
+      "emotional",
+      "irish"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 76,
+    "timeSignature": "6/8",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "Am",
+          "C",
+          "G",
+          "Em",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "D",
+          "Em",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Am",
+      "C",
+      "Em",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "work-song-hozier",
+    "title": "Work Song",
+    "artist": "Hozier",
+    "year": 2014,
+    "genre": "folk",
+    "subgenre": "folk soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "hozier",
+      "2010s",
+      "soulful",
+      "gospel",
+      "romantic",
+      "acoustic"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 85,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Am",
+          "F",
+          "C",
+          "G",
+          "Am",
+          "F",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "F",
+          "C",
+          "Am",
+          "G",
+          "F",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "F",
+      "C",
+      "G",
+      "Am",
+      "F",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "you-are-the-best-thing-ray-lamontagne",
+    "title": "You Are the Best Thing",
+    "artist": "Ray LaMontagne",
+    "year": 2008,
+    "genre": "folk",
+    "subgenre": "folk soul",
+    "difficulty": "beginner",
+    "tags": [
+      "ray lamontagne",
+      "2000s",
+      "soulful",
+      "acoustic",
+      "romantic",
+      "upbeat"
+    ],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Bb",
+          "Eb",
+          "Bb",
+          "F",
+          "Bb"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Eb",
+          "Bb",
+          "F",
+          "Eb",
+          "Bb",
+          "F"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Bb",
+      "Eb",
+      "F",
+      "Bb"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "trouble-ray-lamontagne",
+    "title": "Trouble",
+    "artist": "Ray LaMontagne",
+    "year": 2004,
+    "genre": "folk",
+    "subgenre": "folk soul",
+    "difficulty": "intermediate",
+    "tags": [
+      "ray lamontagne",
+      "2000s",
+      "soulful",
+      "emotional",
+      "acoustic",
+      "confessional"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 82,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "D/F#",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "D",
+          "C",
+          "G",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D/F#",
+      "Em",
+      "C",
+      "Am",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "dead-hearts-stars",
+    "title": "Dead Hearts",
+    "artist": "Stars",
+    "year": 2010,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": [
+      "stars",
+      "2010s",
+      "indie pop folk",
+      "melancholy",
+      "acoustic",
+      "catchy"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 105,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "C"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Em",
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "georgia-vance-joy",
+    "title": "Georgia",
+    "artist": "Vance Joy",
+    "year": 2014,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": [
+      "vance joy",
+      "2010s",
+      "acoustic",
+      "upbeat",
+      "capo",
+      "easy"
+    ],
+    "capo": 2,
+    "key": "G",
+    "bpm": 152,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "Em",
+          "C",
+          "G",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "riptide-vance-joy",
+    "title": "Riptide",
+    "artist": "Vance Joy",
+    "year": 2013,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "beginner",
+    "tags": [
+      "vance joy",
+      "2010s",
+      "easy",
+      "ukulele folk",
+      "catchy",
+      "popular"
+    ],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 104,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "Am",
+          "G",
+          "C",
+          "Am",
+          "G",
+          "C"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "Am",
+          "C",
+          "G",
+          "Am"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "Am",
+      "G",
+      "C",
+      "Am",
+      "G",
+      "C"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "after-the-storm-mumford-and-sons",
+    "title": "After the Storm",
+    "artist": "Mumford & Sons",
+    "year": 2009,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "mumford and sons",
+      "2000s",
+      "hopeful",
+      "emotional",
+      "acoustic",
+      "building"
+    ],
+    "capo": 0,
+    "key": "E",
+    "bpm": 95,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "E",
+          "A",
+          "E",
+          "B",
+          "E",
+          "A",
+          "B"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "A",
+          "E",
+          "B",
+          "C#m",
+          "A",
+          "B",
+          "E"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "E",
+      "A",
+      "B",
+      "C#m",
+      "A",
+      "E",
+      "B",
+      "E"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "ghosts-that-we-knew-mumford-and-sons",
+    "title": "Ghosts That We Knew",
+    "artist": "Mumford & Sons",
+    "year": 2012,
+    "genre": "folk",
+    "subgenre": "folk rock",
+    "difficulty": "intermediate",
+    "tags": [
+      "mumford and sons",
+      "2010s",
+      "emotional",
+      "layered",
+      "acoustic",
+      "hopeful"
+    ],
+    "capo": 0,
+    "key": "D",
+    "bpm": 90,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "Bm",
+          "G",
+          "A",
+          "D",
+          "Bm",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "Bm",
+      "G",
+      "A",
+      "G",
+      "D",
+      "A",
+      "Bm"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "wagon-wheel-old-crow-medicine-show",
+    "title": "Wagon Wheel",
+    "artist": "Old Crow Medicine Show",
+    "year": 2004,
+    "genre": "folk",
+    "subgenre": "americana",
+    "difficulty": "beginner",
+    "tags": [
+      "old crow medicine show",
+      "2000s",
+      "easy",
+      "singalong",
+      "americana",
+      "catchy"
+    ],
+    "capo": 0,
+    "key": "G",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "C"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "Em",
+          "C",
+          "G",
+          "D",
+          "C",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "D",
+      "Em",
+      "C",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "verse",
+      "chorus"
+    ]
+  },
+  {
+    "id": "black-flies-ben-howard",
+    "title": "Black Flies",
+    "artist": "Ben Howard",
+    "year": 2011,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "ben howard",
+      "2010s",
+      "fingerpicking",
+      "introspective",
+      "acoustic",
+      "beautiful"
+    ],
+    "capo": 4,
+    "key": "D",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "D",
+          "Bm",
+          "G",
+          "A",
+          "D",
+          "Bm",
+          "G",
+          "A"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "G",
+          "D",
+          "A",
+          "Bm",
+          "G",
+          "A",
+          "D"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "D",
+      "Bm",
+      "G",
+      "A",
+      "D"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  },
+  {
+    "id": "keep-your-head-up-ben-howard",
+    "title": "Keep Your Head Up",
+    "artist": "Ben Howard",
+    "year": 2011,
+    "genre": "folk",
+    "subgenre": "indie folk",
+    "difficulty": "intermediate",
+    "tags": [
+      "ben howard",
+      "2010s",
+      "hopeful",
+      "fingerpicking",
+      "uplifting",
+      "acoustic"
+    ],
+    "capo": 2,
+    "key": "G",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "verse",
+        "chords": [
+          "G",
+          "Em",
+          "C",
+          "D",
+          "G",
+          "Em",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "name": "chorus",
+        "chords": [
+          "C",
+          "G",
+          "D",
+          "Em",
+          "C",
+          "D",
+          "G"
+        ]
+      }
+    ],
+    "fullProgression": [
+      "G",
+      "Em",
+      "C",
+      "D",
+      "G"
+    ],
+    "songStructure": [
+      "verse",
+      "chorus",
+      "verse",
+      "chorus",
+      "bridge",
+      "chorus"
+    ]
+  }
+]

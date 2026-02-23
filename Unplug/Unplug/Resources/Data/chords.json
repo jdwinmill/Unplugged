@@ -1,0 +1,222 @@
+[
+  {
+    "key": "C",
+    "name": "C Major",
+    "type": "major",
+    "difficulty": "beginner",
+    "tip": "Keep your fingers arched — don't let them touch neighboring strings",
+    "frets": [0, 3, 2, 0, 1, 0],
+    "fingers": ["", "3", "2", "", "1", ""],
+    "barFret": 0,
+    "startFret": 0
+  },
+  {
+    "key": "D",
+    "name": "D Major",
+    "type": "major",
+    "difficulty": "beginner",
+    "tip": "Tuck your thumb behind the neck for a clean stretch across three strings",
+    "frets": [-1, -1, 0, 2, 3, 2],
+    "fingers": ["", "", "", "1", "3", "2"],
+    "barFret": 0,
+    "startFret": 0
+  },
+  {
+    "key": "E",
+    "name": "E Major",
+    "type": "major",
+    "difficulty": "beginner",
+    "tip": "The easiest full chord — all six strings ring out. Great for building confidence",
+    "frets": [0, 2, 2, 1, 0, 0],
+    "fingers": ["", "2", "3", "1", "", ""],
+    "barFret": 0,
+    "startFret": 0
+  },
+  {
+    "key": "G",
+    "name": "G Major",
+    "type": "major",
+    "difficulty": "beginner",
+    "tip": "Let your pinky curl naturally onto the high E — don't force it flat",
+    "frets": [3, 2, 0, 0, 0, 3],
+    "fingers": ["2", "1", "", "", "", "3"],
+    "barFret": 0,
+    "startFret": 0
+  },
+  {
+    "key": "A",
+    "name": "A Major",
+    "type": "major",
+    "difficulty": "beginner",
+    "tip": "Pack three fingers tightly into one fret — angle them slightly for clearance",
+    "frets": [-1, 0, 2, 2, 2, 0],
+    "fingers": ["", "", "1", "2", "3", ""],
+    "barFret": 0,
+    "startFret": 0
+  },
+  {
+    "key": "F",
+    "name": "F Major",
+    "type": "major",
+    "difficulty": "intermediate",
+    "tip": "The first barre chord most people learn. Roll your index slightly onto its side edge",
+    "frets": [1, 1, 2, 3, 3, 1],
+    "fingers": ["1", "1", "2", "4", "3", "1"],
+    "barFret": 1,
+    "startFret": 0
+  },
+  {
+    "key": "Am",
+    "name": "A Minor",
+    "type": "minor",
+    "difficulty": "beginner",
+    "tip": "Almost identical to E — train switching between Am and E for speed",
+    "frets": [-1, 0, 2, 2, 1, 0],
+    "fingers": ["", "", "2", "3", "1", ""],
+    "barFret": 0,
+    "startFret": 0
+  },
+  {
+    "key": "Em",
+    "name": "E Minor",
+    "type": "minor",
+    "difficulty": "beginner",
+    "tip": "Only two fingers needed — perfect for fast chord changes as a beginner",
+    "frets": [0, 2, 2, 0, 0, 0],
+    "fingers": ["", "2", "3", "", "", ""],
+    "barFret": 0,
+    "startFret": 0
+  },
+  {
+    "key": "Dm",
+    "name": "D Minor",
+    "type": "minor",
+    "difficulty": "beginner",
+    "tip": "Keep your 1st finger right behind the fret wire for a clean high note",
+    "frets": [-1, -1, 0, 2, 3, 1],
+    "fingers": ["", "", "", "2", "3", "1"],
+    "barFret": 0,
+    "startFret": 0
+  },
+  {
+    "key": "Bm",
+    "name": "B Minor",
+    "type": "minor",
+    "difficulty": "intermediate",
+    "tip": "Anchor your index barre at fret 2, then shape an Am with remaining fingers",
+    "frets": [-1, 2, 4, 4, 3, 2],
+    "fingers": ["", "1", "3", "4", "2", "1"],
+    "barFret": 2,
+    "startFret": 1
+  },
+  {
+    "key": "C7",
+    "name": "C7",
+    "type": "7th",
+    "difficulty": "intermediate",
+    "tip": "Adds tension that wants to resolve to F — listen for the pull",
+    "frets": [0, 3, 2, 3, 1, 0],
+    "fingers": ["", "3", "2", "4", "1", ""],
+    "barFret": 0,
+    "startFret": 0
+  },
+  {
+    "key": "G7",
+    "name": "G7",
+    "type": "7th",
+    "difficulty": "beginner",
+    "tip": "One finger move from G major — just shift your pinky to the high E string",
+    "frets": [3, 2, 0, 0, 0, 1],
+    "fingers": ["3", "2", "", "", "", "1"],
+    "barFret": 0,
+    "startFret": 0
+  },
+  {
+    "key": "D7",
+    "name": "D7",
+    "type": "7th",
+    "difficulty": "beginner",
+    "tip": "Open and relaxed shape — great for blues and folk strumming",
+    "frets": [-1, -1, 0, 2, 1, 2],
+    "fingers": ["", "", "", "2", "1", "3"],
+    "barFret": 0,
+    "startFret": 0
+  },
+  {
+    "key": "A7",
+    "name": "A7",
+    "type": "7th",
+    "difficulty": "beginner",
+    "tip": "Only two fingers — leaves your hand free for hammer-ons and pull-offs",
+    "frets": [-1, 0, 2, 0, 2, 0],
+    "fingers": ["", "", "2", "", "3", ""],
+    "barFret": 0,
+    "startFret": 0
+  },
+  {
+    "key": "E7",
+    "name": "E7",
+    "type": "7th",
+    "difficulty": "beginner",
+    "tip": "Lift one finger from E major — instant bluesy character",
+    "frets": [0, 2, 0, 1, 0, 0],
+    "fingers": ["", "2", "", "1", "", ""],
+    "barFret": 0,
+    "startFret": 0
+  },
+  {
+    "key": "B7",
+    "name": "B7",
+    "type": "7th",
+    "difficulty": "intermediate",
+    "tip": "A wide stretch — practice placing all four fingers simultaneously",
+    "frets": [-1, 2, 1, 2, 0, 2],
+    "fingers": ["", "2", "1", "3", "", "4"],
+    "barFret": 0,
+    "startFret": 1
+  },
+  {
+    "key": "Cadd9",
+    "name": "Cadd9",
+    "type": "other",
+    "difficulty": "intermediate",
+    "tip": "Richer than plain C — the open B and high G strings create a shimmering effect",
+    "frets": [-1, 3, 2, 0, 3, 0],
+    "fingers": ["", "2", "1", "", "3", ""],
+    "barFret": 0,
+    "startFret": 0
+  },
+  {
+    "key": "Dsus2",
+    "name": "Dsus2",
+    "type": "other",
+    "difficulty": "beginner",
+    "tip": "Lift your finger off the high E for an open, dreamy suspended sound",
+    "frets": [-1, -1, 0, 2, 3, 0],
+    "fingers": ["", "", "", "1", "2", ""],
+    "barFret": 0,
+    "startFret": 0
+  },
+  {
+    "key": "Fsus2",
+    "name": "Fsus2",
+    "type": "other",
+    "difficulty": "intermediate",
+    "tip": "A barred shape on the first two strings — keep your index flat and firm",
+    "frets": [-1, -1, 3, 0, 1, 1],
+    "fingers": ["", "", "3", "", "1", "1"],
+    "barFret": 0,
+    "startFret": 0
+  },
+  {
+    "key": "Asus4",
+    "name": "Asus4",
+    "type": "other",
+    "difficulty": "beginner",
+    "tip": "Add your pinky to A major — creates tension that resolves beautifully back to A",
+    "frets": [-1, 0, 2, 2, 3, 0],
+    "fingers": ["", "", "1", "2", "3", ""],
+    "barFret": 0,
+    "startFret": 0
+  }
+]

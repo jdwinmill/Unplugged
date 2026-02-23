@@ -1,0 +1,936 @@
+[
+  {
+    "id": "girl-from-ipanema-antonio-carlos-jobim",
+    "title": "Girl from Ipanema",
+    "artist": "Antonio Carlos Jobim",
+    "year": 1964,
+    "genre": "latin",
+    "subgenre": "bossa nova",
+    "difficulty": "intermediate",
+    "tags": ["bossa nova", "classic", "jazz-influenced", "fingerpicking"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Fmaj7", "G7", "Gm7", "Gb7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Gbmaj7", "B7", "F#m7", "D7", "Gm7", "Eb7", "Am7", "D7", "Dbm7", "Gb7"]
+      }
+    ],
+    "fullProgression": ["Fmaj7", "Fmaj7", "G7", "G7", "Gm7", "Gm7", "Gb7", "Gb7", "Fmaj7", "Fmaj7", "G7", "G7", "Gm7", "Gm7", "Gb7", "Gb7", "Gbmaj7", "Gbmaj7", "B7", "B7", "F#m7", "F#m7", "D7", "D7", "Gm7", "Gm7", "Eb7", "Eb7", "Am7", "Am7", "D7", "D7", "Dbm7", "Dbm7", "Gb7", "Gb7", "Fmaj7", "Fmaj7", "G7", "G7", "Gm7", "Gm7", "Gb7", "Gb7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "corcovado-antonio-carlos-jobim",
+    "title": "Corcovado",
+    "artist": "Antonio Carlos Jobim",
+    "year": 1960,
+    "genre": "latin",
+    "subgenre": "bossa nova",
+    "difficulty": "intermediate",
+    "tags": ["bossa nova", "quiet nights", "fingerpicking", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 108,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Cmaj7", "C7", "Fmaj7", "F6", "Bm7", "E7", "Am7", "Am6"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["Dm7", "G7", "Em7", "Eb7", "Dm7", "G7", "Cmaj7"]
+      }
+    ],
+    "fullProgression": ["Cmaj7", "C7", "Fmaj7", "F6", "Bm7", "E7", "Am7", "Am6", "Dm7", "G7", "Em7", "Eb7", "Dm7", "G7", "Cmaj7", "Cmaj7", "C7", "Fmaj7", "F6", "Bm7", "E7", "Am7", "Am6", "Dm7", "G7", "Em7", "Eb7", "Dm7", "G7", "Cmaj7"],
+    "songStructure": ["Verse", "Bridge", "Verse", "Bridge"]
+  },
+  {
+    "id": "desafinado-antonio-carlos-jobim",
+    "title": "Desafinado",
+    "artist": "Antonio Carlos Jobim",
+    "year": 1959,
+    "genre": "latin",
+    "subgenre": "bossa nova",
+    "difficulty": "advanced",
+    "tags": ["bossa nova", "chromatic", "classic", "fingerpicking"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Fmaj7", "F#7", "Gm7", "C7", "Am7", "D7", "Gm7", "Gb7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Fmaj7", "Cm7", "F7", "Bbmaj7", "Bbm7", "Eb7", "Am7", "D7", "Gm7", "C7", "F6"]
+      }
+    ],
+    "fullProgression": ["Fmaj7", "F#7", "Gm7", "C7", "Am7", "D7", "Gm7", "Gb7", "Fmaj7", "F#7", "Gm7", "C7", "Am7", "D7", "Gm7", "C7", "Fmaj7", "Cm7", "F7", "Bbmaj7", "Bbm7", "Eb7", "Am7", "D7", "Gm7", "C7", "F6"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "wave-antonio-carlos-jobim",
+    "title": "Wave",
+    "artist": "Antonio Carlos Jobim",
+    "year": 1967,
+    "genre": "latin",
+    "subgenre": "bossa nova",
+    "difficulty": "intermediate",
+    "tags": ["bossa nova", "fingerpicking", "classic", "smooth"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 116,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Dmaj7", "Db7", "Dbm7", "Gb7", "Bm7", "Bb7", "Bbm7", "Eb7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["Abmaj7", "Ab7", "Dbmaj7", "Dm7", "G7", "Cmaj7", "Cm7", "F7", "Bbmaj7", "Bbm7", "Eb7", "Dmaj7"]
+      }
+    ],
+    "fullProgression": ["Dmaj7", "Db7", "Dbm7", "Gb7", "Bm7", "Bb7", "Bbm7", "Eb7", "Dmaj7", "Db7", "Dbm7", "Gb7", "Bm7", "Bb7", "Bbm7", "Eb7", "Abmaj7", "Ab7", "Dbmaj7", "Dm7", "G7", "Cmaj7", "Cm7", "F7", "Bbmaj7", "Bbm7", "Eb7", "Dmaj7"],
+    "songStructure": ["Verse", "Bridge", "Verse"]
+  },
+  {
+    "id": "agua-de-beber-antonio-carlos-jobim",
+    "title": "Agua de Beber",
+    "artist": "Antonio Carlos Jobim",
+    "year": 1961,
+    "genre": "latin",
+    "subgenre": "bossa nova",
+    "difficulty": "intermediate",
+    "tags": ["bossa nova", "classic", "fingerpicking", "Brazilian"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am7", "D7", "Am7", "D7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Am7", "D7", "Gmaj7", "G6", "Cm7", "F7", "Bm7", "E7", "Am7"]
+      }
+    ],
+    "fullProgression": ["Am7", "D7", "Am7", "D7", "Am7", "D7", "Am7", "D7", "Am7", "D7", "Gmaj7", "G6", "Cm7", "F7", "Bm7", "E7", "Am7", "D7", "Am7", "D7", "Am7", "D7", "Gmaj7", "G6", "Cm7", "F7", "Bm7", "E7", "Am7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "the-girl-from-ipanema-stan-getz",
+    "title": "The Girl from Ipanema (Getz/Gilberto)",
+    "artist": "Stan Getz & Joao Gilberto",
+    "year": 1964,
+    "genre": "latin",
+    "subgenre": "bossa nova",
+    "difficulty": "intermediate",
+    "tags": ["bossa nova", "jazz", "classic", "collaboration"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 120,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Fmaj7", "G7", "Gm7", "Gb7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["Gbmaj7", "B7", "F#m7", "D7", "Gm7", "Eb7", "Am7", "D7", "Dbm7", "Gb7"]
+      }
+    ],
+    "fullProgression": ["Fmaj7", "Fmaj7", "G7", "G7", "Gm7", "Gm7", "Gb7", "Gb7", "Fmaj7", "Fmaj7", "G7", "G7", "Gm7", "Gm7", "Gb7", "Gb7", "Gbmaj7", "Gbmaj7", "B7", "B7", "F#m7", "F#m7", "D7", "D7", "Gm7", "Gm7", "Eb7", "Eb7", "Am7", "D7", "Dbm7", "Dbm7", "Gb7", "Gb7", "Fmaj7", "G7", "Gm7", "Gb7"],
+    "songStructure": ["Verse", "Bridge", "Verse"]
+  },
+  {
+    "id": "samba-de-uma-nota-so-antonio-carlos-jobim",
+    "title": "Samba de Uma Nota So",
+    "artist": "Antonio Carlos Jobim",
+    "year": 1960,
+    "genre": "latin",
+    "subgenre": "bossa nova",
+    "difficulty": "intermediate",
+    "tags": ["bossa nova", "one note samba", "classic", "Brazilian"],
+    "capo": 0,
+    "key": "Bb",
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Bbmaj7", "Bbm7", "Eb7", "Bbmaj7", "Bbm7", "Eb7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["Cm7", "F7", "Cm7", "F7", "Dm7", "G7", "Cm7", "F7", "Bbmaj7"]
+      }
+    ],
+    "fullProgression": ["Bbmaj7", "Bbm7", "Eb7", "Bbmaj7", "Bbm7", "Eb7", "Bbmaj7", "Bbm7", "Eb7", "Bbmaj7", "Bbm7", "Eb7", "Cm7", "F7", "Cm7", "F7", "Dm7", "G7", "Cm7", "F7", "Bbmaj7", "Bbm7", "Eb7", "Bbmaj7"],
+    "songStructure": ["Verse", "Bridge", "Verse"]
+  },
+  {
+    "id": "besame-mucho-consuelo-velazquez",
+    "title": "Besame Mucho",
+    "artist": "Consuelo Velazquez",
+    "year": 1940,
+    "genre": "latin",
+    "subgenre": "bolero",
+    "difficulty": "beginner",
+    "tags": ["bolero", "classic", "romantic", "Spanish"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 92,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Dm", "Dm", "E7", "E7", "Am", "Dm", "Gm", "A7"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["Dm", "A7", "Dm", "Bbmaj7", "A7", "Dm"]
+      }
+    ],
+    "fullProgression": ["Dm", "Dm", "E7", "E7", "Am", "Dm", "Gm", "A7", "Dm", "Dm", "E7", "E7", "Am", "Dm", "Gm", "A7", "Dm", "Dm", "A7", "A7", "Dm", "Dm", "Bbmaj7", "Bbmaj7", "A7", "A7", "Dm", "Dm"],
+    "songStructure": ["Verse", "Bridge", "Verse"]
+  },
+  {
+    "id": "quizas-quizas-quizas-osvaldo-farres",
+    "title": "Quizas Quizas Quizas",
+    "artist": "Osvaldo Farres",
+    "year": 1947,
+    "genre": "latin",
+    "subgenre": "bolero",
+    "difficulty": "beginner",
+    "tags": ["bolero", "classic", "Cuban", "romantic"],
+    "capo": 0,
+    "key": "F",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["F", "F", "C7", "C7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["F", "Bb", "C7", "F"]
+      }
+    ],
+    "fullProgression": ["F", "F", "C7", "C7", "F", "F", "C7", "C7", "F", "F", "Bb", "Bb", "C7", "C7", "F", "F", "F", "F", "C7", "C7", "F", "F", "C7", "C7", "F", "Bb", "C7", "F"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "solamente-una-vez-agustin-lara",
+    "title": "Solamente Una Vez",
+    "artist": "Agustin Lara",
+    "year": 1941,
+    "genre": "latin",
+    "subgenre": "bolero",
+    "difficulty": "beginner",
+    "tags": ["bolero", "classic", "Mexican", "romantic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 88,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G", "Gmaj7", "G7", "C"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Am7", "D7", "G", "E7", "Am7", "D7", "G"]
+      }
+    ],
+    "fullProgression": ["G", "Gmaj7", "G7", "C", "G", "Gmaj7", "G7", "C", "Am7", "D7", "G", "E7", "Am7", "D7", "G", "G", "Gmaj7", "G7", "C", "Am7", "D7", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "guantanamera-traditional",
+    "title": "Guantanamera",
+    "artist": "Traditional",
+    "year": 1929,
+    "genre": "latin",
+    "subgenre": "son cubano",
+    "difficulty": "beginner",
+    "tags": ["Cuban", "classic", "folk", "easy"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Chorus",
+        "chords": ["C", "F", "G7", "C"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["C", "F", "G7", "C", "F", "G7", "C"]
+      }
+    ],
+    "fullProgression": ["C", "F", "G7", "C", "C", "F", "G7", "C", "F", "G7", "C", "C", "F", "G7", "C", "C", "F", "G7", "C"],
+    "songStructure": ["Chorus", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "chan-chan-compay-segundo",
+    "title": "Chan Chan",
+    "artist": "Compay Segundo",
+    "year": 1997,
+    "genre": "latin",
+    "subgenre": "son cubano",
+    "difficulty": "beginner",
+    "tags": ["Cuban", "Buena Vista", "folk", "classic"],
+    "capo": 0,
+    "key": "F#m",
+    "bpm": 100,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["F#m", "B7", "E", "A"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["D", "A", "E", "F#m"]
+      }
+    ],
+    "fullProgression": ["F#m", "B7", "E", "A", "F#m", "B7", "E", "A", "D", "A", "E", "F#m", "F#m", "B7", "E", "A", "F#m", "B7", "E", "A", "D", "A", "E", "F#m"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "el-cuarto-de-tula-traditional",
+    "title": "El Cuarto de Tula",
+    "artist": "Traditional",
+    "year": 1962,
+    "genre": "latin",
+    "subgenre": "son cubano",
+    "difficulty": "intermediate",
+    "tags": ["Cuban", "son", "Buena Vista", "uptempo"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 152,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E7", "A7", "E7", "A7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["A7", "E7", "B7", "E7"]
+      }
+    ],
+    "fullProgression": ["E7", "A7", "E7", "A7", "E7", "A7", "E7", "A7", "A7", "E7", "B7", "E7", "E7", "A7", "E7", "A7", "A7", "E7", "B7", "E7"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "bamboleo-gipsy-kings",
+    "title": "Bamboleo",
+    "artist": "Gipsy Kings",
+    "year": 1987,
+    "genre": "latin",
+    "subgenre": "flamenco",
+    "difficulty": "intermediate",
+    "tags": ["flamenco", "rumba", "Gipsy Kings", "dance"],
+    "capo": 1,
+    "key": "Am",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["Am", "G", "F", "E7"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["Am", "G", "F", "E7", "Am"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Am", "F", "G", "E7", "Am"]
+      }
+    ],
+    "fullProgression": ["Am", "G", "F", "E7", "Am", "G", "F", "E7", "Am", "G", "F", "E7", "Am", "Am", "G", "F", "E7", "Am", "Am", "F", "G", "E7", "Am", "Am", "G", "F", "E7", "Am", "Am", "F", "G", "E7", "Am"],
+    "songStructure": ["Intro", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "hotel-california-rumba-gipsy-kings",
+    "title": "Hotel California (Rumba Version)",
+    "artist": "Gipsy Kings",
+    "year": 1994,
+    "genre": "latin",
+    "subgenre": "flamenco",
+    "difficulty": "intermediate",
+    "tags": ["flamenco", "rumba", "cover", "fingerpicking"],
+    "capo": 0,
+    "key": "Bm",
+    "bpm": 124,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["Bm", "F#", "A", "E", "G", "D", "Em", "F#"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["Bm", "F#", "A", "E", "G", "D", "Em", "F#"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["G", "D", "F#", "Bm", "G", "D", "Em", "F#"]
+      }
+    ],
+    "fullProgression": ["Bm", "F#", "A", "E", "G", "D", "Em", "F#", "Bm", "F#", "A", "E", "G", "D", "Em", "F#", "Bm", "F#", "A", "E", "G", "D", "Em", "F#", "G", "D", "F#", "Bm", "G", "D", "Em", "F#"],
+    "songStructure": ["Intro", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "djobi-djoba-gipsy-kings",
+    "title": "Djobi Djoba",
+    "artist": "Gipsy Kings",
+    "year": 1988,
+    "genre": "latin",
+    "subgenre": "flamenco",
+    "difficulty": "intermediate",
+    "tags": ["flamenco", "rumba", "Gipsy Kings", "dance"],
+    "capo": 2,
+    "key": "Am",
+    "bpm": 135,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am", "G", "F", "E7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Dm", "Am", "E7", "Am"]
+      }
+    ],
+    "fullProgression": ["Am", "G", "F", "E7", "Am", "G", "F", "E7", "Am", "G", "F", "E7", "Dm", "Am", "E7", "Am", "Am", "G", "F", "E7", "Dm", "Am", "E7", "Am"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "tamacun-rodrigo-y-gabriela",
+    "title": "Tamacun",
+    "artist": "Rodrigo y Gabriela",
+    "year": 2006,
+    "genre": "latin",
+    "subgenre": "flamenco",
+    "difficulty": "advanced",
+    "tags": ["flamenco", "fingerstyle", "percussive", "acoustic"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 172,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["Am", "E7", "Am", "E7"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["Am", "G", "Am", "G", "F", "E7", "Am"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["Dm", "Am", "Dm", "E7", "Am"]
+      }
+    ],
+    "fullProgression": ["Am", "E7", "Am", "E7", "Am", "G", "Am", "G", "F", "E7", "Am", "Am", "G", "Am", "G", "F", "E7", "Am", "Dm", "Am", "Dm", "E7", "Am", "Am", "G", "Am", "G", "F", "E7", "Am"],
+    "songStructure": ["Intro", "Verse", "Bridge", "Verse"]
+  },
+  {
+    "id": "diablo-rojo-rodrigo-y-gabriela",
+    "title": "Diablo Rojo",
+    "artist": "Rodrigo y Gabriela",
+    "year": 2006,
+    "genre": "latin",
+    "subgenre": "flamenco",
+    "difficulty": "advanced",
+    "tags": ["flamenco", "fingerstyle", "percussive", "acoustic"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 165,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["Dm", "Bb", "C", "A7"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["Dm", "Bb", "C", "A7", "Dm"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Bb", "F", "C", "Dm", "Bb", "C", "A7"]
+      }
+    ],
+    "fullProgression": ["Dm", "Bb", "C", "A7", "Dm", "Bb", "C", "A7", "Dm", "Bb", "C", "A7", "Dm", "Bb", "F", "C", "Dm", "Bb", "C", "A7", "Dm", "Bb", "C", "A7", "Dm"],
+    "songStructure": ["Intro", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "oye-como-va-santana",
+    "title": "Oye Como Va",
+    "artist": "Santana",
+    "year": 1970,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "beginner",
+    "tags": ["latin rock", "classic rock", "Santana", "groove"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am7", "D9"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Am7", "D9", "Am7", "D9"]
+      }
+    ],
+    "fullProgression": ["Am7", "D9", "Am7", "D9", "Am7", "D9", "Am7", "D9", "Am7", "D9", "Am7", "D9", "Am7", "D9", "Am7", "D9"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "smooth-santana",
+    "title": "Smooth",
+    "artist": "Santana",
+    "year": 1999,
+    "genre": "latin",
+    "subgenre": "latin pop",
+    "difficulty": "intermediate",
+    "tags": ["latin rock", "pop", "Santana", "radio"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 114,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am", "F", "E7", "Am", "F", "E7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Am", "G", "F", "E7", "Am", "G", "F", "E7"]
+      }
+    ],
+    "fullProgression": ["Am", "F", "E7", "Am", "F", "E7", "Am", "F", "E7", "Am", "G", "F", "E7", "Am", "G", "F", "E7", "Am", "F", "E7", "Am", "F", "E7", "Am", "G", "F", "E7", "Am"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "maria-maria-santana",
+    "title": "Maria Maria",
+    "artist": "Santana",
+    "year": 1999,
+    "genre": "latin",
+    "subgenre": "latin pop",
+    "difficulty": "beginner",
+    "tags": ["latin rock", "pop", "Santana", "groove"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 85,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am", "Dm", "Am", "Dm"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Am", "G", "F", "E7", "Am"]
+      }
+    ],
+    "fullProgression": ["Am", "Dm", "Am", "Dm", "Am", "Dm", "Am", "Dm", "Am", "G", "F", "E7", "Am", "Am", "Dm", "Am", "Dm", "Am", "G", "F", "E7", "Am"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "la-camisa-negra-juanes",
+    "title": "La Camisa Negra",
+    "artist": "Juanes",
+    "year": 2004,
+    "genre": "latin",
+    "subgenre": "latin pop",
+    "difficulty": "beginner",
+    "tags": ["latin pop", "Colombian", "guitar", "pop rock"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 128,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am", "G", "F", "E7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Am", "F", "G", "E7", "Am"]
+      }
+    ],
+    "fullProgression": ["Am", "G", "F", "E7", "Am", "G", "F", "E7", "Am", "F", "G", "E7", "Am", "Am", "G", "F", "E7", "Am", "F", "G", "E7", "Am"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "es-por-ti-juanes",
+    "title": "Es Por Ti",
+    "artist": "Juanes",
+    "year": 2000,
+    "genre": "latin",
+    "subgenre": "latin pop",
+    "difficulty": "beginner",
+    "tags": ["latin pop", "Colombian", "acoustic", "ballad"],
+    "capo": 2,
+    "key": "G",
+    "bpm": 96,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G", "Em", "C", "D"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["G", "D", "Em", "C", "G", "D", "C", "D"]
+      }
+    ],
+    "fullProgression": ["G", "Em", "C", "D", "G", "Em", "C", "D", "G", "D", "Em", "C", "G", "D", "C", "D", "G", "Em", "C", "D", "G", "D", "Em", "C", "G", "D", "C", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "hero-enrique-iglesias",
+    "title": "Hero",
+    "artist": "Enrique Iglesias",
+    "year": 2001,
+    "genre": "latin",
+    "subgenre": "latin pop",
+    "difficulty": "beginner",
+    "tags": ["latin pop", "ballad", "acoustic", "romantic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am", "F", "C", "G"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["F", "C", "G", "Am", "F", "C", "G"]
+      }
+    ],
+    "fullProgression": ["Am", "F", "C", "G", "Am", "F", "C", "G", "F", "C", "G", "Am", "F", "C", "G", "Am", "F", "C", "G", "F", "C", "G", "Am", "F", "C", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "shakira-la-bicicleta-shakira",
+    "title": "La Bicicleta",
+    "artist": "Shakira",
+    "year": 2016,
+    "genre": "latin",
+    "subgenre": "cumbia",
+    "difficulty": "beginner",
+    "tags": ["cumbia", "Colombian", "pop", "vallenato"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G", "D", "Em", "C"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["G", "C", "D", "Em", "G", "C", "D"]
+      }
+    ],
+    "fullProgression": ["G", "D", "Em", "C", "G", "D", "Em", "C", "G", "C", "D", "Em", "G", "C", "D", "G", "D", "Em", "C", "G", "C", "D", "Em", "G", "C", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "waka-waka-shakira",
+    "title": "Waka Waka",
+    "artist": "Shakira",
+    "year": 2010,
+    "genre": "latin",
+    "subgenre": "latin pop",
+    "difficulty": "beginner",
+    "tags": ["latin pop", "World Cup", "dance", "upbeat"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 132,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["E", "B", "C#m", "A"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["E", "A", "B", "C#m", "E", "A", "B"]
+      }
+    ],
+    "fullProgression": ["E", "B", "C#m", "A", "E", "B", "C#m", "A", "E", "A", "B", "C#m", "E", "A", "B", "E", "B", "C#m", "A", "E", "A", "B", "C#m", "E", "A", "B"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "la-bamba-ritchie-valens",
+    "title": "La Bamba",
+    "artist": "Ritchie Valens",
+    "year": 1958,
+    "genre": "latin",
+    "subgenre": "mariachi",
+    "difficulty": "beginner",
+    "tags": ["mariachi", "folk", "classic", "easy"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 152,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C", "F", "G7", "C"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C", "F", "G7", "C", "F", "G7", "C"]
+      }
+    ],
+    "fullProgression": ["C", "F", "G7", "C", "C", "F", "G7", "C", "C", "F", "G7", "C", "F", "G7", "C", "C", "F", "G7", "C", "C", "F", "G7", "C"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "cielito-lindo-traditional",
+    "title": "Cielito Lindo",
+    "artist": "Traditional",
+    "year": 1882,
+    "genre": "latin",
+    "subgenre": "mariachi",
+    "difficulty": "beginner",
+    "tags": ["mariachi", "Mexican", "folk", "classic"],
+    "capo": 0,
+    "key": "C",
+    "bpm": 144,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["C", "G7", "C", "G7", "C"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["G7", "C", "G7", "C", "F", "C", "G7", "C"]
+      }
+    ],
+    "fullProgression": ["C", "G7", "C", "G7", "C", "G7", "C", "G7", "G7", "C", "G7", "C", "F", "C", "G7", "C", "C", "G7", "C", "G7", "C", "G7", "C", "G7", "G7", "C", "G7", "C", "F", "C", "G7", "C"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "malaguena-traditional",
+    "title": "Malaguena",
+    "artist": "Traditional",
+    "year": 1928,
+    "genre": "latin",
+    "subgenre": "flamenco",
+    "difficulty": "intermediate",
+    "tags": ["flamenco", "Spanish", "fingerpicking", "classical"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 92,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["E7", "Am", "G", "F", "E7"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["Am", "G", "F", "E7", "Am", "E7", "Am"]
+      },
+      {
+        "name": "Bridge",
+        "chords": ["Am", "Dm", "Am", "E7", "Am"]
+      }
+    ],
+    "fullProgression": ["E7", "Am", "G", "F", "E7", "Am", "G", "F", "E7", "Am", "E7", "Am", "Am", "G", "F", "E7", "Am", "Dm", "Am", "E7", "Am", "Am", "G", "F", "E7", "Am", "E7", "Am"],
+    "songStructure": ["Intro", "Verse", "Bridge", "Verse"]
+  },
+  {
+    "id": "ojala-silvio-rodriguez",
+    "title": "Ojala",
+    "artist": "Silvio Rodriguez",
+    "year": 1969,
+    "genre": "latin",
+    "subgenre": "nueva cancion",
+    "difficulty": "intermediate",
+    "tags": ["nueva cancion", "Cuban", "trova", "protest"],
+    "capo": 0,
+    "key": "Dm",
+    "bpm": 84,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Dm", "Gm", "Dm", "A7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Bb", "F", "Gm", "A7", "Dm"]
+      }
+    ],
+    "fullProgression": ["Dm", "Gm", "Dm", "A7", "Dm", "Gm", "Dm", "A7", "Bb", "F", "Gm", "A7", "Dm", "Dm", "Gm", "Dm", "A7", "Bb", "F", "Gm", "A7", "Dm"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "unicornio-silvio-rodriguez",
+    "title": "Unicornio",
+    "artist": "Silvio Rodriguez",
+    "year": 1982,
+    "genre": "latin",
+    "subgenre": "nueva cancion",
+    "difficulty": "intermediate",
+    "tags": ["nueva cancion", "trova", "poetic", "Cuban"],
+    "capo": 0,
+    "key": "Em",
+    "bpm": 80,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Em", "Am", "D", "G", "Cmaj7", "B7"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["Am", "Em", "B7", "Em", "Am", "D", "G", "B7", "Em"]
+      }
+    ],
+    "fullProgression": ["Em", "Am", "D", "G", "Cmaj7", "B7", "Em", "Am", "D", "G", "Cmaj7", "B7", "Am", "Em", "B7", "Em", "Am", "D", "G", "B7", "Em", "Em", "Am", "D", "G", "Cmaj7", "B7", "Am", "Em", "B7", "Em"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "gracias-a-la-vida-violeta-parra",
+    "title": "Gracias a la Vida",
+    "artist": "Violeta Parra",
+    "year": 1966,
+    "genre": "latin",
+    "subgenre": "nueva cancion",
+    "difficulty": "beginner",
+    "tags": ["nueva cancion", "Chilean", "folk", "classic"],
+    "capo": 0,
+    "key": "G",
+    "bpm": 80,
+    "timeSignature": "3/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["G", "D7", "G", "C", "G", "D7", "G"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["C", "G", "D7", "G"]
+      }
+    ],
+    "fullProgression": ["G", "D7", "G", "C", "G", "D7", "G", "C", "G", "D7", "G", "G", "D7", "G", "C", "G", "D7", "G", "C", "G", "D7", "G"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "solo-le-pido-a-dios-leon-gieco",
+    "title": "Solo Le Pido a Dios",
+    "artist": "Leon Gieco",
+    "year": 1978,
+    "genre": "latin",
+    "subgenre": "nueva cancion",
+    "difficulty": "beginner",
+    "tags": ["nueva cancion", "Argentine", "folk", "protest"],
+    "capo": 0,
+    "key": "D",
+    "bpm": 86,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["D", "A", "Bm", "G", "D", "A", "D"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["D", "G", "A", "D", "G", "A", "D"]
+      }
+    ],
+    "fullProgression": ["D", "A", "Bm", "G", "D", "A", "D", "D", "A", "Bm", "G", "D", "A", "D", "D", "G", "A", "D", "G", "A", "D", "D", "A", "Bm", "G", "D", "G", "A", "D"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "de-musica-ligera-soda-stereo",
+    "title": "De Musica Ligera",
+    "artist": "Soda Stereo",
+    "year": 1990,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "beginner",
+    "tags": ["latin rock", "Argentine", "alternative", "classic"],
+    "capo": 0,
+    "key": "E",
+    "bpm": 126,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Intro",
+        "chords": ["E", "Esus4", "E"]
+      },
+      {
+        "name": "Verse",
+        "chords": ["E", "B", "A", "E"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["A", "B", "E", "A", "B", "E"]
+      }
+    ],
+    "fullProgression": ["E", "Esus4", "E", "E", "B", "A", "E", "E", "B", "A", "E", "A", "B", "E", "A", "B", "E", "E", "B", "A", "E", "A", "B", "E", "A", "B", "E"],
+    "songStructure": ["Intro", "Verse", "Chorus", "Verse", "Chorus"]
+  },
+  {
+    "id": "cuando-pase-el-temblor-soda-stereo",
+    "title": "Cuando Pase el Temblor",
+    "artist": "Soda Stereo",
+    "year": 1985,
+    "genre": "latin",
+    "subgenre": "latin rock",
+    "difficulty": "beginner",
+    "tags": ["latin rock", "Argentine", "new wave", "classic"],
+    "capo": 0,
+    "key": "Am",
+    "bpm": 118,
+    "timeSignature": "4/4",
+    "sections": [
+      {
+        "name": "Verse",
+        "chords": ["Am", "G", "F", "E"]
+      },
+      {
+        "name": "Chorus",
+        "chords": ["F", "G", "Am", "E", "Am"]
+      }
+    ],
+    "fullProgression": ["Am", "G", "F", "E", "Am", "G", "F", "E", "F", "G", "Am", "E", "Am", "Am", "G", "F", "E", "F", "G", "Am", "E", "Am"],
+    "songStructure": ["Verse", "Chorus", "Verse", "Chorus"]
+  }
+]
